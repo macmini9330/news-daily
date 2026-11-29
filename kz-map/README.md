@@ -4,7 +4,13 @@
 
 ## 页面地址
 
-https://macmini9330.github.io/kz-mine-map/
+**https://macmini9330.github.io/news-daily/kz-map/**
+
+部署方式：并入 `macmini9330/news-daily` 仓库的 `kz-map/` 子目录，随 `main` 分支发布。
+（原计划的独立仓库 `kz-mine-map` 因国内无法创建，改用子目录方案，一条命令即可上线。）
+
+> 注意：开发副本在 `~/Documents/kz-mine-map/`，部署副本在 `~/Documents/news-daily/kz-map/`。
+> 改完数据后需 rsync 到部署副本再 push，或在部署副本直接改。
 
 ## 数据来源
 

@@ -258,7 +258,7 @@
     if(o.level)   h += kv("标高/水平", o.level);
     if(o.elevation) h += kv("标高/深度", o.elevation);
     if(o.coord_raw) h += kv("原始坐标", o.coord_raw);
-    if(o.lat!=null) h += kv("十进制", o.lat.toFixed(5)+"N / "+o.lon.toFixed(5)+"E");
+    if(o.lat!=null) h += kv("坐标", o.lat.toFixed(5)+"N / "+o.lon.toFixed(5)+"E");
     if(o.area)    h += kv("范围/面积", o.area);
     if(o.relative) h += kv("相对位置", o.relative);
     if(o.source)  h += kv("资料来源", o.source);
@@ -296,7 +296,7 @@
     var m = L.marker([p.lat,p.lon], {icon:icon, zIndexOffset:1000, riseOnHover:true});
     var precNote = "";
     if(p.precision === "实测") precNote = "坐标来源：实测。";
-    else if(p.precision === "借用邻近地物") precNote = "⚠ 坐标来源：" + p.precision + "（非洞口实测值），精度中等，请在弹窗中核对推断依据。";
+    else if(p.precision === "借用邻近地物") precNote = "⚠ 坐标来源：" + p.precision + "（非洞口实测值），精度中等，推断依据见上方说明，仍需现场 GPS 复核。";
     else precNote = "⚠ 坐标来源：估算（非实测），仅供位置参考，需现场 GPS 补测后替换。";
     m.bindPopup(popupHtml(p, {color:"#ff453a", precisionNote:precNote}), {maxWidth:340});
     m.bindTooltip(p.name + "（" + p.precision + "）",
