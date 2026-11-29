@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>哈萨克斯坦矿点分布图</title>
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<style>
+  :root{
+    --bg:#0b1220; --panel:#111b2e; --panel2:#16233a; --line:#22304a;
+    --txt:#e6edf7; --dim:#8ba0bf; --dim2:#5f7796;
+    --red:#ff453a; --blue:#3b9dff; --cyan:#38d0f8; --purple:#a78bfa;
+    --gray:#8fa3bd; --green:#34d399; --amber:#fbbf24;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0}
+  body{
+    background:var(--bg); color:var(--txt);
+    font:14px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    overflow:hidden;
+  }
+  #hd{
+    height:56px; display:flex; align-items:center; gap:16px;
+    padding:0 20px; background:linear-gradient(180deg,#101b2d,#0c1524);
+    border-bottom:1px solid var(--line);
+  }
+  #hd h1{font-size:16px;font-weight:600;margin:0;letter-spacing:.5px}
+  #hd .sub{font-size:12px;color:var(--dim2)}
+  #hd .stats{margin-left:auto;display:flex;gap:18px;font-size:12px;color:var(--dim)}
+  #hd .stats b{color:var(--cyan);font-weight:600}
+  #views{display:flex;gap:6px;margin-left:18px}
+  #views button{
+    background:var(--panel2);color:#b9cbe4;border:1px solid var(--line);
+    border-radius:6px;padding:5px 11px;font-size:12px;cursor:pointer;
+    font-family:inherit;transition:.13s;white-space:nowrap;
+  }
+  #views button:hover{background:#1c2b45;color:#fff;border-color:#33507a}
+  #views button.on{background:#12354d;color:var(--cyan);border-color:var(--cyan)}
+  #app{display:flex;height:calc(100% - 56px)}
+  #sb{
+    width:320px;flex:0 0 320px;background:var(--panel);
+    border-right:1px solid var(--line);display:flex;flex-direction:column;
+  }
+  .tabs{display:flex;border-bottom:1px solid var(--line);flex:0 0 auto}
+  .tab{
+    flex:1;text-align:center;padding:11px 4px;font-size:13px;color:var(--dim);
+    cursor:pointer;border-bottom:2px solid transparent;transition:.15s;
+  }
+  .tab:hover{color:var(--txt);background:var(--panel2)}
+  .tab.on{color:var(--cyan);border-bottom-color:var(--cyan);background:var(--panel2)}
+  .tab .n{font-size:11px;color:var(--dim2);margin-left:3px}
+  #list{flex:1;overflow-y:auto;padding:8px}
+  #list::-webkit-scrollbar{width:8px}
+  #list::-webkit-scrollbar-thumb{background:#24334d;border-radius:4px}
+  .it{
+    padding:8px 10px;border-radius:7px;cursor:pointer;margin-bottom:3px;
+    border:1px solid transparent;transition:.12s;
+  }
+  .it:hover{background:var(--panel2);border-color:var(--line)}
+  .it .nm{font-size:13px;display:flex;align-items:center;gap:7px}
+  .it .meta{font-size:11px;color:var(--dim2);margin-top:2px;padding-left:17px}
+  .dot{width:9px;height:9px;border-radius:50%;flex:0 0 9px}
+  .sq{width:9px;height:9px;border-radius:2px;flex:0 0 9px}
+  .it.nocoord{opacity:.55;cursor:default}
+  .it.nocoord:hover{background:transparent;border-color:transparent;cursor:default}
+  .badge{
+    display:inline-block;font-size:10px;padding:1px 6px;border-radius:4px;
+    background:#1d2c45;color:var(--dim);margin-left:6px;vertical-align:middle;
+  }
+  .badge.warn{background:#3a2417;color:var(--amber)}
+  .badge.ok{background:#14321f;color:var(--green)}
+  #lg{
+    flex:0 0 auto;border-top:1px solid var(--line);padding:12px 14px;
+    font-size:12.5px;color:#b9cbe4;background:var(--panel2);line-height:1.7;
+  }
+  #lg .lgrow{display:flex;align-items:flex-start;gap:8px;margin-bottom:7px}
+  #lg .lgrow:last-child{margin-bottom:0}
+  #lg .dot,#lg .sq{margin-top:5px}
+  #map{flex:1;background:#0a1018}
+  /* 洞口脉冲标记 */
+  .portal-wrap{position:relative;width:26px;height:26px}
+  .portal-core{                       /* 实测 / 借用：实心红 */
+    position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+    width:16px;height:16px;border-radius:50%;background:var(--red);
+    border:2px solid #fff;box-shadow:0 0 0 2px rgba(255,69,58,.45),0 2px 8px rgba(0,0,0,.6);
+    z-index:3;
+  }
+  .portal-core.est{                   /* 估算：琥珀空心 + 问号 */
+    background:#1a1208;border:2.5px dashed #fbbf24;
+    box-shadow:0 0 0 2px rgba(251,191,36,.35),0 2px 8px rgba(0,0,0,.7);
+    display:flex;align-items:center;justify-content:center;
+    font:700 11px/1 -apple-system,sans-serif;color:#fbbf24;
+  }
+  .portal-ring{
+    position:absolute;left:50%;top:50%;width:16px;height:16px;
+    transform:translate(-50%,-50%);border-radius:50%;
+    border:2px solid var(--red);opacity:.8;
+    animation:pulse 2.2s ease-out infinite;
+  }
+  @keyframes pulse{
+    0%{width:16px;height:16px;opacity:.85}
+    100%{width:46px;height:46px;opacity:0}
+  }
+  .kz-tip{
+    background:rgba(11,18,32,.94);border:1px solid #33507a;color:#e6edf7;
+    font-size:12px;padding:4px 9px;border-radius:5px;box-shadow:0 3px 12px rgba(0,0,0,.6);
+  }
+  .kz-tip:before{border-top-color:#33507a}
+  .pt-mk{
+    width:12px;height:12px;border-radius:50%;border:2px solid rgba(255,255,255,.85);
+    box-shadow:0 1px 5px rgba(0,0,0,.7);
+  }
+  .fac-mk{
+    width:11px;height:11px;border-radius:2px;border:2px solid rgba(255,255,255,.8);
+    box-shadow:0 1px 5px rgba(0,0,0,.7);
+  }
+  .leaflet-popup-content-wrapper{
+    background:var(--panel);color:var(--txt);border-radius:9px;
+    border:1px solid var(--line);box-shadow:0 8px 28px rgba(0,0,0,.55);
+  }
+  .leaflet-popup-tip{background:var(--panel);border:1px solid var(--line)}
+  .leaflet-popup-content{margin:0;padding:0;width:320px !important}
+  .pop-hd{
+    padding:11px 14px;border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:8px;background:var(--panel2);
+    border-radius:8px 8px 0 0;
+  }
+  .pop-hd .t{font-size:14px;font-weight:600;line-height:1.3}
+  .pop-bd{padding:10px 14px 13px;max-height:340px;overflow-y:auto}
+  .kv{display:flex;gap:10px;padding:6px 0;font-size:12.5px;line-height:1.6;border-bottom:1px dashed #1c2942}
+  .kv:last-child{border-bottom:none}
+  .kv .k{flex:0 0 74px;color:var(--dim2)}
+  .kv .v{flex:1;color:var(--txt);word-break:break-word}
+  .note{
+    margin-top:10px;padding:9px 11px;font-size:12px;line-height:1.7;
+    background:#1a2438;border-left:2px solid var(--amber);border-radius:0 5px 5px 0;
+    color:#c9d6e8;
+  }
+  .note.ok{border-left-color:var(--green)}
+  .leaflet-container{background:#0a1018;font-family:inherit}
+  .leaflet-control-attribution{
+    background:rgba(11,18,32,.88)!important;color:#93a9c6!important;font-size:11px!important;
+  }
+  .leaflet-control-attribution a{color:#8ba0bf!important}
+  .leaflet-bar a{
+    background:var(--panel)!important;color:var(--txt)!important;border-color:var(--line)!important;
+  }
+  .leaflet-bar a:hover{background:var(--panel2)!important}
+</style>
+</head>
+<body>
+
+<div id="hd">
+  <h1>哈萨克斯坦矿点分布图</h1>
+  <span class="sub">阿奇赛—图尤克多金属矿资产包</span>
+  <div id="views">
+    <button data-v="all">全览</button>
+    <button data-v="portal">阿奇赛洞口群</button>
+    <button data-v="tuyuk">图尤克</button>
+  </div>
+  <div class="stats">
+    <span title="表1 共 41 个对象">洞口 <b id="s-portal">0</b></span>
+    <span>矿权区 <b id="s-bnd">0</b></span>
+    <span>点位 <b id="s-pt">0</b></span>
+    <span title="表1 共 41 个对象">已上图 <b id="s-total">0</b>/41</span>
+    <span>待补坐标 <b id="s-na">0</b></span>
+  </div>
+</div>
+
+<div id="app">
+  <aside id="sb">
+    <div class="tabs">
+      <div class="tab on" data-t="located">已上图<span class="n" id="n-loc"></span></div>
+      <div class="tab" data-t="unlocated">待补坐标<span class="n" id="n-na"></span></div>
+    </div>
+    <div id="list"></div>
+    <div id="lg">
+      <div class="lgrow"><span class="dot" style="background:var(--red)"></span>洞口（重点）— 实心=实测/借用 虚线=估算</div>
+      <div class="lgrow"><span class="dot" style="background:var(--blue)"></span>矿床　<span class="dot" style="background:var(--purple)"></span>矿点</div>
+      <div class="lgrow"><span class="sq" style="background:var(--gray)"></span>地表设施　<span class="dot" style="background:var(--cyan)"></span>普通矿产</div>
+      <div class="lgrow"><span class="dot" style="background:#3b9dff;opacity:.35;border:1.5px solid #3b9dff"></span>数字圆 = 该处标记重合，点一下放大</div>
+      <div class="lgrow" style="color:var(--dim2)">多边形 = 矿权区／许可区边界</div>
+    </div>
+  </aside>
+  <main id="map"></main>
+</div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="data/meta.js"></script>
+<script src="data/locations.js"></script>
+<script src="data/boundaries.js"></script>
+<script src="data/portals.js"></script>
+<script src="data/unlocated.js"></script>
+<script>
+(function(){
+  "use strict";
+
+  var CAT = {
+    "地下工程": {c:"#ff453a", shape:"dot"},
+    "矿权区":   {c:"#3b9dff", shape:"dot"},
+    "矿床":     {c:"#3b9dff", shape:"dot"},
+    "矿点":     {c:"#a78bfa", shape:"dot"},
+    "普通矿产": {c:"#38d0f8", shape:"dot"},
+    "地表设施": {c:"#8fa3bd", shape:"sq"},
+    "图幅":     {c:"#5f7796", shape:"dot"}
+  };
+  function catStyle(c){ return CAT[c] || {c:"#8fa3bd", shape:"dot"}; }
+
+  // ---------- 地图 ----------
+  var map = L.map("map", {
+    maxZoom: 16,        // Esri 在哈国原生 z=16（1.7 m/px），再往上即插值放大
+    minZoom: 4,
+    zoomControl: true,
+    attributionControl: true
+  });
+
+  L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+    {
+      maxZoom: 16,
+      maxNativeZoom: 16,
+      attribution: '影像 &copy; Esri, Maxar, Earthstar Geographics'
+    }
+  ).addTo(map);
+
+  var bbox = (window.DATA_META && DATA_META.bbox) || [42.63,68.41,47.88,81.86];
+  map.fitBounds([[bbox[0],bbox[1]],[bbox[2],bbox[3]]], {padding:[36,36]});
+  window.__kzmap = map;   // 供调试与外部调用
+
+  L.control.scale({imperial:false, position:"bottomleft", maxWidth:160}).addTo(map);
+
+  var LAYER = {
+    bnd: L.layerGroup().addTo(map),
+    pt:  L.layerGroup().addTo(map),
+    portal: L.layerGroup().addTo(map)
+  };
+
+  // 让洞口永远在最上层
+  LAYER.portal.eachLayer && LAYER.portal.eachLayer(function(){});
+
+  // ---------- 弹窗 ----------
+  function esc(s){
+    return String(s==null?"":s).replace(/[&<>"']/g, function(m){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m];
+    });
+  }
+  function kv(k,v){
+    if(v===undefined||v===null||String(v).trim()===""||String(v).trim()==="—") return "";
+    return '<div class="kv"><div class="k">'+esc(k)+'</div><div class="v">'+esc(v)+'</div></div>';
+  }
+  function popupHtml(o, extra){
+    var col = (extra && extra.color) || catStyle(o.category).c;
+    var h = '<div class="pop-hd"><span class="dot" style="background:'+col+'"></span>'
+          + '<span class="t">'+esc(o.name)+'</span></div><div class="pop-bd">';
+    h += kv("类别", o.category || "地下工程");
+    if(o.work) h += kv("工程", o.work);
+    if(o.admin)   h += kv("行政区", o.admin);
+    if(o.level)   h += kv("标高/水平", o.level);
+    if(o.elevation) h += kv("标高/深度", o.elevation);
+    if(o.coord_raw) h += kv("原始坐标", o.coord_raw);
+    if(o.lat!=null) h += kv("十进制", o.lat.toFixed(5)+"N / "+o.lon.toFixed(5)+"E");
+    if(o.area)    h += kv("范围/面积", o.area);
+    if(o.relative) h += kv("相对位置", o.relative);
+    if(o.source)  h += kv("资料来源", o.source);
+    if(o.point_count) h += kv("拐点数", o.point_count+" 个");
+    if(o.note) h += '<div class="note'+(o.precision?"":"")+'">'+esc(o.note)+'</div>';
+    if(extra && extra.precisionNote) h += '<div class="note">'+extra.precisionNote+'</div>';
+    h += '</div>';
+    return h;
+  }
+
+  // ---------- 画矿权区多边形 ----------
+  (window.DATA_BOUNDARIES||[]).forEach(function(b){
+    var poly = L.polygon(b.points, {
+      color:"#4fb0ff", weight:2.2, opacity:.95,
+      fillColor:"#3b9dff", fillOpacity:.16, dashArray:"6,4"
+    }).addTo(LAYER.bnd);
+    poly.bindPopup(popupHtml({
+      name:b.name, category:"矿权区边界", coord_raw:b.note,
+      area:b.point_count+" 个拐点", relative:"多边形中心 "+b.center[0].toFixed(4)+"N / "+b.center[1].toFixed(4)+"E",
+      source:"位置信息汇总 表2"
+    }, {color:"#3b9dff"}), {maxWidth:340});
+    poly.on("mouseover", function(){ this.setStyle({fillOpacity:.30, weight:3}); });
+    poly.on("mouseout",  function(){ this.setStyle({fillOpacity:.16, weight:2.2}); });
+  });
+
+  // ---------- 画洞口（最上层，脉冲）----------
+  var portalMks = [];
+  (window.DATA_PORTALS||[]).forEach(function(p){
+    var isEst = (p.precision === "估算");
+    var html = '<div class="portal-wrap">'
+             + (isEst ? '' : '<div class="portal-ring"></div>')
+             + '<div class="portal-core'+(isEst?" est":"")+'">'+(isEst?"?":"")+'</div>'
+             + '</div>';
+    var icon = L.divIcon({html:html, className:"", iconSize:[26,26], iconAnchor:[13,13], popupAnchor:[0,-10]});
+    var m = L.marker([p.lat,p.lon], {icon:icon, zIndexOffset:1000, riseOnHover:true});
+    var precNote = "";
+    if(p.precision === "实测") precNote = "坐标来源：实测。";
+    else if(p.precision === "借用邻近地物") precNote = "⚠ 坐标来源：" + p.precision + "（非洞口实测值），精度中等，请在弹窗中核对推断依据。";
+    else precNote = "⚠ 坐标来源：估算（非实测），仅供位置参考，需现场 GPS 补测后替换。";
+    m.bindPopup(popupHtml(p, {color:"#ff453a", precisionNote:precNote}), {maxWidth:340});
+    m.bindTooltip(p.name + "（" + p.precision + "）",
+                  {direction:"top", offset:[0,-12], className:"kz-tip"});
+    portalMks.push({m:m, o:p});
+  });
+
+  // ---------- 画点位 ----------
+  var ptMks = [];
+  (window.DATA_LOCATIONS||[]).forEach(function(o){
+    var st = catStyle(o.category);
+    var icon;
+    if(st.shape === "sq"){
+      icon = L.divIcon({html:'<div class="fac-mk" style="background:'+st.c+'"></div>',
+        className:"", iconSize:[11,11], iconAnchor:[5,5], popupAnchor:[0,-7]});
+    } else {
+      icon = L.divIcon({html:'<div class="pt-mk" style="background:'+st.c+'"></div>',
+        className:"", iconSize:[12,12], iconAnchor:[6,6], popupAnchor:[0,-8]});
+    }
+    var m = L.marker([o.lat,o.lon], {icon:icon, riseOnHover:true});
+    m.bindPopup(popupHtml(o, {color:st.c}), {maxWidth:340});
+    m.bindTooltip(o.name, {direction:"top", offset:[0,-9], className:"kz-tip"});
+    ptMks.push({m:m, o:o});
+  });
+
+  // ---------- 自动聚合：同一缩放级别下相距过近的标记合成一个簇 ----------
+  var R_PX = 34;   // 聚合半径（像素）
+
+  function declutter(items, layer, style){
+    layer.clearLayers();
+    var groups = [], used = {};
+    for(var i=0;i<items.length;i++){
+      if(used[i]) continue;
+      var pi = map.latLngToContainerPoint(items[i].m.getLatLng());
+      var g = [i]; used[i] = true;
+      for(var j=i+1;j<items.length;j++){
+        if(used[j]) continue;
+        var pj = map.latLngToContainerPoint(items[j].m.getLatLng());
+        if(Math.abs(pi.x-pj.x) <= R_PX && Math.abs(pi.y-pj.y) <= R_PX){
+          g.push(j); used[j] = true;
+        }
+      }
+      groups.push(g);
+    }
+    groups.forEach(function(g){
+      if(g.length === 1){
+        layer.addLayer(items[g[0]].m);
+        return;
+      }
+      var la = 0, lo = 0;
+      g.forEach(function(k){
+        var ll = items[k].m.getLatLng();
+        la += ll.lat; lo += ll.lng;
+      });
+      la /= g.length; lo /= g.length;
+      var isP = (style === "portal");
+      var bg  = isP ? "#ff453a" : "#3b9dff";
+      var html = '<div style="position:relative;width:36px;height:36px">'
+               + '<div style="position:absolute;inset:0;border-radius:50%;'
+               + 'background:rgba(11,18,32,.82);border:2.5px solid '+bg+';'
+               + 'box-shadow:0 0 0 3px rgba(11,18,32,.55),0 2px 10px rgba(0,0,0,.65)"></div>'
+               + '<div style="position:absolute;inset:0;display:flex;align-items:center;'
+               + 'justify-content:center;font:700 14px/1 -apple-system,sans-serif;color:'+bg+';'
+               + 'text-shadow:0 1px 3px rgba(0,0,0,.9)">'+g.length+'</div></div>';
+      var icon = L.divIcon({html:html, className:"", iconSize:[34,34], iconAnchor:[17,17]});
+      var cm = L.marker([la,lo], {icon:icon, zIndexOffset: isP?1100:500});
+      var names = g.map(function(k){ return items[k].o.name; });
+      cm.bindTooltip(g.length + " 个对象：" + names.slice(0,6).join("、")
+                     + (names.length>6?" …":""), {direction:"top", offset:[0,-14]});
+      cm.on("click", function(){
+        var z = Math.min(map.getZoom() + 2, 15);
+        map.flyTo([la,lo], z, {duration:.6});
+      });
+      layer.addLayer(cm);
+    });
+  }
+
+  function redraw(){
+    declutter(ptMks, LAYER.pt, "pt");
+    declutter(portalMks, LAYER.portal, "portal");
+  }
+  map.on("moveend zoomend", redraw);
+  map.whenReady(function(){ redraw(); });
+
+  // ---------- 侧栏 ----------
+  var listEl = document.getElementById("list");
+  var mode = "located";
+
+  function render(){
+    var html = "";
+    if(mode === "located"){
+      html += '<div style="font-size:11px;color:var(--dim2);padding:5px 10px 7px">洞口（点击定位）</div>';
+      portalMks.forEach(function(x,i){
+        html += '<div class="it" data-kind="portal" data-i="'+i+'">'
+              + '<div class="nm"><span class="dot" style="background:var(--red)"></span>'+esc(x.o.name)
+              + '<span class="badge '+(x.o.precision==="估算"?"warn":"ok")+'">'+esc(x.o.precision)+'</span></div>'
+              + '<div class="meta">'+esc(x.o.level)+'　'+esc(x.o.work||"")+'</div></div>';
+      });
+      html += '<div style="font-size:11px;color:var(--dim2);padding:11px 10px 7px">矿权区 / 许可区</div>';
+      (window.DATA_BOUNDARIES||[]).forEach(function(b,i){
+        html += '<div class="it" data-kind="bnd" data-i="'+i+'">'
+              + '<div class="nm"><span class="dot" style="background:#3b9dff;opacity:.65"></span>'+esc(b.name)+'</div>'
+              + '<div class="meta">'+b.point_count+' 个拐点　'+b.center[0].toFixed(3)+'N '+b.center[1].toFixed(3)+'E</div></div>';
+      });
+      html += '<div style="font-size:11px;color:var(--dim2);padding:11px 10px 7px">矿床 / 矿点 / 设施</div>';
+      ptMks.forEach(function(x,i){
+        var st = catStyle(x.o.category);
+        html += '<div class="it" data-kind="pt" data-i="'+i+'">'
+              + '<div class="nm"><span class="'+(st.shape==="sq"?"sq":"dot")+'" style="background:'+st.c+'"></span>'
+              + esc(x.o.name)+'</div>'
+              + '<div class="meta">'+esc(x.o.category)+(x.o.admin?'　'+esc(x.o.admin).slice(0,16):"")+'</div></div>';
+      });
+    } else {
+      html += '<div style="font-size:11px;color:var(--dim2);padding:5px 10px 9px">'
+            + '以下 <b style="color:var(--amber)">'
+            + (window.DATA_UNLOCATED||[]).length
+            + '</b> 个对象原始资料中<b style="color:var(--amber)">无坐标</b>，暂不上图。<br>'
+            + '另有 5 个（图尔兰采矿权 №437、克孜勒阿塔矿段、别萨加什-1 合同区、<br>'
+            + '卡拉加什特砂金、阿奇赛矿井巷）已通过拐点多边形或洞口估算上图。</div>';
+      (window.DATA_UNLOCATED||[]).forEach(function(o){
+        var st = catStyle(o.category);
+        html += '<div class="it nocoord">'
+              + '<div class="nm"><span class="'+(st.shape==="sq"?"sq":"dot")+'" style="background:'+st.c+';opacity:.6"></span>'
+              + esc(o.name)+'</div>'
+              + '<div class="meta">'+esc(o.category)+(o.relative?'　'+esc(o.relative).slice(0,20):'')+'</div></div>';
+      });
+    }
+    listEl.innerHTML = html;
+  }
+
+  listEl.addEventListener("click", function(e){
+    var it = e.target.closest(".it");
+    if(!it || it.classList.contains("nocoord")) return;
+    var kind = it.dataset.kind, i = +it.dataset.i;
+    if(kind === "portal"){
+      var x = portalMks[i];
+      map.flyTo([x.o.lat,x.o.lon], 14, {duration:.7});
+      setTimeout(function(){ x.m.openPopup(); }, 780);
+    } else if(kind === "bnd"){
+      var b = DATA_BOUNDARIES[i];
+      map.flyToBounds(L.latLngBounds(b.points), {padding:[50,50], duration:.7});
+    } else {
+      var p = ptMks[i];
+      map.flyTo([p.o.lat,p.o.lon], 13, {duration:.7});
+      setTimeout(function(){ p.m.openPopup(); }, 780);
+    }
+  });
+
+  // ---------- 快捷视角 ----------
+  document.querySelectorAll("#views button").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      document.querySelectorAll("#views button").forEach(function(x){ x.classList.remove("on"); });
+      btn.classList.add("on");
+      var v = btn.dataset.v;
+      if(v === "all"){
+        map.flyToBounds([[bbox[0],bbox[1]],[bbox[2],bbox[3]]], {padding:[36,36], duration:.7});
+      } else if(v === "portal"){
+        // 阿奇赛洞口群（三号/五号/八号/新井）聚在 ~0.5 km 内
+        var ps = (window.DATA_PORTALS||[]).filter(function(p){ return p.name !== "图硐01—04"; });
+        if(!ps.length) return;
+        var la = ps.map(function(p){return p.lat;}), lo = ps.map(function(p){return p.lon;});
+        map.flyToBounds([[Math.min.apply(null,la),Math.min.apply(null,lo)],
+                         [Math.max.apply(null,la),Math.max.apply(null,lo)]],
+                        {padding:[70,70], duration:.8, maxZoom:15});
+      } else if(v === "tuyuk"){
+        var b = (window.DATA_BOUNDARIES||[]).filter(function(x){ return x.name.indexOf("图尤克") >= 0; })[0];
+        if(b) map.flyToBounds(L.latLngBounds(b.points), {padding:[60,60], duration:.8});
+      }
+    });
+  });
+
+  document.querySelectorAll(".tab").forEach(function(t){
+    t.addEventListener("click", function(){
+      document.querySelectorAll(".tab").forEach(function(x){x.classList.remove("on");});
+      t.classList.add("on");
+      mode = t.dataset.t;
+      render();
+    });
+  });
+
+  // ---------- 统计 ----------
+  document.getElementById("s-portal").textContent = (window.DATA_PORTALS||[]).length;
+  document.getElementById("s-bnd").textContent    = (window.DATA_BOUNDARIES||[]).length;
+  document.getElementById("s-pt").textContent     = (window.DATA_LOCATIONS||[]).length;
+  document.getElementById("s-na").textContent     = (window.DATA_UNLOCATED||[]).length;
+  // 表1 共 41 个对象。已上图 = 41 − 待补坐标数（多边形与点位有对应关系，不重复计数）
+  var total41 = 41;
+  document.getElementById("s-total").textContent = total41 - (window.DATA_UNLOCATED||[]).length;
+  document.getElementById("n-loc").textContent    = " " + (41 - (window.DATA_UNLOCATED||[]).length);
+  document.getElementById("n-na").textContent     = " " + (window.DATA_UNLOCATED||[]).length;
+
+  render();
+  setTimeout(function(){ map.invalidateSize(); }, 120);
+})();
+</script>
+</body>
+</html>
