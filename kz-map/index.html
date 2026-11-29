@@ -161,7 +161,8 @@
   <div class="stats">
     <span title="表1 共 41 个对象">洞口 <b id="s-portal">0</b></span>
     <span>矿权区 <b id="s-bnd">0</b></span>
-    <span>点位 <b id="s-pt">0</b></span>
+    <span>原表点位 <b id="s-pt">0</b></span>
+    <span title="网络补全定位的对象">网络补全 <b id="s-supp">0</b></span>
     <span title="表1 共 41 个对象">已上图 <b id="s-total">0</b>/41</span>
     <span>待补坐标 <b id="s-na">0</b></span>
   </div>
@@ -179,6 +180,10 @@
       <div class="lgrow"><span class="dot" style="background:var(--blue)"></span>矿床　<span class="dot" style="background:var(--purple)"></span>矿点</div>
       <div class="lgrow"><span class="sq" style="background:var(--gray)"></span>地表设施　<span class="dot" style="background:var(--cyan)"></span>普通矿产</div>
       <div class="lgrow"><span class="dot" style="background:#3b9dff;opacity:.35;border:1.5px solid #3b9dff"></span>数字圆 = 该处标记重合，点一下放大</div>
+      <div class="lgrow" style="color:var(--dim2);margin-top:8px;border-top:1px solid var(--line);padding-top:8px">网络补全的对象按来源分级：</div>
+      <div class="lgrow"><span class="dot" style="background:#34d399"></span>A 官方矿权地块角点（面积已反算校验）</div>
+      <div class="lgrow"><span class="dot" style="background:#f472b6"></span>B 官方环评／政府文件的方位描述推算</div>
+      <div class="lgrow"><span class="sq" style="background:#fbbf24"></span>C 仅资料相对位置，仅作区域指示</div>
       <div class="lgrow" style="color:var(--dim2)">多边形 = 矿权区／许可区边界</div>
     </div>
   </aside>
@@ -191,6 +196,7 @@
 <script src="data/boundaries.js"></script>
 <script src="data/portals.js"></script>
 <script src="data/unlocated.js"></script>
+<script src="data/supplement.js"></script>
 <script>
 (function(){
   "use strict";
@@ -341,6 +347,58 @@
     ptMks.push({m:m, o:o});
   });
 
+  // ---------- 网络补全的点位（按来源等级分色）----------
+  var GRADE_STYLE = {
+    "A":  {c:"#34d399", dash:null,   label:"官方地块"},
+    "A-": {c:"#34d399", dash:"4,3",  label:"矿田范围内"},
+    "B":  {c:"#f472b6", dash:null,   label:"官方描述推算"},
+    "C":  {c:"#fbbf24", dash:"3,4",  label:"区域指示"}
+  };
+  var suppMks = [];
+  var suppPoly = L.layerGroup().addTo(map);
+
+  (window.DATA_SUPPLEMENT||[]).forEach(function(o, i){
+    if(o.lat == null) return;
+    var st = GRADE_STYLE[o.grade] || {c:"#8fa3bd", dash:null, label:"未分级"};
+
+    // A 级带官方角点的画多边形
+    if(o.polygon && o.polygon.length >= 3){
+      // 外层白色描边做光晕，内层彩色虚线
+      L.polygon(o.polygon, {color:"#ffffff", weight:5, opacity:.35, fill:false}).addTo(suppPoly);
+      L.polygon(o.polygon, {
+        color: st.c, weight:2.4, opacity:1,
+        fillColor: st.c, fillOpacity:.18,
+        dashArray: st.dash || null
+      }).bindTooltip(o.name + "（官方地块 " + o.area_declared + " km²）",
+                     {direction:"center", className:"kz-tip"}).addTo(suppPoly);
+    }
+
+    var html = '<div style="width:13px;height:13px;border-radius:'
+             + (o.grade === "C" ? "2px" : "50%") + ';background:' + st.c
+             + ';border:2px solid rgba(255,255,255,.9);box-shadow:0 1px 5px rgba(0,0,0,.75)'
+             + (st.dash ? ';border-style:dashed' : '') + '"></div>';
+    var icon = L.divIcon({html:html, className:"", iconSize:[13,13], iconAnchor:[6,6], popupAnchor:[0,-8]});
+    var m = L.marker([o.lat, o.lon], {icon:icon, riseOnHover:true});
+    m.bindTooltip(o.name + "（" + st.label + "）", {direction:"top", offset:[0,-10], className:"kz-tip"});
+
+    var extra = '<div class="note" style="border-left-color:' + st.c + '">'
+              + '来源等级 <b>' + o.grade + '</b> — ' + st.label + '<br>'
+              + esc(o.source) + '</div>';
+    if(o.conflict) extra += '<div class="note">⚠ ' + esc(o.conflict) + '</div>';
+
+    m.bindPopup(
+      '<div class="pop-hd"><span class="dot" style="background:' + st.c + '"></span>'
+      + '<span class="t">' + esc(o.name) + '</span></div><div class="pop-bd">'
+      + kv("类别", "网络补全定位")
+      + kv("坐标", o.lat.toFixed(5) + "N / " + o.lon.toFixed(5) + "E")
+      + (o.area_declared ? kv("官方面积", o.area_declared + " km²（反算 " + o.area_checked + " km²）") : "")
+      + (o.relative ? kv("资料相对位置", o.relative) : "")
+      + '<div class="note">' + esc(o.note) + '</div>'
+      + extra
+      + '</div>', {maxWidth: 350});
+    suppMks.push({m:m, o:o});
+  });
+
   // ---------- 自动聚合：同一缩放级别下相距过近的标记合成一个簇 ----------
   var R_PX = 34;   // 聚合半径（像素）
 
@@ -393,9 +451,11 @@
     });
   }
 
+  var LAYER_SUPP = L.layerGroup().addTo(map);
   function redraw(){
     declutter(ptMks, LAYER.pt, "pt");
     declutter(portalMks, LAYER.portal, "portal");
+    declutter(suppMks, LAYER_SUPP, "pt");
   }
   map.on("moveend zoomend", redraw);
   map.whenReady(function(){ redraw(); });
@@ -420,7 +480,17 @@
               + '<div class="nm"><span class="dot" style="background:#3b9dff;opacity:.65"></span>'+esc(b.name)+'</div>'
               + '<div class="meta">'+b.point_count+' 个拐点　'+b.center[0].toFixed(3)+'N '+b.center[1].toFixed(3)+'E</div></div>';
       });
-      html += '<div style="font-size:11px;color:var(--dim2);padding:11px 10px 7px">矿床 / 矿点 / 设施</div>';
+      html += '<div style="font-size:11px;color:var(--dim2);padding:11px 10px 7px">网络补全定位（公开来源）</div>';
+      suppMks.forEach(function(x,i){
+        var g = x.o.grade;
+        var gs = GRADE_STYLE[g] || {c:"#8fa3bd", label:"未分级"};
+        var bc = (g === "C") ? "warn" : "ok";
+        html += '<div class="it" data-kind="supp" data-i="'+i+'">'
+              + '<div class="nm"><span class="dot" style="background:'+gs.c+'"></span>'+esc(x.o.name)
+              + '<span class="badge '+bc+'">'+esc(g)+'</span></div>'
+              + '<div class="meta">'+esc(gs.label)+'</div></div>';
+      });
+      html += '<div style="font-size:11px;color:var(--dim2);padding:11px 10px 7px">矿床 / 矿点 / 设施（原表坐标）</div>';
       ptMks.forEach(function(x,i){
         var st = catStyle(x.o.category);
         html += '<div class="it" data-kind="pt" data-i="'+i+'">'
@@ -429,18 +499,17 @@
               + '<div class="meta">'+esc(x.o.category)+(x.o.admin?'　'+esc(x.o.admin).slice(0,16):"")+'</div></div>';
       });
     } else {
+      var dOnly = (window.DATA_SUPPLEMENT||[]).filter(function(x){ return x.lat == null; });
       html += '<div style="font-size:11px;color:var(--dim2);padding:5px 10px 9px">'
-            + '以下 <b style="color:var(--amber)">'
-            + (window.DATA_UNLOCATED||[]).length
-            + '</b> 个对象原始资料中<b style="color:var(--amber)">无坐标</b>，暂不上图。<br>'
-            + '另有 5 个（图尔兰采矿权 №437、克孜勒阿塔矿段、别萨加什-1 合同区、<br>'
-            + '卡拉加什特砂金、阿奇赛矿井巷）已通过拐点多边形或洞口估算上图。</div>';
-      (window.DATA_UNLOCATED||[]).forEach(function(o){
-        var st = catStyle(o.category);
+            + '以下 <b style="color:var(--amber)">' + dOnly.length
+            + '</b> 个对象原始资料无坐标，公开网络也查不到独立坐标，仍需现场补测。<br>'
+            + '另有 12 个已通过官方地块/环评文件等公开来源定位（见「已上图」页签绿色与青色标记）。</div>';
+      dOnly.forEach(function(o){
         html += '<div class="it nocoord">'
-              + '<div class="nm"><span class="'+(st.shape==="sq"?"sq":"dot")+'" style="background:'+st.c+';opacity:.6"></span>'
-              + esc(o.name)+'</div>'
-              + '<div class="meta">'+esc(o.category)+(o.relative?'　'+esc(o.relative).slice(0,20):'')+'</div></div>';
+              + '<div class="nm"><span class="dot" style="background:#5f7796"></span>'
+              + esc(o.name) + '</div>'
+              + '<div class="meta">' + esc(o.relative || "") + '</div>'
+              + '<div class="meta" style="padding-left:17px;color:#4a5e78">' + esc((o.note||"").slice(0,90)) + '</div></div>';
       });
     }
     listEl.innerHTML = html;
@@ -450,17 +519,36 @@
     var it = e.target.closest(".it");
     if(!it || it.classList.contains("nocoord")) return;
     var kind = it.dataset.kind, i = +it.dataset.i;
+    // 统一：飞到位并等 moveend（聚合重算完成）后再开弹窗
+    function flyAndOpen(lat, lon, zoom, mk){
+      var z = Math.min(zoom, 16);
+      var open = function(){
+        setTimeout(function(){
+          if(map.hasLayer(mk)){ mk.openPopup(); return; }
+          var z2 = Math.min(z + 2, 16);
+          map.once("moveend", function(){
+            setTimeout(function(){ if(map.hasLayer(mk)) mk.openPopup(); }, 150);
+          });
+          map.setView([lat, lon], z2);
+        }, 150);
+      };
+      map.once("moveend", open);
+      map.flyTo([lat, lon], z, {duration: .7});
+      // 兜底：若 flyTo 未产生位移（已在该位置），手动触发一次
+      setTimeout(function(){ if(!map.hasLayer(mk)) open(); }, 1100);
+    }
     if(kind === "portal"){
       var x = portalMks[i];
-      map.flyTo([x.o.lat,x.o.lon], 14, {duration:.7});
-      setTimeout(function(){ x.m.openPopup(); }, 780);
+      flyAndOpen(x.o.lat, x.o.lon, 14, x.m);
     } else if(kind === "bnd"){
       var b = DATA_BOUNDARIES[i];
       map.flyToBounds(L.latLngBounds(b.points), {padding:[50,50], duration:.7});
+    } else if(kind === "supp"){
+      var s = suppMks[i];
+      flyAndOpen(s.o.lat, s.o.lon, 12, s.m);
     } else {
       var p = ptMks[i];
-      map.flyTo([p.o.lat,p.o.lon], 13, {duration:.7});
-      setTimeout(function(){ p.m.openPopup(); }, 780);
+      flyAndOpen(p.o.lat, p.o.lon, 13, p.m);
     }
   });
 
@@ -500,12 +588,14 @@
   document.getElementById("s-portal").textContent = (window.DATA_PORTALS||[]).length;
   document.getElementById("s-bnd").textContent    = (window.DATA_BOUNDARIES||[]).length;
   document.getElementById("s-pt").textContent     = (window.DATA_LOCATIONS||[]).length;
-  document.getElementById("s-na").textContent     = (window.DATA_UNLOCATED||[]).length;
-  // 表1 共 41 个对象。已上图 = 41 − 待补坐标数（多边形与点位有对应关系，不重复计数）
+  document.getElementById("s-supp").textContent   = (window.DATA_SUPPLEMENT||[]).filter(function(x){return x.lat!=null;}).length;
+  document.getElementById("s-na").textContent     = (window.DATA_SUPPLEMENT||[]).filter(function(x){return x.lat==null;}).length;
+  // 表1 共 41 个对象。待补 = 公开来源也查不到的 D 级；但 23 条待补对象里已补 12 条
   var total41 = 41;
-  document.getElementById("s-total").textContent = total41 - (window.DATA_UNLOCATED||[]).length;
-  document.getElementById("n-loc").textContent    = " " + (41 - (window.DATA_UNLOCATED||[]).length);
-  document.getElementById("n-na").textContent     = " " + (window.DATA_UNLOCATED||[]).length;
+  var dCnt = (window.DATA_SUPPLEMENT||[]).filter(function(x){ return x.lat == null; }).length;
+  document.getElementById("s-total").textContent = total41 - dCnt;
+  document.getElementById("n-loc").textContent    = " " + (41 - (window.DATA_SUPPLEMENT||[]).filter(function(x){return x.lat==null;}).length);
+  document.getElementById("n-na").textContent     = " " + (window.DATA_SUPPLEMENT||[]).filter(function(x){return x.lat==null;}).length;
 
   render();
   setTimeout(function(){ map.invalidateSize(); }, 120);
