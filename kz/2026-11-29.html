@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年11月29日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年11月29日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年11月28日早9:00至2026年11月29日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 4 条</span><span class="stat-chip">2 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">2</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-ikanada-planiruyut-rasshirit-sotrudnichestvo-venergetike-iuranovoy-otr-d3dc505b" target="_blank">哈萨克斯坦与加拿大计划扩大能源和铀矿领域合作</a></h3>
+<div class="item-meta">哈通社俄语版 · 11/29 05:20<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-ikanada-planiruyut-rasshirit-sotrudnichestvo-venergetike-iuranovoy-otr-d3dc505b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与加拿大举行外交部磋商，哈方由第一副部长阿希克巴耶夫率领，加方由副部长助理勒维克率领。双方确定能源、铀工业、农业、关键矿产、数字化、教育科学等合作方向，并讨论完善条约法律基础。哈方介绍新宪法和一院制议会等政治改革，加方确认扩大经济合作兴趣。双方还讨论中亚区域一体化、国际安全及哈萨克斯坦关于建立联合国国际水组织的提议，同意加强政治、议会和商业联系。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦代表团由哈萨克斯坦共和国外交部第一副部长叶尔詹·阿希克巴耶夫率领，加拿大代表团由外交部负责欧洲、中东和北极事务的副部长助理亚历山大·勒维克率领。
+——前景方向包括能源、铀工业、农业、关键矿产、数字化、教育和科学。此外，还指出需要完善条约法律基础，为贸易和投资创造有利条件，——哈萨克斯坦共和国外交部消息称。
+阿希克巴耶夫强调加拿大作为哈萨克斯坦在北美可靠伙伴的重要性，并指出在2027年两国建交35周年前夕，双边关系具有特殊激活机遇。
+照片：哈萨克斯坦共和国外交部。他还向加方通报了哈萨克斯坦的关键政治变革，包括通过新宪法和建立一院制议会——库鲁尔泰，以及国家元首2026年10月28日国情咨文《哈萨克斯坦在新历史周期中的紧迫任务》中确定的优先事项。
+亚历山大·勒维克称哈萨克斯坦是加拿大在中亚的关键伙伴之一，并确认渥太华有兴趣扩大经济合作。他还指出政府间接触和加拿大商务代表团访问哈萨克斯坦更加活跃。
+双方就中亚区域一体化、国际安全和多边合作问题交换了意见。
+——加方高度评价哈萨克斯坦的倡议，包括在国际人道主义法领域。还单独审议了国家元首关于在联合国主持下建立国际水组织的提议，——该部门指出。
+根据磋商结果，双方同意促进进一步加强政治、议会间和商业联系。
+访问期间，阿希克巴耶夫还会见了加拿大外交部副部长阿伦·坦加拉杰、外交部长议会秘书罗伯特·奥利芬特以及“哈萨克斯坦——加拿大”议会友好小组联合主席参议员皮埃尔·达尔丰德。
+此前有报道称</div>
+<ul>
+<li>哈加磋商确定能源、铀工业、关键矿产等合作方向</li>
+<li>哈方介绍新宪法和一院制议会等政治改革</li>
+<li>加方确认扩大经济合作，商务代表团访哈活跃</li>
+<li>双方讨论中亚一体化及联合国国际水组织提议</li>
+<li>同意加强政治、议会间和商业联系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈加深化能源与铀合作有助于哈国拓展出口市场、吸引加拿大投资和技术，增强其作为全球铀供应国的地位；政治对话则提升哈国在中亚的外交平衡能力，但需关注对华、对俄关系的联动影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/ri-805e3aff/" target="_blank">托卡耶夫总统向阿尔巴尼亚总统致独立日贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 11/28 14:14<span class="source-link"><a href="https://cn.inform.kz/news/ri-805e3aff/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫向阿尔巴尼亚总统巴伊拉姆·贝加伊致独立日贺电。托卡耶夫表示相信建立在友谊与相互理解基础上的哈阿双边合作关系将继续巩固发展，并祝愿贝加伊在国务活动中取得新成就、阿尔巴尼亚人民幸福安康。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统向阿尔巴尼亚总统致独立日贺电
+
+托卡耶夫在贺电中表示，相信建立在友谊与相互理解基础上的哈阿双边合作关系将继续得到巩固和发展。
+
+托卡耶夫祝愿巴伊拉姆·贝加伊在重要的国务活动中不断取得新成就，祝愿阿尔巴尼亚人民幸福安康。</div>
+<ul>
+<li>托卡耶夫致电祝贺阿尔巴尼亚独立日</li>
+<li>强调哈阿关系基于友谊与相互理解</li>
+<li>祝愿阿尔巴尼亚总统取得新成就</li>
+<li>祝愿阿尔巴尼亚人民幸福安康</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电有助于巩固哈萨克斯坦与阿尔巴尼亚的政治互信，为双边经贸与矿产合作营造友好氛围，但短期实质影响有限。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/vkusnaya-dlya-npz-glava-ktk-obyasnil-tsennost-nefti-cpc-blend-223361ac" target="_blank">“美味”的炼油原料：里海管道联盟负责人解释CPC Blend原油的价值</a></h3>
+<div class="item-meta">哈通社俄语版 · 11/29 06:27<span class="source-link"><a href="https://www.inform.kz/ru/vkusnaya-dlya-npz-glava-ktk-obyasnil-tsennost-nefti-cpc-blend-223361ac" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>里海管道财团总裁戈尔班解释，CPC Blend石油因特性具有市场价值，被称为“美味”因其改善加工原料质量。石油质量银行由雪佛龙坚持创建，已运行24年，每月末根据质量对参与者进行溢价或补偿。国际货币基金组织警告，对里海管道财团基础设施的袭击可能影响哈萨克斯坦石油出口、预算收入和经济增长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据他介绍，供应世界市场的CPC Blend石油因其特性而具有自身的市场价值。哈萨克斯坦-俄罗斯混合油被称为“美味”，因为它在加工时能改善原料质量。
+
+戈尔班还解释了为何创建石油质量银行。据他所说，美国雪佛龙公司坚持要求这样做。该机制已运行24年，激励生产商改善所供应原料的特性。
+
+每月末，系统参与者因石油质量更优而获得溢价，或者如果原料特性低于既定指标则支付补偿。因此，质量银行激励生产商供应更高质量的石油。
+
+此前，国际货币基金组织曾警告称，对里海管道财团基础设施的袭击可能给哈萨克斯坦经济带来风险。里海管道财团可能的中断运行可能影响石油出口量、预算收入和该国经济增长。</div>
+<ul>
+<li>CPC Blend石油因特性具有市场价值，被称为“美味”</li>
+<li>石油质量银行由雪佛龙坚持创建，已运行24年</li>
+<li>每月末根据质量对参与者进行溢价或补偿</li>
+<li>国际货币基金组织警告里海管道财团基础设施遇袭风险</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该新闻凸显CPC Blend石油的质量优势及质量银行机制对生产商的激励作用，同时国际货币基金组织的警告表明里海管道财团基础设施安全风险可能影响哈萨克斯坦石油出口、预算收入和经济增长，对哈国经济与外交构成潜在挑战。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/jinda-qian9geyue205-d2cb92bd/" target="_blank">哈萨克斯坦推进六大区块铀矿勘探 前9个月铀产量突破2.05万吨</a></h3>
+<div class="item-meta">哈通社中文版 · 11/28 13:39<span class="source-link"><a href="https://cn.inform.kz/news/jinda-qian9geyue205-d2cb92bd/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年前9个月，哈萨克斯坦国家原子能工业公司营收近1.4万亿坚戈，同比增长16%；净利润约4790亿坚戈。铀产量突破2.05万吨，销量1.4万吨，均增长10%。公司正推进6个区块（超1000平方公里）勘探，并计划启动124平方公里的“克孜勒图”新区块。哈铀产量占全球约40%，扩大储备旨在巩固市场主导地位并保障本国核能原料需求。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦推进六大区块铀矿勘探 前9个月铀产量突破2.05万吨
+正文:
+据公司新闻处通报，2026年前9个月财务数据显示，公司合并营收接近1.4万亿坚戈，较2025年同期增长16%；营业利润超过5600亿坚戈，净利润约为4790亿坚戈。
+此前该公司公布的前9个月生产经营数据显示，铀产量突破2.05万吨，销量达1.4万吨，两项指标均同比增长10%。公司维持2026年全年生产及财务预期指标不变。
+今年10月，哈萨克斯坦国家原子能工业公司董事会主席梅尔詹·尤苏波夫曾向国家元首汇报了落实国情咨文中关于建立国家战略铀储备倡议的工作进展。公司负责人当时指出，为顺利推进该倡议落地，公司正系统开展扩大矿产原料基地的相关工作。
+目前，该公司正在总面积超过1000平方公里的6个区块开展地质勘探作业。此外，还计划在面积达124平方公里的“克孜勒图”新远景区块启动勘探工作。
+当前，哈萨克斯坦铀产量约占全球总产量的40%，稳居全球最大产铀国地位。在全球核能发展需求持续升温的背景下，进一步扩大资源储备不仅有助于巩固哈萨克斯坦在国际铀市场中的主导地位，对保障本国核能产业的长期原料需求同样具有战略意义。</div>
+<ul>
+<li>前9个月营收近1.4万亿坚戈，净利润约4790亿坚戈</li>
+<li>铀产量超2.05万吨，销量1.4万吨，同比均增10%</li>
+<li>6个区块勘探面积超1000平方公里，另计划新区块124平方公里</li>
+<li>哈铀产量占全球约40%，稳居最大产铀国</li>
+<li>扩大资源储备服务国家战略铀储备倡议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上提升营收与利润，巩固财政；政治上落实战略铀储备倡议，增强资源主权；外交上强化全球铀市场主导权；矿产格局上扩大储备基地，保障长期原料供应。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-11-29 09:01</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
