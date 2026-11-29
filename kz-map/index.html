@@ -214,14 +214,33 @@
     attributionControl: true
   });
 
-  L.tileLayer(
+  // 底图：卫星影像
+  var imagery = L.tileLayer(
     "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
     {
       maxZoom: 16,
       maxNativeZoom: 16,
-      attribution: '影像 &copy; Esri, Maxar, Earthstar Geographics'
+      attribution: '影像 &copy; Esri, Maxar, Earthstar Geographics ｜ '
+                 + '边界地名与路网 &copy; Esri'
     }
   ).addTo(map);
+
+  // 参考层 1：国界 / 州界（z≥6 显现）/ 城市与地名
+  var refLabels = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+    { maxZoom: 16, maxNativeZoom: 16, opacity: 1 }
+  ).addTo(map);
+
+  // 参考层 2：路网（z≥9 才明显，低 zoom 只显示主干）
+  var refRoads = L.tileLayer(
+    "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",
+    { maxZoom: 16, maxNativeZoom: 16, opacity: 0.95 }
+  ).addTo(map);
+
+  L.control.layers(null, {
+    "国界 · 州界 · 地名": refLabels,
+    "路网": refRoads
+  }, { position: "topright", collapsed: false }).addTo(map);
 
   var bbox = (window.DATA_META && DATA_META.bbox) || [42.63,68.41,47.88,81.86];
   map.fitBounds([[bbox[0],bbox[1]],[bbox[2],bbox[3]]], {padding:[36,36]});
