@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年11月30日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年11月30日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年11月29日早9:00至2026年11月30日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 15 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">12</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">1</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(12 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/vosem-detey-rodilis-v-den-viborov-v-oblasti-zhetsu-8904dbff" target="_blank">杰特苏州选举日当天八名婴儿出生</a></h3>
+<div class="item-meta">哈通社俄语版 · 11/30 00:18<span class="source-link"><a href="https://www.inform.kz/ru/vosem-detey-rodilis-v-den-viborov-v-oblasti-zhetsu-8904dbff" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>杰特苏州选举日当天，来自塔尔迪库尔干等四个地区的八个家庭迎来新生儿，母婴状况良好。2026年前十个月，该州共出生6972名儿童，其中男孩3672名、女孩3300名，并登记58例双胞胎和1例三胞胎。此前还有一位四胞胎母亲参与投票。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：杰特苏州选举日当天有八名婴儿出生
+正文：
+对于来自塔尔迪库尔干、科克苏区、埃斯克勒迪区和潘菲洛夫区的八个家庭来说，这一天变得格外特别。这个与社政事件相关的日期，如今也将作为家庭新成员的生日来庆祝。
+据医疗专家信息，母亲和新生儿的状况评估为良好。他们正在医生的监护下，并获得必要的医疗救助。
+2026年前十个月，杰特苏州共出生了6972名儿童。其中3672名是男孩，3300名是女孩。在此期间，登记了58例双胞胎出生和1例三胞胎出生。
+此前有报道称，一位刚生下四胞胎的母亲在杰特苏州参加了投票。</div>
+<ul>
+<li>选举日当天杰特苏州八名婴儿出生</li>
+<li>母婴健康状况良好并获医疗监护</li>
+<li>前十个月全州出生6972名儿童</li>
+<li>登记58例双胞胎和1例三胞胎</li>
+<li>四胞胎母亲此前参加投票</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该新闻将选举与出生率关联，塑造积极社会形象，对哈国政治有助提升选民参与感；经济上反映区域人口增长，但未直接涉及矿产格局或外交。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/difanghui20shiquanguo5855-4d14e1ef/" target="_blank">哈萨克斯坦地方议会选举：截至20时全国投票率达58.55%</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 23:23<span class="source-link"><a href="https://cn.inform.kz/news/difanghui20shiquanguo5855-4d14e1ef/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦地方议会选举投票日，截至20时全国投票率达58.55%。突厥斯坦州以77.58%居首，阿克托别州75.69%、杰特苏州74.09%紧随其后；阿克莫拉州56.08%最低。数据由首都、各州及直辖市选举委员会汇总上报，为初步统计。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦地方议会选举：截至20时全国投票率达58.55%
+正文:
+根据首都、各州及直辖市地区选举委员会汇总上报的初步统计数据，各地区选民投票率具体如下：
+突厥斯坦州——77.58%；
+阿克托别州——75.69%；
+杰特苏州——74.09%；
+克孜勒奥尔达州——71.58%；
+阿拜州——68.22%；
+东哈萨克斯坦州——65.48%；
+北哈萨克斯坦州——62.75%；
+江布尔州——61.92%；
+曼格斯套州——61.86%；
+阿拉木图州——60.41%；
+巴甫洛达尔州——60.23%；
+库斯塔奈州——57.14%；
+卡拉干达州——56.42%；
+阿克莫拉州——56.08%；</div>
+<ul>
+<li>全国投票率58.55%，选举平稳进行</li>
+<li>突厥斯坦州77.58%领跑各地区</li>
+<li>阿克托别州75.69%、杰特苏州74.09%居前</li>
+<li>阿克莫拉州56.08%为已公布地区最低</li>
+<li>数据为初步统计，由地方选委会汇总</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高投票率增强地方议会代表性，有利于政权巩固政治稳定；地区差异反映南部动员力强，或影响地方资源分配与矿产区治理，外交上展示选举制度运行。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/difanghui-guojiazhuyaolijizhengquanmian-4f3facc6/" target="_blank">副总统参加地方议会选举投票 称国家主要权力机构正全面更新</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 21:11<span class="source-link"><a href="https://cn.inform.kz/news/difanghui-guojiazhuyaolijizhengquanmian-4f3facc6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总统叶尔兰·卡林在地方议会选举投票后表示，总统托卡耶夫推行的改革旨在构建现代化国家制度模式，当前几乎所有主要权力机构都在经历更新，因此本次选举具有特殊意义。他强调，马斯利哈特议员选举为社会发展注入新动力，并为地方代表机构更新开辟道路。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">投票后，叶尔兰·卡林在社交媒体上发文指出，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫推行的改革旨在构建现代化的国家制度模式。他表示，当前国家几乎所有主要权力机构都在经历更新，因此本次地方议会选举具有特殊意义。
+“马斯利哈特议员选举进程为社会发展注入了新动力，也为地方代表机构的更新开辟了道路。”叶尔兰·卡林表示。</div>
+<ul>
+<li>副总统卡林参加地方议会选举投票</li>
+<li>托卡耶夫改革旨在构建现代化国家制度模式</li>
+<li>国家主要权力机构正全面更新</li>
+<li>地方选举为社会发展注入新动力</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">地方议会选举反映哈国政治改革持续推进，有助于优化地方治理结构，增强地方代表机构合法性，为后续经济与社会政策落地提供制度保障，同时巩固总统改革议程的民意基础。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/difanghui16shiquanguo5386-99151e14/" target="_blank">哈萨克斯坦各级地方议会选举：截至16时全国投票率达53.86%</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 19:15<span class="source-link"><a href="https://cn.inform.kz/news/difanghui16shiquanguo5386-99151e14/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦各级地方议会选举投票日，截至16时全国投票率达53.86%。突厥斯坦州以69.84%领跑，杰特苏州68.03%、克孜勒奥尔达州67.36%紧随其后；阿克莫拉州53.16%最低。数据由首都、各州及直辖市选举委员会汇总上报，显示各地投票率差异明显，南部及西部部分地区参与度较高。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦各级地方议会选举：截至16时全国投票率达53.86%
+正文:
+根据首都、各州及直辖市地区选举委员会汇总上报的初步统计数据，各地区选民投票率具体如下：
+突厥斯坦州——69.84%；
+杰特苏州——68.03%；
+克孜勒奥尔达州——67.36%；
+阿克托别州——66.19%；
+阿拜州——63.02%；
+东哈萨克斯坦州——61.47%；
+北哈萨克斯坦州——56.58%；
+江布尔州——56.31%；
+阿拉木图州——56.25%；
+曼格斯套州——56.17%；
+巴甫洛达尔州——55.89%；
+库斯塔奈州——54.15%；
+卡拉干达州——53.42%；
+阿克莫拉州——53.16%；</div>
+<ul>
+<li>截至16时全国投票率53.86%</li>
+<li>突厥斯坦州69.84%居首</li>
+<li>杰特苏州68.03%第二</li>
+<li>阿克莫拉州53.16%最低</li>
+<li>南部各州投票率普遍较高</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高投票率增强地方议会代表性，有利于政权巩固；地区差异反映南北政治参与不平衡，可能影响地方资源分配与矿产区治理，外交上展示选举有序。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/erzhanyurenyudifanghui-4d274de6/" target="_blank">阿拉木图州二战老兵与百岁老人积极参与地方议会选举投票</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 18:46<span class="source-link"><a href="https://cn.inform.kz/news/erzhanyurenyudifanghui-4d274de6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿拉木图州多位百岁老人和二战老兵积极参与地方议会选举投票，包括103岁的托尔甘巴耶夫、99岁的科瓦廖夫、103岁的努拉赫诺娃、104岁的绍尔塔诺娃和105岁的沙里普霍扎。选举委员会为行动不便者提供上门投票服务。本次选举共设3447个议员席位，10971名候选人参选，将产生20个州级、38个市级和170个区级马斯利哈特议员。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据悉，居住在伊犁区的103岁卫国战争老兵坦尼尔别尔根·托尔甘巴耶夫，以及江布尔区的99岁老兵费奥多尔·科瓦廖夫均在各自家中完成了投票。
+此外，赖姆别克区萨雷巴斯套村的103岁老人劳尚·努拉赫诺娃也在家中作出了自己的选择。第781号投票站选举委员会工作人员携带便携式投票箱专门上门提供服务。凯根区的104岁后方劳动老兵库勒帕拉·绍尔塔诺娃同样积极参选，第573号投票站工作人员将投票箱送至其家中协助完成投票。
+居住在维吾尔区琼吉村的105岁老人阿亚特汗·沙里普霍扎则亲自前往投票站投票。
+“最重要的是国家安宁、人民平安。祝愿我们的年轻人前途光明，为国家和地区发展贡献力量的公民越来越多。”阿亚特汗老人说道。
+值得一提的是，本次全国各级地方议会选举共设3447个议员席位，共有10971名候选人登记参选，其中1219人通过政党名单参选，9752人在单选区参选，平均每个席位约有3名候选人参与角逐。本次选举将产生20个州级马斯利哈特的668名议员、38个市级马斯利哈特的626名议员，以及170个区级马斯利哈特的2153名议员。</div>
+<ul>
+<li>阿拉木图州多位百岁老兵积极参与地方议会选举投票</li>
+<li>选举委员会为行动不便老人提供便携式投票箱上门服务</li>
+<li>105岁老人沙里普霍扎亲自前往投票站投票并表达祝愿</li>
+<li>本次选举共设3447个席位，10971名候选人参选</li>
+<li>选举将产生20个州级、38个市级和170个区级议员</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高龄老兵积极投票体现公民参与度，有助于提升选举合法性与社会凝聚力；选举委员会上门服务展现包容性治理；地方议会选举结果将影响地方政治格局和资源分配，为地方经济发展和矿产政策实施提供政治基础。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/quanguodifanghuixing-849306ad/" target="_blank">托卡耶夫总统参加全国地方议会非例行选举投票</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 17:58<span class="source-link"><a href="https://cn.inform.kz/news/quanguodifanghuixing-849306ad/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在阿斯塔纳独立宫第520号投票站参加全国地方议会非例行选举投票。截至当地时间14时，全哈登记选民总投票率为45.46%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统参加全国地方议会非例行选举投票
+
+托卡耶夫前往位于阿斯塔纳独立宫的第520号投票站，行使了公民选举权。
+另据哈萨克斯坦中央选举委员会公布的最新数据，截至当地时间14时，全哈登记选民总投票率已达45.46%。
+Фото: Акорда Фото: Акорда Фото: Акорда &amp;nbsp;</div>
+<ul>
+<li>托卡耶夫在阿斯塔纳第520号投票站投票</li>
+<li>全国地方议会举行非例行选举</li>
+<li>截至14时选民投票率达45.46%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次选举有助于巩固地方治理体系，提升政治参与度；投票率数据反映选民动员效果，对地方政策走向和中央-地方关系具有参考意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/14shi4546-gongquanguodifanghuixing-6281ab43/" target="_blank">截至14时投票率达45.46% 中央选举委员会公布阶段性投票数据</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 17:33<span class="source-link"><a href="https://cn.inform.kz/news/14shi4546-gongquanguodifanghuixing-6281ab43/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦中央选举委员会公布截至14时的阶段性投票数据，全国投票率达45.46%。各地区投票率差异明显，杰特苏州最高（58.35%），突厥斯坦州（56.91%）和克孜勒奥尔达州（56.38%）紧随其后；西哈萨克斯坦州最低（46.12%）。南部和东南部地区投票积极性普遍高于西部和北部地区。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 截至14时投票率达45.46% 中央选举委员会公布阶段性投票数据
+正文:
+各地区具体投票率如下：
+杰特苏州 —— 58.35%
+突厥斯坦州 —— 56.91%
+克孜勒奥尔达州 —— 56.38%
+东哈萨克斯坦州 —— 54.46%
+阿克托别州 —— 54.17%
+阿拜州 —— 51.82%
+阿拉木图州 —— 51.36%
+阿克莫拉州 —— 49.14%
+江布尔州 —— 48.05%
+曼格斯套州 —— 47.51%
+巴甫洛达尔州 —— 46.83%
+阿特劳州 —— 46.71%
+库斯塔奈州 —— 46.21%
+西哈萨克斯坦州 —— 46.12%</div>
+<ul>
+<li>截至14时全国投票率达45.46%</li>
+<li>杰特苏州投票率最高，达58.35%</li>
+<li>突厥斯坦州和克孜勒奥尔达州均超56%</li>
+<li>西哈萨克斯坦州投票率最低，为46.12%</li>
+<li>南部地区投票积极性高于西部和北部</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高投票率增强选举合法性，南部高投票率反映传统票仓稳固，西部偏低或影响地方政治代表性。选举结果将影响矿产大州政策走向，新政府需平衡地区利益以维护经济稳定。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/jiarenyudifanghuibenshide-fb824a67/" target="_blank">前参议院议长阿什姆巴耶夫参与地方议会选举投票 呼吁选民积极行使选举权</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 16:11<span class="source-link"><a href="https://cn.inform.kz/news/jiarenyudifanghuibenshide-fb824a67/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦前参议院议长玛吾林·阿什姆巴耶夫与家人一同参加各级马斯利哈特议员选举投票，并在Instagram发文称此次选举是总统托卡耶夫综合改革的系统延续。他指出代议制机构作用增强、公民参与渠道拓宽，呼吁选民积极行使选举权，展现公民责任感。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">前参议院议长阿什姆巴耶夫参与地方议会选举投票 呼吁选民积极行使选举权
+玛吾林·阿什姆巴耶夫随后在个人社交平台Instagram发文表示：
+“今天全国正在举行各级马斯利哈特议员选举，我也与家人一同前往投票站投下了选票。事实上，本次选举是总统哈斯穆-卓玛尔特·托卡耶夫倡议推进的一系列综合改革的系统延续，也是国家政治生活中的一件大事。”
+他同时指出，近年来哈萨克斯坦代议制权力机构的作用不断增强，公民参与国家治理的渠道也得到了显著拓宽，这为各地加快发展、高效解决基层民生痛点以及持续提升民众生活水平注入了新的动力。
+玛吾林·阿什姆巴耶夫在文末呼吁广大选民积极参与投票、行使自身选举权，并表示相信民众在关乎国家利益的重要事务中将展现出高度的公民责任感。</div>
+<ul>
+<li>阿什姆巴耶夫与家人参与马斯利哈特议员选举投票</li>
+<li>选举被视为托卡耶夫综合改革的系统延续</li>
+<li>代议制机构作用增强，公民参与渠道拓宽</li>
+<li>呼吁选民积极投票，履行公民责任</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次选举强化地方代议制机构功能，有助于托卡耶夫改革议程落地，提升基层治理与民生回应能力，但短期内对政治格局、经济外交及矿产政策无直接重大影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/10shi1231-gongdifanghuixing-5d0575b2/" target="_blank">截至10时投票率达12.31% 中选委公布地方议会选举首份阶段性数据</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 13:39<span class="source-link"><a href="https://cn.inform.kz/news/10shi1231-gongdifanghuixing-5d0575b2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦中央选举委员会公布地方议会选举首份阶段性数据：截至当地时间10时，全哈登记选民总投票率为12.31%。各地区投票率从高到低依次为：阿克托别州16.49%、克孜勒奥尔达州16.33%、突厥斯坦州15.32%、东哈萨克斯坦州14.37%、杰特苏州14.24%、卡拉干达州14.01%、阿拉木图州13.53%、曼格斯套州13.02%、乌勒套州12.97%、江布尔州12.83%、奇姆肯特市12.67%、阿拜州12.56%、阿克莫拉州12.04%、阿特劳州11.86%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 截至10时投票率达12.31% 中选委公布地方议会选举首份阶段性数据
+正文:
+截至当地时间10时，全哈登记选民总投票率为12.31%。各地区具体投票率如下：
+阿克托别州 —— 16.49%
+克孜勒奥尔达州 —— 16.33%
+突厥斯坦州 —— 15.32%
+东哈萨克斯坦州 —— 14.37%
+杰特苏州 —— 14.24%
+卡拉干达州 —— 14.01%
+阿拉木图州 —— 13.53%
+曼格斯套州 —— 13.02%
+乌勒套州 —— 12.97%
+江布尔州 —— 12.83%
+奇姆肯特市 —— 12.67%
+阿拜州 —— 12.56%
+阿克莫拉州 —— 12.04%
+阿特劳州 —— 11.86%</div>
+<ul>
+<li>截至10时全哈投票率12.31%</li>
+<li>阿克托别州16.49%居首</li>
+<li>阿特劳州11.86%最低</li>
+<li>南部及西部多州投票率较高</li>
+<li>中选委发布首份阶段性数据</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高投票率地区多属人口密集或动员力较强区域，初步反映地方选举参与度；对哈国政治稳定与地方治理合法性有正面信号，经济与矿产格局短期无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/102gaorenyu-difanghui-eb1fa122/" target="_blank">克孜勒奥尔达州102岁高龄老人参与投票 寄语哈萨克斯坦地方议会选举</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 12:50<span class="source-link"><a href="https://cn.inform.kz/news/102gaorenyu-difanghui-eb1fa122/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦克孜勒奥尔达州102岁老人塔吉边·伊萨别科娃在地方议会选举中于家中完成投票，并按照传统念诵祝福辞，祈愿国家安宁、人民团结、公职人员忠实为民服务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：克孜勒奥尔达州102岁高龄老人参与投票 寄语哈萨克斯坦地方议会选举
+
+正文：
+据克孜勒奥尔达州地区新闻中心通报，在当天参与投票的选民中，包括今年已满102岁高龄的老人塔吉边·伊萨别科娃。这位世纪老人当天在工作人员的协助下于家中完成投票，以实际行动展现出对国家未来的关心。
+Фото: Ҳудудий коммуникациялар хизмати 完成投票程序后，塔吉边·伊萨别科娃按照哈萨克族传统礼俗念诵祝福辞（巴塔），祈愿国家安宁、人民团结。
+“愿国家平安、百姓安居乐业！希望肩负重任的公职人员心系民生、忠实为民服务。祝愿我们的子孙后代拥有光明的未来，祝愿大家团结一心、和睦相处。我也祝愿家家户户幸福安康、充满喜悦，愿国家沿着正道稳步前行、蒸蒸日上。”塔吉边·伊萨别科娃说。</div>
+<ul>
+<li>102岁老人塔吉边·伊萨别科娃参与地方议会选举投票</li>
+<li>老人在工作人员协助下于家中完成投票程序</li>
+<li>投票后按哈萨克族传统礼俗念诵祝福辞（巴塔）</li>
+<li>老人祈愿国家平安、人民团结、子孙后代光明未来</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该事件展现哈国选举参与度与代际关怀，有助于提升地方选举的社会认同感，强化传统礼俗在国家政治生活中的象征作用，对国内政治氛围产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">11</span> <a href="https://cn.inform.kz/news/446gezhengkai-riquangong-9b5cbafe/" target="_blank">阿斯塔纳共设446个投票站 选举日全市公共交通免费运营</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 12:10<span class="source-link"><a href="https://cn.inform.kz/news/446gezhengkai-riquangong-9b5cbafe/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿斯塔纳市共设446个投票站，选举日（29日）全市公共交通免费运营，包括轻轨、公交等，运营时间6时至23时。投票站为残障人士等提供无障碍保障，无法到场者可申请上门投票。市民可通过官网、Telegram机器人或109热线查询投票站信息。11月30日起恢复常规收费。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据阿斯塔纳市政府消息，全市所有投票站均已为选民，特别是残障人士等有特殊需求的群体做好了完善的无障碍投票保障。同时，因健康原因无法亲自前往投票站的公民，可按规定申请在居住地进行上门投票。
+阿斯塔纳市民可通过以下多种便捷渠道查询所属投票站信息：
+登录官方网站 sailau.astana.kz；
+使用 Telegram 聊天机器人“Сайлау Астана”；
+拨打“109”市政统一联络中心（iKomek）热线电话咨询。
+为方便市民顺利出行并快速抵达各投票站，阿斯塔纳市在选举日当天推出公共交通免费乘坐措施。29日全天，首都市民及外地游客均可免费搭乘“Tarlan Astana”轻轨系统，以及市内常规公交、快线巴士和郊区公交线路。
+选举日当天，阿斯塔纳公共交通将按既定时刻表，于6时至23时维持正常运营。自11月30日起，全市公共交通将恢复常规收费及运营模式，相关部门提醒乘客合理安排出行时间。</div>
+<ul>
+<li>阿斯塔纳共设446个投票站，保障无障碍投票</li>
+<li>选举日全市公共交通免费，覆盖轻轨和公交</li>
+<li>提供上门投票服务，方便无法到场公民</li>
+<li>多种渠道可查投票站信息，包括官网和热线</li>
+<li>11月30日起公共交通恢复常规收费</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">选举日免费公交提升投票便利性与参与度，体现对特殊群体关怀，有助于增强选举合法性；短期交通免费对财政影响有限，但展示市政服务能力，对政治稳定有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">12</span> <a href="https://cn.inform.kz/news/quanguodifanghuixingzhengdong-ren3447ge-8f9afd2f/" target="_blank">全国地方议会非例行选举正式启动 哈萨克斯坦逾万名候选人角逐3447个席位</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 11:00<span class="source-link"><a href="https://cn.inform.kz/news/quanguodifanghuixingzhengdong-ren3447ge-8f9afd2f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦于11月29日举行地方议会非例行选举，登记候选人10971名角逐3447个席位，平均约3人竞争1席。其中1219人通过政党名单参选，9752人在单选区参选。选举产生州级议员668名、市级626名、县级2153名，任期5年。7个政党获准参选，登记选民12679459人，设10338个投票站。结果最迟12月4日前公布。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">全国地方议会非例行选举正式启动 哈萨克斯坦逾万名候选人角逐3447个席位
+本次选举将产生县级、市级和州级地方议会议员。据哈萨克斯坦中央选举委员会统计，全哈共有10971名候选人登记角逐3447个议员席位，平均每个席位约有3名候选人竞争。其中，1219人通过政党名单参选，9752人在单选区参选。
+具体席位分配如下：20个州级地方议会将选举产生668名议员，38个市级地方议会选举产生626名议员，170个县级地方议会选举产生2153名议员。地方议会议员任期为5年。
+共有7个政党获准参加本次选举，包括“光明道路”民主党、“阿吾勒”人民民主爱国党、“公正”党、“巴伊塔克”绿党、哈萨克斯坦人民党、国家社会民主党和“共和”党。
+全国投票站开放时间为当地时间7时至20时。全哈共设立10338个投票站，其中9782个设在选民居住地，556个设在医院及部队驻地等场所。此外，依据相关法律规定，共有101个投票站于清晨6时提前开放投票。
+中央选举委员会数据显示，本次选举登记选民总数为12679459人。选民须凭有效身份证件前往投票站参与投票。
+选举日前，gov.kz政务平台已上线三项在线查询服务，方便选民查询所属投票站编号及具体地址；公民也可通过eGov Mobile移动应用进行查询。此外，相关部门已向选民发送提醒投票的短信通知，并通过eGov Mobile及多家银行手机应用推送了投票站查询服务链接。
+在阿斯塔纳市、各直辖市及各州地方议会选举中，选民将使用两种颜色的选票：浅蓝色选票用于政党名单投票，绿色选票用于单选区候选人投票。此外，州辖市级地方议会选举使用紫色选票，县级地方议会选举则使用橙色选票。
+据中央选举委员会介绍，地方议会议员选举结果须在投票日结束后五日内正式核定，即最迟于12月4日前公布。
+2026年10月12日，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫签署法令，提前终止各级地方议会任期。随后，中央选举委员会将本次非例行选举投票日期定于11月29日。</div>
+<ul>
+<li>10971名候选人角逐3447个地方议会席位，平均约3人竞争1席</li>
+<li>7个政党获准参选，1219人通过政党名单、9752人在单选区参选</li>
+<li>登记选民12679459人，全哈设10338个投票站</li>
+<li>选举产生州级668席、市级626席、县级2153席，任期5年</li>
+<li>结果最迟12月4日前公布，系总统令提前终止议会任期后的非例行选举</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次选举是托卡耶夫提前终止地方议会任期后的非例行选举，有助于强化地方治理体系与政权掌控。多党参选和数字化投票服务提升选举透明度，但政党名单参选比例较低，地方政治格局仍以独立候选人为主，对矿产等地方经济决策影响有限。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/diplomaticheskoe-masterstvo-visshego-urovnya-rossiyskiy-politolog-otokaeve-02cd0a76" target="_blank">最高水平的外交艺术——俄罗斯政治学家评托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 11/30 00:47<span class="source-link"><a href="https://www.inform.kz/ru/diplomaticheskoe-masterstvo-visshego-urovnya-rossiyskiy-politolog-otokaeve-02cd0a76" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>俄罗斯政治学家卡拉切夫评价哈萨克斯坦总统托卡耶夫在莫斯科与普京会晤中的外交表现，称其用三个词精准概括世界局势，展现了最高层次的外交技巧。托卡耶夫于11月25日至26日访俄，双方讨论贸易、联合项目及人工智能发展。专家引用孔子、塞内加和契诃夫的名言，赞扬托卡耶夫言辞简洁而富有深意。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">— «当词语少而意义多时，这就是技巧»，孔子曾说。在最近与弗拉基米尔·普京的会晤中，卡西姆-若马尔特·托卡耶夫出色地印证了这一古老智慧，»政治学家指出。
+据他所说，与大国政治中惯常的冗长沉重表述不同，哈萨克斯坦总统用三个词简洁地描述了世界上正在发生的事情。
+— 值得注意的是，这一隐喻在俄罗斯国家的心脏——克里姆林宫响起，并立即得到了听众和专家的应有评价，»卡拉切夫强调。
+据他所说，托卡耶夫成功用一句话表达了其他政治家需要数小时推理才能表达的内容。
+— 当其他政治家花费数小时讨论新的分界线、前所未有的紧张局势、全球对抗和信任的严重缺失时，哈萨克斯坦总统用一句准确的话描绘了当代世界的完整图景，»专家认为。
+最后，卡拉切夫引用了经典作家的话。
+— 古代哲学家塞内加曾说：«真理之言简单。» 真正最高层次的外交正是如此运作。在不需要多余词语的地方，精确形象的艺术发挥作用。正如安东·帕夫洛维奇·契诃夫所写，«简洁是天才的姐妹»，在大政治中这条规则始终有效，»卡拉切夫总结道。
+回顾，卡西姆-若马尔特·托卡耶夫于11月25日至26日访问莫斯科，在与弗拉基米尔·普京的会晤中讨论了贸易、联合项目和人工智能发展。</div>
+<ul>
+<li>俄政治学家赞托卡耶夫外交辞令简洁精准</li>
+<li>托卡耶夫用三个词概括当前世界局势</li>
+<li>专家引孔子、塞内加、契诃夫名言佐证</li>
+<li>托卡耶夫11月25-26日访俄讨论合作</li>
+<li>会晤涉及贸易、联合项目与人工智能</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此报道通过俄专家正面评价托卡耶夫外交风格，有助于提升哈国国际形象，强化哈俄双边关系，并在矿产与AI合作领域释放积极信号，对哈国政治外交加分，经济合作预期增强。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/guoqingwenjiahuizaixing-4eb80d53/" target="_blank">托卡耶夫国情咨文专家研讨会在安卡拉举行</a></h3>
+<div class="item-meta">哈通社中文版 · 11/29 14:34<span class="source-link"><a href="https://cn.inform.kz/news/guoqingwenjiahuizaixing-4eb80d53/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2023年10月28日托卡耶夫发表国情咨文后，哈萨克斯坦驻土耳其大使馆与安卡拉哈吉·拜拉姆·韦利大学等机构在安卡拉联合举办专家研讨会，主题为“哈萨克斯坦发展的战略优先事项与托卡耶夫”。哈驻土大使萨皮耶夫致开幕辞，学者从科研与政策角度解读咨文，探讨国家现代化、经济与基础设施改革及提升竞争力路径，认为活动有助于深化哈土学术对话与智库交流。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">本次专题研讨会以“哈萨克斯坦发展的战略优先事项与哈斯穆-卓玛尔特·托卡耶夫”为主题，由安卡拉哈吉·拜拉姆·韦利大学应用研究与突厥世界研究中心、亚洲应用研究中心以及哈萨克斯坦驻土耳其大使馆联合主办。
+哈萨克斯坦驻土耳其特命全权大使叶尔克布兰·萨皮耶夫出席活动并致开幕辞，围绕哈萨克斯坦国家发展的主要方向分享了见解与评估。
+与会专家重点聚焦托卡耶夫总统10月28日发表的国情咨文中所确立的核心任务与优先方向。该纲领性文件明确了哈萨克斯坦进一步推进国家现代化、增强经济实力以及提升民众生活质量的战略蓝图。
+研讨期间，来自学术界的代表从科学研究与政策分析角度对国情咨文进行了多维度解读，深入探讨了国家政策的长期优先方向、经济与基础设施领域变革，以及在当前复杂多变的国际形势下提升哈萨克斯坦综合竞争力的具体路径。
+与会专家认为，此类研讨活动有助于拓宽哈萨克斯坦与土耳其之间的学术对话渠道，增进双方对彼此政治及社会经济进程的理解，并进一步巩固两国高校与科研智库之间的常态化交流联系。</div>
+<ul>
+<li>研讨会由哈驻土使馆与安卡拉高校研究中心联合主办</li>
+<li>主题聚焦托卡耶夫10月28日国情咨文战略优先事项</li>
+<li>哈驻土大使萨皮耶夫出席并致开幕辞分享见解</li>
+<li>学者多维度解读咨文，探讨现代化与经济改革路径</li>
+<li>活动旨在拓宽哈土学术对话与智库常态化交流</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上有助托卡耶夫国情咨文理念在海外传播，经济上促进哈土学术与政策经验互鉴，外交上巩固突厥国家间智库联系，矿产格局短期无直接影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/opek-utverdila-otsenki-maksimalnih-proizvodstvennih-moshnostey-na2027-god-68a92424" target="_blank">欧佩克+批准2027年最大产能评估</a></h3>
+<div class="item-meta">哈通社俄语版 · 11/30 04:21<span class="source-link"><a href="https://www.inform.kz/ru/opek-utverdila-otsenki-maksimalnih-proizvodstvennih-moshnostey-na2027-god-68a92424" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧佩克+批准2027年最大产能评估，部分参与方要求3月底前与专家额外磋商。石油开采量决定推迟至6月6日部长级会议或视市场条件提前。联盟保留部长级监督委员会每两月开会约定，并批准2027年《合作宪章》实施计划，2027年1月启动。此前欧佩克+商定12月不改变开采水平。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：欧佩克+批准2027年最大产能评估
+
+正文：
+欧佩克在消息中表示。同时，协议部分参与方请求与专家进行额外磋商，磋商应于3月底前结束。
+欧佩克+将在6月6日下次部长级会议上或视市场条件提前决定石油开采量。
+该联盟还保留欧佩克+部长级监督委员会每两个月举行一次会议的约定。
+此外，与会者批准了欧佩克秘书处制定的2027年《合作宪章》实施计划。该计划将于2027年1月开始执行。
+由合作伙伴机构塔斯社专门为哈萨克国际通讯社提供。
+此前有报道称，欧佩克+国家商定12月不改变石油开采水平。</div>
+<ul>
+<li>欧佩克+批准2027年最大产能评估</li>
+<li>部分参与方要求3月底前完成专家磋商</li>
+<li>石油开采量决定推迟至6月6日或更早</li>
+<li>批准2027年《合作宪章》实施计划</li>
+<li>保留部长级监督委员会每两月开会约定</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国：作为欧佩克+成员，产量决策推迟至6月增加出口不确定性；产能评估为2027年配额提供基准，影响财政预算与投资规划；《合作宪章》实施计划强化长期合作机制。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-11-30 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
