@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月1日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月1日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年11月30日早9:00至2026年12月01日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 18 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">5</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">3</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/armiya-prizvana-bit-shkoloy-muzhestva-distsiplini-iporyadka-nikolay-arsyutin-ovo-813e811c" target="_blank">军队应成为勇气、纪律和秩序的学校——尼古拉·阿尔休京谈托卡耶夫的军事改革</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/01 00:49<span class="source-link"><a href="https://www.inform.kz/ru/armiya-prizvana-bit-shkoloy-muzhestva-distsiplini-iporyadka-nikolay-arsyutin-ovo-813e811c" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发起军事改革，强调国家治理效率、法治与防御能力的联系。国防部综合检查两个月内立案超60起刑事案件，初步损失达460亿坚戈。改革不仅限于反腐败，还注重管理决策质量、指挥员责任和军人安全，要求年底前制定有资金保障的详细计划。此外，改革强调社会层面，包括保护人的尊严、引入军事监察员制度和完善新兵训练，并重视社会机构参与和公民反馈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：军队应成为勇气、纪律和秩序的学校——尼古拉·阿尔修京谈托卡耶夫军事改革
+
+总统指出了国家治理效率、遵守法治与国家防御能力之间的直接联系。按照这一逻辑，改革的成效不仅应由军队的技术装备水平和拨款规模来决定，还应取决于管理决策的质量、指挥员的个人责任以及军人的安全。责成在年底前制定一份详细的、有资金保障的改革计划，旨在使这项工作具有系统性。
+
+国防部综合检查的结果表明了哈萨克斯坦武装力量进一步发展所需的制度性变革规模。委员会两个月的工作中，已立案超过60起刑事案件，初步损失达460亿坚戈。然而，卡瑟姆-若马尔特·托卡耶夫在委员会总结会议上的发言表明，他发起的军事改革远远超出了反腐败的范围。
+
+总统指出了国家治理效率、遵守法治与国家防御能力之间的直接联系。按照这一逻辑，改革的成效不仅应由军队的技术装备水平和拨款规模来决定，还应取决于管理决策的质量、指挥员的个人责任以及军人的安全。责成在年底前制定一份详细的、有资金保障的改革计划，旨在使这项工作具有系统性。
+
+军事改革的社会层面具有特殊意义。国家元首强调保护人的尊严、引入军事监察员制度和完善新兵训练，这提出了重新思考军队在社会生活中作用的问题。兵役应将履行宪法义务与青年的公民、职业和个人成长相结合。
+
+在此背景下，社会机构参与讨论和立法保障即将进行的改革具有原则性意义。与公民的反馈可以成为发现系统性问题 and 评估决策有效性的额外机制。关于为什么社会信任应成为军事改革成效标准之一，以及如何确保</div>
+<ul>
+<li>托卡耶夫将军事改革与国家治理、法治和防御能力直接挂钩</li>
+<li>国防部检查两个月立案超60起刑案，初步损失460亿坚戈</li>
+<li>改革要求年底前制定有资金保障的详细计划，强调系统性和管理质量</li>
+<li>改革注重社会层面：保护尊严、设军事监察员、完善新兵训练</li>
+<li>强调社会机构参与和公民反馈作为改革成效的评估机制</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">军事改革强化反腐败和制度问责，可能提升哈国政治治理透明度；有资金保障的计划将影响国防预算分配；社会监督和军事监察员制度或增强公众信任，对矿产格局无直接关联，但稳定政局有利于投资环境。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/guojiaguobuquanmianhuigongzuo-38640aac/" target="_blank">国家元首听取国防部全面检查委员会工作汇报</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 22:22<span class="source-link"><a href="https://cn.inform.kz/news/guojiaguobuquanmianhuigongzuo-38640aac/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫听取国防部检查委员会汇报。委员会检查122个对象，发现预算规划、国防订单执行、后勤保障等领域系统性缺陷，立案63起刑事案件，拘留23人。总统严厉批评军队食品供应不合格问题，要求总检察院公正调查并消除腐败因素。会议还讨论了军事改革措施，包括国防采购数字化、应用“数字坚戈”、引入数字化追踪系统、人工智能征兵系统等，并强调调查结果应成为军队全面现代化的基础。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">会上，总统听取了国防部检查委员会主席、安全会议副主席阿依达·巴拉耶娃，以及委员会成员：最高审计院院长阿里汗·斯马伊洛夫、金融监管署署长扎纳特·埃利玛诺夫和副总检察长詹多斯·乌穆尔阿里耶夫的报告。
+根据总统指示成立的委员会查明，在预算规划、国防领域国家订单执行、基础设施项目实施以及军队后勤物资技术保障等方面存在系统性缺陷。
+共对122个对象进行了检查，其中包括下属机构和企业。检查结果共立案侦查63起刑事案件，拘留23人。
+托卡耶夫指出，有关部门未能落实充分的预防措施。国家元首严厉批评了向军队供应不合格食品的问题。
+总统已向总检察院下达指示，要求确保对刑事案件进行客观、公正的调查；同时要求执法机构消除助长腐败的因素。
+巴拉耶娃通报了在军事改革框架内为解决检查中发现的违规问题所采取的各项措施。安全会议办公室已成立一个跨部门工作组。相关计划包括完善法律法规框架，并加强财务监管。在推进国家国防采购数字化的背景下，有关方面正在考虑应用“数字坚戈”。
+托卡耶夫强调，必须提高预算支出效率，并实现规划、采购及资源配置流程的全面数字化。审计中发现的内部财政储备应投入到军事改革中。
+此外，还向总统提交了一项方案，旨在评估那些需要大量资金投入的项目的经济合理性，以及这些项目在增强国家防御能力方面的重要性。
+相关计划旨在通过在计算机上进行指挥所演习，来降低大规模训练演练的成本；同时，部队所需的实战化训练水平也将得到保持。
+为防止燃油、润滑油及军事物资被盗，相关部门正在引入一套数字化标记与运输追踪系统。目前，一个用于财务和经济运作的统一数字化平台也正在开发之中。总统特别强调，必须确保为军事人员提供充足的食品供应；餐饮服务将通过公开竞争性招标方式进行采购。
+通过与国内软件开发商合作，一套利用人工智能筛选应征入伍人员的数字系统正在开发之中。该系统将能够提前五年规划征兵工作。
+总统强调，委员会的调查结果应作为军队全面现代化的基础。重点工作将包括：确保服役安全，保障军人权益，加强部队训练，并为武装部队配备现代化技术装备。
+几乎所有军事单位都已启动改善生活条件的措施。营房、盥洗室和食堂的现代化改造工作已经展开。一套视频分析系统正在被引入，旨在识别欺凌行为及其他违反军事法规的行为。宪兵部门内正在组建一个专门负责监督服役安全的单位，其目标是防止军事人员发生伤亡。
+国家元首表示，针对里海悲剧事件的调查已接近尾声。所有相关责任人，无论其职级、身份或地位如何，都将依法受到追究。
+- 军事改革的核心在于确保各项事务井然有序。恪守“法治与秩序”这一宪法原则，必须成为每一位士兵和军官的日常习惯。他们有义务深入思考宪法，领会这一根本法律文件的精髓、宗旨与理想。任何滥用职权、践踏人格尊严或隐瞒违法行为的表现，都必须依法予以严肃评估与处理。军队应当成为培养勇气、纪律与秩序的学堂。-托卡耶夫说。</div>
+<ul>
+<li>检查122个对象，立案63起刑案，拘留23人</li>
+<li>总统批评军队食品供应不合格，要求消除腐败</li>
+<li>推进国防采购数字化，考虑应用“数字坚戈”</li>
+<li>开发AI征兵系统，可提前五年规划征兵</li>
+<li>引入视频分析系统识别欺凌，组建宪兵监督单位</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治层面强化总统对军队的掌控与反腐力度；经济上推动国防预算效率与数字化采购，可能影响矿产相关军事物资供应链；外交上展示法治形象，但里海事件追责或引发外部关注；矿产格局中，军事物资追踪系统或间接影响资源调配透明度。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/guobuhuihui-d55bd7e9/" target="_blank">托卡耶夫总统听取国防部检查委员会总结会议</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 21:59<span class="source-link"><a href="https://cn.inform.kz/news/guobuhuihui-d55bd7e9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统听取国防部检查委员会总结会议，指出国防部各领域存在违法违规行为，腐败根深蒂固。委员会工作近两个月，立案60多起刑事案件，初步损失达460亿坚戈。总统倡议根本性军事改革，要求政府年底前批准详细改革计划，将规划、采购及资源分配流程数字化，并建议选派监察专员、为新兵组织至少六个月培训课程。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统表示，在国防部各项业务领域中均发现了违法违规行为。
+
+- 9月份发生在里海的那起悲剧事件，在我们公民中引发了合乎情理的愤慨。这一事件表明，我们军队目前的状况是完全无法接受的。这是武装力量指挥部工作开展不力——更准确地说，是未能切实开展相应工作的后果。委员会查明的具体事实也足以证明这一点。事实上，放眼望去，到处都存在问题。这些问题通常源于不负责任、专业能力不足、腐败以及公民立场缺失。在国防部各项运作领域中，均已发现违法违规行为。其根本原因在于，腐败已在军事部门内部根深蒂固。一名不诚实的军官所能造成的破坏，往往比敌军还要严重——这一点已在多场战争中得到印证。-他说。
+
+国家元首强调，武装部队内部的腐败行为，是对国家防御能力和国家安全的直接打击。因此，总统提出了进行根本性军事改革的倡议。未来几年，安全会议及包括国防部在内的所有相关职能部门，必须集中力量推进落实军事改革。
+
+- 换言之，我们要将建设新型军队或模范武装力量作为首要关注点。-他说。
+
+托卡耶夫总统指出，国防部检查委员会开展了近两个月的工作。在此期间，共立案60多起刑事案件。据初步估算，所造成的损失总额达460亿坚戈。
+
+- 军事指挥官，尤其是武装力量领导层，对军队内部状况持敷衍塞责的态度，未能妥善履行自身职责。不仅如此，他们还采取了导致局势恶化的行为。这无异于危害国家的罪行，因为这事关国家安全保卫工作。归根结底，这一事件应当成为所有人的深刻教训。-总统说。
+
+国家元首指出，宪法所确立的“法治与秩序”原则，必须在各个领域得到严格维护。
+
+- 委员会的调查结果将作为武装部队进行根本性现代化的基础。据披露，国防部内部有大量资金未能得到有效使用，甚至在某些情况下还被挪用了。这些内部资源可以重新调配，用于军事改革。这正是我所倡导的那种优化。问题的关键不在于资源的总量，而在于如何有效地利用这些资源。政府在就武装力量经费问题作出决策时，应遵循这一原则。预算资金必须用于提升军队的战斗力。国防部必须杜绝预算资金使用效率低下的现象。建议将规划、采购及资源分配流程全面数字化。-他说。
+
+总统责成政府仔细核算各项开支，并在年底前批准一项详细的军事改革计划。他同时还强调。政府及其他国家机构必须为安全会议正在开展的工作提供全力支持。鉴于未来还有大量的立法工作要做，总统还要求与库鲁尔泰（一院制议会）建立有效沟通。
+
+托卡耶夫总统表示，军事改革的核心在于维护各项事务的秩序。恪守“法治与秩序”这一宪法原则，必须成为每一位士兵和军官的日常习惯。他们有义务深入思考宪法，领会这一根本法律文件的精髓、宗旨与理想。任何滥用职权、践踏人格尊严或隐瞒违法行为的表现，都必须通过正式的法律评估程序予以处理。军队应当成为培养勇气、纪律与秩序的学校。
+
+- 军队必须培育热爱故土的爱国公民。另一项重要任务是为义务兵和合同制军人履行职责创造必要条件。-他说。
+
+国家元首建议选派合适人选担任监察专员，负责处理涉及现役军人的相关事宜。此外，他还建议应为新入伍的士兵组织至少六个月的培训课程。
+
+- 主要目标是让年轻士兵为服兵役做好准备，提升他们的知识与文化素养，并增强他们的体质与道德品质。-总统说。
+
+最后，托卡耶夫总统还谈及了向媒体公开透明发布有关军队发生的事件的相关问题。</div>
+<ul>
+<li>国防部各领域发现违法违规，腐败根深蒂固</li>
+<li>检查委员会立案60多起刑事案件，损失460亿坚戈</li>
+<li>总统倡议根本性军事改革，建设新型军队</li>
+<li>要求政府年底前批准军事改革计划，流程数字化</li>
+<li>建议设监察专员，新兵培训至少六个月</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上升级反腐与军事改革议程，强化安全会议权威；经济上追缴挪用资金、优化预算使用；外交上展示治理决心；矿产格局无直接关联，但国防工业资源分配或受影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zhengxinghuijiangyu1rizailikai-cb81ece2/" target="_blank">政府例行会议将于1日在总理府召开</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 21:15<span class="source-link"><a href="https://cn.inform.kz/news/zhengxinghuijiangyu1rizailikai-cb81ece2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦政府例行会议将于1日在总理府召开，文化和信息部长克尔克巴耶夫、“创意产业发展基金”董事会副主席萨艮吾勒、Dala Edge创意科技园执行制片人库代别尔艮诺夫、“草原与世界”出版社创始人哈德尔、Grand Mobile项目创始人利内采夫将出席新闻发布会。会议可通过总理官网及政府YouTube、Facebook官方主页观看直播。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 政府例行会议将于1日在总理府召开
+正文:
+会议议程：
+根据会议结果，哈萨克斯坦文化和信息部长阿尔曼·克尔克巴耶夫、“创意产业发展基金”企业基金负责项目、人才及项目实施的董事会副主席阿勒玛斯·萨艮吾勒、Dala Edge 创意科技园执行制片人沃仁巴萨尔·库代别尔艮诺夫、“草原与世界”出版社（Steppe &amp; World Publishing）创始人兼总监莱萨·哈德尔、移动游戏开发者，同时也是 Grand Mobile 项目的创始人兼负责人罗曼·利内采夫将召开新闻发布会。
+消息称，可通过总理官网，以及政府在YouTube、 Facebook等社交媒体的官方主页观看会议直播。</div>
+<ul>
+<li>政府例行会议1日在总理府召开</li>
+<li>文化和信息部长等5名代表将出席发布会</li>
+<li>涉及创意产业、出版和移动游戏领域</li>
+<li>会议通过总理官网及社交媒体直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">会议聚焦创意产业与数字内容，体现哈国推动非资源经济转型；高官与企业家同台有助于政策沟通，但矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/guojialaisannianheguo-dc59f498/" target="_blank">国家元首批准未来三年共和国预算</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 20:44<span class="source-link"><a href="https://cn.inform.kz/news/guojialaisannianheguo-dc59f498/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统签署批准《哈萨克斯坦共和国2027—2029年共和国预算法》，该法律文本将通过媒体公布。此举为未来三年国家财政收支提供法律依据，涉及2027至2029年预算安排。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">消息称，总统已签署批准《哈萨克斯坦共和国2027—2029年共和国预算法》。法律文本将通过媒体公布。</div>
+<ul>
+<li>总统签署批准2027—2029年共和国预算法</li>
+<li>法律文本将通过媒体正式公布</li>
+<li>预算覆盖未来三年财政周期</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">预算法获批为哈国中期财政政策提供框架，影响经济规划与资源配置；政治层面体现总统财政主导权；外交与矿产格局短期无直接变动，但预算投向或间接影响相关领域。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/difanghuirihelai51sheng-9eb34574/" target="_blank">地方议会选举日：阿斯塔纳和阿拉木图州迎来51名新生儿</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 13:05<span class="source-link"><a href="https://cn.inform.kz/news/difanghuirihelai51sheng-9eb34574/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦地方议会选举日当天，阿斯塔纳市各医疗机构共迎来26名新生儿（女婴15名、男婴11名），阿拉木图州共有25名新生儿出生（女婴15名、男婴10名）。阿斯塔纳市强调持续提升妇幼健康服务可及性与质量。阿拉木图州年均新生儿2.7万至3万名，去年为27131名，卡拉赛区、伊犁区、江布尔区、恩别克什哈萨克区和塔尔加尔区出生人口居前。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据阿斯塔纳市政府消息，选举当天，首都各医疗机构共迎来26名新生儿，其中女婴15名、男婴11名。在市民前往各投票站参加投票的同时，数十个家庭也迎来了新生命诞生的喜悦。
+首都各妇产医院的医生和医务人员全天候为孕产妇及新生儿提供医疗服务。
+目前，阿斯塔纳市高度重视妇幼健康保障工作，并持续推进孕期、分娩期间及新生儿医疗服务的可及性和质量提升工作。
+与此同时，据阿拉木图州地区通讯服务中心消息，选举当天，该州共有25名新生儿出生，其中女婴15名、男婴10名。
+统计数据显示，阿拉木图州每年平均有2.7万至3万名新生儿出生，去年共有27131名新生儿出生。其中，卡拉赛区、伊犁区、江布尔区、恩别克什哈萨克区和塔尔加尔区的出生人口数量位居全州前列。</div>
+<ul>
+<li>选举日阿斯塔纳迎26名新生儿，女15男11</li>
+<li>阿拉木图州选举日出生25名新生儿，女15男10</li>
+<li>阿斯塔纳持续推进妇幼健康服务提质</li>
+<li>阿拉木图州去年新生儿27131名，年均2.7-3万</li>
+<li>五个区出生人口居阿拉木图州前列</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该新闻凸显地方选举日民生服务正常运转，有利于展示社会稳定和妇幼保障成效；新生儿数据反映区域人口活力，为地方劳动力与公共服务规划提供参考，对政治社会稳定和人口政策具有积极意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(5 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-iyaponiya-otkrili-pryamoe-aviasoobshenie-02772ce8" target="_blank">哈萨克斯坦与日本开通直航</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/01 01:26<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-iyaponiya-otkrili-pryamoe-aviasoobshenie-02772ce8" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年11月30日，哈萨克斯坦与日本开通直航，首航KC171从阿拉木图飞往东京成田，返程KC172于12月1日执飞。首航上座率阿拉木图出发88%（146人）、东京出发93%（154人）。航线在哈政府支持下运营。日公民赴哈免签30天，哈公民赴日需签证。2026年7月日本外国游客数创纪录，此前日本五次提高签证费。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据航空公司消息，首航KC171于2026年11月30日从阿拉木图起飞，首班返程KC172从东京（成田）起飞计划于2026年12月1日。
+为庆祝新航线开通，在阿拉木图国际机场首班飞往东京的航班起飞前举行了隆重的仪式。哈萨克斯坦共和国副总理兼交通部长阿谢尔·扎纳索娃通过视频致辞，国家机构代表、阿斯塔纳航空首席执行官以及阿拉木图国际机场总裁出席了活动。第二场仪式将于2026年12月1日在成田国际机场首班返程飞往阿拉木图的航班起飞前举行。成田国际机场、日本航空和阿斯塔纳航空的代表将参加活动。
+首航航班显示双向需求旺盛：从阿拉木图出发的航班上座率为88%（146名乘客），从东京出发的航班上座率为93%（154名乘客）。新航线在哈萨克斯坦共和国政府支持下，作为发展国际航空交通计划的一部分运营。
+日本公民可免签访问哈萨克斯坦，停留期最长30天。哈萨克斯坦公民前往日本需办理签证。
+回顾，2026年7月日本接待了创纪录数量的外国游客。此前日本曾五次提高对外国人的签证费。</div>
+<ul>
+<li>哈日直航2026年11月30日开通，首航阿拉木图至东京成田</li>
+<li>首航上座率阿拉木图88%、东京93%，需求旺盛</li>
+<li>日公民赴哈免签30天，哈公民赴日需签证</li>
+<li>航线获哈政府支持，属国际航空发展计划</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">直航将促进哈日经贸与旅游往来，提升哈作为过境枢纽地位，但哈公民赴日签证壁垒或限制双向流动；对哈矿产格局短期影响有限，但有助于吸引日方投资与技术合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/initsiativa-kazahstana-postranam-bezvihoda-kmoryu-voshla-vkommyunike-oesr-816d1999" target="_blank">哈萨克斯坦关于内陆国家的倡议被纳入经合组织公报</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/01 00:35<span class="source-link"><a href="https://www.inform.kz/ru/initsiativa-kazahstana-postranam-bezvihoda-kmoryu-voshla-vkommyunike-oesr-816d1999" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦代表团出席经合组织发展中心管理委员会第10次会议，由国民经济部副部长达尔巴耶夫率领，哈方担任联合主席。会议通过《公报》，根据哈方提议纳入内陆国家及中亚国家发展问题。达尔巴耶夫介绍哈经济现代化方向，指出2026年前9个月跨里海国际运输走廊货运量增长30%，并提及“数据中心谷”项目投资50亿美元、联合国电子政务指数排名升至第16位。哈自2015年起为经合组织发展中心正式成员，2026年2月起任管理委员会主席团副主席。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦代表团由国民经济部副部长阿桑·达尔巴耶夫率领，出席了经合组织发展中心管理委员会第10次会议。哈萨克斯坦担任会议联合主席之一。
+——会议主要成果之一是通过了《公报》，确定了该中心未来两年的工作优先方向。据该部消息，根据哈萨克斯坦的提议，文件纳入了内陆国家发展问题，包括中亚国家。
+该部进一步说明，文件中考虑了中亚国家的发展问题。
+在全会上，阿桑·达尔巴耶夫介绍了哈萨克斯坦经济现代化的主要方向，并重点关注交通基础设施发展和数字化。据他介绍，2026年前9个月，跨里海国际运输走廊的货运量增长了30%。
+副部长还特别谈到了数字基础设施的发展。哈萨克斯坦正在实施“数据中心谷”项目，投资额为50亿美元。此外，在2026年联合国电子政务指数中，哈萨克斯坦上升了8位，位居世界第16位。
+在会议期间，阿桑·达尔巴耶夫还与经合组织相关司局负责人举行了会谈。
+——双方讨论了进一步深化合作以及在哈萨克斯坦国家治理体系中应用该组织标准的问题，该部指出。
+经合组织发展中心汇集了56个国家。哈萨克斯坦自2015年起成为其正式成员，并且是中亚地区的唯一代表。自2026年2月起，哈萨克斯坦代表担任该中心管理委员会主席团副主席，代表非经合组织亚洲国家。
+此前有报道称，经合组织捐助国将向发展中国家的援助减少了23%。</div>
+<ul>
+<li>哈代表团出席经合组织发展中心管理委员会第10次会议并任联合主席</li>
+<li>会议公报纳入哈方提议的内陆国家及中亚国家发展问题</li>
+<li>2026年前9个月跨里海运输走廊货运量增长30%</li>
+<li>哈实施“数据中心谷”项目投资50亿美元，电子政务排名第16</li>
+<li>哈自2015年为经合组织发展中心成员，2026年任副主席</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈萨克斯坦在中亚内陆国发展议题上的话语权，强化其经合组织平台地位；推动跨里海运输走廊和数字基建吸引投资，促进经济多元化；巩固中亚唯一成员代表身份，增强地区外交影响力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/liguoweiguowuchukaiji-f4b95f6c/" target="_blank">跨里海国际运输走廊为哈国植物油出口开辟新机遇</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 19:50<span class="source-link"><a href="https://cn.inform.kz/news/liguoweiguowuchukaiji-f4b95f6c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2025年4-10月，哈萨克斯坦首次通过阿克套港海运出口3.5万吨植物油至伊朗。在“KazOil 2026”会议上，专家指出跨里海走廊可助哈国进入中东市场，预计2028年精炼油产量超100万吨。2025/26年度哈国植物油、粕类及油饼出口182万吨，值12.3亿美元，增长37%。哈国葵花籽种植面积220万公顷，居世界第四，是全球第六大葵花籽油出口国。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 跨里海国际运输走廊为哈国植物油出口开辟新机遇
+正文:
+今年，在全国油籽加工商协会（NAOP）的支持下，哈萨克斯坦历史上首次通过阿克套港以海运方式出口植物油。目前，国内的油脂加工企业正积极利用这一运输路线。具体而言，4月至10月间，共有7艘货船装载总计3.5万吨植物油，发往伊朗。
+在此背景下，在阿斯塔纳举行的“KazOil 2026”国际会议上，与会者探讨了出口物流的发展以及新销售市场的开拓。哈萨克斯坦油籽加工商全国协会（NAOPK）董事会主席亚迪卡尔·伊布拉吉莫夫主持了会议的第一环节，该环节的主题为“哈萨克斯坦油籽市场的发展：当前趋势与转型前提——黑海地区作为全球性因素的影响”。
+会议期间，独联体油脂联盟战略发展执行总监安德烈·安东诺夫分析了哈萨克斯坦在全球油脂市场中的地位，明确了具有高潜力的销售市场，并评估了该行业未来几年的生产与出口潜力。
+鉴于到2028年植物油精炼产量预计将超过100万吨，中东地区有望成为哈萨克斯坦生产商极具潜力的市场。通过“跨里海走廊”（利用阿克套港和库雷克港）建立运输路线，并结合在格鲁吉亚或土耳其港口的货物转运，将为哈萨克斯坦产品进入中东市场创造更多机遇。
+土耳其、叙利亚和伊拉克每年进口葵花籽油的需求总量为170万吨。此外，沙特阿拉伯、阿联酋、阿曼、卡塔尔、科威特和巴林每年进口葵花籽油40万吨。
+黑海和亚速海区域所面临的物流挑战，凸显了实现出口路线多元化的必要性。据独联体葵花籽油生产商联盟（USOP CIS）估算，如果亚速海—黑海航线的受限状况持续至明年夏季，那么到2026/27销售季，全球葵花籽期末库存量可能升至900万吨，而上一销售季的库存量为250万吨。
+在此情况下，葵花籽价格在产季末期通常会出现的季节性上涨——这往往由供应减少所致——或许并不会发生。与此同时，随着亚速海-黑海航线的运输恢复，出口贸易有望回归常态，从而降低库存积压的风险。
+2025/26市场年度，哈萨克斯坦植物油、粕类及油饼的出口量达到182万吨，总值12.3亿美元。从出口量来看，较上一时期增长了37%。哈萨克斯坦是全球主要的葵花籽油出口国之一，排名第六。此外，它是中国葵花籽油的两大供应来源之一，同时也是欧盟和中国葵花籽粕的三大供应来源之一。
+进一步提升该行业的出口潜力，不仅有赖于加工能力的扩大，还取决于哈萨克斯坦丰富的原材料资源。哈萨克斯坦的向日葵种植面积达220万公顷，位居世界第四。排名第五的罗马尼亚，其向日葵种植面积比哈萨克斯坦少了一百多万公顷。
+因此，哈国雄厚的原材料基础，为进一步扩大植物油产量、增强出口潜力，以及巩固哈萨克斯坦在全球葵花籽油市场中的地位，奠定了坚实基础。</div>
+<ul>
+<li>哈国首次经阿克套港海运出口3.5万吨植物油至伊朗</li>
+<li>跨里海走廊结合格鲁吉亚/土耳其转运可开拓中东市场</li>
+<li>2025/26年度哈国植物油等出口182万吨，增长37%</li>
+<li>哈国葵花籽种植面积220万公顷，居世界第四</li>
+<li>黑海物流挑战凸显出口路线多元化必要性</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，出口多元化提升植物油出口潜力，降低对黑海路线依赖；外交上，强化与伊朗、中东及跨里海国家合作；矿产格局无直接关联，但物流走廊建设或带动相关基础设施投资。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/yuchengetir-bc62cff2/" target="_blank">哈萨克斯坦与乌兹别克斯坦边境完成eTIR系统测试</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 19:23<span class="source-link"><a href="https://cn.inform.kz/news/yuchengetir-bc62cff2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦财政部国家税务委员会与杰特苏州、突厥斯坦州税务局及国际道路运输联盟合作，在哈乌边境阔尼斯巴耶夫—亚拉马口岸成功测试eTIR系统。测试涵盖电子TIR单证全流程，旨在减少纸质文件、实现数据数字化交换、加快海关手续并缩短过境时间。试点后计划整合KEDEN与eTIR系统，促进数据电子化交换，简化国际公路运输流程。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦与乌兹别克斯坦边境完成eTIR系统测试
+正文:
+该项目由哈萨克斯坦财政部国家税务委员会组织，并与杰特苏州和突厥斯坦州国家税务局以及国际道路运输联盟（IRU）合作联合开展。
+运输工作经由阔尼斯巴耶夫 — 亚拉马口岸进行。此外，在杰特苏州的光明之路海关站点和突厥斯坦州的阔尼斯巴耶夫海关站点，还对电子TIR单证（电子TIR卡内特）进行了测试。
+Фото: ҚР ҚМ Мемлекеттік кірістер комитеті 试点项目的参与者完成了从打开电子手册到最终完成整个流程的每个步骤。
+过渡到电子版TIR单证可减少纸质文件，并实现国际运输数据的数字化交换。这简化了货物信息的核查，有助于加快海关手续，并缩短过境时间。
+根据试点项目的结果，相关方计划整合 KEDEN 和 eTIR 信息系统。这将促进各系统之间的数据电子化交换，并有助于简化国际公路运输流程。</div>
+<ul>
+<li>哈乌边境完成eTIR系统测试，涉及两个海关站点</li>
+<li>测试由哈财政部税务委员会与IRU等联合开展</li>
+<li>电子TIR单证可减少纸质文件、加快通关</li>
+<li>试点后计划整合KEDEN与eTIR信息系统</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">eTIR测试成功将提升哈国过境运输效率，促进与乌兹别克斯坦及IRU成员国的贸易便利化，增强哈作为中亚物流枢纽的地位，并推动海关数字化改革。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/liangguochu-zhongguo-dfa9791d/" target="_blank">哈乌两国计划推出联合滑雪旅游线路 瞄准中国市场</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 16:49<span class="source-link"><a href="https://cn.inform.kz/news/liangguochu-zhongguo-dfa9791d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦—乌兹别克斯坦商务论坛在阿拉木图举行，欧亚山地度假区联盟提议将两国滑雪度假区纳入同一旅游线路，重点瞄准中国约1300万滑雪游客市场。哈方介绍阿拉木图超级滑雪场项目（占地1022公顷、60公里雪道、17条索道、日接待1万人）及山地旅游集群规划（雪道从41公里增至227公里，索道从16条增至58条，日接待从6000人次增至3.4万人次）。阿拉木图年接待游客250万人次，高端酒店床位3000个，需求6000个，乌兹别克斯坦投资者有意参与酒店建设。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈乌两国计划推出联合滑雪旅游线路 瞄准中国市场
+正文:
+近日，哈萨克斯坦—乌兹别克斯坦商务论坛在“阿塔梅肯”企业家协会阿拉木图分部举行。欧亚山地度假区联盟在论坛上提出，将哈乌两国的滑雪度假区纳入同一条旅游线路，让外国游客能够在一次行程中体验两国的滑雪度假设施。
+欧亚山地度假区联盟秘书长安德烈·库库什金表示，两国应将中国市场作为重点目标市场。中国拥有约1300万名滑雪游客，即使能够吸引其中一部分客源，也将为整个中亚地区旅游业发展注入强劲动力。
+Фото: Pixabay.com 与会方建议，以统一的中亚旅游品牌在国际展会上推广这条联合旅游线路。乌兹别克斯坦方面已对这一倡议表示兴趣。会议结束时，双方商定继续共同研究和推进项目筹备工作。
+阿拉木图计划将滑雪道总长度扩大五倍以上
+论坛期间，哈方还向外国合作伙伴介绍了阿拉木图山地基础设施建设的总体规划，重点展示了四季山地度假区项目“阿拉木图超级滑雪场”（Almaty SuperSki）。
+根据项目构想，度假区总占地面积为1022公顷，计划建设总长60公里的滑雪道和17条索道，预计每天最多可接待1万名滑雪游客。
+阿拉木图山地旅游集群的整体发展规划则提出，将滑雪道总长度扩大五倍以上，从目前的41公里增至227公里；索道数量将从16条增加至58条，日均接待能力将从6000人次提高至3.4万人次。
+乌兹别克斯坦投资者有意参与酒店建设
+旅游客流增长离不开酒店基础设施的配套发展，因此，酒店建设也成为此次会谈的另一项重要议题。
+阿拉木图投资局（Almaty Invest）、城市发展中心和阿拉木图市旅游局的代表向乌兹别克斯坦商界人士介绍了当地最新的市场统计数据。
+Фото: Александр Павский/ Kazinform 阿拉木图每年接待游客约250万人次。目前，全市23家四星级和五星级酒店共有3000个床位，而城市的实际需求预计达到6000个。
+供需之间存在的两倍缺口，为房地产开发商带来了投资机会。乌兹别克斯坦企业家已表现出浓厚兴趣，希望在阿拉木图投资建设酒店综合体，并参与城市基础设施和滑雪度假区开发。
+此外，哈方还邀请外国投资者参与公私合营项目，以及阿拉木图五个新城市多中心区的建设。</div>
+<ul>
+<li>哈乌计划推出联合滑雪旅游线路，瞄准中国1300万滑雪游客市场</li>
+<li>阿拉木图超级滑雪场项目占地1022公顷，日接待能力1万人</li>
+<li>山地旅游集群规划雪道增至227公里，索道增至58条</li>
+<li>阿拉木图高端酒店床位缺口达3000个，乌方投资者有意参与</li>
+<li>哈方邀请外国投资者参与公私合营及五个新城市多中心区建设</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">联合线路有助提升哈国在中亚旅游格局中的枢纽地位，吸引中国客源带动经济多元化；乌方投资酒店和基础设施将深化双边经济合作，但需平衡外资参与与本地利益。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/duoduorujing-15352788/" target="_blank">拼多多如何影响哈萨克斯坦经济</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 00:18<span class="source-link"><a href="https://cn.inform.kz/news/duoduorujing-15352788/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦民众网购偏好转向中国电商平台如拼多多，因价格低廉且可通过哈萨克斯坦邮政直接收货，但需注意运费和16%增值税。专家指出，海外平台扩张使消费者受益，却给从中国进口商品转售的本地创业者带来严峻挑战，因其需承担配送、工资、税收、租金等成本。本地商家应聚焦质量、服务、配送速度和售后支持，而非价格竞争，以保持竞争力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">营销专家萨乌列·申纳德洛娃和经济学家哈吉科勒德·莎姆布勒在丝路电视频道（Jibek Joly）“今日直播（Bugun.LIVE）”节目中谈到了这一问题。
+
+如今，哈萨克斯坦民众的网购偏好正在发生转变。过去，人们在海外电商平台上购买的商品多限于服装、小型家居用品和配饰。而现在，越来越多的消费者开始通过网络购买各类商品，从家具到日常生活必需品，应有尽有。造成这一变化的主要原因是价格因素。
+
+现在，买家可以直接通过哈萨克斯坦邮政（Kazpost）收货，无需中间商。但是，并非所有商品都享受免运费。运费可能根据商品的重量和尺寸而有所不同。例如，重量超过31公斤的商品需额外收费。此外，买家还需考虑16%的增值税（VAT）。因此，“免运费”的促销活动并不意味着完全免费。
+
+创业者之间的竞争将愈演愈烈
+
+萨乌列·申纳德洛娃称，海外电商平台的扩张让消费者获益最多。这是因为消费者有了更丰富的选择，能够在购买前对同一商品进行价格比较。然而，对于那些从中国进口商品并在哈萨克斯坦转售的创业者而言，情况则显得尤为严峻。
+
+原因显而易见。国内创业者并非简单地采购商品并加价转售。他们的定价受多种因素影响，包括配送成本、员工工资、税收、零售店面租金、平台佣金以及分期付款服务的相关费用。相比之下，中国平台上的卖家在生产规模和市场覆盖范围方面都处于截然不同的规模。因此，在比较两者价格时，必须将国内创业者所承担的成本也考虑在内。
+
+- 这对消费者大有裨益：价格更低意味着能节省不少开支。然而，受损的却是企业家。对于那些从中国进口商品，并在哈萨克斯坦境内的实体店或各类销售平台上进行售卖的商家而言，这带来了尤为严峻的挑战。-她说。
+
+Фото: видеодан алынған скрин 然而，不能断言这种价格差异必然会导致国内平台完全退出市场。因为对于消费者而言，产品价格并非唯一重要的因素。配送速度、退货政策、与卖家的沟通以及商品质量保证等因素也起着决定性作用。
+
+例如，通过Kaspi.kz，您可以快速收到商品——在某些情况下，甚至只需几个小时即可送达。同时，像Wildberries和Ozon这样的平台的优势在于，您可以在取货点查看和试穿商品。如果您不喜欢某件商品，可以当场退货。这在购买服装或鞋类时尤为重要。
+
+营销专家表示，从国内平台购买手机、平板电脑或电视等高价电子产品更为稳妥。这是因为，一旦发现此类产品存在缺陷，能够退货并直接与卖家沟通至关重要。
+
+在拼多多上订购日常家居用品——那些可以接受较长等待时间的商品——更有利。例如餐具、童装、家居必需品或节日装饰品。换句话说，消费者在购买商品时，不仅要考虑价格，还要提前考虑配送时间、质量和退货政策。
+
+竞争应基于质量和服务，而非价格
+
+与中国商品的价格竞争并非易事。这是因为中哈两国在生产规模、国内市场需求和物流能力方面存在差异。因此，对于国内企业家而言，仅仅依靠降价来维持市场地位可能收效甚微。
+
+正是在这一点上，市场营销的作用日益凸显。企业家不应仅仅专注于销售产品，还必须有效地向消费者介绍产品，并培养一批忠实的回头客。优质的服务、快捷的配送、完善的售后支持以及强大的客户互动，都可能成为国内商家的关键竞争优势。
+
+- 我们在价格上无法与中国竞争。因此，本土企业家需要更加重视质量与服务。通过利用多元化的销售渠道（而非仅依赖单一平台）、加大营销投入，并建立起忠实的客户群，他们便能保持竞争力。-专家说。</div>
+<ul>
+<li>民众网购转向中国平台，价格是主要驱动因素</li>
+<li>通过Kazpost收货，超31公斤加费，需付16%增值税</li>
+<li>本地转售商面临成本压力，竞争加剧</li>
+<li>本地平台优势在配送快、退货便利和售后保障</li>
+<li>专家建议本土企业竞争质量与服务，而非价格</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">中国电商扩张加剧哈国零售竞争，消费者短期受益，但本地中小企业承压，可能影响就业与税收；哈国需平衡进口便利与本土商业保护，外交上凸显中哈电商合作深化，矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/7-20-25yifa1266-2c18f171/" target="_blank">“7-20-25”住房贷款：已发放1.266万亿坚戈贷款</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 23:48<span class="source-link"><a href="https://cn.inform.kz/news/7-20-25yifa1266-2c18f171/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦自2018年实施“7-20-25”住房贷款计划，提供7%年利率、首付20%、期限最长25年的购房贷款。截至当前已发放1.266万亿坚戈贷款。2025年10月，国家银行提高住房价格上限：阿斯塔纳、阿拉木图及周边、阿克套、阿特劳和奇姆肯特为3000万坚戈，卡拉干达2500万坚戈，其他地区2000万坚戈。借款人可引入担保人。资金来源为每年最高1000亿坚戈的额度。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">自2018年起，哈萨克斯坦实施了“7-20-25”住房贷款计划，旨在为公民提供购房机会。根据该计划，购房者可以7%的年利率从一级市场购买房屋，首付为房产价值的20%，贷款期限最长可达25年。
+2025年10月，国家银行提高了该计划下可购买住房的最高价格限额。对于阿斯塔纳、阿拉木图及其周边定居点，以及阿克套、阿特劳和奇姆肯特，住房价格上限被提高至3000万坚戈。在卡拉干达，该限额设定为2500万坚戈；而在其他地区，限额则定为2000万坚戈。
+此外，借款人还可以选择引入担保人（以及共同借款人），以证明其还款能力。
+据国家银行介绍，该计划的资金来源为每年拨付的、最高可达1000亿坚戈的额度。</div>
+<ul>
+<li>计划提供7%年利率、首付20%、期限25年贷款</li>
+<li>已发放贷款总额达1.266万亿坚戈</li>
+<li>2025年10月提高房价上限，最高3000万坚戈</li>
+<li>卡拉干达上限2500万，其他地区2000万坚戈</li>
+<li>年度资金额度最高1000亿坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划提升居民购房能力，刺激住房需求与建筑业，但可能推高房价并增加国家银行补贴压力；提高限额有助于消化高价房源，对区域房地产市场格局产生差异化影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/11yue30ri-herenminqing-b9483e0d/" target="_blank">11月30日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 22:53<span class="source-link"><a href="https://cn.inform.kz/news/11yue30ri-herenminqing-b9483e0d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>11月30日KASE现货市场有31个成员参与。美元兑坚戈平均报456.93，跌1.29，交易额338,737.30千美元（减84,411.87千美元）；欧元兑坚戈报498.63，跌4.40，交易额733.39千欧元（减3,116.08千欧元）；卢布兑坚戈报5.5574，跌0.0249，交易额1,570,550.92千卢布（减962,191.42千卢布）；人民币兑坚戈报68.6713，跌0.2098，交易额28,990.05千人民币（增5,663.01千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 11月30日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有31个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 456.93 坚戈（较前一交易日下跌 1.29 坚戈）。外汇交易总额为 338,737.30 千美元（减少 84,411.87 千美元）。交易过程中，最高报价为 1 : 458.20 坚戈，最低报价为 1 : 456.35 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 498.63 坚戈（较前一交易日下跌 4.40 坚戈）。外汇交易总额为 733.39 千欧元（减少 3,116.08 千欧元）。交易过程中，最高报价为 1 : 499.45 坚戈，最低报价为 1 : 497.92 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5574 坚戈（较前一交易日下跌 0.0249 坚戈）。外汇交易总额为 1,570,550.92 千卢布（减少 962,191.42 千卢布）。交易过程中，最高报价为 1 : 5.5700 坚戈，最低报价为 1 : 5.5432 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 68.6713 坚戈（较前一交易日下跌 0.2098 坚戈）。外汇交易总额为 28,990.05 千人民币（增加 5,663.01 千人民币）。交易过程中，最高报价为 1 : 68.7700 坚戈，最低报价为 1 : 68.6100 坚戈。</div>
+<ul>
+<li>美元兑坚戈跌1.29至456.93，交易额减84,411.87千美元</li>
+<li>欧元兑坚戈跌4.40至498.63，交易额减3,116.08千欧元</li>
+<li>卢布兑坚戈跌0.0249至5.5574，交易额减962,191.42千卢布</li>
+<li>人民币兑坚戈跌0.2098至68.6713，交易额增5,663.01千人民币</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对主要货币全线升值，降低进口成本与通胀压力，但出口竞争力承压；人民币交易额逆势增加，反映中哈贸易结算扩大，强化区域金融合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/xinggong30riyuzhuyaowaizhijiande-16ec1a99/" target="_blank">央行公布30日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 13:32<span class="source-link"><a href="https://cn.inform.kz/news/xinggong30riyuzhuyaowaizhijiande-16ec1a99/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年11月30日坚戈对主要外币官方汇率：美元兑坚戈1:458.13，欧元兑坚戈1:502.29，俄罗斯卢布兑坚戈1:5.58，土耳其里拉兑坚戈1:9.02，中国元兑坚戈1:68.85。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率依据16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 央行公布30日坚戈与主要外币之间的汇率标准
+正文:
+根据央行公布的信息，2026年11月30日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：458.13
+欧元兑坚戈（EUR/KZT）- 1：502.29
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.58
+土耳其里拉兑坚戈（TRY / KZT）- 1: 9.02
+中国元兑坚戈（CNY / KZT）- 1：68.85
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:458.13</li>
+<li>欧元兑坚戈汇率为1:502.29</li>
+<li>人民币兑坚戈汇率为1:68.85</li>
+<li>卢布兑坚戈汇率为1:5.58</li>
+<li>汇率确定基于交易所加权平均和交叉汇率</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次汇率公布反映坚戈对主要货币的稳定态势，有利于哈萨克斯坦外贸和投资环境。人民币汇率明确有助于中哈经贸合作，卢布汇率低位体现区域经济联系。汇率形成机制透明化增强市场信心，对矿产等大宗商品贸易的汇率风险管控具有积极意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/nengbuyouguanguozaidexiangguan-a5bb3b04/" target="_blank">能源部驳斥有关哈国在“欧佩克+”框架内立场的相关信息</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 18:52<span class="source-link"><a href="https://cn.inform.kz/news/nengbuyouguanguozaidexiangguan-a5bb3b04/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦能源部驳斥部分媒体援引匿名消息源关于哈国在“欧佩克+”框架内立场的不实报道。部长顾问兼官方代表阿塞勒·塞热克帕耶娃表示，哈萨克斯坦在该联盟内一直以建设性和协调一致的方式开展工作，并重申对共同协议的承诺。能源部强调，欧佩克+会议成果及决定的官方信息将发布在该组织网站上。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 能源部驳斥有关哈国在“欧佩克+”框架内立场的相关信息
+正文:
+据部长顾问兼该机构官方代表阿塞勒·塞热克帕耶娃称，某些媒体援引匿名消息来源发布的信息并不属实。
+- 在这一联盟框架内，哈萨克斯坦一直以建设性和协调一致的方式开展工作，重申了其对共同协议的承诺。-她说。
+能源部还指出，有关欧佩克+会议成果及所达成决定的官方信息，将发布在该组织的网站上。</div>
+<ul>
+<li>能源部驳斥媒体不实报道</li>
+<li>哈国重申对欧佩克+共同协议承诺</li>
+<li>官方信息以欧佩克+网站为准</li>
+<li>部长顾问塞热克帕耶娃出面澄清</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举旨在维护哈国在欧佩克+中的信誉，稳定国际能源市场预期，避免不实信息干扰石油产量决策，对哈国外交和能源经济影响有限但必要。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/quandi-chudi-fed91136/" target="_blank">哈萨克斯坦煤炭产量位居全球第八 出口量排名世界第九</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 15:17<span class="source-link"><a href="https://cn.inform.kz/news/quandi-chudi-fed91136/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>根据英国能源研究所报告，2025年哈萨克斯坦煤炭开采量达1.2亿吨，全球排名第八；出口量约3000万吨，排名全球第九。主要出口目的地包括俄罗斯、波兰、乌兹别克斯坦、土耳其、印度和马来西亚。哈萨克斯坦已成为全球主要煤炭生产国和出口国之一。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦煤炭产量位居全球第八 出口量排名世界第九
+正文:
+根据总部位于英国的能源研究所（Energy Institute）发布的国际评估报告，2025年哈萨克斯坦煤炭开采量达到1.2亿吨，在全球排名中位列第八。
+2025年全年，哈萨克斯坦煤炭出口量约为3000万吨，按出口规模排名全球第九。
+Фото: gov.kz 哈萨克斯坦煤炭的主要出口目的地包括俄罗斯、波兰、乌兹别克斯坦、土耳其、印度和马来西亚。
+综上，根据最新确认的国际排名数据，哈萨克斯坦已成为全球主要煤炭生产国和出口国之一，煤炭产量位居世界第八，出口量位居世界第九。</div>
+<ul>
+<li>2025年哈煤炭产量1.2亿吨，全球第八</li>
+<li>2025年哈煤炭出口约3000万吨，全球第九</li>
+<li>主要出口俄、波、乌、土、印、马六国</li>
+<li>哈跻身全球主要煤炭生产出口国</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上巩固能源出口地位，增强财政收入；外交上深化与中俄印等多国合作；矿产格局中凸显煤炭大国角色，但需平衡绿色转型压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/11yueguoxiao-sandaru-9677daff/" target="_blank">11月末国际油价小幅回升 哈萨克斯坦三大城市油价如何？</a></h3>
+<div class="item-meta">哈通社中文版 · 11/30 12:51<span class="source-link"><a href="https://cn.inform.kz/news/11yueguoxiao-sandaru-9677daff/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>11月末国际油价小幅回升，WTI涨0.35%至83.37美元/桶，布伦特涨0.15%至95.58美元/桶，乌拉尔涨6.17%至79.82美元/桶，但月度价格均下跌。中东局势复杂，霍尔木兹海峡油轮触雷爆炸，胡塞武装袭击沙特五处目标。哈萨克斯坦三大城市92号汽油零售价：阿斯塔纳253-261坚戈/升，阿拉木图253-263坚戈/升，奇姆肯特240-249坚戈/升。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 11月末国际油价小幅回升 哈萨克斯坦三大城市油价如何？
+正文:
+据Oilprice.com数据显示，WTI原油期货价格上涨0.35%，至每桶83.37美元；布伦特（Brent）原油价格上涨0.15%，至每桶95.58美元；乌拉尔（Urals）原油价格上涨6.17%，至每桶79.82美元。
+尽管上述三种原油价格均出现上涨，但从月度表现来看，其价格均有所下跌。
+受霍尔木兹海峡油轮遇袭、沙特阿拉伯能源基础设施遭袭，以及与也门胡塞武装冲突加剧等因素影响，中东地区局势依然复杂。
+上周五，伊朗伊斯兰革命卫队通报称，一艘油轮在霍尔木兹海峡东部触碰水雷后发生爆炸。
+据其通报，其中一艘油轮触雷发生爆炸，另一艘船只则被迫改变航向。
+此外，也门“安萨尔真主”运动（胡塞武装）对沙特阿拉伯境内五处目标发动袭击，其中包括天然气加工厂、军事设施及吉达港。
+国内成品油市场方面，截至11月30日，阿斯塔纳、阿拉木图和奇姆肯特三大城市各类燃油零售价格如下：
+燃油种类
+阿斯塔纳
+阿拉木图
+奇姆肯特
+92号汽油
+253–261
+253–263
+240–249</div>
+<ul>
+<li>国际油价小幅回升，WTI至83.37美元/桶，布伦特至95.58美元/桶</li>
+<li>乌拉尔原油涨6.17%至79.82美元/桶，但月度价格均下跌</li>
+<li>中东局势紧张：油轮触雷、胡塞武装袭击沙特目标</li>
+<li>哈国三大城市92号汽油零售价每升240-263坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">国际油价波动影响哈国石油出口收入，中东紧张局势或推高油价但增加不确定性；国内燃油价格稳定，利于经济与民生；哈国需关注地缘风险对矿产和能源出口的潜在冲击。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-01 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
