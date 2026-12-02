@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月2日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月2日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月01日早9:00至2026年12月02日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 14 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">2</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kto-proshel-vzapadno-kazahstanskiy-oblastnoy-maslihat-f162417b" target="_blank">西哈萨克斯坦州地方议会选举结果揭晓</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/02 01:38<span class="source-link"><a href="https://www.inform.kz/ru/kto-proshel-vzapadno-kazahstanskiy-oblastnoy-maslihat-f162417b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>西哈萨克斯坦州地方议会选举共有249,650名选民投票，5个政党参选。根据结果，“公正”党获10席，“Respublica”党获2席，“阿吾勒”党、哈萨克斯坦人民党和“光明之路”党各获1席。另有15个单席位选区选出议员，多为农场负责人和企业经理。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：谁进入了西哈萨克斯坦州地方议会
+
+据西哈萨克斯坦州地区选举委员会消息，共有249,650名选民参加了投票。其中236人凭缺席证明投票，10,181人在投票站外投票。
+
+共有5个政党参加了竞选。
+
+根据投票结果，在州地方议会中，“阿吾勒”党获得1个议员席位，哈萨克斯坦人民党获得1个席位，“Respublica”党获得2个席位，哈萨克斯坦民主党“光明之路”获得1个席位，“公正”党获得10个议员席位。
+
+在单席位地方选区当选的议员如下：
+第1选区——伊斯凯尔·伊列梅索夫，“象征”有限责任公司经理；第2选区——萨马特·哈萨诺夫，“叶尔科扎”农场负责人；第3选区——阿克尔别克·萨吉托夫，“穆卡德斯”农场负责人；第4选区——叶森·孙德托夫，“孙德托夫”农场负责人；第5选区——谢尔詹·伊迪亚托夫，“捷列克特”农场负责人；第6选区——巴希特詹·加德尔希耶夫，“阿克赛供应合同”有限责任公司经理；第7选区——阿尔图尔·谢尔加利耶夫，“扎伊克竞技场”体育俱乐部国家公共企业经理；第8选区——包尔詹·古拜杜林，州报《乌拉尔地区》（“扎伊克新闻”有限责任公司）主编；第9选区——包尔詹·阿塔乌夫，“西哈州工会中心”地区工会联合会副主席；第10选区——努尔古尔·阿希科娃，“利亚扎特”个体企业经理；第11选区——阿扎马特·比谢诺夫，“西农食品”有限责任公司经理；第12选区——阿布扎尔·纳西奥拉，“新奥尔达建设”有限责任公司经理；第13选区——里纳特·努尔加利耶夫，“扎伊克清洁城市”有限责任公司经理；第14选区——瓦列里·克雷洛夫，“乌拉尔工商公司”有限责任公司经理；第15选区——叶尔丹·捷梅尔加济耶夫，“清洁区域”有限责任公司经理。</div>
+<ul>
+<li>249,650名选民参与投票，投票率数据未提供。</li>
+<li>5个政党参选，公正党获10席成最大赢家。</li>
+<li>Respublica党获2席，其余三党各获1席。</li>
+<li>15个单席位选区议员多为农业和企业界人士。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">选举结果强化了“公正”党在地方议会的主导地位，有利于州政策执行的一致性；单席位议员多来自农业和企业界，可能推动地方经济与矿产相关利益诉求，但政党碎片化或增加协调成本。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/guojiazhukai-guojiagongzuohui-1d6bd681/" target="_blank">国家元首主持召开“萨姆鲁克-卡泽纳”国家基金工作会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 20:24<span class="source-link"><a href="https://cn.inform.kz/news/guojiazhukai-guojiagongzuohui-1d6bd681/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫主持召开“萨姆鲁克-卡泽纳”国家基金工作会议，批评该基金管理资产达960亿美元却沦为官僚主义和腐败温床，要求新任董事长杰恩斯·哈斯姆别克推动改革。总统强调国家利益高于个人利益，指示在2027年3月1日前通过基于“黄牌”原则的新采购规则，并在2027年3月31日前评估管理层履职表现。今年前十个月哈GDP增长4.5%，非原材料领域增长5.6%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">国家元首主持召开“萨姆鲁克-卡泽纳”国家基金工作会议
+会上，托卡耶夫总统向国家基金新任董事长杰恩斯·哈斯姆别克和工作人员下达了旨在推动改革工作的相关指示。
+此次讨论涉及“萨姆鲁克-卡泽纳”基金在经济中的未来角色。该基金在成立之初，曾引发不少质疑与怀疑。无论是政府官员、国有企业负责人、企业家，还是学者和经济学家，都曾对其设立的合理性提出过疑问。然而，当时的“改革派”以新加坡淡马锡（Temasek）基金的成功案例作为参照。“萨姆鲁克-卡泽纳”正是仿照这一模式建立并塑造起来的。如今，该基金——其管理的资产总额高达960亿美元——已演变为一个具有系统重要性的经济主体，同时也是企业官僚主义的集散地。显而易见，它还成了经济低效与腐败猖獗的代名词。早在该基金的前任领导层时期，就已存在根深蒂固的系统性腐败迹象。“萨姆鲁克-卡泽纳”当前的运作模式，已不再适应时代的需求，也无法满足构建新型经济所需的战略目标。这一点我们必须承认。-总统说。
+托卡耶夫回顾道，他在国情咨文中提出了构建以人为本的数字经济任务。
+我们已启动一项大规模的“全民建设”工程——这在国家历史上尚属首次。根据该计划，各类社会基础设施及关键基础设施将得到新建或全面更新。然而，并非所有国有企业都充分认识到了这一举措的非凡意义。据反映，一些企业高管在落实“全民建设”理念时，态度敷衍或漠不关心。-他说。
+Фото: Ақорда 总统强调，绝不允许将国家资金用于谋取个人私利，造成资金使用效率低下。
+我曾多次告诫过你们：国家利益必须高于任何个人的利益。你们却选择充耳不闻，对这些警告置之不理。如今，“法治与秩序”这一宪法原则已全面启动。今后，我们在处理一切事务时，都将遵循这一原则。你们在生活中，既要坚守操守，亦须遵纪守法。至于你们心中的贪欲——务必将其彻底摒弃，并远远地埋葬起来。-托卡耶夫说。
+国家元首指出，在国际紧张局势加剧、经济不稳定性日益增长的时期，哈萨克斯坦面临着复杂的挑战。
+围绕投资、商品市场以及对关键贸易和物流通道的控制权，竞争日趋激烈。正如我此前所言，在当前地缘政治局势动荡且充满不确定性的背景下，哈萨克斯坦经济表现强劲，展现出了韧性。今年前十个月，哈萨克斯坦国内生产总值（GDP）增长了4.5%，其中非原材料领域实现了5.6%的增长。-他说。
+托卡耶夫总统认为，国家未来的成功直接取决于管理质量、基础设施的可靠性，以及战略项目的及时、妥善实施。
+延误与低效会带来高昂代价，导致投资流失，并使国家丧失竞争优势。因此，确保国家控股企业——尤其是“萨姆鲁克-卡泽纳”基金——实现最高效的运营，至关重要。对管理质量及国有资产回报率的深入分析，引发了诸多质疑。该基金的组织架构早已演变成一种官僚式的金字塔结构。-他说。
+国家元首批评了“萨姆鲁克-卡泽纳”国家福利基金的公司治理质量。托卡耶夫表示，利用该基金的独立地位来谋取特定个人的利益，等同于蓄意损害国家利益。
+Фото: Ақорда 托卡耶夫指示政府及总统办公厅，将关于经济自由化的法令的落实工作置于特别监督之下。此外，总统责成基金新领导层及时、高质量地落实各项重大项目。
+总统指出，在基于“黄牌”原则起草新的采购规则时，必须将上述批评意见纳入考量。该文件须于2027年3月1日前获得通过。他同时还强调，公众针对该基金行政开支所提出的批评并非毫无根据。
+国有企业负责人拿着高得离谱且毫无正当理由的奖金与报酬，即便企业深陷亏损泥潭，情况依然如故。与此同时，一些国家重点项目却迟迟未能完工。这些高管终日忙于参加各种没完没了的会议和研讨会，而这些活动往往毫无实际价值可言。顺便提一下，私营部门的代表们也相当热衷于这类公共交流形式。-他说。
+国家元首指示政府在2027年3月31日前，对该基金管理层负责人及其投资组合企业负责人的履职表现进行评估。</div>
+<ul>
+<li>托卡耶夫批评萨姆鲁克-卡泽纳基金官僚腐败、效率低下</li>
+<li>基金资产管理规模达960亿美元，需适应新经济需求</li>
+<li>总统要求2027年3月1日前通过新采购规则</li>
+<li>2027年3月31日前评估基金管理层履职表现</li>
+<li>今年前十个月哈GDP增长4.5%，非原材料增长5.6%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">会议强化总统对关键经济机构的控制，推动基金治理改革和反腐，可能提升国有资产效率；新采购规则和绩效评估将影响企业运营，短期或引发管理层动荡，长期利于经济多元化和投资环境改善。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/shichang-chang-3aaa8eb9/" target="_blank">哈斯姆别克履新“萨姆鲁克-卡泽纳”董事长 卸任阿斯塔纳市市长</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 17:07<span class="source-link"><a href="https://cn.inform.kz/news/shichang-chang-3aaa8eb9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>杰恩斯·哈斯姆别克被免去阿斯塔纳市市长职务，出任“萨姆鲁克-卡泽纳”董事长。他1975年生于江布尔州，1997年开启职业生涯，历任交通和通信部副部长、部长，投资和发展部长，工业和基础设施发展部长，2019年2月任政府副总理，2019年9月至2022年12月任卡拉干达州州长，2022年12月8日至2026年12月1日任阿斯塔纳市市长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈斯姆别克履新“萨姆鲁克-卡泽纳”董事长 卸任阿斯塔纳市市长
+正文:
+此前，根据国家元首签署的总统令，因另有任用，免去哈斯姆别克的阿斯塔纳市市长职务。
+公开履历显示，杰恩斯·哈斯姆别克1975年出生于江布尔州，先后毕业于哈萨克国立建筑与土木工程学院建筑师-设计师专业以及古米廖夫欧亚国立大学国家与地方管理专业。
+他于1997年在哈萨克国立建筑与土木工程学院担任实习研究员，开启职业生涯。1998年至2000年，他担任哈萨克斯坦反垄断政策委员会部门负责人，随后出任交通和通信部水路运输司司长。2004年至2005年，他担任“阿克套国际海运贸易港”国有企业总经理。
+2005年11月起，哈斯姆别克出任交通和通信部副部长，此后历任该部责任秘书及部长，并先后担任投资和发展部长、工业和基础设施发展部长。2019年2月25日起，他出任哈萨克斯坦共和国政府副总理；2019年9月至2022年12月任卡拉干达州州长；2022年12月8日至2026年12月1日任阿斯塔纳市市长。</div>
+<ul>
+<li>哈斯姆别克卸任阿斯塔纳市长，履新萨姆鲁克-卡泽纳董事长</li>
+<li>1975年生于江布尔州，毕业于建筑与土木工程学院及欧亚国立大学</li>
+<li>历任交通通信部长、投资发展部长、工业基础设施部长</li>
+<li>2019年任副总理，后任卡拉干达州州长、阿斯塔纳市长</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈斯姆别克执掌国家福利基金，强化政府对战略资产控制，利于经济政策协调；其地方与中央经验有助矿产投资决策，但人事变动或影响阿斯塔纳市政连续性。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kitay-ostavil-bezvizoviy-vezd-dlya-grazhdan-49-stran-eshe-na-dva-goda-c95ea9a4" target="_blank">中国将49国公民免签入境政策再延长两年</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/02 07:16<span class="source-link"><a href="https://www.inform.kz/ru/kitay-ostavil-bezvizoviy-vezd-dlya-grazhdan-49-stran-eshe-na-dva-goda-c95ea9a4" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>中国将49国公民免签入境政策延长两年，允许持普通护照免签停留不超过30天，适用于旅游、商务、探亲、交流和过境。名单包括俄罗斯、德国、英国等，但哈萨克斯坦和白俄罗斯不在其中。哈萨克斯坦公民因2023年11月10日生效的双边协议，短期赴华仍免签，单次停留不超过30天，180天内累计不超过90天。2026年1-8月，中国接待约6130万外国人，同比增长近20%，超三分之一使用免签入境。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：中国将49国公民免签入境政策再延长两年
+
+正文：
+根据更新后的规定，列入名单国家的公民可持普通护照入境中国，免签停留不超过30天。该措施适用于旅游和商务旅行、探亲访友、交流项目以及过境。
+
+名单包括俄罗斯、德国、英国、意大利、西班牙、澳大利亚、新西兰、加拿大、巴西、沙特阿拉伯和其他国家。哈萨克斯坦和白俄罗斯不在名单中。
+
+与此同时，由于2023年11月10日生效的双边协议，哈萨克斯坦公民短期赴华无需办理签证。该协议允许两国公民在对方领土单次停留最多30个日历日，但在180天内不超过90天。
+
+哈萨克斯坦与中国之间的免签制度涵盖旅游、商务旅行、探亲、治疗和过境。就业、学习和长期居留需办理签证。
+
+据中国官方数据，2026年1月至8月，约6130万外国人访问中国，比去年同期增长近20%。其中超过三分之一使用了免签入境。
+
+回顾，中国已多次延长对40多国公民的单方面免签制度。2025年11月，中国当局宣布该制度将有效期至2026年12月31日。当时名单还包括法国、德国、意大利、西班牙和其他欧洲国家。</div>
+<ul>
+<li>中国延长49国免签政策两年，停留不超过30天</li>
+<li>免签适用于旅游、商务、探亲、交流和过境</li>
+<li>哈萨克斯坦不在名单，但双边协议保障免签</li>
+<li>哈中免签单次30天，180天内不超90天</li>
+<li>2026年前8月访华外国人6130万，增近20%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国影响有限：哈中双边免签已保障公民短期赴华，政策延续不影响现有安排。但中国扩大免签圈可能促进哈国旅游和商务往来，间接利好经济；哈不在名单也凸显双边协议的重要性，外交上无负面冲击。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kazahstan-mozhet-stat-uchastnikom-novih-zheleznodorozhnih-proektov-nayuzhnom-kav-5eabb04f" target="_blank">哈萨克斯坦或将成为南高加索新铁路项目参与方</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/02 01:49<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-mozhet-stat-uchastnikom-novih-zheleznodorozhnih-proektov-nayuzhnom-kav-5eabb04f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿塞拜疆专家法尔哈德·马梅多夫表示，哈萨克斯坦可凭借其发达的铁路基础设施和建设经验，参与南高加索地区的新铁路项目，包括与阿塞拜疆和亚美尼亚相关的项目。阿方不会设置障碍。他还指出中亚在连接南高加索、欧盟和美国中的重要性日益上升，赞格祖尔走廊和TRIPP项目可能成为中间走廊的扩展方向。欧盟和美国均对中间走廊表现出兴趣。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据他所说，哈萨克斯坦拥有发达的基础设施基础和丰富的铁路建设经验，这些在实施有阿塞拜疆及该地区其他国家参与的交通项目时可能被需要。
+——哈萨克斯坦可以在发展阿塞拜疆与该地区其他国家之间的交通联系框架内分享这一经验，并为铁路基础设施建设提供所需产品。阿塞拜疆方面不会对此类合作设置任何障碍，——法尔哈德·马梅多夫指出。
+他还表示，哈萨克斯坦有可能参与与亚美尼亚铁路基础设施相关的项目。据他所说，这一方向的进一步发展将取决于地区局势。
+法尔哈德·马梅多夫还单独指出，中亚在形成南高加索、欧盟和美国之间的交通联系中日益增长的重要性。据他评估，通过赞格祖尔走廊的路线可能成为扩展中间走廊的前景方向之一，其关键要素是TRIPP项目。
+——中间走廊是连接中亚与西方方向的大交通路线的重要一体化组成部分，——他强调。
+马梅多夫指出，不仅个别国家对发展这条路线表现出兴趣，大型国际组织也是如此。特别是，欧盟在欧盟—中亚峰会上将中间走廊确定为优先方向。据他所说，美国也对该项目表现出关注。
+在谈到加强阿塞拜疆与中亚之间的联系时，法尔哈德·马梅多夫指出互访次数、贸易额和货运量的增加。他还指出多边层面接触的活跃，包括阿塞拜疆参与中亚国家元首磋商会议。
+这一声明是在国际关系与多元文化分析中心举行的新闻发布会上作出的，该发布会 посвящена 阿塞拜疆和亚美尼亚公民社会代表在“和平之桥”倡议框架下于迪利然会晤的成果。
+据马梅多夫所说，交通通信的发展逐渐不仅对双边关系具有重要意义。</div>
+<ul>
+<li>哈萨克斯坦可参与南高加索新铁路项目</li>
+<li>哈方愿分享铁路建设经验并提供产品</li>
+<li>阿塞拜疆不会为哈参与合作设障</li>
+<li>赞格祖尔走廊和TRIPP项目前景可期</li>
+<li>欧盟美国关注中间走廊发展</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈萨克斯坦参与南高加索铁路项目将提升其作为过境运输枢纽的地位，促进与阿塞拜疆及中亚国家的经济合作，增强中间走廊的竞争力，并可能改变地区矿产和物流格局，但需关注亚美尼亚局势的不确定性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/yujiangrengongnengzuoguan-1d9cf02f/" target="_blank">哈萨克斯坦与保加利亚将加深人工智能领域合作关系</a></h3>
+<div class="item-meta">哈通社中文版 · 12/02 00:28<span class="source-link"><a href="https://cn.inform.kz/news/yujiangrengongnengzuoguan-1d9cf02f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与保加利亚举行会谈，探讨在人工智能、数字基础设施、电子政务及人才培养领域的合作。哈方宣布2026年为“数字化与人工智能年”，并介绍“Alem.Cloud”超级计算机、“Alem.ai”国际中心及“Tomorrow School”项目。保方强调埃基巴斯图兹数据处理中心、跨里海光纤通信线路及亚欧数字互联互通的重要性。双方同意扩大合作法律框架，加强数字发展、合资初创企业和政府科技领域双边合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">会谈中，双方探讨了哈萨克斯坦与保加利亚在人工智能、数字基础设施和电子政务领域的合作前景，以及在专业人才培养方面交流经验的机遇。
+维克托·铁穆尔巴耶夫指出，根据哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的决定，2026年被定为哈萨克斯坦的“数字化与人工智能年”。大使向保加利亚方面介绍了哈萨克斯坦在计算和电信基础设施方面的发展情况——包括“Alem.Cloud”超级计算机的能力——以及人工智能在公共服务提供领域的应用，并提到了通过“Alem.ai”国际中心和“Tomorrow School”等项目开展的人才培养工作。
+伊万·瓦西列夫强调了哈萨克斯坦利用人工智能提升经济生产力、改善公共服务质量和扶持企业发展的重要举措。部长着重指出在埃基巴斯图兹建立数据处理中心项目的重要性、连接哈萨克斯坦和阿塞拜疆的跨里海光纤通信线路的作用，以及进一步发展亚欧数字互联互通的重要性。
+最后，双方同意扩大哈萨克斯坦和保加利亚在数字发展和人工智能领域的合作法律框架，并加强在数字发展、支持合资初创企业和政府科技领域的双边合作。</div>
+<ul>
+<li>哈保探讨人工智能、数字基建和电子政务合作</li>
+<li>哈方宣布2026年为“数字化与人工智能年”</li>
+<li>哈方介绍Alem.Cloud超算和人才培养项目</li>
+<li>保方强调埃基巴斯图兹数据中心和跨里海光缆</li>
+<li>双方同意扩大合作法律框架并加强双边合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，此合作有助于提升数字基础设施和AI应用水平，推动经济生产力与公共服务改善；外交上加强亚欧数字互联互通，增强区域枢纽地位；矿产格局无直接影响，但数据中心建设可能带动相关能源需求。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/guo-4b0b3134/" target="_blank">托卡耶夫总统签署批准四项国际协议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 21:45<span class="source-link"><a href="https://cn.inform.kz/news/guo-4b0b3134/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫签署批准四项国际协议法案，涉及与新加坡的刑事司法协助、突厥国家组织成员国间数字经济伙伴关系、国际公路货物运输合同公约及其电子运单附加议定书。法案具体内容将于近期在公开媒体公布。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">消息称，总统签署了《关于批准哈萨克斯坦与新加坡之间的刑事司法协助协定》法案、《关于批准突厥国家组织成员国政府间数字经济领域伙伴关系协定》法案、《关于批准国际公路货物运输合同公约》法案和《关于批准国际公路货物运输合同公约关于电子运单的附加议定书》法案。
+法案具体内容将于近期在公开媒体上公布。</div>
+<ul>
+<li>批准哈新刑事司法协助协定</li>
+<li>批准突厥国家组织数字经济协定</li>
+<li>批准国际公路货运合同公约</li>
+<li>批准电子运单附加议定书</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">深化与新加坡司法合作，推动突厥国家组织数字经济一体化，促进国际公路运输便利化与电子化，提升哈国过境运输潜力，助力矿产等货物出口物流效率。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/waichanghuizhongguodashi-464f07c2/" target="_blank">哈萨克斯坦副外长会见中国大使</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 20:49<span class="source-link"><a href="https://cn.inform.kz/news/waichanghuizhongguodashi-464f07c2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副外长会见中国大使，双方讨论哈中永久全面战略伙伴关系在政治、经贸及人文领域的现状与前景，强调系统性落实高层共识，并梳理近期高层及高级别双边与多边活动日程，探讨多边和区域架构内的协调工作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦副外长会见中国大使
+
+正文：
+会晤期间，双方讨论了哈中永久全面战略伙伴关系在政治、经贸及人文领域的现状与未来发展前景。
+双方指出，哈中关系持续发展；并强调应系统性地推进双方高层所达成的共识，确保其得到切实落实。
+最后，双方梳理了近期即将举行的高层及高级别双边与多边活动日程，并就多边和区域架构内的协调工作相关议题进行了探讨。
+图片：外交部</div>
+<ul>
+<li>哈副外长与中方大使讨论双边关系现状与前景</li>
+<li>双方强调系统性落实高层共识</li>
+<li>梳理近期高层及高级别双边多边活动日程</li>
+<li>探讨多边和区域架构内协调工作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次会晤有助于巩固哈中政治互信，推动经贸与人文合作落实，并为近期高层互动做准备，对哈国平衡外交及区域多边协调具有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/-ddd720a3/" target="_blank">托卡耶夫总统向罗马尼亚总统致贺信</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 13:15<span class="source-link"><a href="https://cn.inform.kz/news/-ddd720a3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫向罗马尼亚总统尼库绍尔·达恩致贺信，表示相信两国多领域伙伴关系将进一步巩固和发展，并祝愿达恩在国家公务中取得成功，祝罗马尼亚人民幸福安康、繁荣昌盛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统在贺信中表示，相信哈萨克斯坦与罗马尼亚之间的多领域伙伴关系将进一步巩固和发展。
+托卡耶夫总统祝愿尼库绍尔·达恩在肩负重任的国家公务中取得成功，祝友好的罗马尼亚人民幸福安康、繁荣昌盛。</div>
+<ul>
+<li>托卡耶夫致贺信罗马尼亚总统达恩</li>
+<li>相信哈罗多领域伙伴关系将巩固发展</li>
+<li>祝愿达恩履职成功、罗人民繁荣昌盛</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺信有助于巩固哈罗政治互信，为双边经贸与能源合作营造友好氛围，但短期对矿产格局无直接实质影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/11yuenianzai92-bufenyujia-4d203f2e/" target="_blank">哈萨克斯坦11月年通胀率维持在9.2% 部分食品与家电价格回落</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 17:45<span class="source-link"><a href="https://cn.inform.kz/news/11yuenianzai92-bufenyujia-4d203f2e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦2026年11月年通胀率维持在9.2%，与10月持平。食品类价格同比上涨6.9%，非食品类上涨10.3%，收费服务上涨11.3%。11月部分食品价格回落，猕猴桃降10.0%、柠檬降8.7%、白砂糖降5.3%；非食品中本国组装新款乘用车降1.1%、冰箱降1.0%。年度看，茄子降46.4%、黄瓜降40.6%、电暖器降11.3%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦11月年通胀率维持在9.2% 部分食品与家电价格回落
+正文:
+统计局数据显示，11月食品类商品中，多种果蔬及日用食品价格出现回落。其中，猕猴桃价格下降10.0%，柠檬下降8.7%，白砂糖下降5.3%，橙子下降4.3%，罐装青豆下降3.1%，罐装玉米下降2.5%，胡萝卜下降2.0%，葵花籽油和小扁豆均下降1.7%，苹果下降1.5%，咖啡下降1.1%，威化饼干下降1.0%，椰枣干下降0.9%。
+在非食品类商品中，11月本国组装的新款乘用车价格下降1.1%，染发剂和冰箱下降1.0%，牙刷下降0.8%，电动绞肉机和锤子下降0.6%，剃须刀下降0.5%，婚戒下降0.4%。
+从年度数据来看，2026年11月哈萨克斯坦年通胀率为9.2%，与2026年10月持平。其中，收费服务价格同比上涨11.3%，非食品类商品上涨10.3%，食品类商品上涨6.9%。
+按年度计算，部分农产品和食品价格降幅明显：茄子价格同比下降46.4%，黄瓜下降40.6%，柠檬下降20.4%，大蒜下降11.5%，西红柿下降9.2%，香蕉下降8.0%，橙子下降5.6%，大米下降1.6%。
+国家统计局在通报中同时指出：
+在非食品类商品方面，与2025年11月相比，电暖器价格下降11.3%，节能灯下降8.6%，电动绞肉机下降6.2%，医用口罩下降2.5%，调制解调器和路由器下降1.7%。</div>
+<ul>
+<li>11月年通胀率9.2%，与10月持平</li>
+<li>食品类同比涨6.9%，非食品涨10.3%</li>
+<li>11月猕猴桃降10.0%、柠檬降8.7%</li>
+<li>年度茄子降46.4%、黄瓜降40.6%</li>
+<li>电暖器同比降11.3%、节能灯降8.6%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">通胀高位企稳，食品价格回落缓解民生压力，但服务与非食品涨幅仍高，或促使央行维持紧缩货币政策；本国组装车降价利好本土制造业，整体对经济稳定与消费信心有支撑。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/chengfaxing7zhu-25-7243b797/" target="_blank">哈萨克斯坦成功发行7亿欧元主权欧元债券 认购规模超25亿欧元</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 15:10<span class="source-link"><a href="https://cn.inform.kz/news/chengfaxing7zhu-25-7243b797/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦成功发行7亿欧元5年期主权欧元债券，最终年收益率4.293%，较5年期欧元掉期中间利率利差103个基点。认购订单簿峰值超25亿欧元，达发行规模3.5倍。利差低于同等评级主权发行人，接近A级水平。这是哈自2019年以来首次重返欧元债市，将挂牌伦敦证交所、阿斯塔纳国际金融中心交易所及哈证券交易所。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦成功发行7亿欧元主权欧元债券 认购规模超25亿欧元
+正文:
+本次债券发行的最终年收益率为4.293%，较5年期欧元掉期中间利率（mid swap rate）利差为103个基点。
+发行期间，认购订单簿峰值超过25亿欧元，相当于最终发行规模的3.5倍，充分体现了国际投资界对哈萨克斯坦主权信用及经济前景的高度认可。
+哈萨克斯坦此次主权欧元债券的发行利差不仅低于同等信用评级的主权发行人，还接近“A”级信用评级国家的发行水平。相比之下，信用评级相近的乌拉圭以及拥有“A”级评级的智利近期在欧元市场发行债券的利差分别为130个基点和100个基点。
+尽管受地缘政治紧张局势以及自今年9月以来持续的霍尔木兹海峡地区冲突影响，国际市场出现较大波动，但财政部精准把握了有利的发行窗口，确保了本次发行的顺利完成。
+财政部在通报中指出：
+此次能够争取到如此有利的发行条件，得益于哈萨克斯坦持续推进的财政与税收改革，以及在国家元首倡议下开展的政治体制改革。这些举措的稳步落实，进一步增强了国际投资界对哈萨克斯坦经济政策的信心，并改善了国际市场对国内投资环境的评估。
+此前，标准普尔（S&amp;P）评级机构已将哈萨克斯坦主权信用评级由“BBB-”上调至“BBB”，评级展望为“稳定”，充分反映出国家稳健的经济增长前景以及较低的政府债务水平——政府债务占国内生产总值（GDP）比重为21.3%，其中外债仅占GDP的4.4%，处于全球最低水平之列。
+这也是哈萨克斯坦自2019年以来首次在欧元市场发行主权债券。2019年，哈萨克斯坦曾分7年期和15年期两个品种共融资11.5亿欧元。随着2026年9月一笔7年期债券到期偿付，本次新发行的5年期债券重新确立了哈萨克斯坦在欧元收益率曲线上的定价基准，不仅有助于拓宽投资者基础、优化国家债务币种结构，还将为哈萨克斯坦准国有企业及商业机构未来赴欧洲资本市场融资提供重要定价参考。
+财政部表示，将继续秉持审慎的公共举债政策，着力推动债务组合在币种和市场上的多元化配置，降低偿债成本，并持续巩固国际投资者的信任。
+据悉，本次发行的欧元债券将在伦敦证券交易所、阿斯塔纳国际金融中心交易所及哈萨克斯坦证券交易所挂牌上市。本次发行的联席主承销商为花旗（Citi）、摩根大通（J.P. Morgan）和法国兴业银行（Société Générale），哈萨克斯坦本土承销商为Teniz Capital Investment Banking股份公司。</div>
+<ul>
+<li>发行规模7亿欧元，认购超25亿欧元，达3.5倍</li>
+<li>利差103个基点，接近A级评级国家水平</li>
+<li>标普上调哈主权评级至BBB，展望稳定</li>
+<li>政府债务占GDP21.3%，外债仅占4.4%</li>
+<li>债券将在伦敦、阿斯塔纳及哈交所三地上市</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次发行优化哈债务币种结构，降低融资成本，增强国际投资者信心；为哈国准国企和商业机构赴欧融资提供定价基准，巩固哈在欧亚地区的金融枢纽地位，助力经济多元化与外交平衡。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/xinggong1riyuzhuyaowaizhijiande-cc0326c2/" target="_blank">央行公布1日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 13:32<span class="source-link"><a href="https://cn.inform.kz/news/xinggong1riyuzhuyaowaizhijiande-cc0326c2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月1日坚戈对主要外币官方汇率：美元兑坚戈1:456.94，欧元兑坚戈1:498.2，俄罗斯卢布兑坚戈1:5.55，土耳其里拉兑坚戈1:8.99，中国元兑坚戈1:68.69。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率依据16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">央行公布1日坚戈与主要外币之间的汇率标准
+
+根据央行公布的信息，2026年12月1日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：456.94
+欧元兑坚戈（EUR/KZT）- 1：498.2
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.55
+土耳其里拉兑坚戈（TRY / KZT）- 1: 8.99
+中国元兑坚戈（CNY / KZT）- 1：68.69
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:456.94</li>
+<li>欧元兑坚戈汇率为1:498.2</li>
+<li>卢布兑坚戈1:5.55，里拉1:8.99</li>
+<li>人民币兑坚戈汇率为1:68.69</li>
+<li>官方汇率依交易所加权平均及交叉汇率确定</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对主要货币比价，为贸易和投资提供定价基准。美元汇率主导，人民币汇率体现中哈经贸联系。汇率形成机制透明，有助于稳定市场预期，对矿产等大宗商品贸易结算具有参考意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/quanguanchang-laiyeji-b75dd720/" target="_blank">全球关键矿产需求增长 哈萨克斯坦迎来矿业投资新机遇</a></h3>
+<div class="item-meta">哈通社中文版 · 12/02 01:23<span class="source-link"><a href="https://cn.inform.kz/news/quanguanchang-laiyeji-b75dd720/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>全球关键矿产需求增长背景下，哈萨克斯坦迎来矿业投资新机遇。会议讨论吸引外资进入矿业领域，涉及地质数据质量、企业治理透明度及ESG标准。欧洲复兴开发银行、国际金融公司等机构代表强调专业人才、国际标准评估报告和环保社会要求对项目融资的重要性。伦敦证券交易所认为国际资本正从发达市场转向新兴经济体，中间走廊发展提升区域吸引力，采矿业因收益稳定重新受投资者青睐。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">全球关键矿产需求增长 哈萨克斯坦迎来矿业投资新机遇
+
+从地质潜力迈向实际成果
+会议期间，与会各方围绕如何吸引外资进入矿业领域展开了广泛讨论，重点涉及地质数据质量、企业治理透明度，以及环境和社会标准的落实情况。
+欧洲复兴开发银行自然资源业务首席银行家阿扎玛特·哈斯穆别科夫表示，中亚地区地质潜力巨大，矿产资源储量丰富。
+“然而，从发现矿床到项目实现工业化生产，仍有一段路要走，期间面临不少困难。因此，要为项目融资创造条件，就必须设法克服这些障碍。”他说。
+他同时强调，专业人才是推动此类项目落地的重要保障。据他介绍，除了向行业投入资金，还需要培养和储备专业素质过硬的矿工、地质学家、冶金工程师及其他专业人才。
+此外，与会者还谈到了按照国际标准编制的矿产资源量和储量评估及报告的重要性。这类规范化数据有助于外国贷款机构和投资基金全面评估矿产储量、项目风险及发展前景。
+
+环保与社会要求为何对投资者至关重要
+国际投资者在投入资金前，同样重视项目是否符合环境、社会和公司治理（ESG）要求。评估内容包括生产活动对环境的影响、劳动条件、企业与项目所在地居民的关系，以及企业运营透明度和公司治理水平。
+“在项目实施前，必须进行全面分析，认真评估项目对环境和社会领域的影响。做好这些工作，有助于项目获得银行融资。”国际金融公司高级投资专员叶卡捷琳娜·奥泰特指出。
+中亚地区在发展采矿业和冶金业方面具有较大潜力，这主要得益于丰富的矿产资源、毗邻销售市场的区位优势、现有工业基础以及相对较低的采矿成本。但叶卡捷琳娜·奥泰特认为，要充分发挥这些优势、吸引国际资本，相关项目就必须符合投资者的要求。
+英国出口融资署全球业务发展联合负责人娜塔莉亚·谢尔盖耶娃也认同这一观点。她认为，遵守相关标准有助于项目获得多种渠道的资金支持，包括私人投资者、出口信贷机构、商业银行以及资本市场。
+
+国际资本的目光重新投向新兴市场
+全球投资流向的变化也为哈萨克斯坦带来了新的机遇。伦敦证券交易所欧洲及中亚地区高级负责人克里斯·麦加汉认为，国际资本正逐步从发达市场转向新兴经济体。
+与此同时，中间走廊的发展进一步提升了该地区的投资吸引力，原材料领域也越来越受到国际投资者的关注。
+Alphamar投资基金管理合伙人兼联合创始人卡西·贝森别托夫表示，一些投资者开始对资金过度集中于人工智能和SpaceX等大型企业的科技领域感到厌倦。如今，他们更倾向于选择收益稳定、可预测性较强、能够抵御市场波动的投资领域。在这种情况下，曾被视为发展节奏较慢的采矿业重新受到投资者青睐。</div>
+<ul>
+<li>中亚地质潜力巨大，但矿床开发面临融资障碍</li>
+<li>专业人才是矿业项目落地的重要保障</li>
+<li>国际标准矿产资源评估报告有助于吸引投资</li>
+<li>ESG要求对项目获得银行融资至关重要</li>
+<li>国际资本转向新兴市场，采矿业重新受青睐</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">吸引外资将推动哈国矿业开发，促进经济增长和就业；ESG标准提升企业治理透明度；中间走廊增强区域外交地位；关键矿产开发可能改变全球矿产供应格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/ti-weidejian-9434e904/" target="_blank">欧佩克+谈判：整体产量未达配额 为何哈萨克斯坦仍难获得增产空间？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/01 16:12<span class="source-link"><a href="https://cn.inform.kz/news/ti-weidejian-9434e904/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧佩克+决定将现行石油产量目标维持至2027年第一季度末，并推迟确定新目标。哈萨克斯坦和伊拉克被曝对独立产能评估有异议，但哈能源部否认。国际能源署评估哈可持续产能为每日194万桶，10月日产量176万桶，超目标13万桶。田吉兹油田扩建项目全面达产后可日增26万桶，但出口严重依赖里海管道联盟（占82%），其设施遇袭曾致输送中断，运输瓶颈制约增产空间。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">欧佩克+原计划在11月29日举行的会议上确定2027年石油产量目标。不过，与会各方最终决定将现行产量目标维持至2027年第一季度末，并在明年3月底前就独立产能评估结果存在的分歧展开讨论。新的产量目标计划于6月6日举行的会议上确定，若市场出现重大变化，也可能提前作出决定。
+
+欧佩克+在确定各成员国石油生产配额时，会考虑各国的实际生产能力。为此，该组织委托独立咨询机构对油田技术状况、基础设施及可持续生产能力进行评估，并以此为依据比较各国的产能潜力。
+
+据路透社报道，哈萨克斯坦和伊拉克对独立产能评估结果持有异议，并要求重新审视相关评估结果。
+
+不过，哈萨克斯坦能源部对此予以否认。
+
+——有关哈萨克斯坦对欧佩克+框架下石油生产能力评估结果表示不满的消息与事实不符。哈萨克斯坦在联盟框架内开展建设性、协调一致的工作，并重申将继续遵守各方达成的共同协议。——能源部长顾问、能源部官方发言人阿塞尔·赛热克巴耶娃（Әсел Серікпаева）表示。
+
+国际能源署（IEA）在11月发布的报告中，将哈萨克斯坦的可持续石油生产能力评估为每日194万桶。该机构数据显示，哈萨克斯坦10月石油日产量为176万桶，较相关目标高出13万桶。
+
+Фото: Kazinform 围绕哈萨克斯坦石油生产能力的讨论还有另一个重要原因。2025年1月，田吉兹油田未来扩建项目（Future Growth Project）正式产出首批石油。该项目全面达产后，可实现每日新增石油产量最高26万桶。
+
+这意味着，哈萨克斯坦的石油生产潜力理应较此前有所提升。然而，随着产量增长，现有运输渠道能否支撑石油出口规模进一步扩大？围绕里海输油管道的安全问题，已经出现现有石油运输规模受到限制的情况。
+
+在评估哈萨克斯坦有关石油生产配额的立场时，出口基础设施是一个无法回避的因素。
+
+据能源部数据，2025年，哈萨克斯坦共出口石油7870万吨，其中6480万吨通过里海管道联盟（CPC）输送，占石油出口总量的约82%。
+
+能源部长叶尔兰·阿克肯杰诺夫（Ерлан Ақкенженов）今年5月表示，里海管道联盟位于哈萨克斯坦境内的管道年输送能力为7250万吨，俄罗斯境内管道系统的整体年输送能力最高可达8200万吨。
+
+他指出，其他运输路线目前只能作为里海输油管道的补充出口渠道，而非替代方案。这是因为哈萨克斯坦目前尚无其他输油管道能够完全承接里海管道联盟的石油运输规模。
+
+一旦部分输油管道或海运码头停止运行，由于石油储存设施容量及其他出口渠道的运输能力有限，哈萨克斯坦将不得不限制石油生产规模。
+
+过去两年间，里海管道联盟的基础设施多次遭到袭击。
+
+2025年2月17日，俄罗斯克拉斯诺达尔边疆区克罗波特金石油泵站遭到无人机袭击，导致泵站停止运行，管道石油输送量随之下降。维修工作持续三个多月，直至5月23日，石油输送才恢复正常水平。</div>
+<ul>
+<li>欧佩克+维持现行产量目标至2027年一季度末</li>
+<li>哈否认对产能评估有异议，称遵守共同协议</li>
+<li>IEA评估哈可持续产能194万桶/日，10月产176万桶/日</li>
+<li>田吉兹扩建全面达产可日增26万桶</li>
+<li>哈石油出口82%依赖里海管道联盟，运输瓶颈制约增产</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈增产空间受出口基础设施制约，里海管道联盟占出口82%且屡遭袭击，运输瓶颈削弱其利用田吉兹扩产提升配额的能力。哈在欧佩克+内维持协调立场，但产能评估分歧与运输安全风险将影响其石油外交回旋余地及矿产出口格局。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-02 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
