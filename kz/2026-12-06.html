@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月6日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月6日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月05日早9:00至2026年12月06日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 8 条</span><span class="stat-chip">2 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">5</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(5 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/dambi-byudzhetnie-millioni-ivzyatki-novie-podrobnosti-dela-vkostanae-e6c191a6" target="_blank">大坝、预算数百万和贿赂——科斯塔奈案件新细节</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/06 03:57<span class="source-link"><a href="https://www.inform.kz/ru/dambi-byudzhetnie-millioni-ivzyatki-novie-podrobnosti-dela-vkostanae-e6c191a6" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>科斯塔奈州前副州长穆萨加津娜作为证人出庭，称曾应内部审计署署长推荐，向卡拉苏区领导推荐承包商，但强调仅系建议且因地区局势不稳，最终决定权属预算项目管理员。她否认作为主管副州长审议预算申请或政府采购，并称不记得2024年10月关于斯捷普诺耶村防洪工程融资的会议细节，但承认知晓承包商付款存在问题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：堤坝、数百万预算资金与贿赂——科斯塔奈案件新细节
+
+作为证人，法院讯问了科斯塔奈州前副州长古尔巴拉姆·穆萨加津娜。据她所说，在州政府工作期间，她负责经济、财政、政府采购、卫生和社会保护等问题。
+
+穆萨加津娜讲述，一名企业家曾与内部国家审计署署长一同来找她，后者对承包商的工作给予了正面评价。她不记得会面的确切日期。据证人说，此后她联系了卡拉苏区区长，询问该区是否有承包商可以完成工程。
+
+图片：达里娅·阿韦尔琴科/Kazinform 在进一步讯问中，查明了穆萨加津娜为何向区领导推荐承包商，以及这是否属于她的职务范围。
+
+——“由于该区局势不稳定，我只是建议考虑承包商，”证人解释道。
+
+同时她指出，她只是推荐了承包商，最终决定由预算项目管理员直接做出。
+
+讯问过程中还特别关注了预算资金拨付程序。前副州长解释说，最初区住房和公用事业部门向预算项目管理员提交预算申请。然后文件提交至经济管理局，并提交预算委员会审议，之后由地方议会代表审议资金拨付问题。
+
+——“作为主管副州长，我不审议预算申请，也不审议政府采购程序，”穆萨加津娜表示。
+
+证人还被问及是否出席了2024年10月州长会议，当时讨论了斯捷普诺耶村工程的融资问题，是否就该对象下达了指示并为承包商提供了付款担保。穆萨加津娜回答说，她参加了防洪措施会议，但不记得该对象的具体细节。
+
+同时她确认，她知道承包商已完成工程的付款存在问题。
+
+法院还关注为何承包组织开始进行防洪工程及后续水工建筑物修复工作，以及……（文本中断）</div>
+<ul>
+<li>前副州长称仅推荐承包商，决定权在预算项目管理员</li>
+<li>她否认审议预算申请和政府采购程序</li>
+<li>承认知晓承包商工程款支付存在问题</li>
+<li>不记得2024年10月防洪工程融资会议细节</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">案件暴露地方预算拨付与政府采购监管漏洞，可能推动哈国加强审计与问责，影响地方政治生态及基建项目资金安全。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/korruptsiya-idoverie-kvlasti-pochemu-kazahstantsam-vazhno-znat-ogromkih-zaderzha-6360aa1d" target="_blank">腐败与对当局的信任——为何哈萨克斯坦人需要了解高调拘留事件</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/05 23:56<span class="source-link"><a href="https://www.inform.kz/ru/korruptsiya-idoverie-kvlasti-pochemu-kazahstantsam-vazhno-znat-ogromkih-zaderzha-6360aa1d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦专家阿吉巴耶娃表示，近期高官因腐败被拘留表明“法律与秩序”原则正在落实，强调法律面前人人平等，并呼吁广泛报道此类案件以提升公民信任。公务员事务署代表别基诺夫指出，国家机构系统开展反腐工作，包括执行《反腐败法》和在准国家部门设立合规服务。11月13日，总统托卡耶夫指示政府提出具体建议，大幅减少腐败犯罪并改善准国家部门公司的工作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据比比古丽·阿吉巴耶娃称，近期出现的关于高级官员因涉嫌腐败被拘留的报道，表明该国正在落实“法律与秩序”原则。
+
+——社会上经常有这样的声音：为什么中小官员被追究责任，而高级官员却没有？然而，无论职位和社会地位如何，法律面前人人平等。根据国家元首的政策，目前正在落实“法律与秩序”原则。无论是高级官员还是普通员工，富人还是穷人——在法律面前人人平等。我认为法律应该对所有人一视同仁，她指出。
+
+阿吉巴耶娃强调，必须广泛报道此类违法行为的发现信息，因为这有助于提高公民对国家机构的信任。
+
+——执法机构正在履行职责，但并非所有工作成果都公开。因此，民众可能会对其工作效率产生怀疑，她补充道。
+
+与此同时，公务员事务署公务员培训与录用司司长努尔苏丹·别基诺夫表示，国家机构正在系统性地开展预防和打击腐败的工作。
+
+——我国有《反腐败法》。其中特别关注腐败犯罪的预防。此外，准国家部门设立了专门的合规服务部门。其主要任务是在公司中系统性地预防和打击腐败，该部门负责人解释说。
+
+回顾一下，11月13日，哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫指示政府和监管机构就大幅减少腐败犯罪和改善准国家部门公司的工作提出具体建议。
+
+此前，公务员事务署道德委员会成员比比古丽·阿吉巴耶娃</div>
+<ul>
+<li>高官腐败拘留体现“法律与秩序”原则落实</li>
+<li>专家强调法律面前人人平等，无论职位高低</li>
+<li>广泛报道腐败案件有助于提升公民信任</li>
+<li>国家机构系统反腐，准国家部门设合规服务</li>
+<li>总统指示政府提出大幅减少腐败犯罪建议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举有助于提升公众对政府的信任，强化法律权威，推动反腐制度化。对经济而言，改善准国家部门治理可优化营商环境；外交上展示反腐决心，提升国家形象；矿产领域或加强合规监管，减少腐败风险。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/borba-skorruptsiey-nachinaetsya-sprofilaktiki-ekspert-691e0092" target="_blank">哈萨克斯坦反腐败从预防开始——专家</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/05 21:32<span class="source-link"><a href="https://www.inform.kz/ru/borba-skorruptsiey-nachinaetsya-sprofilaktiki-ekspert-691e0092" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦公务员事务署部门负责人努尔苏丹·别基诺夫表示，国际经验表明，即使在新加坡和欧洲等治理水平高的国家，腐败仍无法归零。他引用联合国、经合组织和GRECO报告指出，全球反腐仍任重道远，关键在于预防而非仅打击后果。哈国现行内部和外部腐败风险分析机制，外部分析由公务员事务署负责，对国家机关和准国有部门进行风险识别，并给出六个月整改期。此前有专家建议反腐预防应从学校开始。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据别基诺夫介绍，研究国际经验表明，即使在国家治理机构高度发达的国家，如新加坡和欧洲国家，腐败案件仍时有发生。
+
+——对国际经验的分析可以得出结论，世界上还没有任何一个国家能够将腐败降至零。即使在新加坡和欧洲国家，也仍在不断发现腐败事实，尽管其表现形式可能有所不同。如果查阅联合国、经济合作与发展组织以及GRECO的报告，就会明显看出，全世界在这方面还有许多工作要做。最重要的是，不仅要打击腐败的后果，还要预防腐败，防止此类案件的发生，——该部门负责人指出。
+
+他还介绍了哈萨克斯坦现行的内部和外部腐败风险分析机制。
+
+内部分析由国家机关和公司自行进行。外部分析由作为授权机构的公务员事务署实施。在其框架内，专家研究国家机关和准国有部门组织的活动，识别可能的腐败风险。
+
+据努尔苏丹·别基诺夫介绍，这项工作持续进行，但其结果和建议可能因具体组织而异。
+
+——假设今年我们访问了某个部委。根据分析结果，我们为其制定建议。落实这些建议，即消除已查明的、造成腐败风险的原因和条件，期限为六个月，——他解释道。
+
+此前，公务员事务署道德委员会成员比比古尔·阿吉巴耶娃在播客中表示，腐败预防必须从学校开始。</div>
+<ul>
+<li>别基诺夫：全球无国家能将腐败归零，新加坡和欧洲仍有腐败</li>
+<li>引用联合国、经合组织和GRECO报告，强调预防优先于打击后果</li>
+<li>哈国建立内部和外部腐败风险分析机制，外部由公务员事务署负责</li>
+<li>外部分析针对国家机关和准国有部门，建议整改期限为六个月</li>
+<li>道德委员会成员阿吉巴耶娃主张反腐预防应从学校开始</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该表态强化哈国反腐从惩治转向预防的政策导向，有助于提升公务员事务署的协调职能，改善投资环境和国家治理形象，但对准国有部门腐败风险的实质遏制仍需观察整改落实效果。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/kak-izmenyatsya-dekretnie-viplati-v-kazahstane-v-2027-godu-0823290f" target="_blank">哈萨克斯坦2027年育儿津贴将如何变化</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/05 20:55<span class="source-link"><a href="https://www.inform.kz/ru/kak-izmenyatsya-dekretnie-viplati-v-kazahstane-v-2027-godu-0823290f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年前10个月，哈萨克斯坦13.01万个家庭领取孕产津贴，总额1446亿坚戈。2027年起，计算津贴的最高月收入上限将从59.5万坚戈提高至77万坚戈，因最低工资从8.5万坚戈上调至11万坚戈。津贴按产假前12个月平均收入计算，正常产假126天，复杂或多胎140天。申请可通过eGov.kz、银行App或ЦОН办理，无需收入证明。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：2027年哈萨克斯坦生育津贴将如何变化
+
+2026年前10个月，有13.01万个家庭领取了孕产相关社会津贴，发放资金总额为1446亿坚戈。
+
+据发言人介绍，生育津贴发放给参加强制性社会保险体系、且为其缴纳了社会扣款的女性。津贴金额根据休产假前最后12个月的平均月收入以及临时丧失劳动能力证明上注明的天数计算。
+
+——今年计算时考虑的最高月收入为7倍最低工资，即59.5万坚戈。2027年，由于最低工资提高至11万坚戈，这一上限也将提高，达到77万坚戈，——发言人在Jibek Joly电视台《Бүгін Live》节目中解释道。
+
+生育津贴金额取决于孕产假时长。正常分娩按126天计算，复杂分娩或生育两个及以上子女按140天计算。如果女性实际工资超过规定的上限，雇主有权补偿差额。
+
+——这种可能性可以在劳动合同或集体合同中规定。办理津贴无需收集收入证明。工龄和社会扣款信息来自国家数据库。可以通过eGov.kz门户网站、二级银行移动应用程序或ЦОН提交申请，——叶尔兰·穆坎表示。
+
+回顾一下，在10月28日致哈萨克斯坦人民的国情咨文中，总统卡瑟姆-若马尔特·托卡耶夫指示从2027年1月1日起将最低工资从8.5万坚戈提高至11万坚戈。</div>
+<ul>
+<li>2026年前10个月13.01万家庭获孕产津贴，总额1446亿坚戈</li>
+<li>2027年津贴计算上限从59.5万坚戈提至77万坚戈</li>
+<li>最低工资2027年起从8.5万坚戈上调至11万坚戈</li>
+<li>正常产假126天，复杂或多胎140天</li>
+<li>申请无需收入证明，可通过eGov.kz等渠道办理</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提高最低工资和津贴上限将增强家庭消费能力，改善社会民生，体现总统国情咨文承诺的落实，有助于提升政治稳定性和社会满意度，但可能增加社保基金支出压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zhanfawenjiaxinggongzuohui-10c73878/" target="_blank">总统直属战略发展问题专家组举行首次工作会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/05 11:20<span class="source-link"><a href="https://cn.inform.kz/news/zhanfawenjiaxinggongzuohui-10c73878/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>总统直属战略发展问题专家组举行首次工作会议，卡林指出专家组主要任务是落实托卡耶夫总统国情咨文指示，制定国家长期发展战略文件。会议介绍了文件起草概念性思路，强调在新宪法框架下广泛吸纳专家意见，通过社会调查、焦点小组访谈等方式征求意见。副组长巴拉耶娃、伊尔哈利耶夫等发言，专家组成员提出战略制定方法建议，审议了概念性思路、方法论和工作计划草案。下次会议将讨论全球和区域趋势。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">卡林在会议开场时指出，专家组的主要任务是落实总统哈斯穆-卓玛尔特·托卡耶夫在国情咨文中提出的指示，制定一份明确哈萨克斯坦长期发展方向和优先事项的战略性文件。
+卡林介绍了文件起草的概念性思路，并表示，在今年生效的新宪法框架下，这项工作同样具有特殊重要意义。
+“有必要广泛吸纳国内专家参与国家长期发展战略的讨论。为此，应组织开展国家级前瞻研究，并通过社会调查、焦点小组访谈、行业专题研究和地方专家研讨等方式，广泛征求意见。”卡林说。
+会上，安全会议副主席、专家组副组长阿依达·巴拉耶娃，总统顾问兼战略规划和改革署署长、专家组副组长阿赛特·伊尔哈利耶夫，专家组秘书、总统直属哈萨克斯坦战略研究所所长詹多斯·沙伊马尔丹诺夫，以及专家组成员、“SIMKON”节能技术区域中心主任、前瞻研究专家奥列格·梅齐克先后发言。
+专家组成员围绕战略制定方法提出了具体建议。
+会议期间，与会人员审议了制定哈萨克斯坦长期发展战略的概念性思路和方法论，以及专家组工作计划草案。
+据悉，在下次会议上，专家组成员将重点讨论影响哈萨克斯坦发展环境的全球和区域趋势。</div>
+<ul>
+<li>专家组首次会议落实总统国情咨文指示</li>
+<li>制定长期发展战略文件明确优先事项</li>
+<li>新宪法框架下广泛吸纳专家意见</li>
+<li>审议战略概念思路、方法论和工作计划</li>
+<li>下次会议聚焦全球和区域趋势</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该会议启动国家长期发展战略制定，有助于凝聚国内共识、明确优先方向，为哈国政治稳定和经济转型提供战略指引，并增强应对外部趋势的能力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-predlozhil-usilit-rol-srednih-derzhav-vuregulirovanii-konfliktov-4d1fe56f" target="_blank">哈萨克斯坦提议加强中等国家在解决冲突中的作用</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/06 02:29<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-predlozhil-usilit-rol-srednih-derzhav-vuregulirovanii-konfliktov-4d1fe56f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外交部长穆赫塔尔·特列乌别尔季应邀出席多哈论坛，在主题会议上发言，强调中等国家在国际关系中可发挥独立建设性作用，充当大国间纽带。他介绍了哈萨克斯坦的调解经验，包括叙利亚问题阿斯塔纳进程、伊朗核问题外交接触及为阿塞拜疆与亚美尼亚提供谈判平台。论坛2026年汇集126国6500多名参与者。托卡耶夫总统此前表示，将哈萨克斯坦定位为中等国家是外交目标之一。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦提议加强中等国家在解决冲突中的作用
+
+正文：
+外交部部长应卡塔尔首相兼外交大臣谢赫·穆罕默德·本·阿卜杜勒拉赫曼·阿勒萨尼的邀请参加了论坛。他出席了开幕式，并在主题为中等国家在维和与国际调解中的作用的会议上发表了讲话。
+
+穆赫塔尔·特列乌别尔季在发言中提请注意哈萨克斯坦总统卡瑟姆-若马尔特·托卡耶夫关于中等国家在现代国际体系中日益增长的重要性的观点。
+
+据部长称，包括哈萨克斯坦在内的此类国家能够在国际关系中发挥独立和建设性的作用，充当大国中心之间的纽带。它们的任务是促进寻找相互可接受的解决方案，并为和平解决冲突创造条件。
+
+图片：哈萨克斯坦外交部 外交部长还介绍了哈萨克斯坦在发展国际对话和调解努力方面的经验。作为例子，他提到了解决叙利亚局势的阿斯塔纳进程、关于伊朗核计划问题的外交接触，以及为阿塞拜疆和亚美尼亚之间的谈判提供哈萨克斯坦平台。
+
+——我们的国家不选边站，相反，它在东西方之间、南北之间建立信任的桥梁，——穆赫塔尔·特列乌别尔季说。
+
+外交部强调，这些倡议反映了哈萨克斯坦致力于通过外交方法解决国际危机和矛盾。
+
+多哈论坛自2003年起在卡塔尔首都举行，是讨论世界政治、安全、外交和全球经济问题的国际平台。
+
+图片：哈萨克斯坦外交部 2026年，论坛汇集了来自126个国家的6500多名参与者，包括国家元首和政府首脑、外交部长、国际组织代表、专家和商界人士。
+
+此前，哈萨克斯坦总统卡瑟姆-若马尔特·托卡耶夫曾表示，该国外交政策的目标之一是在世界舞台上将哈萨克斯坦定位为中等国家。</div>
+<ul>
+<li>哈外长出席多哈论坛，提议加强中等国家在解决冲突中的作用</li>
+<li>哈方强调不选边站，在东西方、南北之间建立信任桥梁</li>
+<li>哈方列举叙利亚阿斯塔纳进程、伊朗核问题、阿亚谈判等调解经验</li>
+<li>2026年多哈论坛有126国6500多名参与者</li>
+<li>托卡耶夫总统将中等国家定位为哈外交目标之一</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈萨克斯坦作为中等国家的国际形象，巩固其调解者角色，增强在地区冲突解决中的话语权；有利于吸引外交关注，但经济与矿产格局短期影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/jiuguoguoriguoguo-e7189c52/" target="_blank">托卡耶夫总统就泰王国国庆日向泰国国王致贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/05 15:28<span class="source-link"><a href="https://cn.inform.kz/news/jiuguoguoriguoguo-e7189c52/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫就泰王国国庆日向泰国国王玛哈·哇集拉隆功致贺电。托卡耶夫指出该节日彰显泰国人民团结、世代传承及对文化遗产的坚守，并表示相信在双方共同努力下，两国多领域伙伴关系将持续发展，造福两国人民。托卡耶夫祝愿泰国国王事业顺利、泰国人民幸福安康。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统就泰王国国庆日向泰国国王致贺电
+
+托卡耶夫在贺电中指出，这一重要节日彰显了泰国人民的团结、世代传承，以及对深厚文化遗产的坚守。
+
+同时，托卡耶夫表示相信，在双方共同努力下，两国多领域伙伴关系将持续发展，不断造福两国人民。
+
+Фото: Ақорда 托卡耶夫祝愿玛哈·哇集拉隆功国王事业顺利，并祝愿友好的泰国人民幸福安康。</div>
+<ul>
+<li>托卡耶夫就泰国国庆日向泰国国王致贺电</li>
+<li>贺电赞扬泰国人民团结与文化遗产坚守</li>
+<li>托卡耶夫相信哈泰多领域伙伴关系将持续发展</li>
+<li>托卡耶夫祝愿泰国国王事业顺利、人民安康</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电体现哈萨克斯坦对泰国的友好外交姿态，有助于巩固双边多领域伙伴关系，为经贸与投资合作营造良好氛围，对哈国政治外交形象有积极影响，但短期内对矿产格局无直接实质影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/jingzuochengguoda10chu-eddc159b/" target="_blank">哈萨克斯坦准备向经济合作组织成员国扩大约10亿美元出口</a></h3>
+<div class="item-meta">哈通社中文版 · 12/05 14:03<span class="source-link"><a href="https://cn.inform.kz/news/jingzuochengguoda10chu-eddc159b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总理别克帖诺夫在ECO第十八届峰会上表示，哈准备向成员国扩大130多种制造业商品出口，预计增加约10亿美元。2025年哈与ECO成员国贸易额增长12.1%，超150亿美元。峰会通过《2035年前经济合作战略目标》，讨论消除贸易壁垒、落实交通战略、扩大农工与旅游合作，支持阿克套市成为2030年ECO旅游之都。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">本届峰会以“通过加强团结与一体化推动经济合作组织区域繁荣”为主题。
+别克帖诺夫在发言中重点阐述了哈萨克斯坦正在推进的政治和经济改革对加强区域合作的重要意义。
+“今天举行的经济合作组织第十八届峰会无疑将为进一步发展区域伙伴关系注入新动力。为充分发挥各国潜力，确保法治、提高国家机构运行效率、营造良好的营商环境尤为重要。在哈斯穆-卓玛尔特·托卡耶夫总统的领导下，哈萨克斯坦正在实施的全面改革正是为了夯实这些基础。今年7月生效的新宪法为我国可持续发展奠定了坚实基础。这是一个历史性里程碑，既推动政治现代化，也为经济腾飞开辟道路。我坚信，随着各国不断向前发展，整个组织的经济潜力也将得到进一步释放并持续增强。”别克帖诺夫表示。
+目前，经济合作组织共有10个成员国。2025年，哈萨克斯坦与该组织成员国的贸易额增长12.1%，超过150亿美元。
+别克帖诺夫指出，哈萨克斯坦已准备在制造业领域向经济合作组织成员国扩大130多种商品的出口，预计出口额可增加约10亿美元。
+Фото: Правительство РК 据别克帖诺夫介绍，欧亚大陆战略交通线路在这一地区交汇，为拓展各国经贸联系提供了巨大机遇。
+本届峰会重点讨论了加强经贸往来、发挥组织交通物流潜力，以及扩大农工综合体和旅游业领域合作等议题。
+会议指出，今年11月在伊斯兰堡举行的经济合作组织外交部长理事会会议通过的《2035年前经济合作战略目标》，将为区域一体化开启新阶段。
+围绕落实上述目标，别克帖诺夫强调，应逐步消除相互贸易壁垒，简化贸易程序。
+在加强交通物流合作方面，峰会将重点放在落实经济合作组织第十四届交通部长会议通过的《2026—2035年可持续交通战略》和《阿斯塔纳宣言》相关条款上。
+哈萨克斯坦提议协调各方基础设施现代化改造规划、商定统一运价，并围绕保障过境运输畅通开展系统性工作。
+在农工综合体领域，与会各方讨论了扩大农产品仓储和深加工能力、交流先进技术与经验等问题。哈萨克斯坦重申，愿继续作为可靠的农产品供应国。
+此外，与会各方还讨论了高效利用水资源、联合保护里海和咸海生态系统，以及广泛推广节水技术等议题。
+峰会还关注了构建统一旅游空间的发展前景。会议指出，各伙伴国一致支持阿克套市于2030年成为经济合作组织旅游之都。
+哈萨克斯坦建议在2030年前制定“丝绸之路”沿线旅游线路联合发展规划，将里海方向纳入其中。</div>
+<ul>
+<li>哈拟向ECO成员国扩大130多种商品出口，增收约10亿美元</li>
+<li>2025年哈与ECO成员国贸易额增长12.1%，超150亿美元</li>
+<li>峰会通过《2035年前经济合作战略目标》推动区域一体化</li>
+<li>哈提议协调基础设施规划、统一运价、保障过境运输</li>
+<li>支持阿克套市成为2030年ECO旅游之都</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，扩大出口和贸易便利化将促进哈制造业与过境运输收入；外交上，强化哈在ECO及中亚区域一体化中的引领作用；矿产格局短期影响有限，但交通物流合作可能间接提升资源外运效率。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-06 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
