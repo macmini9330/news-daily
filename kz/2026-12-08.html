@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月8日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月8日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月07日早9:00至2026年12月08日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 14 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-iqszaymutsya-prognozirovaniem-kadrovih-potrebnostey-ekonomiki-b8e1b0b8" target="_blank">哈萨克斯坦与QS将合作预测经济人才需求</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/08 01:59<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-iqszaymutsya-prognozirovaniem-kadrovih-potrebnostey-ekonomiki-b8e1b0b8" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦科学和高等教育部与QS在2026年QS Reimagine Education Awards &amp; Conference论坛上签署合作协议，旨在预测经济长期劳动力需求、确定前景职业和能力，完善教育计划。合作将利用国际专家经验培养新一代人才。论坛于12月6-8日举行，主题为“塑造教育的未来”，部长萨亚萨特·努尔别克在全体会议上发言，讨论人工智能时代教育的作用。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">文件在2026年QS Reimagine Education Awards &amp; Conference国际论坛上签署，科学和高等教育部部长萨亚萨特·努尔别克参加了该论坛。
+合作的关键方向之一将是预测经济对劳动力的长期需求，确定有前景的职业和能力，并考虑全球技术和经济变化。
+——实施联合倡议旨在形成对人力资源预测的系统性方法，完善教育计划，提高其与实际和未来劳动力市场需求的匹配度，——该部表示。
+与QS的合作将允许在培养新一代人才和发展哈萨克斯坦人力资本时利用国际专家和分析经验。
+图片：科学和高等教育部 论坛于12月6日至8日举行，主题为“Shape the Future of Education”（“塑造教育的未来”）。部长在全体会议上发言，主题为“教育和技能的 future：人工智能时代教育的作用是什么？”，该会议由QS创始人兼总裁农齐奥·夸夸雷利主持。与会者讨论了教育系统对技术变革的适应、新能力的形成以及在人工智能发展条件下培养专家。
+此前有报道称，如果雇主没有回复回应，哈萨克斯坦人将获得帮助找到工作。</div>
+<ul>
+<li>哈与QS签署协议，预测经济长期劳动力需求</li>
+<li>合作旨在完善教育计划，匹配劳动力市场需求</li>
+<li>论坛主题为“塑造教育的未来”，聚焦AI时代教育</li>
+<li>部长努尔别克在全体会议发言，讨论新能力培养</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该合作将提升哈国人力资本质量，优化教育体系与劳动力市场匹配度，增强经济竞争力。借助QS国际经验，哈国可更好应对技术变革，为矿产等关键行业储备人才，但需关注数据主权与教育自主性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/zhukaigongzuoxiaodierhui-f7477975/" target="_blank">副总统主持召开完善语言规范特别工作小组第二次会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 21:25<span class="source-link"><a href="https://cn.inform.kz/news/zhukaigongzuoxiaodierhui-f7477975/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总统叶尔兰·卡林主持召开完善语言规范特别工作小组第二次会议，落实托卡耶夫总统在第十届国际“哈萨克语”协会大会上的指示。会议批准了工作计划和出版物清单，将制作42部作品，包括7部规范指南、23部核心词典、10部学术翻译词典和2部数字产品，并整合至统一国家数字平台。会议听取了相关机构负责人报告，第三次会议定于2027年1月举行。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">叶尔兰·卡林表示，正在全面落实国家元首哈斯穆-卓玛尔特·托卡耶夫在第十届国际“哈萨克语”协会大会上提出的指示。
+会上，各小组的工作计划以及作为该倡议一部分的待开发出版物清单最终确定并获得批准。根据总统的倡议，将制作共计42部作品，包括7部规范和规则参考指南、23部核心词典、10部学术翻译词典和2部数字产品。所有这些作品都将整合到一个统一的国家数字平台中。
+此外，与会者还听取了国际“哈萨克语”协会主席热万·肯杰汗吾勒、拜图尔森诺夫语言研究所主任阿娜尔·法兹勒詹诺娃以及国家科学院院士、语言学博士、教授谢鲁拜·库尔曼拜吾勒的报告。
+据悉，完善语言规范特别工作小组第三次会议将于2027年1月举行。</div>
+<ul>
+<li>副总统卡林主持语言规范特别工作小组第二次会议</li>
+<li>落实托卡耶夫总统在第十届国际“哈萨克语”协会大会上的指示</li>
+<li>批准制作42部作品：7部规范指南、23部核心词典、10部翻译词典、2部数字产品</li>
+<li>所有作品将整合至统一国家数字平台</li>
+<li>第三次会议定于2027年1月举行</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该举措将系统化哈萨克语规范体系，推动语言数字化和标准化，增强国家文化认同，对政治稳定和社会凝聚力有积极作用；数字平台建设有助于提升语言资源管理效率，但短期内对经济与外交直接影响有限。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/iran-sozdaet-shtab-po-kaspiyu-na-fone-obmeleniya-morya-062d4d09" target="_blank">伊朗在里海海平面下降背景下设立里海事务指挥部</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/08 08:57<span class="source-link"><a href="https://www.inform.kz/ru/iran-sozdaet-shtab-po-kaspiyu-na-fone-obmeleniya-morya-062d4d09" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>伊朗在里海退水背景下设立里海事务指挥部，以协调相关机构。会议提出包含14个政策方向和29项措施的计划草案，涵盖生态、贸易、经济和安全。伊朗强调保护自身利益，并已向议会提交加入《里海法律地位公约》的法案。里海北部退水更严重，但影响正波及南部伊朗海岸。科学家预测未来50年水位可能继续下降，威胁港口、渔村和数百万人生计。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：伊朗在里海退水背景下设立里海事务指挥部
+
+正文：
+所提出的计划草案包括14个政策方向和29项措施。该文件应涵盖里海地区的生态、贸易、经济和安全问题。
+在专门讨论里海水位下降的会议上，阿雷夫强调，保护伊朗利益和发展该地区潜力仍是优先任务。
+据他所说，由于深度较小，里海北部受退水影响更严重，但这一问题的后果正逐渐波及南部地区，包括伊朗海岸。
+新机构将负责协调相关主管部门。与此同时，政府已向议会提交关于加入《里海法律地位公约》的法案。
+会议上还展示了国家水位波动后果管理计划的执行条例草案。计划收集对该文件的建议并提交政府进一步审议。
+此前有报道称，里海退水不仅威胁生态系统，也威胁沿岸国家的经济。据科学家预测，未来50年水位可能继续下降，这将影响港口、渔村和数百万人的生活。</div>
+<ul>
+<li>伊朗设立里海事务指挥部，协调退水应对</li>
+<li>计划草案含14个方向、29项措施</li>
+<li>伊朗向议会提交加入里海公约法案</li>
+<li>里海退水影响蔓延至伊朗南部海岸</li>
+<li>未来50年水位或继续下降，威胁经济</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">伊朗此举强化对里海事务的制度化参与，可能加剧地区国家在生态与安全议题上的协调与竞争。加入公约法案有助于法律框架统一，但退水威胁沿岸经济与矿产开发，或促使各国加快资源与航道博弈。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kazahstan-predlagaet-novuyu-model-gumanitarnogo-sotrudnichestva-ekspert-iziordan-617303ee" target="_blank">哈萨克斯坦提出人道主义合作新模式——约旦专家</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/08 03:28<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-predlagaet-novuyu-model-gumanitarnogo-sotrudnichestva-ekspert-iziordan-617303ee" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月7日，约旦举行高级别会议“战争条件下的人道主义”，哈萨克斯坦总统托卡耶夫提出加强国际人道法的一系列建议，包括预防性外交、保护水资源和建立国际水组织。约旦专家评价这些倡议务实且具前瞻性，旨在消除平民苦难根源。哈萨克斯坦和约旦是加强国际人道法全球倡议的六个发起国之一，该倡议获130多国支持。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦提出人道主义合作新模式——约旦专家观点
+正文：12月7日，约旦举行了高级别会议“战争条件下的人道主义”，汇聚了欧洲、亚洲和非洲的国家领导人、联合国秘书长以及红十字国际委员会主席。专家指出，哈萨克斯坦和约旦是加强国际人道法全球倡议的六个发起国之一，该倡议得到130多个国家的支持。两国互动为外交努力与务实人道行动相结合开辟了机会。此前在安曼会议上，哈萨克斯坦总统呼吁恢复对国际人道法的信任，并加强预防武装冲突的措施。——在安曼会议的发言中，总统卡瑟姆-若马尔特·托卡耶夫提出了一系列加强国际人道法的建议。您如何评价这些倡议的务实导向及其对解决全球人道问题的意义？——哈萨克斯坦总统的发言以务实和前瞻性的方式脱颖而出，致力于国际人道法的现代化及其遵守。在我看来，卡瑟姆-若马尔特·托卡耶夫不仅将国际人道法视为应对武装冲突后果的法律工具。他的建议旨在消除平民苦难的根源，并考虑到现代武装冲突不断变化的性质。首先涉及预防性外交。通过将遵守国际人道法与预防冲突相联系，特别是通过亚洲相互协作与信任措施会议框架内建立预防性外交机制的倡议以及与红十字国际委员会的互动，哈萨克斯坦总统强化了这样一个原则：对平民最有效的保护是防止武装冲突本身。同样重要的是保护保障人们生活的基础设施。总统呼吁对水资源给予特别保护，并提议在联合国主持下建立国际水组织，这涉及当代冲突中最严重的问题之一，即至关重要的</div>
+<ul>
+<li>12月7日约旦举行高级别人道主义会议，多国领导人及国际组织负责人参加。</li>
+<li>哈萨克斯坦和约旦是加强国际人道法全球倡议的六个发起国之一，获130多国支持。</li>
+<li>托卡耶夫总统在安曼会议提出恢复对国际人道法信任、加强预防冲突等建议。</li>
+<li>约旦专家评价哈总统倡议务实前瞻，注重消除平民苦难根源和预防性外交。</li>
+<li>托卡耶夫提议在联合国主持下建立国际水组织，特别保护水资源。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈萨克斯坦在国际人道法领域的道义权威和外交影响力，强化其预防性外交与多边合作形象；推动水资源保护议题进入全球议程，可能影响中亚水外交格局；与约旦等国的协作有助于拓展在中东的外交存在，但短期内对矿产格局无直接冲击。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/duijinxinggongzuowen-cb938588/" target="_blank">托卡耶夫总统对阿布扎比进行工作访问</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 01:17<span class="source-link"><a href="https://cn.inform.kz/news/duijinxinggongzuowen-cb938588/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫对阿联酋阿布扎比进行工作访问，阿联酋国防事务国务大臣穆罕默德·本·穆巴拉克·法德勒·马兹鲁伊到机场迎接。此前，托卡耶夫于6日抵达约旦首都安曼，出席以“战争背景下的人道主义”为主题的高级别会议，并在会议框架下会见比利时国王菲利普。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">阿拉伯联合酋长国国防事务国务大臣穆罕默德·本·穆巴拉克·法德勒·马兹鲁伊到机场迎接哈萨克斯坦总统。
+
+Фото: Ақорда 据此前报道，托卡耶夫总统6日抵达约旦首都安曼，并出席以“战争背景下的人道主义”为主题的高级别会议。
+
+Фото: Ақорда 会议框架下，托卡耶夫总统会见比利时国王菲利普。</div>
+<ul>
+<li>托卡耶夫总统对阿布扎比进行工作访问</li>
+<li>阿联酋国防事务国务大臣到机场迎接</li>
+<li>托卡耶夫6日抵达安曼出席人道主义高级别会议</li>
+<li>会议期间会见比利时国王菲利普</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈萨克斯坦与阿联酋的双边关系，拓展海湾合作，提升哈国在中东外交存在；参与人道主义会议展现和平外交形象，有利于吸引投资和平衡大国关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/huishiguo-54dcf9f5/" target="_blank">托卡耶夫总统会见比利时国王菲利普</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 20:19<span class="source-link"><a href="https://cn.inform.kz/news/huishiguo-54dcf9f5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统会见比利时国王菲利普，双方确认落实国事访问期间达成的协议。托卡耶夫表示明年将启动“国家建设”计划，重点建设公路、机场、交通枢纽及医院、康复中心等社会设施，并邀请比利时投资者参与。菲利普国王称此访签署了17份企业备忘录和近20份高校合作文件，愿深化科研与医疗合作，特别是回旋加速器治疗癌症项目，并邀请托卡耶夫明年访比。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">总统指出，比利时国王和王后近期对我国进行的首次国事访问，为双边关系开启新阶段铺平了道路。
+国家元首表示，在阿斯塔纳举行的实质性会谈，为进一步深化哈萨克斯坦与比利时之间的伙伴关系奠定了坚实基础。
+- 我们相信，在阿斯塔纳进行的会谈将会持续推进。哈萨克斯坦-比利时商业理事会的会议也取得了富有成效的成果。明年，我国将启动一项“国家建设”计划。在初期阶段，我们计划开展关键基础设施的建设，包括公路、机场和交通枢纽。更重要的是，我们还打算建设各类社会设施，如医院、康复中心、体育综合体、文化中心和剧院。我所倡议的核心，就是将哈萨克斯坦变成一个巨大的建设工地。我们必须为子孙后代留下宝贵的财富。陛下，正因如此，我希望比利时的众多投资者和企业能够来到哈萨克斯坦，共同开展新的项目。-他说。
+Фото: Ақорда 哈萨克斯坦总统回顾道，比利时国王和王后在访问期间，曾专程前往阿斯塔纳的一家儿童康复中心。他还提到，这一善举深深打动了哈萨克斯坦人民。
+会谈中，托卡耶夫总统向玛蒂尔德王后表达了热情的问候。
+Фото: Ақорда 菲利普国王对托卡耶夫总统在内政与外交方面审慎稳健的政策方针给予了高度评价。
+- 您参与此次活动意义非凡。在比利时，您被视为和平的使者——一位倡导对话与安宁的人士。您的国家架起了一座连接亚洲与欧洲的桥梁，这不仅体现在交通通道上，更延伸至政治与人道主义层面。因此，作为这一倡议的发起人之一，您出席此次聚会具有十分重要的意义。-他说。
+比利时国王还分享了他访问哈萨克斯坦的感想，并指出此行富有成效。
+- 我们怀着美好的回忆，回想起在贵国度过的时光。今天，我审阅了两国企业间的合作成果，双方已签署了17份备忘录。此外，双方还达成了近20份关于高校间合作的文件。我们愿在科学研究及其他贵国认为对未来至关重要的领域深化伙伴关系，其中医疗领域尤为重要。此次比利时代表团中，有一家生产回旋加速器企业的代表。您此前曾对该技术表现出兴趣，它可用于治疗癌症及各类肿瘤疾病。我希望，继我们此次对哈萨克斯坦的成功访问之后，双方能够共同落实这一项目。我诚挚邀请您明年对比利时进行国事访问。-菲利普国王说。
+根据会谈结果，双方确认了落实比利时国王对哈萨克斯坦进行国事访问期间所达成协议的意愿。</div>
+<ul>
+<li>托卡耶夫会见比利时国王，确认落实国事访问协议</li>
+<li>哈国明年启动“国家建设”计划，建基础设施和社会设施</li>
+<li>托卡耶夫邀请比利时投资者和企业参与新项目</li>
+<li>此访签署17份企业备忘录和近20份高校合作文件</li>
+<li>比利时国王邀请托卡耶夫明年进行国事访问</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈比关系提升至新阶段，哈国作为亚欧桥梁作用凸显；经济上，哈国“国家建设”计划获比利时投资与技术助力，医疗和科研合作深化，有助于经济多元化和民生改善。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zaizhanxiaderendaozhugaohuifa-66a08fb9/" target="_blank">托卡耶夫总统在“战争背景下的人道主义”高级别会议发表讲话</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 19:42<span class="source-link"><a href="https://cn.inform.kz/news/zaizhanxiaderendaozhugaohuifa-66a08fb9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫在“战争背景下的人道主义”高级别会议上发表讲话，感谢约旦和红十字国际委员会，指出全球武装冲突达130起创1946年来最高，去年20起冲突致3.7万平民丧生、1.2亿人流离失所、2.7亿人粮食短缺，2025年暴力代价近22万亿美元超全球GDP10%，军事开支2.7万亿美元是人道援助500亿美元的54倍。哈与巴西、中国、法国、约旦、南非及红十字国际委员会发起全球倡议，已获130多国支持。托卡耶夫呼吁预防性外交，提议建立国际水资源组织，并强调哈维和人员参与7项联合国任务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统在“战争背景下的人道主义”高级别会议发表讲话
+
+首先，国家元首向阿卜杜拉二世国王就邀请其出席此次至关重要的会议表示感谢。
+
+- 我们因一个共同的愿望而团结在一起，那就是恢复对国际法的信任与尊重。在战火纷飞、冲突不断升级的时代，我们必须认识到维护《日内瓦公约》至关重要。在此方面，哈萨克斯坦为能成为这一全球倡议的创始国之一而感到自豪。我认为，约旦作为热爱和平且深具责任感的国家，理应得到赞誉。它敞开大门，接纳了数百万逃离冲突地区的难民，从而承担起了沉重的人道主义负担。-他说。
+
+托卡耶夫向红十字国际委员会及其主席米里亚娜·斯波利亚里奇表示感谢，感谢他们为在冲突局势下保护人的生命与尊严所付出的不懈努力。
+
+-《日内瓦公约》是历史上唯一一项得到全球所有国家承认并支持的协议。然而，这些本应无一例外地得到遵守的国际义务，如今却遭到漠视。根据红十字国际委员会的最新报告，全球武装冲突数量已达130起，创下1946年以来的最高纪录。血腥的战争及其他形式的冲突波及所有人，造成了灾难性的后果。事实上，其中许多行为可被定性为危害人类罪。仅去年一年，就发生了20起武装冲突，导致超过3.7万名平民丧生。近1.2亿人被迫背井离乡，约2.7亿人面临粮食短缺。在当前的军事行动中，关键民用基础设施——甚至更令人震惊的是，平民和儿童——都成为了打击目标。这种情况令人深感忧虑。交战方采取此类行动，旨在向对手施加过度压力。显而易见，这构成了对《日内瓦公约》的严重违反。2025年，全球因暴力而付出的代价高达近22万亿美元，超过了全球国内生产总值（GDP）的10%。其中，军事开支攀升至2.7万亿美元，而用于人道主义需求的资金仅约为500亿美元。换言之，军事开支是人道主义援助资金总额的54倍。-总统说。
+
+Фото: Акорда 在此方面，托卡耶夫总统指出，哈萨克斯坦、巴西、中国、法国、约旦和南非与红十字国际委员会合作，发起了一项旨在恢复对人道法尊重的全球倡议。
+
+- 我们向各方传达的信息十分明确：战争会造成国家分裂。然而，我们绝不能丧失人性。人道主义准则依然存在，我们必须予以尊重。如今，已有超过130个国家支持这一原则。-他说。
+
+国家元首表示，哈萨克斯坦一贯支持旨在确保各地区稳定并实现和平的努力。
+
+- 作为“亚洲相互协作与信任措施会议”（亚信会议）的创始成员国之一，我国致力于推动整个欧亚地区的对话。此外，作为伊斯兰粮食安全组织的东道国，哈萨克斯坦正积极应对全球饥饿问题，包括通过本国援助机构“哈萨克斯坦国际发展署”（KazAid）提供援助。据专家预测，包括中亚在内的全球多个地区可能很快面临饥饿挑战，而前所未有的全球变暖可能会使这一状况进一步恶化。在冲突时期，人道主义精神也体现在对年轻一代未来的关怀与承诺之中。目前，许多来自阿富汗的学生正在哈萨克斯坦接受高等教育。今年早些时候，根据“和平理事会”框架下的相关义务，我们开始向巴勒斯坦青年提供教育资助。如今，已有80多名巴勒斯坦学生在哈萨克斯坦各地的大学就读。-托卡耶夫说。
+
+Фото: Ақорда 此后，哈萨克斯坦总统敦促各国及国际组织更加重视预防性措施，以避免冲突和战争。
+
+- 在10月举行的亚信会议峰会上，我提议启动一项预防性外交机制。保护平民的最佳途径就是预防战争。我呼吁红十字国际委员会以及亚信会议携手合作，在整个欧亚大陆推动各方尊重人道法准则，并将预防性措施列为共同的优先事项。-他说。
+
+此外，托卡耶夫认为，宗教领袖也能为和平建设事业做出贡献。他们必须抵制那些煽动仇恨或践踏人类尊严的言论。国家元首提到，在去年于阿斯塔纳举行的“世界和传统宗教领袖大会”上，他曾提议发起一项“和平运动”。该运动将于不久的将来正式启动。
+
+Фото: Акорда 国家元首强调了人道主义活动的重要性。
+
+- 哈萨克斯坦支持红十字国际委员会所秉持的中立且独立的使命。同时，必须充分肯定志愿者的重要作用。他们往往最先抵达现场提供援助，坚守至恢复工作完成，并帮助受影响民众重建日常生活。今年是联合国所倡导的“国际志愿者年”。在哈萨克斯坦，志愿活动已在新宪法中得到正式确认，并被提升至重要地位。持久和平有赖于实地采取切实行动。目前，哈萨克斯坦维和人员正服务于中东和非洲的七项联合国任务中。哈萨克斯坦维和行动中心（KAZCENT）随时准备组织有关国际人道法的培训课程。-托卡耶夫说。
+
+哈萨克斯坦总统强烈谴责在冲突中未能遵守国际法原则的行为——例如：不得攻击平民和平民目标、避免过度使用武力，以及采取必要的预防措施。
+
+- 针对民众日常生活必需设施的每一次打击，首当其冲受害的，都是那些根本不愿卷入此类冲突的人们。水资源——生命的根本所在——必须得到特殊保护。在任何情况下，水源都不应成为攻击目标，也不应被当作政治博弈中的筹码。如今，全球近半数人口每年至少有一个月面临缺水困境。正因如此，哈萨克斯坦提议在联合国框架内建立一个“国际水资源组织”。我呼吁各与会国代表支持这一倡议。-他说。</div>
+<ul>
+<li>全球武装冲突达130起，创1946年以来最高纪录</li>
+<li>去年20起冲突致3.7万平民丧生，1.2亿人流离失所</li>
+<li>2025年暴力代价近22万亿美元，超全球GDP10%</li>
+<li>哈与五国及红十字国际委员会发起人道法全球倡议，获130多国支持</li>
+<li>托卡耶夫提议建国际水资源组织，哈维和人员参与7项联合国任务</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治社会层面，哈国以中等强国身份推动人道法倡议，提升国际形象与软实力；经济上关注冲突与气候对粮食水资源安全冲击；外交上强化多边平衡，借亚信会议和宗教领袖大会拓展欧亚对话；矿产格局短期无直接影响，但水资源倡议或间接关联跨界水与资源博弈。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/chu-lizhongguo-646683e1/" target="_blank">霍尔果斯新设出口贸易平台 助力哈萨克斯坦产品拓展中国市场</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 15:51<span class="source-link"><a href="https://cn.inform.kz/news/chu-lizhongguo-646683e1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦在霍尔果斯设立出口贸易平台，由突厥工商会下属女性企业家委员会与ASMAR全国协会实施，获贸易和一体化部支持。首批来自9个地区的21家企业展销96种、1604件商品，包括民族甜点、肉鱼制品、蜂蜜和手工艺品，均已上架Duty Free Samruk。企业可对接中国采购商。该平台是“一村一品”计划（覆盖17州，5年开发570种新产品）的延续，未来计划在突厥国家组织成员国开设STEPPE STORE门店。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 霍尔果斯新设出口贸易平台 助力哈萨克斯坦产品拓展中国市场
+正文:
+该项目由突厥工商会（TCCI）下属突厥国家女性企业家委员会与ASMAR全国协会共同实施，并得到哈萨克斯坦贸易和一体化部的支持。
+首批试点展销产品来自西哈萨克斯坦州、曼格斯套州、阿特劳州、北哈萨克斯坦州、东哈萨克斯坦州、突厥斯坦州、杰特苏州、阿拜州及阿拉木图市等9个地区的21家生产企业，共计96种、1604件商品。
+展销商品包括巴尔凯马克（蜂蜜奶油）、坚特（传统谷物甜点）、糖衣包尔萨克等民族特色甜点，以及肉类和鱼类制品、蜂蜜、水果脆片、水果软糕、果酱、烘焙食品和毛毡、木制手工艺品等。所有产品均采用本地原材料生产，并已完成相关合规认证及海关通关手续。
+目前，这些哈萨克斯坦本土产品已在Duty Free Samruk免税商店上架销售。依托霍尔果斯国际边境合作中心的特殊运营机制，企业不仅能够开展商品零售，还可直接对接中国采购商，建立商业合作关系，并就批量供货达成协议。
+哈萨克斯坦贸易和一体化部第一副部长艾詹·比詹诺娃（Айжан Бижанова）表示：
+对于小微企业，尤其是农村地区的生产企业而言，独立开拓海外市场需要投入大量资金和组织协调成本。我们的任务是创造有利条件，帮助本土生产企业直接对接海外采购商，扩大供货范围，提高生产规模。在霍尔果斯设立这一平台，是推动非原材料产品出口和支持地方企业发展的具体举措。
+突厥工商会下属突厥国家女性企业家委员会主席拉扎特·拉马扎诺娃（Ләззат Рамазанова）指出，如今，女性创业和农村创业已成为经济的重要组成部分。只要具备必要的销售基础设施，这一领域便有能力参与国际市场竞争。
+目前，项目参与企业的遴选工作仍在继续。下一阶段，项目方计划进一步丰富展销商品种类，吸引哈萨克斯坦各地区更多生产企业参与，并在突厥国家组织其他成员国开设STEPPE STORE品牌门店。
+值得一提的是，STEPPE STORE品牌以“从草原走向商店”（From Steppe to Store）为理念，是哈萨克斯坦自2021年以来实施的“一村一品”计划的延续。
+目前，“一村一品”计划已覆盖全国17个州以及三大城市周边的农村地区。过去5年间，参与该计划的企业和创业者共开发出570种新产品。</div>
+<ul>
+<li>霍尔果斯新设平台助哈企对接中国采购商</li>
+<li>首批9地区21家企业96种1604件商品展销</li>
+<li>产品含民族甜点、肉鱼制品及手工艺品</li>
+<li>平台是“一村一品”计划延续，覆盖17州</li>
+<li>未来计划在突厥国家组织成员国开品牌店</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上促进哈非原材料产品出口，支持小微和农村企业；外交上深化哈中经贸合作及突厥国家组织框架内协作；矿产格局无直接冲击，但推动经济多元化，减少对原材料出口依赖。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstantsi-stali-rezhe-brat-krediti-krome-ipoteki-88edc1fe" target="_blank">哈萨克斯坦人除房贷外贷款减少</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/08 01:47<span class="source-link"><a href="https://www.inform.kz/ru/kazahstantsi-stali-rezhe-brat-krediti-krome-ipoteki-88edc1fe" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦新零售贷款总额同比下降4.3%至14万亿坚戈，汽车贷款和无抵押贷款分别下降22.6%和4.4%，但房贷申请增长。零售贷款组合增长7.6%至26.7万亿坚戈，房贷贡献47.4%。借款人总数减少3.3万，房贷借款人增加4.25万。贷款渗透率降至87.1%，逾期债务占比升至4.2%。加权平均利率上升1.2个百分点。银行预计第四季度房贷需求增长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦人贷款减少，但房贷除外
+正文：
+新零售贷款总额同比下降4.3%，降至14万亿坚戈。汽车贷款发放量下降22.6%，无抵押贷款下降4.4%。
+贷款需求保持温和。无抵押消费贷款申请数量下降9.6%，房贷申请下降10.6%，汽车贷款申请下降4.3%。例外的是有抵押消费贷款，申请数量增长29.7%。
+与此同时，零售贷款组合自年初以来增长7.6%，达到26.7万亿坚戈。房贷占增长的47.4%，而一年前为21.7%；无抵押贷款的贡献从36.1%降至31.5%，汽车贷款从29.1%降至18%。
+借款人总数减少3.3万，而房贷借款人数量增加4.25万。贷款渗透率从88.6%降至87.1%。
+——这证实市场显示出饱和迹象，进一步增长将更大程度取决于居民收入、信贷成本以及现有客户的融资规模，——综述中指出。
+尽管基准利率下降，但自年初以来居民贷款加权平均利率上升1.2个百分点，消费贷款和汽车贷款上升1.7个百分点，房贷上升1.2个百分点。
+逾期债务占比从4%升至4.2%。消费贷款为5.8%，汽车贷款为3.1%，房贷保持在0.4%的水平。
+偿还贷款支出占居民现金支出的比例从第一季度的7.6%降至第二季度的7.3%。
+第四季度，银行预计房贷需求增长，无抵押贷款需求小幅增加。据预测，汽车贷款需求将维持在当前水平，而有抵押贷款可能继续下降。
+此前有报道称，哈萨克斯坦扩大了贷款债务集体调解的可能性。自12月4日起，该机制扩展至额外类别的贷款，新债权人也可参与该程序。</div>
+<ul>
+<li>新零售贷款总额降4.3%至14万亿坚戈</li>
+<li>房贷贡献零售贷款组合增长的47.4%</li>
+<li>借款人总数减少3.3万，房贷借款人增4.25万</li>
+<li>逾期债务占比从4%升至4.2%</li>
+<li>加权平均利率上升1.2个百分点</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">贷款需求分化反映居民收入承压与房地产市场韧性，逾期率微升需关注金融稳定；房贷主导增长或支撑建筑业，但整体信贷饱和可能抑制消费对经济的拉动。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/chang96-86a84d60/" target="_blank">哈萨克斯坦住房贷款规模增长9.6%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 00:13<span class="source-link"><a href="https://cn.inform.kz/news/chang96-86a84d60/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2025年1-9月，哈萨克斯坦住房贷款规模增长9.6%，但申请数量下降10.6%至69.05万份。一级市场房价同比上涨10.9%，二级市场上涨7.9%。从统一累积养老基金提取用于改善住房的资金增长25%至5642亿坚戈。家庭银行包揽新增贷款全部增长（30.8%），二线银行传统贷款下降39.5%。补贴型和储蓄型项目占新增贷款84.4%。贷款组合增长12.9%至7.9万亿坚戈，借款人达66.7万，逾期率0.4%。预计第四季度需求进一步复苏。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦住房贷款规模增长9.6%
+正文:
+与此同时，住房贷款申请数量下降了10.6%。据金融家协会分析中心统计，1月至9月共收到690,500份住房贷款申请。年初需求出现明显下降，随后在第二季度和第三季度开始逐步回升。
+据专家介绍，一级市场房价同比上涨10.9%，二级市场房价则上涨了7.9%。
+九个月内，从统一累积养老基金中提取并用于改善居住条件的资金总额增长了25%，达到5642亿坚戈。
+尽管住房贷款申请数量有所减少，但获批申请的占比从 25.2% 上升至 28%。
+家庭银行包揽了新增住房贷款总量的全部增长，其贷款量增长了30.8%。与此同时，二线银行发放的传统市场利率住房贷款量下降了39.5%。因此，它们在新增住房贷款中的份额从28.2%下降至15.6%。
+专家指出，住房贷款市场正日益集中于补贴型和储蓄型项目。这些项目占所有新增住房贷款的84.4%。
+年初至今，新发放住房贷款的加权平均利率为9.9%，到第三季度末已升至11%。
+贷款额在2000万至5000万坚戈之间的贷款占比已从28.9%上升至35.8%。与此同时，预计住房贷款月供与平均工资的比率也从33.6%上升至36%。
+报告期内，住房贷款组合增长12.9%，达到7.9万亿坚戈。独立住房贷款借款人数量增长6.8%，达到66.7万人。同时，逾期债务占比基本保持不变，为0.4%。
+哈萨克斯坦金融家协会预测，受季节性因素、补贴贷款计划和基准利率下调的推动，第四季度住房贷款需求可能进一步复苏。</div>
+<ul>
+<li>住房贷款规模增9.6%，申请量降10.6%至69.05万份</li>
+<li>家庭银行新增贷款增30.8%，二线银行降39.5%</li>
+<li>补贴型和储蓄型项目占新增贷款84.4%</li>
+<li>贷款组合增12.9%至7.9万亿坚戈，逾期率0.4%</li>
+<li>预计第四季度需求受补贴和降息推动复苏</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">住房贷款向补贴型和储蓄型项目集中，强化了国家主导的住房金融体系，家庭银行垄断地位提升。高房价和月供收入比上升可能加剧居民债务压力，但低逾期率维持金融稳定。政策上，补贴贷款和基准利率下调将刺激内需，但二线银行市场萎缩可能影响信贷竞争格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/12yue7ri-herenminqing-a810ddf4/" target="_blank">12月7日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 22:23<span class="source-link"><a href="https://cn.inform.kz/news/12yue7ri-herenminqing-a810ddf4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月7日KASE现货市场有32个成员参与。美元兑坚戈平均报459.02，微跌0.01，交易额329,157.01千美元，减少76,560.81千美元。欧元兑坚戈报497.54，涨2.22，交易额6,385.48千欧元，增加4,498.18千欧元。卢布兑坚戈报5.5350，涨0.0047，交易额329,786.16千卢布，大幅减少1,785,669.05千卢布。人民币兑坚戈报68.8436，涨0.1132，交易额35,725.89千人民币，减少7,925.94千人民币。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月7日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有32个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 459.02 坚戈（较前一交易日下跌 0.01 坚戈）。外汇交易总额为 329,157.01 千美元（减少 76,560.81 千美元）。交易过程中，最高报价为 1 : 461.40 坚戈，最低报价为 1 : 458.04 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 497.54 坚戈（较前一交易日上涨 2.22 坚戈）。外汇交易总额为 6,385.48 千欧元（增加 4,498.18 千欧元）。交易过程中，最高报价为 1 : 502.07 坚戈，最低报价为 1 : 496.14 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5350 坚戈（较前一交易日上涨 0.0047 坚戈）。外汇交易总额为 329,786.16 千卢布（减少 1,785,669.05 千卢布）。交易过程中，最高报价为 1 : 5.5580 坚戈，最低报价为 1 : 5.5150 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 68.8436 坚戈（较前一交易日上涨 0.1132 坚戈）。外汇交易总额为 35,725.89 千人民币（减少 7,925.94 千人民币）。交易过程中，最高报价为 1 : 69.2045 坚戈，最低报价为 1 : 68.7510 坚戈。</div>
+<ul>
+<li>美元兑坚戈微跌至459.02，交易额减少76,560.81千美元</li>
+<li>欧元兑坚戈涨至497.54，交易额增加4,498.18千欧元</li>
+<li>卢布兑坚戈报5.5350，交易额锐减1,785,669.05千卢布</li>
+<li>人民币兑坚戈涨至68.8436，交易额减少7,925.94千人民币</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对美元微升、对欧元人民币走弱，汇率分化。卢布交易额骤降反映俄哈贸易支付收缩，或影响双边经济联系；人民币交易减少但汇率上行，显示中国商品进口成本略增，对哈国外交与矿产贸易结算影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/xingchu35nian-9548fd59/" target="_blank">哈萨克斯坦央行推出独立35周年纪念币</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 17:09<span class="source-link"><a href="https://cn.inform.kz/news/xingchu35nian-9548fd59/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行推出“哈萨克斯坦共和国独立35周年”收藏纪念币，属于“值得铭记的事件与人物”系列。纪念币融入宪法、总统府“阿克奥尔达”和议会会议厅等国家象征及民族纹饰。发行两种规格：面值1000坚戈版，925纯银镀金，重31.1克，直径38.61毫米，发行1000枚；面值5000坚戈版，925纯银镀金加彩色珐琅，重350克，直径75毫米，发行100枚。均为精制币工艺，由哈萨克斯坦造币厂铸造，2026年12月10日起通过央行官方线上商城发售，全境按面值作为法定货币流通。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦央行推出独立35周年纪念币
+
+据悉，该套“哈萨克斯坦共和国独立35周年”收藏纪念币属于“值得铭记的事件与人物”系列。
+纪念币在设计上融入了现代哈萨克斯坦的核心象征与国家元素，包括《哈萨克斯坦宪法》、总统府“阿克奥尔达”建筑以及库鲁尔泰（议会）会议厅等意象，并辅以传统民族纹饰加以点缀。
+此次发行的纪念币共推出两种规格版本：
+面值1000坚戈版本：采用925纯银镀金材质打造，重31.1克，直径38.61毫米，精制币（proof）工艺，发行量为1000枚；
+面值5000坚戈版本：采用925纯银镀金并结合彩色珐琅工艺制作，重350克，直径75毫米，精制币（proof）工艺，发行量为100枚。
+Фото: Нацбанк РК 纪念币将于2026年12月10日起通过哈萨克斯坦国家银行官方线上商城正式发售。
+国家银行指出，该纪念币在哈萨克斯坦共和国全境范围内须按其票面价值作为法定货币接收，可用于各类支付结算，也可在全国各地银行办理账户存入、转账、找零及兑换业务。
+据悉，该套纪念币由哈萨克斯坦造币厂铸造。</div>
+<ul>
+<li>央行发行独立35周年纪念币，属“值得铭记的事件与人物”系列</li>
+<li>纪念币融入宪法、总统府和议会等国家象征及民族纹饰</li>
+<li>1000坚戈银币发行1000枚，5000坚戈银币发行100枚</li>
+<li>2026年12月10日起通过央行官方线上商城发售</li>
+<li>纪念币全境按面值作为法定货币，可支付结算和兑换</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该纪念币发行强化国家认同与独立叙事，政治象征意义突出；限量发售可带动收藏市场，对坚戈流通影响微小；通过国家象征展示软实力，外交上传递稳定形象；银质纪念币需求或小幅提振白银消费，但不改变矿产格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/xinggong7riyuzhuyaowaizhijiande-61a6a547/" target="_blank">央行公布7日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 13:35<span class="source-link"><a href="https://cn.inform.kz/news/xinggong7riyuzhuyaowaizhijiande-61a6a547/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月7日坚戈与主要外币汇率：美元兑坚戈1:459.1，欧元兑坚戈1:495.6，俄罗斯卢布兑坚戈1:5.54，土耳其里拉兑坚戈1:9，中国元兑坚戈1:68.83。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率依据16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：央行公布7日坚戈与主要外币之间的汇率标准
+正文：根据央行公布的信息，2026年12月7日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：459.1
+欧元兑坚戈（EUR/KZT）- 1：495.6
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.54
+土耳其里拉兑坚戈（TRY / KZT）- 1: 9
+中国元兑坚戈（CNY / KZT）- 1：68.83
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:459.1</li>
+<li>欧元兑坚戈汇率为1:495.6</li>
+<li>卢布兑坚戈汇率为1:5.54</li>
+<li>人民币兑坚戈汇率为1:68.83</li>
+<li>官方汇率基于交易所加权平均和交叉汇率</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对主要货币的比价关系，为贸易和投资提供参考。美元汇率主导官方定价机制，体现哈国货币政策的市场化导向，对矿产出口计价和外汇储备管理具有直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/jijiuguohuiqifreedomgongkai-1b32c569/" target="_blank">阿斯塔纳金融监管机构就美国证交会起诉Freedom控股公司展开调查</a></h3>
+<div class="item-meta">哈通社中文版 · 12/07 10:32<span class="source-link"><a href="https://cn.inform.kz/news/jijiuguohuiqifreedomgongkai-1b32c569/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦金融服务监管委员会正评估美国证交会起诉Freedom控股公司的影响，并已与相关监管机构建立联系。Freedom Finance Global PLC在阿斯塔纳国际金融中心持牌经营，但未被列为诉讼直接当事方。委员会已完成客户持仓核查，正与境外监管机构合作核查境外证券托管及客户资产保护。法院尚未裁决，委员会暂不评价司法程序，将视情况采取必要措施。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳金融监管机构就美国证交会起诉Freedom控股公司展开调查
+正文:
+金融服务监管委员会表示，高度重视市场透明度、投资者权益、客户资产保护、财务报告及公司治理等问题。目前，该委员会正在评估美国证券交易委员会诉状所涉及事项可能产生的影响，并已按照规定程序与相关监管机构建立联系。
+据金融服务监管委员会介绍，隶属于Freedom控股集团的Freedom Finance Global PLC公司在阿斯塔纳国际金融中心开展业务，并持有该委员会颁发的经营许可证。不过，美国证券交易委员会公布的文件并未将该公司列为此次诉讼的直接当事方。
+在阿斯塔纳国际金融中心开展业务并接受金融服务监管委员会监管的企业，均须遵守金融中心相关法律法规，包括客户资产管理、公司治理、风险管理、内部控制体系及财务报告等方面的要求。
+委员会指出，目前法院尚未就美国证券交易委员会诉状中提出的指控作出裁决。因此，委员会不会对正在进行的司法程序及相关案情作出评价。与此同时，诉状涉及的问题也已纳入委员会现阶段的监管工作范围。
+——监管机构将继续研究现有全部信息，并根据自身法定职责和权限，视具体情况采取必要且适当的措施。——声明称。
+目前，金融服务监管委员会已完成对阿斯塔纳国际金融中心及哈萨克斯坦监管范围内证券的客户持仓情况的核查。Freedom Finance Global PLC公司客户持有的部分境外证券，则通过Freedom集团在欧洲及其他司法管辖区的关联机构进行登记和管理。
+为此，金融服务监管委员会正与相关境外监管机构开展合作，对上述证券的托管方式及客户资产保护措施的充分性进行核查。
+委员会表示，其主要职责之一是保护投资者及金融机构客户的合法权益，确保客户资产安全，并维护阿斯塔纳国际金融中心金融市场的稳定运行。
+金融服务监管委员会还表示，在就相关企业的监管调查或可能采取的法律措施作出正式公开决定之前，将不再发表进一步评论。
+此前，哈萨克斯坦国家银行与金融市场监管和发展署已就Freedom控股集团相关情况发表联合声明。</div>
+<ul>
+<li>哈金融监管委员会评估美国证交会诉Freedom控股影响</li>
+<li>Freedom Finance Global PLC持牌经营但非诉讼直接当事方</li>
+<li>委员会已完成客户持仓核查并开展跨境监管合作</li>
+<li>法院未裁决前委员会不评价司法程序</li>
+<li>委员会将视情况采取必要适当措施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该事件考验哈国金融监管透明度与投资者保护能力，可能影响阿斯塔纳国际金融中心声誉；若处理不当，或引发外资对哈国金融合规的担忧，但监管机构积极核查有助于稳定市场信心。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-08 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
