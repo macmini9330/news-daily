@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月9日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月9日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月08日早9:00至2026年12月09日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 21 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">9</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">8</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">1</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(9 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/bolee-600-nezakonnih-stroitelnih-obektov-viyavili-v-shimkente-c7ec0bce" target="_blank">奇姆肯特发现600多处非法建筑</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/09 06:43<span class="source-link"><a href="https://www.inform.kz/ru/bolee-600-nezakonnih-stroitelnih-obektov-viyavili-v-shimkente-c7ec0bce" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>奇姆肯特市通过geo-shym.kz系统发现620处非法建筑，2026年罚款总额7431.55万坚戈，已就52处提起诉讼、31处判决拆除（截至7月1日已判12处拆除）。11个月内投入使用住房112.95万平方米，完成年计划80%。8家公司获准吸引共享资金。户外广告方面有202块独立LED屏，税收12亿坚戈（年计划15亿）。通过e-Otinish收到7650份申请，提供40809项国家服务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：奇姆肯特市发现600多处非法建筑
+
+奇姆肯特市建筑与城市规划管理局的专家们借助区域地理信息系统geo-shym.kz发现擅自建造的建筑物。该系统能够定期监测城市范围内的状况。
+根据监测结果，所有620处对象的材料已转交城市环境控制与质量管理局以采取相应措施。
+——2026年非法建筑罚款总额为7431.55万坚戈。已就52处对象向法院提起诉讼，其中31处已作出判决。截至2026年7月1日，法院已就12处建筑对象作出拆除判决。发现非法对象和监督遵守城市建设要求的工作将继续进行。专家们计划特别关注预防施工中的违规行为并创造安全的城市环境。——建筑与城市规划管理局表示。
+11个月内，奇姆肯特市投入使用住房112.9481万平方米。这约占年度计划（140.8万平方米）的80%。
+八家建筑公司获得了吸引共享建设资金的许可。其中包括BAZIS-A、Nova City Development、BI Development Astana、“Otay-Stroy”、SDN Construction等开发商。
+该市还在继续规范户外广告的放置。目前奇姆肯特市共有202块独立式LED屏幕。其中152块为垂直式，25块为拱形，22块为水平式，另有3块巨型广告牌。另有66块LED屏幕放置在建筑物外墙上。
+——11个月内共发放了67份户外广告放置许可文件。该领域的纳税人数为1800人。税收收入达到12亿坚戈，年度计划为15亿坚戈。——管理局补充道。
+自年初以来，通过e-Otinish系统共收到7650份公民申请。电子文件流转系统中登记了4803份 incoming 和3402份 outgoing 信件。共有15855份文件经过该部门。工作的很大一部分是提供公共服务。
+——今年11个月内，该局提供了40809项国家服务。其中包括：草图方案审批、为编制建设和改造项目提供原始材料、明确不动产对象地址以及变更土地用途等。——该部门指出。
+此前，</div>
+<ul>
+<li>奇姆肯特发现620处非法建筑，罚款7431.55万坚戈</li>
+<li>法院已判决拆除31处非法建筑，其中12处已执行</li>
+<li>11个月住房投入使用112.95万平方米，完成年计划80%</li>
+<li>8家建筑公司获准吸引共享建设资金</li>
+<li>户外广告税收12亿坚戈，年计划完成80%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次大规模清查非法建筑彰显哈国地方治理趋严，短期或抑制违规开发，但规范市场利于建筑业健康发展；住房建设进度良好，共享资金许可制度保障购房者权益；户外广告税收接近目标，反映城市管理精细化。整体对哈国地方政治经济影响偏正面，强化法治与城市安全。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/opit-astani-po-razvitiyu-umnogo-goroda-masshtabiruyut-na-ves-kazahstan-804ff302" target="_blank">阿斯塔纳智慧城市发展经验将推广至哈萨克斯坦全国</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/09 01:20<span class="source-link"><a href="https://www.inform.kz/ru/opit-astani-po-razvitiyu-umnogo-goroda-masshtabiruyut-na-ves-kazahstan-804ff302" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与阿联酋签署协议，成立合资企业推广智慧城市技术。该合作结合Presight的人工智能经验与NITEC的数字基础设施能力，将创建统一城市管理平台，整合交通、安全等数据。阿斯塔纳跻身全球50个智慧城市，其经验将推广至全国。副总理马迪耶夫表示，这将助力城市基础设施数字孪生和资源管理效率提升。合资企业还计划开发新技术并进入国际市场。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">文件是在国家元首卡西姆-若马尔特·托卡耶夫与阿拉伯联合酋长国总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬会晤期间签署的。
+该伙伴关系将结合Presight在人工智能领域的经验与NITEC在哈萨克斯坦数字基础设施发展方面的能力。
+该合资企业还将使哈萨克斯坦能够开发新的智慧城市技术，并有望进入国际市场。
+图片：Akorda
+优先方向之一将是创建一个统一的城市基础设施管理数字平台。它将整合交通、公共安全和城市服务运行的数据。地方政府（阿基马特）可以利用该平台解决自身任务，并随着城市发展接入新服务。
+——哈萨克斯坦今天已经展示了数字化转型的具体成果。阿斯塔纳跻身全球50个智慧城市之列，这证实了我国在发展数字解决方案方面的巨大潜力。国家元首在致哈萨克斯坦人民的国情咨文中指出了引入城市基础设施数字孪生、提高城市资源管理效率以及形成安全舒适城市环境的重要任务，——哈萨克斯坦共和国副总理——人工智能和数字发展部长扎斯兰·马迪耶夫指出。
+据他介绍，结合Presight的国际经验和NITEC的国内能力，将能够推广在阿斯塔纳经过验证的解决方案，并将数字化转型的成功经验传播到哈萨克斯坦其他城市和地区。
+——AstanaSmartCity为Presight与哈萨克斯坦的长期合作奠定了坚实基础。与NITEC成立合资企业开启了这一合作的新阶段。我们的共同目标是使哈萨克斯坦成为智慧城市技术开发中心之一，这些技术在国际市场上需求旺盛，——Presight首席执行官托马斯·普拉莫特达姆指出。
+Presight是一家上市公司，其股票在阿布扎比证券交易所（ADX）交易。控股权属于G42控股公司。公司专门从事人工智能平台的开发和实施，用于管理基础设施、金融</div>
+<ul>
+<li>哈阿签署协议成立合资企业推广智慧城市技术</li>
+<li>结合Presight人工智能与NITEC数字基础设施能力</li>
+<li>创建统一平台整合交通、安全等城市数据</li>
+<li>阿斯塔纳跻身全球50个智慧城市，经验将推广全国</li>
+<li>合资企业计划开发新技术并进入国际市场</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该合作将加速哈萨克斯坦数字化转型，提升城市管理效率，并借助阿联酋技术增强人工智能能力。经济上促进数字基础设施投资，外交上深化哈阿关系，矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/akimov-privlekli-kotvetstvennosti-zasostoyanie-dorog-vaktyubinskoy-oblasti-bb45dac3" target="_blank">阿克托别州官员因道路状况被追责</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/09 00:58<span class="source-link"><a href="https://www.inform.kz/ru/akimov-privlekli-kotvetstvennosti-zasostoyanie-dorog-vaktyubinskoy-oblasti-bb45dac3" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿克托别州自年初以来开展2000多次道路检查，发出1700多份整改通知。369名官员和法人被追究行政责任，包括20名各级行政长官和11名“哈萨克公路”官员。全国范围内1000名官员因道路养护不当受罚，含487名区村行政长官和345名“哈萨克公路”负责人，另有4起刑事调查。检查后安装更新1000多个道路标志，启用6个行人信号灯及自动测速系统。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：阿克托别州道路状况问责地方行政长官
+
+自年初以来，阿克托别州已对道路进行了2000多次检查。优先事项是安装和更新道路标志，以及修复坑洼和路面凹陷。警方发出了1700多份整改通知，责令消除发现的缺陷。
+
+——因未履行道路养护要求，369名官员和法人被追究行政责任。除20名各级行政长官外，还包括“哈萨克公路”国家公司阿克托别州分支机构的11名官员。对此类违法行为仅规定了行政罚款。此外，因未执行根据《行政违法行为法典》第462条第3款发出的整改通知，8名官员和法人被追究责任。其中包括2个法人、“哈萨克斯坦铁路”国家公司阿克托别分支机构的4名官员和地方执行机构的2名官员，——阿克托别州警察局新闻处通报。
+
+检查后，该地区安装和更新了1000多个道路标志，并投入使用6个带呼叫按钮的行人信号灯。在阿克托别市的一个十字路口，为保障交通安全设置了电子信息板。城外公路上启用了平均速度自动监控系统，安装了激光投影仪和事故及危险路段警告标志。道路照明、学校周边区域围栏以及在人行横道设置附加标志的工作仍在继续。
+
+今年全国因道路养护不当已处罚1000名官员。具体而言，487名区和村行政长官以及345名“哈萨克公路”分支机构负责人被追究责任。此外，正在对4起道路养护不当事实进行刑事调查。</div>
+<ul>
+<li>阿克托别州2000多次道路检查，1700多份整改通知</li>
+<li>369名官员和法人被追责，含20名行政长官</li>
+<li>全国1000名官员受罚，487名区村行政长官在列</li>
+<li>安装更新1000多个道路标志，启用6个行人信号灯</li>
+<li>4起道路养护不当事实正进行刑事调查</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">强化地方官员道路养护问责，改善交通安全；行政罚款增加地方财政压力，推动公路基础设施维护；全国性追责显示中央对地方治理的监督加强，可能影响地方官员考核与投资环境。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zai84-af20921b/" target="_blank">哈萨克斯坦计划在水务领域吸引84亿美元投资</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 00:24<span class="source-link"><a href="https://cn.inform.kz/news/zai84-af20921b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦在阿布扎比联合国水事会议期间加入世界银行“水资源前瞻”倡议，并制定《水资源契约》，计划2027-2030年吸引84亿美元投资。合作聚焦三个方向：到2030年改善700万人供水卫生服务；将灌溉水损率从47%降至25%，修复14700公里渠道，扩大节水面积至130万公顷；保护巴尔喀什湖、恢复北咸海蓄水量至270亿立方米，水资源再利用率提至28%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">在阿布扎比举行的联合国水事会议期间，哈萨克斯坦水资源和灌溉部部长努尔詹·努尔吉格托夫出席了加入世界银行集团的全球倡议——“水资源前瞻”（Water Forward）的正式仪式。
+加入该倡议，旨在落实国家元首关于保障国家水安全、实现水利基础设施现代化以及合理利用水资源的各项指示。
+作为这项倡议的一部分，哈萨克斯坦水资源与灌溉部、战略规划与改革署以及工业与建设部与世界银行合作，制定了《哈萨克斯坦共和国水资源契约》。该文件概述了2027-2030年期间的关键合作领域，并整合了国际合作伙伴提供的资金、分析和技术支持工具。
+该协议以2025年通过的新《水法》和《哈萨克斯坦共和国2024-2030年水资源管理系统发展构想》为依据。该文件概述的一项关键目标是到2030年吸引约84亿美元的投资。这些资金将用于水资源管理和公用设施基础设施的现代化改造、节水和数字化技术的推广应用、提高水资源管理效率以及保护水生生态系统。
+根据该协议，合作主要在以下三个领域展开：
+第一个方向是“以人为本的水”。这项倡议着重于供水和卫生基础设施的现代化改造，提升公用事业服务的质量和可靠性，推广数字化技术，并提高供水机构的运营效率。到2030年，该计划旨在确保城乡居民都能充分获得集中式供水服务，并改善约700万人的饮用水和污水处理服务质量。
+第二个方向是“水资源促进粮食生产”。重点优先事项包括灌溉基础设施现代化、推广节水技术、实现水表计量和配水的数字化，以及提高农业用水效率。
+到2030年，该计划旨在将灌溉渠道的水损率从47%降低到25%，重建和修复总长约14700公里的灌溉渠道，将节水技术应用面积扩大到130万公顷，并增加27.5亿立方米的水库蓄水量。
+第三个方向是“地球之水”。该领域涵盖水资源管理系统的改进、跨界水资源合作的加强、洪水和干旱预报系统的开发以及水生生态系统的保护。巴尔喀什湖的保护和北咸海的恢复被列为优先事项。到2030年，该计划的目标是将北咸海的蓄水量增加到270亿立方米，并将各经济部门的水资源再利用率提高到28%。
+总体而言，《水协议》的实施有助于加强哈萨克斯坦水和粮食安全，提高人民生活质量，增强经济对气候变化的抵御能力，进一步扩大水领域国际合作。</div>
+<ul>
+<li>哈国加入世行“水资源前瞻”倡议，制定2027-2030年水资源契约。</li>
+<li>目标到2030年吸引84亿美元投资，用于水利现代化和数字化。</li>
+<li>三大合作方向：以人为本的水、水资源促进粮食生产、地球之水。</li>
+<li>具体目标包括改善700万人供水、灌溉水损率降至25%、北咸海蓄水270亿立方米。</li>
+<li>契约依据2025年新《水法》和2024-2030年水资源管理发展构想。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将提升哈国水安全与粮食安全，改善民生，增强气候韧性；吸引84亿美元外资促进基础设施现代化；深化与世行及国际伙伴合作，增强外交影响力；水资源再利用和生态保护有助于矿产开发用水可持续性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/guo-978d7415/" target="_blank">托卡耶夫总统授予塔斯马哈穆别托夫“祖国”勋章</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 20:46<span class="source-link"><a href="https://cn.inform.kz/news/guo-978d7415/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫授予伊曼哈利·塔斯马哈穆别托夫“祖国”勋章。塔斯马哈穆别托夫1956年12月9日生于阿特劳州，1979年毕业于乌拉尔师范学院。历任共青团中央第一书记、总统助理、副总理、总理（2002-2003）、国务秘书、总统办公厅主任，以及阿拉木图市市长（2004年12月-2008年4月）和阿斯塔纳市市长（2008年4月-2014年10月）等职。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫总统授予塔斯马哈穆别托夫“祖国”勋章
+正文:
+伊曼哈利·塔斯马哈穆别托夫（Иманғали Тасмағамбетов）1956年12月9日出生于阿特劳州。
+1979年毕业于乌拉尔师范学院地理理科系地理与生物专业；
+1989-1991年，担任哈萨克斯坦共青团中央书记处第一书记；
+1991年任哈萨克斯坦青年事务国家委员会主席；
+1993-1995年，哈萨克斯坦总统助理；
+1995-1997年，哈萨克斯坦副总理，并在1997年兼任教育和文化部部长；
+1997-1998年，哈萨克斯坦总统办公厅主任；
+1998年担任哈萨克斯坦总统第一助理；
+1999年-2000年，阿特劳州州长；
+2000年12月-2002年，哈萨克斯坦副总理；
+2002年-2003年，哈萨克斯坦总理；
+2003-2004年，哈萨克斯坦国务秘书；
+2004年，哈萨克斯坦总统办公厅主任；
+2004年12月-2008年4月，阿拉木图市市长；
+2008年4月-2014年10月，阿斯塔纳市市长；</div>
+<ul>
+<li>托卡耶夫授予塔斯马哈穆别托夫“祖国”勋章</li>
+<li>塔斯马哈穆别托夫生于1956年12月9日，阿特劳州人</li>
+<li>1979年毕业于乌拉尔师范学院地理生物专业</li>
+<li>历任总理、总统办公厅主任、两直辖市市长等要职</li>
+<li>2002-2003年任哈萨克斯坦总理</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举彰显对资深政治家的认可，有助于凝聚精英共识，维护政治稳定；塔氏经济治理经验或间接影响经济政策；其地方治理背景可能强化中央与地方协调，对外交和矿产格局无直接显著影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/jiangyu2027nianqishiyeyongdifen-fa79eea0/" target="_blank">哈萨克斯坦将于2027年起实施农业用地分配新规</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 16:40<span class="source-link"><a href="https://cn.inform.kz/news/jiangyu2027nianqishiyeyongdifen-fa79eea0/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦将于2027年起对农业用地有偿临时使用权（租赁）竞标全面实行电子化，通过国家财产登记簿门户网站组织实施，以提高透明度和公正性。该修订基于2025年国情咨文落实计划。哈土地改革历经1991年《土地改革法》、2003年《土地法典》等阶段，2016年起暂停向私人出售农地（延至2031年底），2021年禁止向外国公民及外资企业提供农地。电子竞标是农工综合体数字化转型的重要举措。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">此次《土地法典》修订，是根据国家元首2025年国情咨文落实全国行动计划的相关安排作出的。
+按照新规，农民或农场主经营体开展农业生产所需土地的有偿临时使用权（租赁）竞标，将全部以电子方式进行。为此，相关部门计划通过与国家信息系统互联互通的国家财产登记簿门户网站组织实施。
+电子化竞标将提高土地分配过程的透明度和便利性，为所有申请者提供统一的参与条件，并使决策过程更加客观公正。由此，作为农工综合体重要资源之一的土地分配，也将逐步纳入现代化数字管理体系。
+独立35年来，哈萨克斯坦的土地关系改革经历了漫长而深刻的转型。从农业用地去国有化、改组苏联时期的农业经营体系，到逐步建立现代土地资源管理的法律框架，哈萨克斯坦走过了一个复杂的改革过程。
+土地改革始于1991年通过的《土地改革法》。该法为集体农庄和国营农场的改组、农业经营新模式的建立创造了条件，同时首次从法律层面明确了土地使用者的权利和义务，为农业多种所有制经济的发展以及农村个体经营活动的兴起奠定了基础。
+2003年《土地法典》的通过，是土地改革进程中的又一个重要节点。该法典确立了土地有偿使用原则，规定了土地地块的地籍评估、买卖和抵押等机制，并明确了国有土地通过拍卖和竞标方式出让的程序，为土地市场发展和提高农业用地的经济效益提供了必要的法律依据。
+此后，哈萨克斯坦土地政策继续向纵深推进，并将维护国家利益、保护战略资源和保障国家粮食安全作为优先方向。
+2016年起，哈萨克斯坦暂停将农业用地出售给私人，相关禁令此后多次延长，目前期限已延至2031年12月31日。2021年，哈萨克斯坦又通过立法，全面禁止向外国公民、无国籍人士、外国法人以及有外资参与的本国企业提供农业用地。
+此外，法律还对农业用地转租作出限制，并规定了单一主体可使用土地的面积上限。这些措施旨在防止土地资源过度集中于少数人手中，强化土地使用者的责任意识，推动土地得到合理利用。
+与此同时，哈萨克斯坦逐步建立起支持农工综合体发展的综合性法律制度。除《土地法典》外，国家还陆续通过了《水法典》《森林法典》，以及涉及农工综合体和农村地区发展、良种畜牧业、粮食市场、种植业保险、农村用水户消费合作社运营、野生动物保护与繁育、食品安全等领域的专项法律。
+上述各个阶段的改革，为农业持续发展、自然资源合理利用和国家粮食安全提供了必要的制度保障。
+回顾独立35年来的历程，哈萨克斯坦从1991年启动土地关系改革，一步步走到2027年全面实行农业用地电子化分配。通过逐步完善相关法律法规，国家建立起一套土地管理制度，其核心是维护国家利益、推动土地得到合理利用，并为本国农业生产者创造平等的发展机会。
+转向电子竞标，将成为农工综合体数字化转型的又一重要举措。这不仅有助于提高土地这一重要战略资源的管理透明度，也将进一步提升土地分配工作的整体效率。</div>
+<ul>
+<li>2027年起农业用地租赁竞标全部电子化</li>
+<li>通过国家财产登记簿门户网站组织实施</li>
+<li>电子竞标提高透明度与决策公正性</li>
+<li>2016年起暂停向私人出售农地延至2031年</li>
+<li>2021年立法禁止向外国公民及外资企业提供农地</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">电子化分配提升土地管理透明度与效率，推动农工综合体数字化转型；强化国家利益和粮食安全优先方向，限制外资和土地集中，对哈国农业经济、数字治理及矿产以外的土地资源格局产生规范效应。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/quanmianjinli-2027nianjiangdingguojia-cb905aa4/" target="_blank">哈萨克斯坦全面推进水资源综合治理 2027年将制定国家总规划</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 15:36<span class="source-link"><a href="https://cn.inform.kz/news/quanmianjinli-2027nianjiangdingguojia-cb905aa4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦水利和灌溉部正编制八大流域水资源规划，并计划2027年启动《水资源综合管理总规划》。根据《2030年前水资源管理系统发展构想》，将新建42座、改造37座水库，新增库容约40亿立方米；改造1.45万公里渠道，将输水损耗率从50%降至25%。农业节水灌溉面积到2030年扩至130万公顷，年节水22亿立方米。总投资3.2万亿坚戈，并引入国际金融机构资金约2.1万亿坚戈。同时加强跨境水资源合作与人才培养。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">阿尔达姆扎罗夫指出，在气候变化背景下，提前科学评估各地区未来水资源可获量至关重要。目前，水利和灌溉部正加紧完成八大流域的水资源保护与利用规划编制工作，明确各流域未来15年的供水保障水平及国民经济各行业用水优先序，并制定缓解水资源短缺、降低洪涝与干旱风险的系统性举措。
+他表示，流域规划对水电事业发展同样具有重要意义。此前在克孜勒奥尔达市举行的国家库鲁尔泰第五次会议上，国家元首指示全面评估全国实际水电潜力并绘制《哈萨克斯坦水能资源地图》。水利和灌溉部已在流域规划编制过程中梳理出具备水电开发潜力的河段，并将相关数据移交能源部用于地图绘制。
+据介绍，2027年哈萨克斯坦将在八大流域规划基础上启动编制《水资源综合管理总规划》，整合各流域研究成果，构建统一的国家水安全保障模型，使各地区及各经济行业的发展规划与实际水资源承载能力相匹配。
+围绕增加蓄水与减少输水损耗两大核心任务，根据《2030年前水资源管理系统发展构想》，哈萨克斯坦规划新建42座水库、改造37座现有水库。其中，新建水库预计可新增蓄水能力最高达26亿立方米，改造现有水库可增加约15亿立方米，到2030年全国水库总库容将新增约40亿立方米，有效留存春季融雪径流以应对用水高峰。
+数据显示，2024至2025年全国已完成5座水库及8座其他水利工程改造。今年，突厥斯坦州卡拉库伊斯水库已竣工，拜德别克阿塔水库建设进入收尾阶段；另有13座新建水库正在开展项目设计文件编制，科克萨赖反调节水库、卡拉奥泽克、大乌津及阿克莫拉水库招标程序接近尾声，8座水库的改造招标文件也在准备中。
+在输水渠道改造方面，过去七年哈萨克斯坦已改造渠道逾7000公里。目前，总长超4600公里的746条渠道正在施工，今年将完成964公里改造任务，其中包括巴甫洛达尔州“额尔齐斯—乌斯片卡”干渠改造工程，首期即可新增约7000公顷灌溉耕地。到2030年，全国计划现代化改造约1.45万公里渠道，将输水损耗率从50%降至25%，预计通过渠道改造和自动化控制可节约高达20亿立方米水资源。
+资金保障方面，水务领域发展总投资规模达3.2万亿坚戈，其中多个大型基建项目积极引入国际金融机构资金。目前与国际金融机构在建及规划项目总金额约2.1万亿坚戈，2028年起还将探讨吸引约1万亿坚戈国际投资。伊斯兰开发银行已启动项目融资施工；世界银行、欧洲复兴开发银行、欧亚开发银行及亚洲开发银行参与的新项目计划在获得国家担保后于2027年启动融资。
+农业作为用水大户是节水工作的重中之重。今年灌溉季，哈萨克斯坦共向130万公顷农田供水116亿立方米。为加快推广高效节水技术，国家将相关投资补贴比例由50%提高至80%。预计到今年底，全国节水灌溉面积将新增15.9万公顷，达到70.2万公顷，年均节水约11亿立方米；到2030年，节水灌溉总面积计划扩大至130万公顷，年节水量增至22亿立方米。
+2027年灌溉季备耕期间，水利和灌溉部将根据预测来水量为各地区核定用水限额，各地政府将据此联合农业部统筹安排播种面积与作物结构。
+在工业领域，根据《水法典》规定，大型企业须分阶段向循环供水和重复用水系统转型。目前已有122家用水企业采用此类系统；在需转型的328家企业中，截至12月1日已有261家获批转型方案。通过推行工业循环与重复用水，预计到2030年工业取水量将减少17亿立方米。此外，居民生活领域每年也可节约用水约2.6亿立方米。
+阿尔达姆扎罗夫介绍，哈萨克斯坦约44%的地表水资源形成于境外，部分流域这一比例高达70%至90%。为此，哈方持续加强与周边国家的跨境水资源条约法律机制与联合委员会工作。
+目前，哈中两国正持续推进水资源分配谈判；哈俄已启动跨境水体保护与利用联合工作；哈萨克斯坦与乌兹别克斯坦签署的《跨境水体联合管理与合理利用协定》已于今年正式生效。作为落实该协定的务实举措，双方正推进水文计量自动化，实现跨境来水数据在线实时比对。
+在德国国际合作机构（GIZ）支持下，哈乌双方计划于首期对10座跨境水文站（哈方5座、乌方5座）实施自动化改造，预计2027年2月完工，二期再改造10座水文站的方案也正在研究中。此外，拯救咸海国际基金执行委员会在11月27日会议上决定在锡尔河流域引入自动化水文计量系统，塔吉克斯坦也将参与其中。
+据水利和灌溉部评估，到2030年全国水务行业仍需补充3000余名专业人才。目前，全国13所高校和10所职业学院共有4386名水利专业在读学生。过去两年，参加生产实习的学生人数从82人增至929人，3272名行业在职人员完成技能提升培训（其中629人赴海外深造）；今年共有1442名员工参加进修，其中逾130名专家在12个国家接受了国际培训。
+同时，国家已批准9项新职业标准，另有7项修订标准待批，2027年将制定新版行业资格框架并联合企业与高校更新人才培养方案。在薪酬激励方面，过去三年国有企业“哈萨克水利”（Қазсушар）员工平均工资增长逾一倍，达到32.6万坚戈。</div>
+<ul>
+<li>2027年启动国家水资源综合管理总规划，构建统一水安全模型。</li>
+<li>新建42座、改造37座水库，2030年新增库容约40亿立方米。</li>
+<li>改造1.45万公里渠道，输水损耗率从50%降至25%。</li>
+<li>节水灌溉面积2030年达130万公顷，年节水22亿立方米。</li>
+<li>总投资3.2万亿坚戈，国际金融机构项目约2.1万亿坚戈。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该规划将提升哈国水资源安全与农业灌溉效率，缓解跨境水依赖风险；大规模基建引入国际融资，利好经济与外交合作；水电潜力梳理助力能源结构优化，但需关注资金落实与人才缺口。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/guogong-4edd64f8/" target="_blank">哈萨克斯坦批准《联合国打击网络犯罪公约》</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 15:14<span class="source-link"><a href="https://cn.inform.kz/news/guogong-4edd64f8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫签署法律，批准《联合国打击网络犯罪公约》。该公约旨在加强打击网络犯罪领域的国际合作，促进电子形式证据的交换。法律全文将在官方媒体上公布。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">消息称，托卡耶夫签署了《哈萨克斯坦共和国关于批准〈联合国打击网络犯罪以及为打击利用信息通信技术系统实施的某些犯罪并共享严重犯罪电子证据而加强国际合作公约〉的法律》。
+该公约旨在加强打击网络犯罪领域的国际合作，促进电子形式证据的交换。
+法律全文将在官方媒体上公布。</div>
+<ul>
+<li>托卡耶夫签署批准联合国打击网络犯罪公约的法律</li>
+<li>公约旨在加强国际合作打击网络犯罪</li>
+<li>公约促进电子形式证据的交换</li>
+<li>法律全文将在官方媒体公布</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该批准提升哈萨克斯坦打击网络犯罪的国际合作能力，有利于电子证据交换，对政治安全和经济数字化有积极影响，外交上展现合作姿态，矿产领域影响间接。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/jiyushenggongchangmingdoufafang-b5d1e5dc/" target="_blank">桥梁、新机场与生态公园：阿斯塔纳新任市长明确首都发展优先方向</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 14:56<span class="source-link"><a href="https://cn.inform.kz/news/jiyushenggongchangmingdoufafang-b5d1e5dc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿斯塔纳新任市长纳勒巴耶夫召开会议，明确首都发展优先方向，聚焦基础设施现代化、交通体系完善、社会民生设施建设及公共服务提升。会议重点推进“代际传承”大桥、“冬不拉”宫、“永恒之国”宫、“共和国”宫、“水中心”生态公园和新机场等标志性工程，要求制定时间表并落实责任。2027年将实施51个道路项目，改造41条街道共69公里；2026年底前启动13个教育设施建设新增5.2万个学位，2027年完成23个教育设施新增7万个学位。同时收紧新建住宅配套要求，推动轻轨二期投运，引入人工智能和“智慧城市”系统优化治理，2027年建成新围产中心并加强社区医院建设。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">市执法机构主要负责人、副市长、各区区长，以及市属各局、驻市地方机构和下属事业单位负责人出席会议。会议重点围绕落实哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫关于推动首都进一步发展的重要指示进行了深入研究部署。
+当前首都工作议程的核心任务包括推进基础设施现代化改造、完善道路交通体系、加快社会民生设施建设、提升城市公共服务质量以及高效回应市民诉求。
+会议特别聚焦总统亲自部署的重大标志性工程，包括“代际传承”（Urpaqtar Sabaqtastygy）大桥、“冬不拉”（Dombyra）宫、“永恒之国”（Mangilik El）宫和“共和国”（Respublika）宫、“水中心”（Su Ortalygy）生态公园以及新机场建设项目。纳勒巴耶夫要求制定明确的时间表并落实具体责任领导，确保上述项目按期高质量竣工。
+在能源保障方面，市长强调，必须确保居民住宅及社会设施的供热和供电持续稳定、不间断。他表示，一旦发现管网负荷不足或存在安全事故隐患，必须第一时间采取果断措施加以消除。
+拓展与周边郊区居民点的交通联通也被列为重要任务之一。为此，阿斯塔纳市政府将与阿克莫拉州政府加强协同联动，重点推进轻轨（LRT）线路与郊区及市内公交线路的无缝衔接，实现市民跨交通方式便捷换乘，并推行统一票务支付系统。
+会议还要求确保轻轨二期工程按计划时间节点顺利投运，并对施工进度实施严格监管。
+在道路建设方面，会议公布了具体建设计划：2027年首都将实施51个道路建设项目，对总长69公里的41条街道进行中修；同时启动配套工程，全面保障在建“共和国宫”周边的交通通达能力。
+根据国家元首指示，卡班拜巴特尔大街双层立体道路项目须于2026年内完成勘察设计，并于2027年正式开工建设。
+在教育领域，市长将缓解中小学学位紧缺作为首要任务。他表示，2026年底前，阿斯塔纳将在“全民建设”计划框架下启动13个教育设施建设，新增5.2万个学位；2027年须全面完成23个教育设施建设任务，新增7万个学位。
+他要求，每所新建学校的设计概算文件编制、用地划拨及市政管网接入均须严格按施工进度推进，现代化学科教室配备及师资力量保障也必须在项目竣工前落实到位。
+同时，首都将进一步收紧新建住宅项目的配套准入要求：在居民正式入住新房前，配套学校和社区医院必须全面竣工，周边进出道路及公共交通线路须具备通车运营条件。
+针对产业人才需求，市政府将联合教育机构及工商界共同制定紧缺专业目录，推动职业院校人才培养方案和国家教育订单与企业用人需求精准对接。
+在政务服务与数字化治理方面，会议要求市民每一项诉求都必须形成具体解决方案并反馈办理结果，最大限度压缩响应时限。市长指示研究在“iKomek”市民服务系统中引入人工智能工具，实现诉求自动分类归集、快速派单至责任单位以及精准识别高频重复投诉。
+此外，城市建设、市政管网、公共交通及市民诉求等数据将被整合纳入统一的“智慧城市”（Smart City）生态系统。通过大数据分析，提前预警管网负荷过重区域、公交运力不足线路以及民生投诉集中领域。
+在医疗卫生领域，提升医疗服务质量与可及性被确定为核心任务。随着首都人口持续增长，各级医院和社区诊所接诊压力不断加大。为此，阿斯塔纳将于2027年建成投用一座新的围产中心；目前，一座新建综合医院正在加紧施工，明年还将启动两所城市社区医院建设。同时，医疗领域将积极引入人工智能和现代数字化解决方案，以提高诊断准确率、实现疾病早筛早诊并减轻医务人员行政负担。</div>
+<ul>
+<li>推进“代际传承”大桥、新机场等标志性工程，明确时间表和责任领导</li>
+<li>2027年实施51个道路项目，改造41条街道共69公里</li>
+<li>2026年底前新增5.2万个学位，2027年新增7万个学位</li>
+<li>收紧新建住宅配套要求，学校医院须与住宅同步竣工</li>
+<li>引入人工智能和“智慧城市”系统，提升政务和医疗效率</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该规划将改善阿斯塔纳基础设施和民生服务，缓解学位与医疗压力，提升城市治理数字化水平；同时通过交通联通和统一票务强化与阿克莫拉州协同，促进区域一体化，但需关注财政投入与执行效率。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(8 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-predstavil-strategiyu-digital-qazaqstan-v-berline-1dcecfe9" target="_blank">哈萨克斯坦在柏林推介“数字哈萨克斯坦”战略</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/09 06:58<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-predstavil-strategiyu-digital-qazaqstan-v-berline-1dcecfe9" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦在柏林展示“Digital Qazaqstan”战略，哈驻德大使翁扎诺夫和德国经济东方委员会总经理哈姆斯致辞，人工智能和数字发展第一副部长科尼亚什金在线介绍数字化转型方向。会议举行人工智能、数字技术和电子政务小组讨论，交流数字项目经验，探讨两国在数字化和AI领域合作前景。此前总统托卡耶夫在柏林哈德商业论坛表示将扩大AI和数字技术合作，发展数据中心基础设施并联合开发工业、能源和物流AI解决方案。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦在柏林展示“Digital Qazaqstan”战略
+
+正文：
+活动参与者包括国家机关代表、领先的IT和电信公司代表、技术和专家界代表，以及哈萨克斯坦和德国的商界人士。
+哈萨克斯坦大使努尔兰·翁扎诺夫和德国经济东方委员会总经理米夏埃尔·哈姆斯致欢迎辞。他们强调了发展哈萨克斯坦-德国合作以及扩大数字技术和创新领域互动的重要性。
+哈萨克斯坦共和国人工智能和数字发展第一副部长罗斯季斯拉夫·科尼亚什金在线作了题为“Digital Qazaqstan战略”的报告。他介绍了国家数字化转型的主要方向、数字经济发展和引入现代技术解决方案的优先事项。
+会议的核心活动是题为“人工智能、数字技术和电子政务：现代国家管理体系中的数字经济——哈萨克斯坦和德国商业与公民的新机遇”的小组讨论。
+与会者讨论了人工智能的发展、数字技术在政府管理中的引入、电子政务系统的完善以及数字经济机遇的扩大。
+特别关注了创新解决方案的实际应用、国家机关与科技公司的互动以及哈萨克斯坦和德国在信息技术领域的合作前景。
+此外，与会者还交流了数字项目实施经验，并讨论了人工智能在提高政府服务效率和为企业创造新机遇方面的作用。会议还单独审议了技术创业发展前景和加强两国公司间伙伴关系的问题。
+会议确认了哈萨克斯坦和德国在扩大数字化、人工智能和现代信息技术领域合作方面的相互兴趣。
+此前，哈萨克斯坦总统卡瑟姆-若马尔特·托卡耶夫在柏林举行的哈萨克斯坦-德国商业论坛上表示，打算扩大两国在人工智能和数字技术领域的合作。当时谈到的是发展数据中心基础设施以及联合开发用于工业、能源和物流领域的人工智能解决方案。</div>
+<ul>
+<li>哈萨克斯坦在柏林展示Digital Qazaqstan战略</li>
+<li>第一副部长科尼亚什金介绍数字化转型优先方向</li>
+<li>小组讨论聚焦AI、数字技术和电子政务</li>
+<li>哈德确认扩大数字化和AI领域合作意愿</li>
+<li>托卡耶夫此前表示联合开发工业AI解决方案</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，此举推动数字经济和电子政务发展，吸引德国技术投资，提升AI在工业、能源和物流领域应用，强化哈德经济外交纽带，助力经济多元化和数字化转型。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/jiatrippyuzhongjiannengshixianjiangjing-0ce82c49/" target="_blank">专家：TRIPP路线与“中间走廊”若能实现交汇，将加强经贸联系</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 00:58<span class="source-link"><a href="https://cn.inform.kz/news/jiatrippyuzhongjiannengshixianjiangjing-0ce82c49/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>专家穆卡舍娃向哈通社表示，三年前提出的和平十字路口项目（TRIPP）旨在扩大运输贸易合作、开放南高加索封闭边界，对哈萨克斯坦意义重大，可能与“中间走廊”相连，若交汇将加强经贸联系。美国、阿塞拜疆和亚美尼亚已启动三方技术工作组；亚美尼亚总统11月12日批准了与美国的战略合作框架协议；阿塞拜疆总统称本国路段已完成80%工程。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 专家：TRIPP路线与“中间走廊”若能实现交汇，将加强经贸联系
+正文:
+- 和平十字路口项目的主要目的是扩大运输和贸易经济合作，开放南高加索地区的封闭边界。该倡议是三年前提出的，现在才付诸实践。这一倡议对哈萨克斯坦来说意义重大。因为我们有兴趣扩大欧亚地区的交通网络。同时TRIPP项目对于我国来说非常重要。它可能与中间走廊相连。如果这两条走廊相交，就会为加强贸易和经济联系开辟道路。-穆卡舍娃向哈通社记者说。
+据此前报道，为加快推进“特朗普国际和平与繁荣之路”（TRIPP）项目，美国、阿塞拜疆和亚美尼亚三国政府已启动三方技术工作组的相关工作。
+亚美尼亚总统瓦哈根·哈恰图良11月12日签署批准了《亚美尼亚与美国在TRIPP项目框架下的战略合作框架协议》法案。
+阿塞拜疆总统伊利哈姆·阿利耶夫1日在白宫会见美国总统唐纳德·特朗普时表示，该国已完成TRIPP项目本国路段80%的工程。</div>
+<ul>
+<li>TRIPP项目旨在开放南高加索边界，扩大运输贸易合作</li>
+<li>哈萨克斯坦有兴趣扩大欧亚交通网络，TRIPP与中间走廊可能相连</li>
+<li>美阿亚三国启动三方技术工作组推进TRIPP项目</li>
+<li>亚美尼亚总统11月12日批准与美国的TRIPP框架协议</li>
+<li>阿塞拜疆已完成TRIPP本国路段80%的工程</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">若TRIPP与中间走廊交汇，将提升哈萨克斯坦作为欧亚过境枢纽的地位，促进出口多元化与矿产运输，增强其在大国博弈中的外交筹码，但需平衡俄罗斯与西方关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/waichanghuidashi-5dcd8063/" target="_blank">副外长会见阿曼驻哈大使</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 23:52<span class="source-link"><a href="https://cn.inform.kz/news/waichanghuidashi-5dcd8063/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副外长会见阿曼驻哈大使，双方重点讨论落实阿曼苏丹海赛姆·本·塔里克·阿勒赛义德2026年10月对哈国事访问期间达成的协议。双方强调加强经贸与投资合作，将发展交通联系作为重点领域，并愿共同支持文化、教育、科学和旅游举措，讨论近期联合活动计划，重申深化双边关系意愿。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">副外长会见阿曼驻哈大使
+
+会谈中，双方重点关注了阿曼苏丹海赛姆·本·塔里克·阿勒赛义德于2026年10月对哈萨克斯坦进行国事访问期间所达成协议的落实情况。
+双方强调了进一步加强经贸与投资合作的重要性。双方将发展两国间的交通联系确定为共同努力的重点领域，并强调应充分挖掘该领域的潜力。
+此外，双方表示愿共同支持文化、教育、科学和旅游领域的各项举措，以加强两国人民之间的友好纽带。
+最后，双方讨论了近期联合活动的计划，并重申了进一步加强哈萨克斯坦与阿曼关系的共同意愿。</div>
+<ul>
+<li>副外长会见阿曼大使，聚焦落实2026年10月阿曼苏丹国事访问协议</li>
+<li>双方强调加强经贸与投资合作的重要性</li>
+<li>交通联系被确定为共同努力的重点领域</li>
+<li>愿共同支持文化、教育、科学和旅游领域举措</li>
+<li>讨论近期联合活动计划，重申深化双边关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此会谈推动哈阿落实高层协议，促进经贸投资与交通互联，有助于哈国拓展海湾外交、吸引投资并优化矿产出口通道，增强区域经济合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/jiangcongzhongguo-b8c0406c/" target="_blank">哈萨克斯坦将首次从中国购买通信卫星</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 23:17<span class="source-link"><a href="https://cn.inform.kz/news/jiangcongzhongguo-b8c0406c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与中国长城工业集团签署协议，首次从中国采购通信卫星“KazSat-3R”。该项目为“交钥匙”工程，包括卫星研发、发射及地面控制设施建设。卫星由中国空间技术研究院基于先进平台制造，覆盖哈全境及周边国家，提供Ku频段固定通信服务，计划由长征四号火箭在西昌发射。这是中国首次向中亚出口通信卫星，标志着中哈航天合作新阶段。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦共和国人工智能和数字发展部航天委员会、中国国家航天局、中国航天科技集团公司、中国空间技术研究院及相关单位代表出席仪式。
+根据协议，中国长城工业集团将为哈萨克斯坦共和国空间通信中心实施“交钥匙”项目，将一颗卫星送入轨道。该项目包括通信卫星的研发、发射服务以及在哈萨克斯坦境内的空间通信中心建立用于卫星控制的地面技术基础设施。
+Фото: Жасанды интеллект және цифрлық даму министрлігі 该卫星由中国空间技术研究院（CAST）基于先进的航天平台设计并制造。依托这些技术能力，这颗通信卫星将覆盖哈萨克斯坦全境及周边国家，提供Ku频段的固定卫星通信服务。该卫星计划在西昌卫星发射中心由“长征四号”运载火箭发射升空。
+国家空间通信中心股份公司是哈萨克斯坦空间通信系统的运营商。“KazSat-3R”项目标志着哈萨克斯坦首次从中国采购通信卫星。经过招标程序，哈萨克斯坦方面决定与中国长城工业集团公司建立合作伙伴关系。这体现了哈萨克斯坦对中国卫星产品高质量品质的认可。
+“KazSat-3R”项目标志着中国首次向中亚市场出口通信卫星。此外，这也为哈萨克斯坦与中国在航天领域开启新阶段的合作铺平了道路。</div>
+<ul>
+<li>哈首次从中国采购通信卫星KazSat-3R</li>
+<li>长城工业集团实施交钥匙项目含地面设施</li>
+<li>卫星由CAST制造覆盖哈及周边提供Ku频段</li>
+<li>计划长征四号在西昌发射</li>
+<li>中国首次向中亚出口通信卫星</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治经济上提升哈通信自主与数字发展，深化中哈航天合作；外交上体现哈对华技术认可，拓展中亚市场；矿产格局无直接关联，但增强哈空间基础设施能力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/waichanghuidashi-220015b2/" target="_blank">哈萨克斯坦副外长会见梵蒂冈驻哈大使</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 21:54<span class="source-link"><a href="https://cn.inform.kz/news/waichanghuidashi-220015b2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副外长伊塞托夫会见梵蒂冈驻哈大使帕纳姆迪尔，向其颁发“哈萨克斯坦共和国议会成立30周年”纪念奖章，表彰其为加强双边关系所作贡献。双方讨论深化哈梵关系前景，重点聚焦“世界和传统宗教领袖大会”框架下合作，并提及今年10月在阿斯塔纳举行的第二届哈萨克斯坦-梵蒂冈研讨会及大会秘书处第24次会议成果。双方还探讨了人道主义、科学和文化领域合作，包括与梵蒂冈“耶稣圣婴”儿童医院、宗座图书馆和档案馆的合作。伊塞托夫向对方致以圣诞和新年问候。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦副外长会见梵蒂冈驻哈大使
+
+会谈中，副外长向梵蒂冈驻哈大使颁发了“哈萨克斯坦共和国议会成立30周年”纪念奖章，以表彰他为加强哈萨克斯坦与梵蒂冈之间的关系所作出的个人贡献。
+
+双方讨论了哈萨克斯坦与圣座之间关系进一步发展的前景，并重点关注了在“世界和传统宗教领袖大会”框架下的合作。此外，双方还提及了今年10月在阿斯塔纳举行的第二届哈萨克斯坦-梵蒂冈研讨会以及该大会秘书处第24次会议的相关成果。
+
+Фото: Сыртқы істер министрлігі 此外，双方还讨论了在人道主义、科学和文化领域开展合作的若干事项，包括与梵蒂冈“耶稣圣婴”（Bambino Gesù）儿童医院、宗座图书馆以及梵蒂冈档案馆的合作。
+
+最后，伊塞托夫向帕纳姆迪尔致以圣诞和新年节日问候，并祝愿他工作顺利。</div>
+<ul>
+<li>副外长向梵蒂冈大使颁发议会30周年纪念奖章</li>
+<li>双方重点讨论世界和传统宗教领袖大会框架下合作</li>
+<li>提及10月阿斯塔纳第二届哈梵研讨会及秘书处第24次会议</li>
+<li>探讨人道主义、科学文化合作，涉及梵蒂冈儿童医院等机构</li>
+<li>副外长向梵蒂冈大使致以圣诞和新年问候</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此会晤强化哈国作为跨宗教对话桥梁的国际形象，巩固与圣座外交关系，有助于提升哈国在宗教间和谐领域的软实力，并为医疗、文化等务实合作开辟空间，对政治外交有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/he5zhongyaowen-a4b828a7/" target="_blank">哈萨克斯坦和阿联酋签署5项重要文件</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 20:14<span class="source-link"><a href="https://cn.inform.kz/news/he5zhongyaowen-a4b828a7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与阿联酋在两国领导人见证下签署5项重要文件，涵盖服务贸易与投资协定、央行间“Jisr”平台主参与方地位协议、国家银行与“3ERA”公司及KASE的战略伙伴关系协议、交通部与Presight AI Kazakhstan Ltd.关于国家交通视频监控系统（HCBK）的投资协议，以及Presight AI Ltd.与National Information Technologies JSC成立合资企业的关键条款协议。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦和阿联酋签署5项重要文件
+正文:
+根据会谈结果，双方签署了5项重要文件。
+在两国领导人的见证下，双方代表团成员交换了以下国家间及部门间文件：
+1. 哈萨克斯坦共和国与阿拉伯联合酋长国关于服务贸易与投资的协定；
+2. 哈萨克斯坦共和国国家银行与阿拉伯联合酋长国中央银行之间关于“Jisr”（“桥梁”）平台主参与方地位的协议；
+3. 哈萨克斯坦共和国国家银行、“3ERA”公司与哈萨克斯坦证券交易所股份公司（KASE）之间的战略伙伴关系协议；
+4. 哈萨克斯坦共和国交通部与Presight AI Kazakhstan Ltd.之间关于“国家交通视频监控系统（HCBK）”项目的投资协议；
+5. 关于Presight AI Ltd.与National Information Technologies JSC之间就成立合资企业所达成的关键条款协议。
+Photo credit: Akorda Photo credit: Akorda</div>
+<ul>
+<li>哈阿签署服务贸易与投资协定</li>
+<li>央行间“Jisr”平台主参与方地位协议</li>
+<li>国家银行与3ERA及KASE战略合作</li>
+<li>交通部与Presight AI投资视频监控项目</li>
+<li>Presight AI与NIT成立合资企业</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">深化哈阿经贸与投资合作，引入阿联酋金融科技和AI技术，提升交通监控数字化水平，推动经济多元化和外资流入，增强区域经济伙伴关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/guojiahui-5af01e3f/" target="_blank">国家元首会见阿联酋总统</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 19:42<span class="source-link"><a href="https://cn.inform.kz/news/guojiahui-5af01e3f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫会见阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬，感谢其热情接待，并高度赞赏阿联酋筹办联合国水事会议的努力。托卡耶夫祝贺阿联酋建国55周年，称其为英明领导和快速现代化的典范。双方强调多领域合作前景，托卡耶夫视阿联酋为经得起时间考验的战略伙伴，指出两国关系发展卓有成效且不存在任何问题。阿联酋总统感谢托卡耶夫的支持，强调高水平战略伙伴关系。托卡耶夫已邀请阿联酋总统对哈进行国事访问。双方还就区域和国际议题交换意见。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首会见阿联酋总统
+
+正文：
+首先，哈萨克斯坦总统感谢谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬的热情接待。
+国家元首高度赞赏阿联酋在筹办联合国水事会议方面所作的努力。此次会议旨在动员世界各国，共同寻求应对全球水资源挑战的具体解决方案。
+托卡耶夫向阿联酋总统及人民就该国建国55周年致以祝贺。哈萨克斯坦总统表示，阿联酋是展现英明领导、实现快速现代化以及保持可持续繁荣的杰出典范。
+Фото: Акорда 他还指出，阿联酋在国际舞台上享有崇高声望，包括在和平解决冲突方面。
+会谈中，各方重点强调了开展多领域合作的前景。托卡耶夫总统指出，哈萨克斯坦将阿联酋视为亲密且经受过时间考验的战略伙伴。两国之间有着真挚的友谊、全面的经济合作以及深厚的人文纽带。
+- 我们对双方伙伴关系的发展进度感到满意，这不无道理。两国之间不存在任何问题——在当今世界，这实属难能可贵。我们的双边关系正卓有成效地向前发展。在此，我想向您表达我诚挚的谢意。我们将竭尽所能，推动哈萨克斯坦与阿联酋之间的伙伴关系迈向友谊与相互理解的新高度。这与我们既定的政治方针是一致的。-托卡耶夫说。
+Фото: Акорда 阿联酋总统向托卡耶夫总统就其出席此次会议表示感谢，并对其长期以来给予的支持——特别是在当前地区局势尤为复杂之际所给予的支持表达了谢意。
+他指出，一种建立在两国领导人之间相互尊重与信任基础上的高水平战略伙伴关系，使哈萨克斯坦与阿拉伯联合酋长国走得更近。
+谢赫·穆罕默德强调了哈萨克斯坦总统为全面、有效地加强两国多领域合作所付出的不懈努力，并表达了诚挚的赞赏。
+Фото: Ақорда 国家元首确认，他已邀请阿联酋总统对哈萨克斯坦进行国事访问。
+会谈中，双方就当前区域和国际议程上的议题深入交换了意见。</div>
+<ul>
+<li>托卡耶夫会见阿联酋总统，感谢热情接待</li>
+<li>哈方高度赞赏阿联酋筹办联合国水事会议</li>
+<li>托卡耶夫祝贺阿联酋建国55周年，称其为典范</li>
+<li>双方强调多领域合作，哈视阿联酋为战略伙伴</li>
+<li>托卡耶夫邀请阿联酋总统对哈萨克斯坦进行国事访问</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈阿战略伙伴关系，有利于哈拓展中东外交空间，吸引阿联酋投资能源和矿产领域，促进经济多元化，同时提升哈在地区和国际事务中的调解形象。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/chuguoshihui-76675e53/" target="_blank">托卡耶夫总统出席联合国水事会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 18:23<span class="source-link"><a href="https://cn.inform.kz/news/chuguoshihui-76675e53/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统出席联合国水事会议，感谢阿联酋和塞内加尔推动水安全议程。他指出全球近半数人口每年至少一个月缺水，20多亿人无法获得清洁饮用水，35亿人缺乏基本卫生设施，每年140多万人因此死亡。到2050年全球用水需求将增长30%。哈萨克斯坦2024年遭遇80年来最严重洪水，超10万人撤离；咸海北部水量自2022年增加约25%，超230亿立方米。他呼吁国际社会采取紧急措施保护里海，防止咸海悲剧重演，并提议制定中亚水资源利用框架公约。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统出席联合国水事会议
+
+托卡耶夫向与会者表示赞赏，并向阿联酋总统谢赫·穆罕默德·本·扎耶德·阿勒纳哈扬就盛情款待，以及为举办此次重要活动所做的高水平筹备工作表示感谢。
+总统高度赞赏阿拉伯联合酋长国和塞内加尔共和国在推动水安全议程方面所发挥的领导作用。
+国家元首将此次会议形容为一次历史性事件，为全球水务领域合作的新阶段铺平了道路。
+- 最重要的是，我们已经形成了共同愿景，并做出了多项承诺。如今，如何履行这些承诺至关重要。这是因为全球社会已进入一个水资源极度匮乏、甚至已达危机临界点的时代。目前，全球近半数人口每年至少有一个月面临缺水困境。在21世纪——这个以先进技术和人工智能为特征的时代——仍有超过20亿人无法获得清洁饮用水，35亿人缺乏基本的卫生设施。未能解决这些问题，每年导致超过140万人死亡。这一状况令人深感忧虑。此外，预计到2050年，全球用水需求将增长30%。这将给经济、人口和生态系统带来沉重负担。-他说。
+托卡耶夫总统指出，各国可能同时面临缺水或水资源过剩的问题。
+- 哈萨克斯坦对洪水相关灾害频发以及干旱发生率上升30%的情况深感担忧。我国充分认识到与水相关的威胁所带来的严重后果。2024年，我们遭遇了过去80年来最具破坏性的洪水，导致超过10万人被迫撤离。幸运的是，我们成功克服了这场自然灾害所引发的复杂社会影响。我们甚至通过提供新住宅和公寓，改善了受灾民众的居住条件。-他说。
+在这方面，托卡耶夫总统指出，在许多国家，情况呈现出不同的发展态势。
+- 因此，我们认为有必要在“可持续发展目标”的框架下，重申我们在提供水资源与卫生设施方面的承诺。然而，这并非最终目标。它只是通往“一个不再受缺水困扰的世界”这一漫长征程中的一个阶段。作为位于欧亚大陆腹地的一个大型内陆国家，哈萨克斯坦深知每一条河流、每一个湖泊、每一座水库和每一处冰川的宝贵价值。对我们而言，在水资源领域的合作绝非可有可无的消遣，而是一项战略性的必要之举。-他说。
+随后，哈萨克斯坦总统指出了浪费水资源所带来的后果，并以已经干涸的咸海为例。此外，他还谈及了为恢复该海域生态系统而正在采取的各项措施。
+- 咸海危机被视为最严重的环境灾难之一，它对气候、生物多样性、公共卫生以及数百万人的生计造成了严重破坏。尽管面临这些挑战，我国在恢复咸海北部地区方面仍取得了显著成效。自2022年以来，该区域的水量增加了约25%，总量已超过230亿立方米。我们计划在现有成果的基础上进一步提升。我们坚信，加强区域合作，并争取国际社会在资金和技术方面的支持，是刻不容缓的当务之急。明年，哈萨克斯坦将启动一项名为“全民建设”的规划。在该项目框架下，已拨出大量资金用于水利基础设施的建设与现代化改造。此外，我们正采取重要举措，为锡尔河流域建立一套自动化的水资源计量系统。-托卡耶夫说。
+总统呼吁国际社会针对里海问题采取紧急措施。海平面下降对生态系统、沿岸居民以及区域经济构成了威胁。
+- 我国已提议制定一项跨国计划，旨在保护里海独特的生态系统。我要感谢里海沿岸各国对这一倡议的支持。我们绝不能让咸海悲剧在里海重演。水资源绝不应成为施压、制造分裂或进行勒索的工具。相反，水资源应当成为增进互信的纽带，并为实现稳定与共同繁荣奠定基础。在此背景下，我们正与地区伙伴合作，共同制定一项关于中亚地区水资源利用的框架公约。-他说。
+国家元首表示，有必要建立一套更全面的水资源管理国际架构。
+- 联合国已建立多项机制，旨在协助各国及地方社区应对与水资源相关的问题。我们对此高度重视。-总统说。
+托卡耶夫表示，在水务领域应用人工智能技术以及实现该行业的数字化，是客观上的必要之举。</div>
+<ul>
+<li>全球近半数人口每年至少一个月缺水，20多亿人无清洁饮用水</li>
+<li>2050年全球用水需求将增长30%，每年140多万人因水问题死亡</li>
+<li>哈萨克斯坦2024年遭遇80年来最严重洪水，超10万人撤离</li>
+<li>咸海北部水量自2022年增加约25%，总量超230亿立方米</li>
+<li>哈国提议制定里海跨国保护计划和中亚水资源利用框架公约</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，水安全议题上升为战略优先，推动水利基础设施投资和区域合作；咸海治理成效提升国际形象；里海保护倡议和框架公约有助于增强在中亚的外交影响力，但水资源问题也可能成为与邻国博弈的焦点。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/otsenka-kazahstanskogo-ii-startapa-higgsfield-mozhet-dostich-15mlrd-2067e8ca" target="_blank">哈萨克斯坦独角兽Higgsfield估值或达150亿美元</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/09 03:43<span class="source-link"><a href="https://www.inform.kz/ru/otsenka-kazahstanskogo-ii-startapa-higgsfield-mozhet-dostich-15mlrd-2067e8ca" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦AI初创公司Higgsfield在2026年8月B轮融资中以54亿美元估值筹集4亿美元，由DST Global领投。最新消息称其B轮扩展融资后总筹资额或超15亿美元，估值可能达到150亿美元。公司年化收入达15亿美元，用户超4000万，客户包括Nvidia和Ramp，总部在旧金山但工程团队主要在哈萨克斯坦。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据知情人士向媒体透露，哈萨克斯坦独角兽公司Higgsfield的新一轮融资将是2026年8月进行的B轮融资的延续。当时，Higgsfield以54亿美元的估值筹集了4亿美元，该轮融资由DST Global投资基金领投。据彭博社一位消息人士称，算上额外投资，B轮融资的总筹资额可能超过15亿美元。同时，在现有融资轮次扩大过程中提高公司估值，在风险投资市场被视为不寻常的做法。通常，额外投资会按照原有条件进行。Higgsfield公司成立于2023年，开发用于人工智能视频和图像生成的工具。其解决方案被数字内容创作者、广告公司和品牌使用。据彭博社数据，Higgsfield的客户包括Nvidia和金融科技公司Ramp。该初创公司的产品在娱乐行业也很受欢迎，包括用于制作竖屏短剧。公司首席执行官Alex Mashrabov此前表示，基于当前销售额计算的Higgsfield年化收入已达到15亿美元。该指标并不等同于全年实际收入。Higgsfield总部位于旧金山，但其大部分工程团队在哈萨克斯坦工作。此前，Kazinform曾报道过Higgsfield的发展及其对哈萨克斯坦科技行业的意义。8月，该初创公司估值为54亿美元，到11月其平台用户数已超过4000万人。此外，10月有消息称Nvidia投资了这家哈萨克斯坦AI初创公司。</div>
+<ul>
+<li>Higgsfield B轮扩展融资后估值或达150亿美元</li>
+<li>B轮总筹资额可能超过15亿美元</li>
+<li>公司年化收入15亿美元，用户超4000万</li>
+<li>客户包括Nvidia和Ramp，工程团队在哈萨克斯坦</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，Higgsfield的高估值和融资将提升其科技行业国际地位，吸引风投和AI人才，促进数字经济发展；但公司总部在美，哈国需加强本地生态以留住价值。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/12yue8ri-herenminqing-57556c7c/" target="_blank">12月8日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 22:23<span class="source-link"><a href="https://cn.inform.kz/news/12yue8ri-herenminqing-57556c7c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月8日KASE现货市场有35个成员参与，美元兑坚戈平均报463.56，涨4.54，交易额623,432.33千美元；欧元兑坚戈报503.20，涨5.66，交易额9,492.00千欧元；卢布兑坚戈报5.5694，涨0.0344，交易额2,353,065.83千卢布；人民币兑坚戈报69.3535，涨0.5099，交易额14,200.00千人民币。四种货币兑坚戈均上涨。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月8日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有35个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 463.56 坚戈（较前一交易日上涨 4.54 坚戈）。外汇交易总额为 623,432.33 千美元（增加 294,275.32 千美元）。交易过程中，最高报价为 1 : 465.90 坚戈，最低报价为 1 : 460.50 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 503.20 坚戈（较前一交易日上涨 5.66 坚戈）。外汇交易总额为 9,492.00 千欧元（增加 3,106.52 千欧元）。交易过程中，最高报价为 1 : 504.94 坚戈，最低报价为 1 : 501.13 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5694 坚戈（较前一交易日上涨 0.0344 坚戈）。外汇交易总额为 2,353,065.83 千卢布（增加 2,023,279.66 千卢布）。交易过程中，最高报价为 1 : 5.5999 坚戈，最低报价为 1 : 5.5291 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.3535 坚戈（较前一交易日上涨 0.5099 坚戈）。外汇交易总额为 14,200.00 千人民币（减少 21,525.89 千人民币）。交易过程中，最高报价为 1 : 69.7552 坚戈，最低报价为 1 : 69.0700 坚戈。</div>
+<ul>
+<li>美元兑坚戈报463.56，涨4.54，交易额增294,275.32千美元</li>
+<li>欧元兑坚戈报503.20，涨5.66，交易额增3,106.52千欧元</li>
+<li>卢布兑坚戈报5.5694，涨0.0344，交易额增2,023,279.66千卢布</li>
+<li>人民币兑坚戈报69.3535，涨0.5099，交易额减21,525.89千人民币</li>
+<li>35个KASE成员参与现货交易，四币种兑坚戈均上涨</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对主要货币普遍走弱，或加大输入性通胀压力，增加央行干预难度；卢布交易额激增反映俄哈资金流动活跃，人民币交易额下降或影响中哈本币结算推进。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/xinggong8riyuzhuyaowaizhijiande-aedf4947/" target="_blank">央行公布8日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 13:35<span class="source-link"><a href="https://cn.inform.kz/news/xinggong8riyuzhuyaowaizhijiande-aedf4947/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月8日坚戈对主要外币官方汇率：美元兑坚戈1:458.59，欧元兑坚戈1:498.35，俄罗斯卢布兑坚戈1:5.52，土耳其里拉兑坚戈1:8.99，中国元兑坚戈1:68.81。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率基于16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 央行公布8日坚戈与主要外币之间的汇率标准
+正文:
+根据央行公布的信息，2026年12月8日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：458.59
+欧元兑坚戈（EUR/KZT）- 1：498.35
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.52
+土耳其里拉兑坚戈（TRY / KZT）- 1: 8.99
+中国元兑坚戈（CNY / KZT）- 1：68.81
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:458.59</li>
+<li>欧元兑坚戈汇率为1:498.35</li>
+<li>中国元兑坚戈汇率为1:68.81</li>
+<li>卢布兑坚戈1:5.52，里拉兑坚戈1:8.99</li>
+<li>官方汇率依交易所加权平均和交叉汇率确定</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对主要货币的比价关系，为贸易和投资提供定价基准。美元汇率主导官方定价机制，显示哈国货币管理仍以美元为锚，对中哈贸易结算和矿产出口计价有参考影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/cong2500dao1yilaichangsan-df866bbc/" target="_blank">从2500万吨到近1亿吨：哈萨克斯坦独立以来石油产量增长近三倍</a></h3>
+<div class="item-meta">哈通社中文版 · 12/08 12:32<span class="source-link"><a href="https://cn.inform.kz/news/cong2500dao1yilaichangsan-df866bbc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦石油产量从1991年的约2520万吨增长至2025年底的约9960万吨，35年间增长近3倍。增长得益于油气勘探开发、吸引国际投资、引进先进技术及基础设施现代化。独立以来，田吉兹油田全面开发，卡沙干油田投入工业化开采，其他潜力油田陆续建设。现代科技如先进钻井、提高采收率、自动化等广泛应用。当前行业通过开发新资源、油田现代化改造和创新方案保持稳健发展。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">数据显示，1991年哈萨克斯坦石油产量约为2520万吨，而到2025年底，这一指标已达到约9960万吨。35年间，全国石油产量增至原来的近4倍（增长近3倍）。
+
+这一显著增长得益于哈萨克斯坦在油气资源勘探开发、吸引国际投资、引进先进技术以及推动生产基础设施现代化改造等方面开展的大量工作。
+
+独立以来，哈萨克斯坦相继实施了一批对国家经济具有战略意义的重大油气项目。其中，田吉兹油田全面启动大规模开发，全球特大型油田之一的卡沙干油田正式投入工业化开采。与此同时，其他一批极具潜力的油气田也陆续得到开发建设，整体产能持续扩大，开采工艺不断升级。
+
+现代科技手段的广泛应用在行业发展中发挥了关键作用，涵盖先进钻井工艺、提高油层采收率技术、生产流程自动化以及油田运营效率提升等多个领域。
+
+经过35年的发展，哈萨克斯坦已建成具备雄厚生产与技术实力的现代化油气产业体系。当前，该行业正通过开发新资源、推进现有油田现代化改造以及引入创新解决方案，持续保持稳健发展态势。</div>
+<ul>
+<li>1991年石油产量2520万吨，2025年底达9960万吨，增长近3倍</li>
+<li>增长得益于勘探开发、国际投资、先进技术和基础设施现代化</li>
+<li>田吉兹油田全面开发，卡沙干油田投入工业化开采</li>
+<li>现代科技广泛应用，包括钻井、采收率、自动化等领域</li>
+<li>已建成现代化油气产业体系，持续稳健发展</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">石油产量大幅增长增强哈国经济实力和财政收入，巩固其能源出口国地位；吸引国际投资深化与大国能源合作，提升地缘政治影响力；田吉兹、卡沙干等大型油田开发优化矿产格局，但需平衡资源开发与可持续发展。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-09 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
