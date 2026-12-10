@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月10日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月10日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月09日早9:00至2026年12月10日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 22 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">7</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/zashitu-prav-patsientov-usilyat-vkazahstane-pilotniy-proekt-startoval-vtreh-regi-c2e8fb85" target="_blank">哈萨克斯坦加强患者权益保护：试点项目在三个地区启动</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/10 02:39<span class="source-link"><a href="https://www.inform.kz/ru/zashitu-prav-patsientov-usilyat-vkazahstane-pilotniy-proekt-startoval-vtreh-regi-c2e8fb85" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦12月1日在江布尔州、卡拉干达州和巴甫洛达尔州启动患者权益保护试点项目。社会保险基金（ФСМС）从事后处理投诉转向主动跟踪服务，重点解决无理由拒绝住院、长时间等待专科医生和免费药品发放中断等问题。试点经验将移交给新成立的居民保险跟踪部门，该部门依据2026-2030年发展战略创建。基金会还计划设立常设患者权益保护委员会，并可能从1月1日起实行新的医疗服务收费标准。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦将加强患者权益保护：试点项目在三个地区启动
+
+正文：
+试点项目于12月1日在江布尔州、卡拉干达州和巴甫洛达尔州启动。社会保险基金（ФСМС）的工作人员正从事后处理投诉转向主动跟踪服务：如果有人在综合诊所或医院遇到违规行为，将当场帮助解决问题，无需等待正式检查结束。
+
+首先，专家们帮助消除获取ГОБМП（基本医疗保险）和ОСМС（强制社会医疗保险）服务中最常见的障碍——无理由拒绝住院、长时间等待专科医生接诊以及免费药品发放中断。同时，专家们分析故障统计数据，以消除问题的系统性原因，避免其再次发生。
+
+试点项目的实践将移交给新成立的居民保险跟踪部门，该部门根据2026-2030年发展战略在ФСМС结构中创建。在基金会领导层与公众人士的会议上，确定了处理申诉的具体工作方式。
+
+例如，糖尿病家长委员会主任鲁斯兰·扎基耶夫建议按对生命和健康的威胁程度对投诉进行分类——紧急申诉将优先处理。“Help Today”公共基金会监护委员会主席埃尔米拉·阿利耶娃主张非政府组织与ФСМС地区分支机构之间保持持续协调，以便更快地在当地解决问题。此外，基金会正在研究启动一个常设的患者权益保护委员会，吸引医学专家和公众人士参与。
+
+ФСМС确认，这些建议将成为全国范围内更新后的居民工作体系的基础。
+
+此前我们曾报道，哈萨克斯坦可能从1月1日起实行新的医疗服务收费标准。</div>
+<ul>
+<li>12月1日起在江布尔州、卡拉干达州和巴甫洛达尔州启动患者权益保护试点</li>
+<li>ФСМС从事后处理投诉转向主动跟踪服务，当场解决违规问题</li>
+<li>重点解决无理由拒绝住院、长时间等待专科医生和免费药品发放中断</li>
+<li>试点经验将移交给2026-2030年战略下新成立的居民保险跟踪部门</li>
+<li>计划设立常设患者权益保护委员会，可能1月1日起实行新医疗收费标准</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该试点提升哈国医疗服务质量和患者权益保护水平，增强社会保险基金主动服务能力，有助于改善民生和社会稳定；新收费标准和部门调整将影响医疗财政支出结构，但对外交和矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/quanmingshi-419c9a91/" target="_blank">哈萨克斯坦跻身全球统计数据透明度十强</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 01:52<span class="source-link"><a href="https://cn.inform.kz/news/quanmingshi-419c9a91/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦在全球开放数据调查（ODIN）统计数据开放度排名中从第44位升至第9位，得分84分（满分100分）。2022年排名第51位，2024年第44位，2026年跻身前十。统计数据完整性单项指标位居世界第3。ODIN指数评估官方统计数据的完整性、开放程度及获取便利性。这一成绩反映哈国在完善统计体系、提高数据质量和透明度、引入现代数字技术方面的进展。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦跻身全球统计数据透明度十强
+正文:
+哈萨克斯坦在全球开放数据调查（ODIN）统计数据开放度国际排名中的位置显著提升，从全球197个国家中的第44位升至第9位，总得分为84分（满分100分）。
+近年来，哈萨克斯坦在该榜单上持续进步：2022年排名第51位，2024年升至第44位。根据2026年最新评估结果，哈萨克斯坦已跻身全球前十。
+在统计数据完整性这一单项指标上，哈萨克斯坦表现突出，位居世界第3位。
+据悉，ODIN指数主要评估官方统计数据的完整性和开放程度，以及公民、企业界人士、研究人员和其他用户获取这些数据的便利程度。
+这一成绩反映出哈萨克斯坦在完善国家统计体系、提高数据质量和透明度，以及在统计数据生产过程中系统引入现代数字技术等方面取得的进展。</div>
+<ul>
+<li>ODIN排名从第44位升至第9位，得分84分</li>
+<li>2022年第51位，2024年第44位，2026年进前十</li>
+<li>统计数据完整性单项指标位居世界第3</li>
+<li>ODIN评估数据完整性、开放度及获取便利性</li>
+<li>反映哈国统计体系数字化和透明度提升</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈国国际形象和治理透明度，增强投资者信心，有利于吸引外资和促进经济多元化；数字技术引入推动统计现代化，为政策制定提供更可靠数据支撑。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/dingguojia-617bef3a/" target="_blank">库鲁尔泰议员建议制定巴尔喀什湖保护国家计划</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 23:13<span class="source-link"><a href="https://cn.inform.kz/news/dingguojia-617bef3a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>库鲁尔泰议员阿达姆别克建议制定巴尔喀什湖保护国家计划，并成立跨部门委员会。他指出总统托卡耶夫多次关注该湖水位下降问题，部分湖岸后退300米至数公里。建议包括利用15年卫星数据评估湖泊现状、全面评估流域水量平衡、增强总体规划可操作性、制定国家计划和专项法律，并借鉴美国科罗拉多河和俄罗斯贝加尔湖经验。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">发言伊始，阿达姆别克指出，巴尔喀什湖的保护问题一直受到总统哈斯穆-卓玛尔特·托卡耶夫的高度关注。
+“2022年10月5日，国家元首在会见卡拉干达州各界代表时指出，近年来巴尔喀什湖水位持续快速下降，并责成政府对这一问题进行全面研究，采取相应措施。2026年1月20日，在克孜勒奥尔达市举行的第五次国家库鲁尔泰会议上，哈斯穆-卓玛尔特·托卡耶夫再次强调，需要与邻国达成共识并签署相关协议。他不仅提到咸海问题，也特别关注里海、巴尔喀什湖和额尔齐斯河问题。”阿达姆别克说。
+阿达姆别克表示，保护巴尔喀什湖需要水资源和灌溉部、生态和自然资源部以及农业部协调行动，采取切实有效的措施。
+考虑到巴尔喀什湖相关事务涉及多个政府部门的职责，阿达姆别克建议在政府框架下成立跨部门委员会，成员包括三个主管部门、地方执行机构、库鲁尔泰和地方议会议员、科研界人士及独立专家。
+结合目前正与法国专家合作编制的巴尔喀什湖生态系统保护总体规划，他提出了以下几项建议：
+——客观评估湖泊现状。水资源和灌溉部曾多次在公开声明中表示，由于卡普恰盖水库加大下泄水量，巴尔喀什湖水位已趋于稳定。然而，部分区域的湖水已较原有岸线后退300米，个别地段甚至后退数公里。为此，他建议责成有关方面利用过去15年的卫星影像、地质测量数据和水深测量成果，对湖泊开展全面综合调查。
+——全面评估流域水量平衡。编制总体规划时，不能仅考虑卡普恰盖水库的下泄水量，还应全面评估整个流域的水量平衡，统筹考虑伊犁河三角洲及其他河流的径流量和用水需求、大气降水、蒸发量、地下水、取水量及水资源损耗等因素。考虑到伊犁河具有跨界河流属性，为保障哈萨克斯坦水安全、保护巴尔喀什湖生态系统，继续与邻国开展互利合作十分重要。
+——增强总体规划的可操作性。最终文件不能仅停留在科学结论和趋势预测层面，还应针对识别出的每一项风险，明确具体措施、实施期限、责任政府部门、资金来源以及可量化的成效指标。
+——制定巴尔喀什湖保护国家计划。建议考虑以总体规划为基础，制定一项面向长期的巴尔喀什湖保护国家计划。与侧重科学分析的总体规划不同，这项国家计划应成为落实相关国家政策的实际机制，统筹各相关部委、机构和地方执行部门的工作。此外，还应考虑制定专门改善湖泊生态环境的治理方案。
+——制定专项法律。建议研究制定关于赋予巴尔喀什湖和里海特殊地位的专项法律。鉴于周边工业企业较为集中，应针对各企业分别提出污水处理和历史污染土地治理要求，并建立严格的监管规范。起草法律草案时，还应借鉴国际经验，包括美国科罗拉多河流域水资源利用的法律规范，以及俄罗斯贝加尔湖保护方面的立法实践。
+“这一问题并不只是保护某一个湖泊，而是关系到国家生态安全、整个地区民众的福祉，以及我们对后代肩负的责任。”阿达姆别克最后强调。</div>
+<ul>
+<li>议员建议成立跨部门委员会协调巴尔喀什湖保护</li>
+<li>部分湖岸后退300米，需利用15年卫星数据评估</li>
+<li>应全面评估流域水量平衡，考虑跨界河流合作</li>
+<li>制定国家计划和专项法律，借鉴国际经验</li>
+<li>总统托卡耶夫多次强调巴尔喀什湖保护问题</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该建议若落实，将强化哈国生态安全治理，推动跨部门协作与立法，促进与邻国水资源合作，并可能影响周边矿产开发环保要求，提升地区民众福祉。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/ding2027nianwaijinyongren03-jia28-e10c0f96/" target="_blank">哈萨克斯坦拟定2027年外籍劳务引进标准：用人单位配额0.3% 家庭雇佣劳务配额2.8%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 16:43<span class="source-link"><a href="https://cn.inform.kz/news/ding2027nianwaijinyongren03-jia28-e10c0f96/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦劳动和社会保障部拟定2027年外籍劳务引进配额草案，规定用人单位外籍劳务配额为全国劳动力总数的0.3%，家庭雇佣外籍劳务专项配额为2.8%。草案旨在保持引进外籍务工人员总体规模稳定，依据《人口迁移法》第11条第4款制定，目前处于公众讨论阶段，征求意见持续至2026年12月24日。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦劳动和社会保障部日前拟定了《关于确定2027年在哈萨克斯坦共和国境内从事劳动活动的外籍劳务引进配额的命令草案》。
+草案文件指出，该文件旨在明确由地方执行机构向用人单位核发许可的外籍劳务引进配额，其比例将设定为全国劳动力总数的0.3%。
+此外，草案还针对自然人（家庭）雇佣外籍劳务人员设立了专项配额，比例为全国劳动力总数的2.8%。
+文件说明指出，上述配额分配方案旨在保持哈萨克斯坦引进外籍务工人员的总体规模稳定。
+该命令草案依据《哈萨克斯坦共和国人口迁移法》第11条第4款制定，旨在科学核定未来一年允许引进外籍劳务的合理规模。目前，该文件已进入公众讨论阶段，公开征求意见将持续至2026年12月24日。</div>
+<ul>
+<li>用人单位外籍劳务配额为全国劳动力总数的0.3%</li>
+<li>家庭雇佣外籍劳务专项配额为全国劳动力总数的2.8%</li>
+<li>配额方案旨在保持外籍务工人员引进规模稳定</li>
+<li>草案依据《人口迁移法》第11条第4款制定</li>
+<li>公开征求意见持续至2026年12月24日</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该配额草案延续了哈国对外籍劳务的稳定管控，0.3%和2.8%的配额结构兼顾企业用工与家庭需求，有助于规范劳动力市场、保障本地就业，同时为外籍劳务引进提供可预期的政策框架，对哈国劳动力市场管理和移民政策执行具有直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/fati-bing4ji-13ead820/" target="_blank">库鲁尔泰审议特殊需求儿童支持法案 拟设个人协调员并优化评估机构布局</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 15:02<span class="source-link"><a href="https://cn.inform.kz/news/fati-bing4ji-13ead820/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦库鲁尔泰审议特殊需求儿童支持法案，核心目标为尽早识别儿童特殊发展需求并提供全方位帮扶。法案首次设立“陪伴协调员”岗位，专职协调服务落地并监督机构履职。评估机构按每4万名儿童配备一所的标准布局，需求不足4万人的区级行政中心也可设立，以缓解排队积压。法案还细化学校融合教育支持室职能，将居家学习儿童纳入服务范围，通过一对一辅导助其重返校园。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">库鲁尔泰议员绍尔潘·卡里诺娃在会上作法案说明时表示，制定该法案的核心目标在于尽早识别儿童的特殊发展需求，确保及时启动并持续提供医疗、教育及社会等全方位帮扶，从而充分挖掘每名儿童的发展潜能，有效预防致残风险，保障他们能够平等、充分地融入社会生活。
+—— 哈萨克斯坦将首次设立“陪伴协调员”岗位。该岗位人员作为儿童权益保护局的专职人员，将结合每名儿童的个性化需求，统筹协调各项综合支持服务的落地实施。—— 绍尔潘·卡里诺娃介绍道。
+根据法案规定，若相关机构出现未按规定提供服务、延误办理期限或服务质量不达标等情况，陪伴协调员将及时向有关主管部门通报；必要时，未成年人事务委员会还将根据协调员提交的意见，对未履行既定帮扶措施的责任问题进行专项审议。
+在优化评估机构布局方面，法案提出调整心理医疗教育咨询机构的设立标准，按每4万名儿童配备一所的规模进行规划设置。绍尔潘·卡里诺娃指出，若当地确有实际需求，即便是在儿童人口不足4万人的区级行政中心，同样可以设立心理医疗教育咨询机构。此举旨在缓解当前因评估需求旺盛而引发的排队积压问题，确保特殊需求儿童能够及时获得专业援助，并根据其成长发展动态适时调整帮扶措施。
+—— 特殊需求儿童将在普通学校营造的融合教育环境下，或在专门教育机构中接受系统教育与培养。各级心理教育陪伴服务机构将开展常态化工作，全力保障儿童的个性化发展。—— 绍尔潘·卡里诺娃说。
+此外，法案进一步细化了各级学校融合教育支持室的职能定位，正式将居家学习儿童纳入其服务范围。通过开展一对一专项辅导，未来有望帮助这部分儿童逐步实现从居家学习向重返校园课堂的平稳过渡。</div>
+<ul>
+<li>首次设立“陪伴协调员”岗位，专职协调特殊需求儿童服务</li>
+<li>评估机构按每4万名儿童一所布局，可灵活设立缓解积压</li>
+<li>细化学校融合教育支持室职能，纳入居家学习儿童</li>
+<li>协调员可通报违规机构，未成年人事务委员会专项审议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该法案完善特殊需求儿童支持体系，提升社会福利保障水平，有助于缓解社会矛盾；通过优化评估机构布局和融合教育，促进人力资源开发，对政治稳定和社会和谐具有积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/15nian40yishang-gongyefadechengjiu-b676b3cd/" target="_blank">15年汽车产量增至40倍以上 哈萨克斯坦工业发展取得显著成就</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 14:10<span class="source-link"><a href="https://cn.inform.kz/news/15nian40yishang-gongyefadechengjiu-b676b3cd/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>独立35年来，哈萨克斯坦工业发展取得显著成就。2010年启动工业化计划后15年间，工业实际增长48%，制造业增长77.7%，产值从3.8万亿坚戈增至30.7万亿坚戈。累计实施1500余个项目，2025年190个项目投运，投资1.5万亿坚戈，创造2.2万就业岗位。汽车产量15年增至40倍以上，国产车市场份额从26%升至69%。矿业冶金业占GDP约8.7%，从业人员22.5万。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">独立35年来，哈萨克斯坦逐步恢复工业生产能力，并培育形成了一系列新兴产业。目前，国内企业已具备汽车、机车、铁路客车、原铝、钛合金、聚丙烯、汽车轮胎及其他高附加值产品的生产能力。
+2010年启动实施的工业化发展计划为哈萨克斯坦工业发展注入了强劲动力。此后15年间，全国工业实际增长48%，其中制造业实际增长77.7%。
+制造业产值由3.8万亿坚戈增至30.7万亿坚戈，行业固定资产投资规模由4131亿坚戈增至3万亿坚戈。
+在工业化发展计划框架下，全国累计实施1500余个项目。仅2025年，就有总投资额达1.5万亿坚戈的190个项目投入运营，创造了2.2万个长期就业岗位。
+2007年，哈萨克斯坦电解铝厂在巴甫洛达尔市建成投产，成为哈萨克斯坦冶金工业发展史上的重要里程碑。作为国内首家原铝生产企业，该厂目前年产量约为26.5万吨。
+博兹沙科尔和阿克托盖大型项目的实施，显著提升了国内铜工业的生产能力。2022年，铝制易拉罐生产企业QazAlPack建成投产，进一步推动了金属深加工产业的发展。
+目前，哈萨克斯坦矿业和冶金行业从业人员约为22.5万人，行业增加值占国内生产总值（GDP）的比重约为8.7%。
+目前，哈萨克斯坦7个地区共有12家汽车生产企业。
+2025年，起亚哈萨克斯坦（KIA Qazaqstan）和阿斯塔纳汽车制造公司（Astana Motors Manufacturing Kazakhstan）两座大型汽车工厂相继建成投产，两大项目投资总额超过3140亿坚戈。
+在汽车制造业快速发展的同时，汽车零部件产业也在不断壮大。目前，国内企业已能够生产轮胎、蓄电池、发动机零部件、汽车座椅及车载多媒体系统等产品。
+2016年，哈萨克斯坦官方汽车经销商销售的汽车中，国产汽车占比仅为26%，到2025年，这一比例已提高至69%。
+在推进工业化进程中，哈萨克斯坦还陆续建成了一批生产铁路机车、客运及货运车厢、铁路轮对、泵类设备、钢轨和涡轮机叶片的企业。
+2022年，位于阿特劳州的哈萨克斯坦石化工业公司（Kazakhstan Petrochemical Industries）聚丙烯生产工厂正式投入运营。该项目投资额近1.1万亿坚戈，设计年产能为50万吨。
+同年，哈萨克斯坦首家采用浮法工艺生产平板玻璃的Orda Glass工厂在克孜勒奥尔达市建成投产，年生产能力达19.7万吨。
+在当前工业发展阶段，哈萨克斯坦将生产数字化和自动化作为重点发展方向。</div>
+<ul>
+<li>15年工业增长48%，制造业增长77.7%</li>
+<li>制造业产值达30.7万亿坚戈，投资3万亿坚戈</li>
+<li>2025年190个项目投运，投资1.5万亿坚戈</li>
+<li>国产汽车市场份额从26%提升至69%</li>
+<li>矿业冶金占GDP8.7%，从业22.5万人</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，工业化计划显著提升制造业实力，汽车、冶金、石化等产业形成集群，增强经济多元化和进口替代能力。外交上，与起亚等外资合作深化，提升哈国在欧亚产业链地位。矿产格局上，铝、铜、聚丙烯等深加工能力增强，推动从原料出口向高附加值产品转型。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/yushiyoukai-afb24dcc/" target="_blank">哈萨克斯坦与比利时有望开通直飞航线</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 00:44<span class="source-link"><a href="https://cn.inform.kz/news/yushiyoukai-afb24dcc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与比利时举行会谈，重点讨论开通直飞航线、扩大交通物流合作。哈方提议将货运车辆年度通行许可证配额从800份提高至2000份，并以电子系统取代纸质通行证，比利时有望成为欧盟首个与哈建立该机制的国家。双方还探讨了跨里海国际运输路线、数字化海关手续及吸引欧洲投资等议题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">此外，哈方提议将发放给哈萨克斯坦货运车辆的年度通行许可证配额从800份提高至2000份，并以电子系统取代纸质通行证。如果这一倡议获得支持，比利时将成为欧盟首个与哈萨克斯坦建立此类机制的国家。
+会谈中，双方重点讨论了扩大交通物流领域双边合作、发展国际运输走廊以及加强航空往来的前景。
+“我们的优先任务之一，是提高哈萨克斯坦承运人在欧洲市场的份额。通过此次谈判，我们成功将本国公路承运人的年度通行许可证配额提高至原来的2.5倍。这将为哈萨克斯坦企业拓展运输范围、巩固在欧洲市场的地位创造有利条件。”贾娜索娃在Instagram上发文表示。
+下一步，双方将推动通行许可证实现电子化交换。比利时有望成为首个与哈萨克斯坦建立这一机制的欧盟国家，从而简化承运人的业务流程，减少行政手续。
+Фото: Көлік министрлігі 双方还特别关注深化航空领域合作。会谈具体涉及开通两国直飞客运航线、扩大航空货运规模，以及加强与比利时货运航空基础设施领域的合作等议题。
+此外，双方还讨论了发展跨里海国际运输路线（中间走廊）、推进交通和海关手续数字化、推广Smart Cargo系统，以及吸引欧洲投资和先进技术参与哈萨克斯坦交通基础设施建设等问题。
+“我认为，我们两国在巩固和平方面同样大有可为。因为在和平环境下建立商业联系，本身就是为世界和平作出贡献，这也是我们一贯坚持的方向。今天我们讨论了多个具体项目，还有一两项议题需要达成共识。我相信，我们一定能够找到妥善的解决方案。通过安特卫普港开展合作的潜力十分巨大。在我看来，这是加强商业联系最有效的途径。”让-吕克·克吕克表示。
+会谈结束时，双方重申，愿进一步深化交通领域互利合作，推动各项联合倡议落地实施。</div>
+<ul>
+<li>哈方提议将比利时通行许可证配额从800份增至2000份</li>
+<li>比利时或成欧盟首个与哈建立电子通行证机制国家</li>
+<li>双方讨论开通直飞客运航线及扩大航空货运规模</li>
+<li>合作涉及跨里海国际运输路线和Smart Cargo系统</li>
+<li>哈对比利时安特卫普港合作潜力寄予厚望</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈国承运人在欧洲市场份额，促进交通物流业发展；深化与欧盟国家合作，拓展外交空间；吸引欧洲投资和技术，推动基础设施现代化；增强跨里海路线运力，优化矿产等货物运输格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/daduichu-fanglijiang20-aa243c34/" target="_blank">哈萨克斯坦愿扩大对越南农产品出口 双方力争将双边贸易额提升至20亿美元</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 16:05<span class="source-link"><a href="https://cn.inform.kz/news/daduichu-fanglijiang20-aa243c34/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与越南举行会谈，重点讨论深化经贸、农业、交通物流、数字化等领域合作。2025年双边贸易额达8.05亿美元，2026年前10个月同比增长16%至7.8亿美元。双方确立将贸易额提升至20亿美元的目标。哈方愿扩大对越南农产品出口，并探讨依托跨里海国际运输路线将越南商品运往欧洲。双方还就数字技术、人工智能、教育、旅游及立法经验交流等合作达成共识。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">会谈中，双方重点探讨了巩固哈越双边关系，以及拓展经贸投资、农业、交通物流、数字化、教育、文化和旅游等领域合作的具体路径。
+沃勒扎斯·别克帖诺夫强调，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫高度重视发展同越南的战略伙伴关系。当前，两国经贸合作保持良好增长势头：2025年哈越双边贸易额达8.05亿美元；2026年前10个月，双边贸易额同比增长16%，已达7.8亿美元。
+哈萨克斯坦总统托卡耶夫与越共中央总书记、越南国家主席苏林在会谈中确立了将双边贸易额提升至20亿美元的目标，我们完全具备实现这一目标的有利条件。哈方提议进一步推动双边贸易商品结构多元化，并积极促成两国企业建立直接商务联系。——别克帖诺夫表示。
+陈青敏高度评价哈萨克斯坦经济社会发展取得的显著成就，并重申越方愿进一步深化两国全方位合作的积极意愿。
+——哈萨克斯坦在经济社会发展方面成绩斐然，国家在地区和国际舞台上的地位与影响力持续提升。我相信，在托卡耶夫总统的领导下，哈萨克斯坦将继续保持蓬勃发展态势。越南一贯高度重视与哈萨克斯坦的传统友好关系，当前两国经贸合作成效显著，双方在进一步巩固纽带方面拥有广阔潜力。——陈青敏说。
+会谈期间，哈方明确表示愿积极扩大对越南市场的优质农产品出口。在交通物流领域，双方重点探讨了依托跨里海国际运输路线（“中间走廊”），将越南商品运往欧洲市场的合作前景。此外，双方一致看好两国在数字技术与人工智能领域的经验交流，以及双边国际金融中心开展对接合作的潜力。
+在人文交流方面，双方强调了扩大高校学术互访及开展联合科研的重要意义；在旅游领域，提议共同研究开发连接中亚与东南亚的跨境旅游线路。双方还就发挥越南的桥梁作用、推动哈萨克斯坦深化与东盟国家经贸联系交换了意见。
+会谈结束时，双方一致表示愿进一步深化双边关系，全面释放两国经济伙伴关系的巨大潜力。
+据此前报道，哈萨克斯坦向越方推介借助人工智能技术起草法律的实践经验，越南国会主席陈青敏也对双方加强在人工智能、经济社会政策、环境保护及“绿色”能源等领域的立法经验交流表现出浓厚兴趣。</div>
+<ul>
+<li>哈越确立双边贸易额提升至20亿美元目标</li>
+<li>2026年前10个月双边贸易额7.8亿美元，同比增16%</li>
+<li>哈方愿扩大对越南优质农产品出口</li>
+<li>双方探讨依托跨里海路线运输越南商品至欧洲</li>
+<li>双方看好数字技术、人工智能及金融中心对接合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，扩大农产品出口和贸易多元化有助于哈国拓展东南亚市场，跨里海路线合作可提升哈国过境运输枢纽地位。外交上，深化与越南关系并借道拓展东盟联系，增强哈国在亚太的外交与经济存在。矿产格局短期影响有限，但交通物流合作或间接促进资源出口通道多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/zhuhuiguohuizhu-f89d37d0/" target="_blank">库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 11:58<span class="source-link"><a href="https://cn.inform.kz/news/zhuhuiguohuizhu-f89d37d0/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏，双方就深化立法机构合作、落实高层共识进行交流。达德拜介绍哈国新宪法通过、向一院制库鲁尔泰转型及“数字化和人工智能年”成果，重点推介“AI-Quryltai”平台已完成首部试点法律草案起草。陈青敏赞赏哈国改革成就，愿加强人工智能、绿色能源等领域立法经验交流。双方同意密切议会专门委员会和友好小组往来，拓展政党交流，并在各国议会联盟（IPU）和东盟各国议会间大会（AIPA）等多边框架内加强协作。越南代表团还将参观“Alem.ai”、Astana Hub、AIFC等机构。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：库鲁尔泰主席阿伊别克·达德拜会见越南国会主席陈青敏
+
+正文：
+会谈中，双方重点围绕进一步深化两国立法机构间合作以及全面落实两国高层达成的重要共识进行了深入交流。
+阿伊别克·达德拜在会谈中表示，国家元首哈斯穆-卓玛尔特·托卡耶夫高度重视发展同越南的关系，两国领导人之间建立了高度互信、内容丰富的对话机制。作为立法机构代表，双方的主要任务是全力推动高层共识高效落地。
+Фото: пресс-служба Курултая 达德拜向越南同行详细介绍了在托卡耶夫总统倡议下哈萨克斯坦正在推进的各项重大改革，特别是新宪法的通过以及向一院制库鲁尔泰的转型进程。
+双方还重点探讨了哈萨克斯坦在国家元首宣布的“数字化和人工智能年”框架下取得的一系列成果。达德拜介绍了库鲁尔泰在该领域的创新实践，重点推介了“AI-Quryltai”数字平台，并指出借助该人工智能平台已完成首部试点法律草案的起草工作。
+陈青敏高度评价哈萨克斯坦实施的体制机制改革，赞赏哈萨克斯坦在经济发展、金融机构建设以及数字化转型方面取得的显著成就。他表示，越方愿与哈方加强在人工智能、经济社会政策、环境保护以及“绿色”能源等领域的立法经验交流。
+Фото: пресс-служба Курултая 会谈期间，双方一致同意进一步密切两国议会专门委员会和友好小组之间的直接往来，同时拓展政党层面的交流合作。此外，双方还表示将继续加强在各国议会联盟（IPU）和东盟各国议会间大会（AIPA）等多边框架内的协作与相互支持。
+目前，越南国会主席对哈萨克斯坦的正式访问仍在继续。访问期间，越南代表团还将参观国际人工智能中心“Alem.ai”、阿斯塔纳国际科技创新园（Astana Hub）、阿斯塔纳国际金融中心（AIFC）等首都重点机构与项目。</div>
+<ul>
+<li>哈越立法机构领导人会晤，聚焦深化合作与落实高层共识</li>
+<li>哈方介绍新宪法、一院制库鲁尔泰转型及AI-Quryltai平台成果</li>
+<li>越方赞赏哈改革，愿交流AI、绿色能源等领域立法经验</li>
+<li>双方同意密切议会专门委员会、友好小组及政党层面交流</li>
+<li>加强在IPU和AIPA等多边框架内的协作与相互支持</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈越立法合作，推动哈国数字化和AI成果对外展示，有助于吸引越南在绿色能源和AI领域合作，提升哈国在IPU和AIPA等多边平台影响力，对哈政治改革国际认可和经济多元化有积极意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kak-izmenilsya-rinok-avtokreditovaniya-v-kazahstane-3f43e3fb" target="_blank">哈萨克斯坦汽车贷款市场发生了怎样的变化</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/10 01:31<span class="source-link"><a href="https://www.inform.kz/ru/kak-izmenilsya-rinok-avtokreditovaniya-v-kazahstane-3f43e3fb" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦汽车贷款市场在多年增长后需求下降，今年前九个月申请量减少4.3%至430万份，获批比例17.1%。贷款组合增长8.5%至4.4万亿坚戈，但增速较去年34.9%大幅放缓。逾期债务比例升至3.1%，仍低于零售贷款平均4.2%。同期汽车注册量增长5%至150万辆，产量增长35.1%至14.41万辆，国产车份额从7.5%升至9.7%。银行预计第四季度需求稳定，信贷条件可能因利率下降和首付差异化而放宽。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦汽车贷款市场如何变化
+
+据分析师数据，经过几年积极增长后，汽车贷款需求开始下降。今年前九个月，申请数量减少了4.3%，降至430万份。
+
+据АФК（金融市场监管机构）指出，这种动态可能与需求部分饱和、借贷成本高以及汽车经销商促销计划规模缩减有关。
+
+与此同时，需求下降并未伴随银行信贷政策的明显收紧。汽车贷款申请获批比例为17.1%，而去年同期为17.5%。
+
+尽管贷款量下降，汽车市场活跃度仍保持高位。前九个月，注册汽车数量增加了5%，达到150万辆。
+
+同期，哈萨克斯坦汽车产量增长了35.1%，达到14.41万辆。国产汽车在注册汽车总量中的份额从7.5%增加到9.7%。
+
+分析师认为，国内生产的扩大有助于增加中等价格段汽车的供应，并为降低市场对进口的依赖创造条件。
+
+汽车贷款组合增长了8.5%，达到4.4万亿坚戈。然而，其增长率显著放缓——去年同期该指标为34.9%。
+
+逾期债务比例从2.7%上升至3.1%，但仍低于零售贷款的平均指标——4.2%。
+
+据АФК指出，第四季度银行预计汽车贷款需求将大致维持在当前水平。同时，信贷条件可能因利率下降及根据首付金额进行差异化定价而有所放宽。
+
+国产汽车供应的扩大可能为市场提供额外支持。然而，分析师目前并不预期会恢复到前几年的高增长率。
+
+此前，工业部介绍了在哈萨克斯坦购买汽车的可行方式。</div>
+<ul>
+<li>汽车贷款申请量降4.3%至430万份，获批率17.1%</li>
+<li>贷款组合增8.5%至4.4万亿坚戈，增速大幅放缓</li>
+<li>逾期债务比例升至3.1%，仍低于零售贷款平均</li>
+<li>汽车注册量增5%至150万辆，产量增35.1%</li>
+<li>国产车份额升至9.7%，银行预计需求稳定</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汽车贷款需求下降可能抑制消费信贷增长，但国产车产量提升和份额扩大有助于降低进口依赖，促进本土制造业发展。逾期率微升需关注金融稳定，但整体风险可控。政策上，支持国产汽车和差异化信贷条件或成为刺激市场的手段，对经济结构转型有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/waiguoweijinglaiduo-9b9e8ef6/" target="_blank">外国货车为哈萨克斯坦经济带来多少收入？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 01:17<span class="source-link"><a href="https://cn.inform.kz/news/waiguoweijinglaiduo-9b9e8ef6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦交通部数据显示，每辆过境外国货运车辆平均为哈经济和财政预算带来60万坚戈收入，综合了通行费、停车、加油等服务。国家收入委员会称，2021年至2025年外国承运人累计缴纳通行费139.069亿坚戈，2026年前九个月为45.056亿坚戈。但收费系统未区分本国和外国用户，柴油消费税也未单独核算，因此缺乏专门统计数据。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：外国货车为哈萨克斯坦经济带来多少收入？
+
+正文：据交通部回复哈通社问询时提供的数据，每辆经哈萨克斯坦过境的外国货运车辆，平均为该国经济和财政预算带来60万坚戈收入。
+
+交通部表示，这一数额是综合考虑收费公路通行费、停车场、路边营地、加油及相关配套服务等因素后测算得出的。
+
+交通部在回复中指出，根据专家评估，一辆外国货运车辆经哈萨克斯坦过境，平均可为该国经济和财政预算带来60万坚戈收入。
+
+交通部同时说明，国家级收费公路的通行费收入统一纳入一个系统核算，但未按本国和外国用户分别统计。
+
+“因此，目前没有专门针对外国货运车辆的通行费收入统计数据，因为收费系统未对本国和外国用户加以区分。”交通部指出。
+
+此外，国家收入委员会表示，2021年至2025年间，外国货运承运人因使用哈萨克斯坦收费公路累计缴纳通行费近139亿坚戈。
+
+“外国承运人缴纳的收费公路通行费总额为184.126亿坚戈。”委员会在答复中表示。
+
+这一总额还包括2026年前九个月的收入。若单独计算此前五年的数据，外国承运人2021年缴纳3.48亿坚戈，2022年缴纳20.053亿坚戈，2023年缴纳22.32亿坚戈，2024年缴纳32.801亿坚戈，2025年缴纳60.415亿坚戈。五年累计缴费139.069亿坚戈。
+
+“2026年前九个月，这项收入达到45.056亿坚戈。”国家收入委员会进一步说明。
+
+国家收入委员会在答复中还表示，外国货运车辆在哈萨克斯坦境内购买的柴油数量及相应消费税金额并未单独核算。消费税按照柴油销售总量统一计征，因此目前无法单独统计外国承运人在哈加油所产生的具体税收收入。</div>
+<ul>
+<li>每辆过境外国货车平均贡献60万坚戈收入</li>
+<li>2021-2025年外国承运人累计缴费139.069亿坚戈</li>
+<li>2026年前九个月通行费收入达45.056亿坚戈</li>
+<li>收费系统未区分本国与外国用户</li>
+<li>外国车辆柴油消费税未单独核算</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该数据凸显过境运输对哈财政的贡献，但统计口径粗放，不利于精准评估外国车辆收益。哈方或需完善分类核算，以优化过境收费政策，平衡外交与财政收入。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/12yue8ri-herenminqing-7b596b7d/" target="_blank">12月8日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 22:21<span class="source-link"><a href="https://cn.inform.kz/news/12yue8ri-herenminqing-7b596b7d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月8日KASE现货市场交易中，33个成员参与。美元兑坚戈平均报469.30，涨5.74，交易额614,530.22千美元（减8,902.11千美元）；欧元兑坚戈报510.51，涨7.31，交易额5,585.00千欧元（减3,907.00千欧元）；卢布兑坚戈报5.6937，涨0.1243，交易额2,422,695.95千卢布（增69,630.12千卢布）；人民币兑坚戈报70.3781，涨1.0246，交易额25,357.00千人民币（增11,157.00千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月8日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有33个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 469.30 坚戈（较前一交易日上涨 5.74 坚戈）。外汇交易总额为 614,530.22 千美元（减少 8,902.11 千美元）。交易过程中，最高报价为 1 : 471.01 坚戈，最低报价为 1 : 466.35 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 510.51 坚戈（较前一交易日上涨 7.31 坚戈）。外汇交易总额为 5,585.00 千欧元（减少 3,907.00 千欧元）。交易过程中，最高报价为 1 : 511.60 坚戈，最低报价为 1 : 508.44 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.6937 坚戈（较前一交易日上涨 0.1243 坚戈）。外汇交易总额为 2,422,695.95 千卢布（增加 69,630.12 千卢布）。交易过程中，最高报价为 1 : 5.7156 坚戈，最低报价为 1 : 5.6683 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 70.3781 坚戈（较前一交易日上涨 1.0246 坚戈）。外汇交易总额为 25,357.00 千人民币（增加 11,157.00 千人民币）。交易过程中，最高报价为 1 : 70.5500 坚戈，最低报价为 1 : 70.0000 坚戈。</div>
+<ul>
+<li>美元兑坚戈上涨5.74至469.30，交易额减少</li>
+<li>欧元兑坚戈上涨7.31至510.51，交易额减少</li>
+<li>卢布兑坚戈上涨0.1243至5.6937，交易额增加</li>
+<li>人民币兑坚戈上涨1.0246至70.3781，交易额增加</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对主要货币普遍贬值，可能加剧输入性通胀压力，增加外债偿付成本；卢布和人民币交易额增加，反映哈俄、哈中贸易结算活跃，或推动去美元化趋势，但美元仍占主导。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/disanyue463834-f5a14475/" target="_blank">哈萨克斯坦第三季度平均月薪达463,834坚戈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 18:45<span class="source-link"><a href="https://cn.inform.kz/news/disanyue463834-f5a14475/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦第三季度平均月薪为463,834坚戈，工资中位数为332,259坚戈，比月平均工资低131,575坚戈。教育行业月平均名义工资增长5.5%，卫生和社会服务行业增长5.1%。地区方面，突厥斯坦州工资增幅居全国首位，达15.2%；北哈萨克斯坦州增长10.9%，阿克托别州和克孜勒奥尔达州均增长10.2%，巴甫洛达尔州增长10.1%。尽管名义工资增长，但扣除通胀后实际购买力下降。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦第三季度平均月薪达463,834坚戈
+正文:
+据估算，第三季度工资中位数为332,259坚戈，比月平均工资低131,575坚戈。
+按经济活动类型划分，月平均名义工资增幅较高的行业包括：
+此外，教育行业月平均名义工资增长5.5%，卫生和社会服务行业增长5.1%。
+从地区来看，突厥斯坦州的工资增幅居全国首位。
+统计数据显示，与2025年同期相比，2026年第三季度雇员月平均名义工资增幅较高的地区分别为：突厥斯坦州（15.2%）、北哈萨克斯坦州（10.9%）、阿克托别州和克孜勒奥尔达州（均为10.2%），以及巴甫洛达尔州（10.1%）。
+由此可见，尽管名义工资有所增长，但扣除通胀因素后，工资的实际购买力仍有所下降。</div>
+<ul>
+<li>第三季度平均月薪463,834坚戈，中位数332,259坚戈</li>
+<li>教育行业工资增长5.5%，卫生和社会服务增长5.1%</li>
+<li>突厥斯坦州工资增幅15.2%，居全国首位</li>
+<li>北哈州、阿克托别州、克孜勒奥尔达州、巴甫洛达尔州增幅超10%</li>
+<li>名义工资增长但实际购买力因通胀下降</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">名义工资增长反映劳动力市场紧张和最低工资调整效应，但实际购买力下降可能抑制消费并加剧社会不满。地区增幅差异凸显突厥斯坦州等南部地区经济活跃，但整体通胀压力对哈国家庭收入和减贫政策构成挑战。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/xinggong9riyuzhuyaowaizhijiande-2f304092/" target="_blank">央行公布9日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 13:35<span class="source-link"><a href="https://cn.inform.kz/news/xinggong9riyuzhuyaowaizhijiande-2f304092/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月9日坚戈与主要外币汇率：美元兑坚戈1:463.09，欧元兑坚戈1:502.64，俄罗斯卢布兑坚戈1:5.53，土耳其里拉兑坚戈1:9.07，中国元兑坚戈1:69.41。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率基于16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 央行公布9日坚戈与主要外币之间的汇率标准
+正文:
+根据央行公布的信息，2026年12月9日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：463.09
+欧元兑坚戈（EUR/KZT）- 1：502.64
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.53
+土耳其里拉兑坚戈（TRY / KZT）- 1: 9.07
+中国元兑坚戈（CNY / KZT）- 1：69.41
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:463.09</li>
+<li>欧元兑坚戈汇率为1:502.64</li>
+<li>人民币兑坚戈汇率为1:69.41</li>
+<li>官方汇率基于交易所加权平均和交叉汇率</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对主要货币的比价关系，为贸易和投资提供参考。央行汇率形成机制明确，有助于稳定市场预期，对哈萨克斯坦经济金融稳定具有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/xingxia2026nianjingchang-shang2027nian-55aec7d7/" target="_blank">亚行下调哈萨克斯坦2026年经济增长预期 上调2027年增速预测</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 12:00<span class="source-link"><a href="https://cn.inform.kz/news/xingxia2026nianjingchang-shang2027nian-55aec7d7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>亚洲开发银行在《亚洲发展展望》报告中指出，今年1至9月哈萨克斯坦GDP同比增长4.2%，较去年同期的6.3%放缓，主要因石油产量下滑，但非石油部门增长5.4%展现韧性。亚行下调今年全年增速预期，因产能瓶颈、生产中断及“欧佩克+”补偿性减产制约石油产量；同时上调2027年增长预测，基于私人需求回暖、投资加快和消费走强。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">在最新一期《亚洲发展展望》报告中，这家总部位于马尼拉的多边开发机构指出，初步统计数据显示，今年1至9月哈萨克斯坦国内生产总值（GDP）同比增长4.2%，增速较去年同期的6.3%有所放缓。
+报告分析认为，今年前三季度经济增速放缓主要归因于石油产量下滑；相比之下，非石油部门预计实现5.4%的稳健增长，展现出哈萨克斯坦整体经济的持续韧性。
+亚行预计，第四季度制造业和建筑业将继续成为拉动非石油经济增长的主要引擎。此外，年底前政府财政支出执行力度加大以及投资活动升温，也将为经济增长提供有力支撑。
+不过报告同时指出，受限于产能瓶颈、前期生产中断影响以及石油输出国组织（欧佩克）与非欧佩克产油国（“欧佩克+”）协议框架下的补偿性减产义务，哈萨克斯坦石油产量仍将面临制约。上述因素预计将继续削弱油气部门对整体产出的贡献，促使亚行较9月预测值下调了今年全年经济增速预期。
+展望明年，亚行上调了哈萨克斯坦的经济增长预测，主要依据是随着私人部门需求逐步回暖，预计2027年全国投资将明显加快，国内消费也将进一步走强。</div>
+<ul>
+<li>1-9月哈国GDP增4.2%，低于去年同期6.3%</li>
+<li>石油产量下滑拖累经济，非石油部门增5.4%</li>
+<li>亚行下调今年增速预期，因“欧佩克+”减产制约</li>
+<li>上调2027年预测，私人需求与投资将回暖</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，石油减产拖累短期增长，但非石油部门韧性支撑结构转型；外交上，哈国需平衡“欧佩克+”义务与产能合作；矿产格局中，油气贡献削弱，制造业与建筑业地位上升。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(7 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/mestorozhdenie-nayuge-kostanayskoy-oblasti-namereni-izuchit-geologi-c9ed0f6d" target="_blank">地质学家计划对科斯塔奈州南部矿床进行研究</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/10 02:06<span class="source-link"><a href="https://www.inform.kz/ru/mestorozhdenie-nayuge-kostanayskoy-oblasti-namereni-izuchit-geologi-c9ed0f6d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>科斯塔奈州计划在2026-2028年社会经济发展框架下，对日兰希克矿床进行国家地质研究并颁发许可证。该方向共7项措施，总金额258亿坚戈，包括已投入运营的阿尔卡雷克机场（195亿坚戈）和规划中的加油站。此举呼应总统托卡耶夫关于建立关键金属储量管理新系统的指示。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：地质学家计划研究科斯塔奈州南部矿床
+
+正文：
+
+这是在审议2026-2028年阿尔卡雷克、阿曼格尔德和占格尔德地区社会经济发展措施计划执行情况时获悉的。
+
+据科斯塔奈州经济和预算规划局局长伊利亚斯汗·阿米尔别科夫介绍，该计划规定对国家地质研究进行拨款，并颁发日兰希克矿床地质研究许可证。
+
+在“工业和交通”方向，共计划实施7项措施，总金额为258亿坚戈。
+
+关键基础设施项目之一是建设阿尔卡雷克机场，造价195亿坚戈。目前，该设施已投入运营并正常运行。此外，正在制定新路线上的加油站建设方案。
+
+此前，哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫在年度国情咨文中指示制定关键金属储量管理新系统。</div>
+<ul>
+<li>科斯塔奈州计划研究日兰希克矿床并颁发地质研究许可证</li>
+<li>2026-2028年工业和交通方向共7项措施，总额258亿坚戈</li>
+<li>阿尔卡雷克机场已建成投运，造价195亿坚戈</li>
+<li>总统指示制定关键金属储量管理新系统</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该地质研究计划有助于摸清关键金属资源家底，为哈国矿产开发和新系统建设提供数据支撑，同时带动南部地区基础设施与经济发展，增强资源管理自主性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/ruguo-9d5d8315/" target="_blank">哈萨克斯坦铀产品如何运往国际市场</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 21:15<span class="source-link"><a href="https://cn.inform.kz/news/ruguo-9d5d8315/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦铀产品向西运输可通过经俄罗斯至圣彼得堡港的铁路海运联运，或经跨里海国际运输路线（阿克套港、里海、阿塞拜疆、格鲁吉亚）运往海外。2025年，哈向西方市场发运的铀产品中48%通过跨里海路线交付。哈原生铀产量约占全球40%，到2040年全球铀需求预计达15万吨。哈原工强调将继续投资扩大资源基础、审慎把握生产规模，并履行对亚欧美客户的供货承诺。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">他表示，铀供应的可靠性不仅取决于生产能力，也与运输物流路线和供应链的稳定性密切相关。
+“向西运输时，铀产品既可以通过铁路经俄罗斯运抵圣彼得堡港，再转由海运，也可以经跨里海国际运输路线，途经哈萨克斯坦阿克套港、里海、阿塞拜疆和格鲁吉亚运往海外。2025年，哈萨克斯坦向西方市场发运的铀产品中，48%通过跨里海国际运输路线交付。各条运输线路的货运量分配，取决于实际发运量和客户需求。多条替代运输路线为物流调度提供了灵活性，有助于我们履行对全球各地客户的合同供货义务。”尤苏波夫说。
+尤苏波夫指出，生产计划和运营业绩信息公开透明、便于获取，同样有助于能源企业评估未来核燃料供应的可靠性。数十年来，哈萨克斯坦铀矿开采业一直通过合资企业，与全球核能领域的领先国际企业保持密切合作。
+这种将哈萨克斯坦的资源优势和生产能力与国际经验相结合的合作模式，推动了哈萨克斯坦进一步融入全球核燃料市场。
+“我们的长期发展重点十分明确：继续投资扩大矿产资源基础，审慎把握生产规模，并切实履行对亚洲、欧洲和美洲客户的供货承诺。核能的未来不仅取决于新建反应堆，也取决于核燃料供应链能否在未来数十年持续保障反应堆稳定运行。哈萨克斯坦拥有为全球核能进一步发展作出贡献所需的资源、经验和专业能力。哈原工的使命，就是满足行业不断增长的需求，可靠供应铀产品，继续巩固负责任供应商的地位。”尤苏波夫强调。
+尤苏波夫在文中指出，到2040年全球铀需求量预计增至15万吨。哈萨克斯坦的原生铀产量约占全球总产量的40%，高于其他任何国家。</div>
+<ul>
+<li>2025年哈对西方市场铀产品48%经跨里海路线交付</li>
+<li>哈原生铀产量约占全球总产量40%，居世界首位</li>
+<li>到2040年全球铀需求量预计增至15万吨</li>
+<li>哈原工通过合资企业与全球核能领先企业长期合作</li>
+<li>哈长期重点：扩大资源基础、审慎生产、履行供货承诺</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上巩固哈作为全球最大铀供应国地位，跨里海路线降低对俄过境依赖，增强出口韧性；外交上强化与亚欧美核能客户纽带，提升负责任供应商形象；矿产格局上40%产量份额赋予哈关键定价与供应影响力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/gongrendao2040nianquan15-42fb75d9/" target="_blank">哈原工负责人：到2040年全球铀需求量预计增至15万吨</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 19:52<span class="source-link"><a href="https://cn.inform.kz/news/gongrendao2040nianquan15-42fb75d9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈原工负责人尤苏波夫表示，全球核能复苏推动铀需求增长，世界核协会预测全球铀需求量将从2025年的6.9万吨增至2040年的15万吨。哈萨克斯坦原生铀产量占全球40%，哈原工占20%，是世界最大铀生产商。2025年哈原工参与企业铀产量为25,839吨，2026年预计达2.75万至2.9万吨。哈原工秉持“价值优先于产量”原则，2025年美国核电站约28%的铀来自哈萨克斯坦。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈原工负责人：到2040年全球铀需求量预计增至15万吨
+
+“全球核能行业正进入一个新的发展阶段。推动核能重新受到关注的主要因素之一，是市场对大规模、可靠且持续电力供应的需求不断增长。这一趋势体现在新建核反应堆、延长现有机组的运行年限，以及到2050年将全球核电装机容量提高至目前三倍的国际倡议之中。预计这些因素将推动核燃料需求持续显著增长。此外，数据中心和人工智能技术的快速发展，也使大型科技企业产生了额外的电力需求。在能源安全和气候目标的双重驱动下，核能作为可靠、低碳电力来源的重要性进一步凸显。”尤苏波夫在文中表示。
+
+他认为，核能需求的快速增长也给行业带来一项重要任务，即建立能够满足核能发展需求的核燃料供应链。
+
+“铀是核燃料供应链的首要环节，预计市场对铀的需求将大幅增长。根据世界核协会（World Nuclear Association）的基准预测，全球核电站的铀需求量将从2025年的约6.9万吨增至2040年的15万吨。与此同时，随着现有矿山资源逐渐枯竭，预计到2030年代中期，市场对新增铀矿产能的需求将明显增加。研究表明，全球现有铀资源足以支撑核能进一步发展。当前的主要任务，是按照需求增长的速度开发这些资源。地质勘探和新产能投产都需要较长时间并投入大量资金。因此，2030年代核电站的铀供应能否得到保障，取决于现在作出的决策。”尤苏波夫指出。
+
+据尤苏波夫介绍，哈萨克斯坦在应对这一挑战中发挥着重要作用。
+
+目前，哈萨克斯坦的原生铀产量约占全球总产量的40%，高于其他任何国家。哈原工的产量约占全球总产量的20%，是世界最大的铀生产商。
+
+“哈萨克斯坦的领先地位，得益于丰富的矿产资源、长期积累的铀生产经验，以及所有生产企业均采用原地浸出采铀技术。这种技术无需进行传统采矿作业，便可直接从矿层中提取铀，从而显著减少对地表环境的影响，并降低废弃物产生量，同时兼顾经济效益和高标准的安全要求。我们的战略并不是不计代价地扩大产量，而是着眼于创造长期价值。秉持‘价值优先于产量’（Value over Volume）的原则，我们审慎规划生产规模，重视运营效率，并充分考虑市场形势和客户的长期需求。为确保哈萨克斯坦继续成为全球核电行业可靠的铀供应国，我们将持续开展地质勘探，不断扩大矿产资源基础。”尤苏波夫说。
+
+据他披露，2025年，哈原工参与的企业铀产量按100%口径计算共计25,839吨，其中包括合资企业中归合作伙伴所有的产量份额。
+
+“按照预测，2026年上述企业的铀产量按100%口径计算预计将达到2.75万至2.9万吨，其中哈原工所占份额为1.45万至1.55万吨。实现这一目标，还需要开展额外的生产区块准备工作，并建设相应的生产基础设施。在能源企业希望提前规划核燃料采购的背景下，这一点尤为重要。长期合同既能增强客户对未来供应的信心，也能让生产商更有计划地安排生产和物流。对供需双方而言，可预测性都至关重要。”尤苏波夫补充说。
+
+尤苏波夫在文中表示，2025年，美国核电站采购的铀中约有28%来自哈萨克斯坦。</div>
+<ul>
+<li>全球铀需求预计从2025年6.9万吨增至2040年15万吨</li>
+<li>哈萨克斯坦原生铀产量占全球40%，哈原工占20%</li>
+<li>2025年哈原工参与企业铀产量25,839吨</li>
+<li>2026年预计产量2.75万至2.9万吨，哈原工份额1.45万至1.55万吨</li>
+<li>2025年美国核电站约28%的铀来自哈萨克斯坦</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">全球核能复苏将提升哈萨克斯坦作为最大铀供应国的战略地位，增强其外交议价能力；铀需求增长利好哈原工出口收入，但“价值优先于产量”原则意味着哈方将控制扩产节奏，注重长期收益与资源可持续性，同时巩固其在美国等关键市场的供应份额。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/shidierdaguoyingdeguojia-77a45189/" target="_blank">哈萨克斯坦是世界第二大向美国供应铀的国家</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 19:27<span class="source-link"><a href="https://cn.inform.kz/news/shidierdaguoyingdeguojia-77a45189/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家原子能工业公司负责人尤苏波夫表示，美国拥有全球最大核反应堆群且核电站发电量世界第一，但严重依赖外国铀供应。据美国能源信息署数据，2025年美国核电站采购的铀总量中约28%由哈萨克斯坦供应，使哈国成为对美铀供应第二大来源国，仅次于加拿大。哈原能公司已与美国能源企业签署长期铀供应合同，凸显国际供应对核燃料保障的重要性，未来美国核电发展将进一步提升可靠铀供应的重要性。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据他介绍，美国拥有全球规模最大的核反应堆群，核电站发电量也位居世界第一。与此同时，美国能源公司为了维持反应堆的运转，却严重依赖外国铀供应。
+
+哈萨克斯坦在保障这些供应方面发挥着重要作用。根据美国能源信息署（EIA）的数据，2025年美国核电站所有者和运营商所采购的铀总量中，约有28%由哈萨克斯坦供应。因此，就对美铀供应量而言，哈萨克斯坦位居全球第二，仅次于加拿大。——尤苏波夫说。
+
+该公司负责人指出，哈萨克斯坦国家原子能工业公司已与美国能源企业签署了铀供应长期合同。
+
+这表明国际供应在向现有核电站供应核燃料方面的重要性。从长远来看，美国核电站的持续使用和新核发电能力的建立将增加铀可靠供应的重要性。——他说。</div>
+<ul>
+<li>美国核反应堆规模及发电量全球第一，但铀供应严重依赖进口。</li>
+<li>2025年哈萨克斯坦供应美国铀采购总量约28%，位居第二。</li>
+<li>哈原能公司已与美国能源企业签署长期铀供应合同。</li>
+<li>美国核电持续运行及新增产能将提升可靠铀供应的重要性。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上巩固哈国铀出口收入；外交上增强对美能源合作筹码；矿产格局上强化哈国全球铀供应关键地位，但需平衡与俄罗斯、中国等市场关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/jingong-tianrangongyou290-7a4d1fac/" target="_blank">加快推进油气深加工 哈萨克斯坦石油天然气化工产量有望增至290万吨</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 17:14<span class="source-link"><a href="https://cn.inform.kz/news/jingong-tianrangongyou290-7a4d1fac/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦库鲁尔泰经济政策、工业和能源委员会审议法案，旨在为石油天然气化工行业建立综合监管法律基础，保障原料供应并建立透明投资项目清单。能源部长阿克肯杰诺夫表示，2025年该行业产量达61.9万吨，较2023年增长73%；目前正实施聚乙烯、丁二烯、烷基化油和尿素等大型项目，总投资约150亿美元，到2031年产品年产量将增至290万吨。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 加快推进油气深加工 哈萨克斯坦石油天然气化工产量有望增至290万吨
+正文:
+据库鲁尔泰经济政策、工业和能源委员会介绍，法案明确了石油天然气化工行业国家监管的目标、任务和原则，以及相关国家机关的职权，并规定了旨在推动行业发展和鼓励投资活动的国家支持措施。
+根据法案，列入投资项目清单的石油天然气化工企业，在履行向国内市场供应相关产品义务的前提下，将获得有保障的原料供应。
+目前，哈萨克斯坦尚无对石油天然气化工行业进行综合监管的专门法律。现行相关规定分散于不同法律法规之中，未能充分体现该行业的技术和经济特点。
+哈萨克斯坦能源部长叶尔兰·阿克肯杰诺夫（Ерлан Ақкенженов）指出，近年来，哈萨克斯坦石油天然气化工行业保持稳定增长态势。
+——国际经验表明，通过深加工，可以最大限度地提高石油和天然气资源的经济效益。以初级原料生产乙烯、丙烯和丁二烯，进而生产聚乙烯、聚丙烯、合成橡胶以及经济各领域所需的数千种制成品，能够产生显著的经济乘数效应。
+2025年，哈萨克斯坦石油天然气化工产品产量达到61.9万吨，较2023年增长73%。目前，一座年产能为50万吨的聚丙烯生产厂已投入运营。与此同时，我国正在实施聚乙烯、丁二烯、烷基化油和尿素生产等大型项目，总投资额约为150亿美元。随着这些项目陆续投产，到2031年，相关产品年产量将增至290万吨。——阿克肯杰诺夫说。
+如果说过去的主要任务是推动单个大型工厂建成投产，那么现阶段的重点则是建立涵盖原料供应至国内制成品生产各环节的完整产业链。
+第一，完善行业法律基础。
+法案将明确包括“石油天然气化工原料”和“石油天然气化工产品”在内的行业专业术语，确定市场参与主体的法律地位，并明确各国家机关的职权划分。同时，避免与现行企业和工业领域国家支持措施重复。
+第二，建立原料供应保障机制。
+石油天然气化工项目通常具有投资规模大、投资回收周期长等特点。因此，对于投资者而言，提前明确原料来源、供应规模、价格及供应期限至关重要。然而，现行相关规定主要侧重于保障燃料需求。
+哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在2025年9月8日发表的国情咨文中指出，应将伴生气和液化石油气视为具有充分经济价值的资源，并要求建立相关项目长期、稳定的天然气供应保障机制。
+此次法案将以法律形式确立上述机制，在优先保障居民利益的前提下，降低投资者面临的风险，并为中小企业创造新的发展机遇。
+第三，建立公开透明的投资项目清单。
+——我们计划依据明确的评估标准，建立行业统一投资项目清单。除新建工厂外，现有生产设施的现代化改造和扩建项目也可纳入其中。项目遴选将以公开透明的方式进行，以便在规划国家资源配置时，提前考虑各项目的原料需求。——阿克肯杰诺夫说。</div>
+<ul>
+<li>法案确立油气化工行业监管框架，保障原料供应</li>
+<li>2025年油气化工产量61.9万吨，较2023年增73%</li>
+<li>在建大型项目总投资约150亿美元</li>
+<li>到2031年相关产品年产量将增至290万吨</li>
+<li>建立公开透明投资项目清单，纳入新建及改扩建项目</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该法案将完善哈国油气化工法律基础，保障原料供应，吸引投资，推动产业链延伸和产量提升，增强经济多元化，减少对原料出口依赖，并提升外交与矿产加工格局中的议价能力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/yilaitianranyingda-tianran642-1dff3323/" target="_blank">独立以来天然气供应网络持续扩大 哈萨克斯坦天然气普及率达64.2%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 15:53<span class="source-link"><a href="https://cn.inform.kz/news/yilaitianranyingda-tianran642-1dff3323/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦独立以来持续扩大天然气供应网络，目前全国2240个居民点实现天然气供应，64.2%的人口能够使用天然气，覆盖范围从城市延伸至农村。2015年“贝纽—博佐伊—奇姆肯特”干线管道一线投运，2019年“萨雷阿尔卡”管道启用，2025年“塔勒迪库尔干—乌沙拉尔”管道完工。目前“贝纽—博佐伊—奇姆肯特”二线及“萨雷阿尔卡”相关项目仍在推进，以提升输送能力满足国内需求。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">独立以来天然气供应网络持续扩大 哈萨克斯坦天然气普及率达64.2%
+
+上述基础设施的建设，为各地区建立面向终端用户的稳定天然气输送和分配体系创造了条件。
+
+——目前，全国已有2240个居民点实现天然气供应，64.2%的人口能够使用天然气。天然气供应覆盖范围显著扩大，不仅惠及各大城市，也逐步延伸至农村居民点。——能源部表示。
+
+在天然气干线输送体系建设方面，哈萨克斯坦先后实施了一系列具有战略意义的基础设施项目。
+
+2015年，“贝纽—博佐伊—奇姆肯特”天然气干线管道一线投入运营；2019年，“萨雷阿尔卡”天然气管道正式启用；2025年，“塔勒迪库尔干—乌沙拉尔”天然气管道建设工程顺利完工。
+
+目前，“贝纽—博佐伊—奇姆肯特”天然气管道二线及“萨雷阿尔卡”天然气管道相关项目仍在持续推进。这些项目的实施将进一步提升天然气输送系统的输送能力，满足国内市场日益增长的天然气需求。
+
+独立以来，哈萨克斯坦已逐步建成覆盖广泛的天然气输送和分配基础设施网络，为进一步提高全国天然气普及率、巩固国家能源安全奠定了坚实基础。</div>
+<ul>
+<li>全国2240个居民点通气，64.2%人口使用天然气</li>
+<li>2015年贝纽—博佐伊—奇姆肯特一线管道投运</li>
+<li>2019年萨雷阿尔卡管道启用，2025年塔勒迪库尔干—乌沙拉尔管道完工</li>
+<li>贝纽—博佐伊—奇姆肯特二线及萨雷阿尔卡项目持续推进</li>
+<li>独立以来建成覆盖广泛的天然气输送分配网络</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">天然气普及率提升改善民生，促进农村能源公平；管道扩建增强能源安全，减少对进口依赖；基础设施项目带动区域经济，巩固哈国作为中亚能源过境国的外交地位。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/waicheng99-2027nianzhengdonggong-f2f2fee1/" target="_blank">“巴尔喀什”核电站野外勘察完成99% 2027年正式启动先期工程</a></h3>
+<div class="item-meta">哈通社中文版 · 12/09 14:45<span class="source-link"><a href="https://cn.inform.kz/news/waicheng99-2027nianzhengdonggong-f2f2fee1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦“巴尔喀什”核电站野外勘察已完成99%，技术文件编制完成80%，全部勘察计划2027年初收官。俄罗斯国家原子能公司计划2027年启动先期工程，预计2030年代中期实现工业级投产。哈方强调提高本土企业参与比例，落实2026—2030年生产本地化规划，并制定国家级人才培养计划。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">发展核能是强化国家能源潜力的关键方向之一。建设核电站旨在保障稳定的电力供应，并为哈萨克斯坦的工业与科技发展注入强劲动力。过去一年间，项目所需的法律与制度基础已基本构建完成。
+阿列克谢·利哈乔夫介绍了在阿拉木图州江布尔区乌勒肯村一带开展工程勘察的进展情况。目前，野外勘察阶段已完成99%，勘察成果技术文件编制完成度达80%，全部勘察工作计划于2027年初收官。总体而言，俄罗斯国家原子能公司计划在2027年启动先期建设工程。
+沃勒扎斯·别克帖诺夫强调，必须严格遵守商定的重大项目实施进度并确保工程高质量推进，同时重点指出要提高哈萨克斯坦本土企业在核电站建设中的参与比例。为此，哈方正在落实《2026—2030年核能行业生产本地化发展综合规划》。
+此外，双方还探讨了本土专业人才培养问题。目前，哈萨克斯坦共和国原子能署正在制定“巴尔喀什”核电站国家级人才培养计划。
+会谈结束时，双方指出，通过共同、有序落实既定规划，预计将于2030年代中期实现工业级核电站投产运行。俄罗斯国家原子能公司负责人重申，公司已做好充分准备履行项目规定的全部义务；哈萨克斯坦政府也将在项目实际落地过程中提供必要支持。</div>
+<ul>
+<li>野外勘察完成99%，技术文件编制完成80%</li>
+<li>全部勘察计划2027年初收官，先期工程同年启动</li>
+<li>哈方要求提高本土企业参与比例，落实本地化规划</li>
+<li>原子能署制定“巴尔喀什”核电站国家级人才培养计划</li>
+<li>预计2030年代中期实现工业级核电站投产</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">项目将增强哈国能源安全与工业潜力，深化与俄核能合作，但需平衡外资依赖与本土化诉求；本地化规划与人才培养有助于提升长期自主能力，对矿产格局影响有限。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-10 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
