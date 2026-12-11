@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月11日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月11日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月10日早9:00至2026年12月11日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 15 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">7</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">1</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/deystvie-bolee-100-stroitelnih-litsenziy-priostanovleno-vakmolinskoy-oblasti-22b3d1fd" target="_blank">阿克莫拉州暂停100多份建筑许可证</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/11 08:23<span class="source-link"><a href="https://www.inform.kz/ru/deystvie-bolee-100-stroitelnih-litsenziy-priostanovleno-vakmolinskoy-oblasti-22b3d1fd" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年前11个月，哈萨克斯坦阿克莫拉州国家建筑监督局开展70次计划外检查，发出52份整改通知，提起293起行政案件，罚款约7200万坚戈，移送法院38起案件。8家承包组织因质量违规被追责，58家因缺少文件被罚，169家持证单位因违反许可规范被追责。因技术原因延迟一年半的自动化登记册已启用，无认证员工或生产基地的许可证将被暂停六个月并可能吊销。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据阿克莫拉州国家建筑监督局局长巴希德别克·奥斯潘别科夫介绍，2026年前11个月，该局对建筑领域主体进行了70次计划外检查。检查结果共发出52份整改通知书，对建筑主体提起293起行政案件。
+“因不符合设计文件及违反施工质量要求，该地区8家承包组织被追究责任。其中1家承包组织因一年内重复实施上述违法行为，根据《哈萨克斯坦共和国行政违法法典》第312条第2款被追究行政责任。因缺少设计和许可文件，58家建筑主体被追究责任。”发言人强调。
+该局共开出约7200万坚戈的行政罚款，并向该地区法院移送38起行政案件进行审理。
+奥斯潘别科夫还表示，因违反许可规范及不符合资质要求，169家持证单位被追究责任。
+“建筑与住房公用事业部正在大规模推进建筑登记册自动化工作，已公布关于对建筑和设计持证单位监管要求修改的材料。现在，如果登记册中没有在编认证员工的数据，以及没有拥有或租赁的生产基地信息，许可证将被暂停并进一步吊销。对于租赁基地，必须在不动产登记册中登记。”发言人指出。
+系统将就许可证是否符合现行资质要求作出决定。如不符合，许可证效力将暂停六个月。
+“由于技术原因，自动化登记册的推行持续了一年半多，但这让持证单位有机会为新规做好准备。遗憾的是，并非所有持证单位都认真对待。根据检查结果……（原文截断）</div>
+<ul>
+<li>前11个月检查70次，提293起行政案，罚款7200万坚戈</li>
+<li>8家承包组织因质量违规被追责，1家因累犯受罚</li>
+<li>58家因缺设计许可文件被罚，169家持证单位违规</li>
+<li>自动化登记册启用，不合规许可证暂停六个月</li>
+<li>38起行政案件已移送法院审理</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">强化建筑行业监管，提高合规成本，短期或致部分项目延迟；自动化登记册提升许可透明度，利于吸引投资，但中小企业面临调整压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/xue-a925e08f/" target="_blank">托卡耶夫总统听取哈萨克斯坦历史学术专著概念设计汇报</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 22:56<span class="source-link"><a href="https://cn.inform.kz/news/xue-a925e08f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>副总统卡林向托卡耶夫总统汇报七卷本《哈萨克斯坦历史：从古代至今》概念设计。该著作源于托卡耶夫2021年倡议，由5家顶尖研究机构合作，300多位国内学者和12国50多位专家参与，使用90家档案馆博物馆（含35家国外）资料，查阅5000多份文献。2025-2026年编委会召开14次会议审阅全稿。托卡耶夫指示先在历史学家代表大会平台审议再出版。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">副总统叶尔兰·卡林向国家元首呈交了学术专著《哈萨克斯坦历史：从古代至今》的概念设计。
+托卡耶夫在2021年发表的题为《主权独立高于一切》的文章中，提出了编写一部基础性学术著作的倡议。
+这一整体构思，连同对民族历史分期的新界定以及该出版物的结构安排，均是在与国内五家顶尖研究机构合作的基础上形成的。具体而言，来自以下机构的学者参与了此项工作：乔罕·瓦里汗诺夫历史与民族学研究所、马尔古兰考古研究所、术赤兀鲁思研究所以及苏莱曼诺夫东方研究所和国家历史研究所。
+历史专著每一卷均由知名学者和研究人员组成的作者团队撰写。
+共有300多位国内知名学者以及来自12个国家的50多位顶尖专家参与了这部七卷本著作的编纂工作。
+值得一提的是，学者们将许多此前不为人知的历史文献引入了学术流通领域。
+在编纂这部学术文集的过程中，使用了来自90家档案馆和博物馆（其中包括35家国外机构）的资料。历史学家总共查阅了5000多份档案文献。
+2025年至2026年间，编辑委员会召开了14次会议，对该出版物全部七卷的文稿进行了全面审阅。
+副总统向国家元首报告称，相关工作正在进行中，包括文本的文学编辑、地图的数字处理、图书插图的制作以及版面设计。
+托卡耶夫总统表示，这一大型科学项目具有特殊重要意义。
+此外，他还指示由国内历史学界对这部多卷本著作进行专业研讨。
+国家元首指出，该学术著作草稿首先应在哈萨克斯坦历史学家代表大会平台上进行全面审议后再行出版。</div>
+<ul>
+<li>托卡耶夫听取七卷本历史专著概念设计汇报</li>
+<li>300多位国内学者和12国50多位专家参与编纂</li>
+<li>使用90家档案馆博物馆资料，查阅5000多份文献</li>
+<li>2025-2026年编委会召开14次会议审阅全稿</li>
+<li>托卡耶夫指示先在历史学家代表大会平台审议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该著作强化国家历史叙事与主权认同，为政治文化整合提供学术支撑；编纂过程带动档案整理与学术合作，提升研究能力；多国专家参与有助学术外交，但需平衡外部视角与本国叙事。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/quanmin15262ge-43fa4e96/" target="_blank">“全民建设”计划：哈萨克斯坦投入1.5万亿坚戈支持262个基建项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 19:47<span class="source-link"><a href="https://cn.inform.kz/news/quanmin15262ge-43fa4e96/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦“全民建设”计划投入1.5万亿坚戈支持262个基建项目，国家委员会已开始对2026年启动项目进行初步分析。首批项目涵盖医疗卫生、教育、体育、文化、交通和工程基础设施，包括在卡拉干达、克孜勒奥尔达、奇姆肯特等地建设围产中心、综合医院和门诊部，在塞梅和奇姆肯特新建天才儿童学校，在四座城市启用污水处理设施，并升级奇姆肯特机场、克孜勒奥尔达桥梁等交通设施。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: “全民建设”计划：哈萨克斯坦投入1.5万亿坚戈支持262个基建项目
+正文:
+负责监督该计划实施的国家委员会已开始对2026年启动的项目进行初步分析。首批项目涵盖全国各地区的医疗卫生、教育、体育、文化、交通和工程基础设施建设。
+各州加快建设新医院和围产中心
+目前，卡拉干达市、克孜勒奥尔达市、奇姆肯特市以及阿拉木图州卡拉塞县正在建设现代化围产中心。
+乌斯卡曼市和克孜勒奥尔达市正在建设300张床位的综合医院，乌拉尔市和贝纽乡正在兴建每班可接诊250人的门诊部。与此同时，彼得罗巴甫尔市正在建设一座配有培训中心和维修基地的州级急救医疗站。
+此外，杰特苏州乌什阿拉尔市正在建设一座拥有200张床位的中心区医院，阿特劳市正在兴建肿瘤防治中心和急救医疗站，乌勒套乡正在建设乡村医院，库斯塔奈市的州级儿童医院则正在进行改造。
+新建一批学校和专门中学
+在该计划框架下，塞梅市正在建设一所面向天才儿童的“知识—创新”州级中学，奇姆肯特市也在兴建类似的教学楼。
+此外，乌勒套州、曼格斯套州和阿斯塔纳市也有一批新学校正在建设中。
+四座城市将启用现代化污水处理设施
+在工程基础设施改造方面，阿拉木图山地集群中心区域正在建设供水和排水系统，阿克托别市正在修建莫伊谢耶夫取水设施及泵站。
+克孜勒奥尔达州阿拉尔县和卡扎勒县正在铺设干线输水管道第二线，阿克套市正在建设引水渠。
+与此同时，阿斯塔纳、阿克套、杰兹卡兹甘和萨特巴耶夫四座城市将建成并启用现代化污水处理设施。
+机场、桥梁和交通基础设施将全面升级
+首批项目包括奇姆肯特机场飞行区改造工程、克孜勒奥尔达市横跨锡尔河的公路桥和人行桥建设项目，以及塞梅市额尔齐斯河悬索桥改造工程。
+此外，阿拉木图、巴甫洛达尔、塔拉兹、奇姆肯特、乌斯卡曼和乌拉尔等城市的交通基础设施也将进行升级改造。</div>
+<ul>
+<li>投入1.5万亿坚戈支持262个基建项目</li>
+<li>首批项目覆盖医疗、教育、交通等多领域</li>
+<li>多地建设围产中心、综合医院和门诊部</li>
+<li>新建天才儿童学校及现代化污水处理设施</li>
+<li>升级机场、桥梁等交通基础设施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将改善哈国医疗教育条件与市政基础设施，拉动地方经济与就业；交通和供水项目有助于区域均衡发展，增强政府公共服务能力，但需关注巨额财政支出对预算的压力及项目执行效率。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/netanyahu-pokidaet-post-premer-ministra-izrailya-6a451972" target="_blank">内塔尼亚胡卸任以色列总理</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/11 05:16<span class="source-link"><a href="https://www.inform.kz/ru/netanyahu-pokidaet-post-premer-ministra-izrailya-6a451972" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>以色列议会12月10日批准以加迪·艾森科特为首的新政府，投票58比50，12票弃权或缺席。内塔尼亚胡结束累计超19年的总理生涯。新政府基于10月27日选举结果组建，为少数派政府，获阿拉伯政党拉阿姆支持，含25名部长（10名女性创纪录）。拉皮德任外长，利伯曼任防长兼代理总理，本-霍林成首位女性财长。艾森科特承诺团结国家、加强安全、调查2023年10月7日事件。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">以色列议会周四晚间，12月10日，批准了以国防军前总参谋长加迪·艾森科特为首的新政府组成。投票结果58票反对50票，12票弃权或缺席，据《以色列时报》报道。
+
+至此，本雅明·内塔尼亚胡，累计领导以色列政府超过19年，卸任总理一职。
+
+以色列第38届新政府是根据10月27日议会选举结果组建的，当时没有任何政治联盟获得绝对多数。
+
+第38届政府宣誓就职：新政府将于今天在议会全会的节日会议上就职，会上将提出政策指导方针，新任总理和部长将宣誓就职 https://t.co/jvNEpB4HYo
+
+艾森科特成功组建了少数派政府，联合了右翼、中间派、左翼和极端正统派政党的代表，并获得了阿拉伯政党拉阿姆的支持。
+
+新内阁由25名部长组成，其中包括10名女性，这是该国历史上的最高纪录。
+
+看看以色列即将成立的第38届政府的内阁成员和议会委员会主席，他们来自五个政党，包括几位前高级内阁成员 了解更多：https://t.co/munlqemv3F https://t.co/zhxCGi9OcM
+
+外交部长一职分配给亚伊尔·拉皮德，国防部长兼代理总理——阿维格多·利伯曼。利兰·阿维萨尔·本-霍林将成为以色列首位女性财政部长。
+
+艾森科特在议会发表讲话时表示，打算克服以色列社会的分裂，团结国家，并为国家的未来承担责任。他将加强国家安全和恢复以色列的国际地位列为新政府的优先事项。
+
+他还承诺成立国家委员会调查2023年10月7日的事件。
+
+我们无法改变过去，也无法抹去战争的痛苦。但我们可以书写未来。我们可以共同开启新篇章，引领以色列走向更美好的共同未来。在上帝的帮助下，我们将成功！🇮🇱 https:/</div>
+<ul>
+<li>以色列议会批准艾森科特新政府，内塔尼亚胡卸任</li>
+<li>新政府为少数派，获阿拉伯政党支持，含25名部长</li>
+<li>10名女性入阁创纪录，本-霍林任首位女财长</li>
+<li>艾森科特承诺团结国家、加强安全、调查10月7日事件</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈萨克斯坦影响有限。哈以关系或保持务实合作，关注以色列新政府在中东政策及安全合作上的调整，对哈矿产格局无直接冲击。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kitay-vivel-na-orbitu-novuyu-gruppu-sputnikov-dlya-nablyudeniya-za-zemley-79195b8e" target="_blank">中国将新一组地球观测卫星送入轨道</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/11 02:48<span class="source-link"><a href="https://www.inform.kz/ru/kitay-vivel-na-orbitu-novuyu-gruppu-sputnikov-dlya-nablyudeniya-za-zemley-79195b8e" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>中国于阿斯塔纳时间04:27（北京时间07:27）从酒泉卫星发射中心用长征-4B运载火箭成功发射遥感-56组22-27号卫星。卫星主要用于科学实验、土地资源普查、农作物产量评估及防灾减灾。此次是长征系列运载火箭第684次飞行。此前中国已发射两组地球遥感卫星和一颗新卫星。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：中国将一组新的地球观测卫星送入轨道
+
+正文：
+搭载“遥感-56”组22-27号卫星的“长征-4B”运载火箭于阿斯塔纳时间04:27（北京时间07:27）从中国西北部的酒泉卫星发射中心发射升空。
+
+图片：新华社
+
+这些卫星主要用于开展科学实验、国家土地资源普查、农作物产量评估，以及预防自然灾害和减轻其后果。
+
+对于“长征”系列运载火箭而言，此次飞行是第684次。
+
+图片：新华社
+
+此前有报道称，中国已将两组地球遥感卫星送入轨道。
+
+另有报道称，中国从酒泉卫星发射中心发射了一颗新卫星。</div>
+<ul>
+<li>长征-4B火箭从酒泉发射遥感-56组22-27号卫星</li>
+<li>发射时间：阿斯塔纳时间04:27（北京时间07:27）</li>
+<li>卫星用于科学实验、土地普查、农评及防灾</li>
+<li>此次为长征系列运载火箭第684次飞行</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对中国而言，增强对地观测能力有助于资源管理与灾害预警，提升航天实力；对哈萨克斯坦等中亚国家，可借鉴遥感数据用于农业与灾害防控，但需关注中国航天活动的地缘影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/yutianzuo-jiangkaiyueyu-0d9d42c8/" target="_blank">哈萨克斯坦与俄罗斯签署航天合作新协议 将携手开展月球与深空探测研究</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 18:22<span class="source-link"><a href="https://cn.inform.kz/news/yutianzuo-jiangkaiyueyu-0d9d42c8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总理兼人工智能和数字发展部长马迪耶夫与俄罗斯国家航天集团总裁巴卡诺夫签署航天合作备忘录，旨在巩固战略伙伴关系，推动联合科研和先进航天技术发展，拓展月球及深空探测合作。主要方向包括航天设备与技术基础和应用研究、科研人才培养。对哈方而言，将促进本国科研、航天仪器制造和高素质人才培养，提升月球及深空探测自主能力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦副总理兼人工智能和数字发展部长扎苏兰·马迪耶夫（Жаслан Мәдиев）与俄罗斯国家航天集团总裁德米特里·巴卡诺夫（Дмитрий Баканов）共同签署了该文件。
+备忘录旨在进一步巩固哈萨克斯坦与俄罗斯在航天领域的战略伙伴关系，推动联合科学研究和先进航天技术发展，并拓展双方在月球及深空探测项目框架下的合作空间。
+据哈萨克斯坦人工智能和数字发展部消息，双方确定的主要合作方向包括开展航天设备及技术领域的基础研究和应用研究，以及培养科研人才和提升专业人员的技术水平。
+对于哈萨克斯坦而言，此类合作将为发展本国科学研究、航天仪器设备制造以及培养高素质专业人才创造更多机遇。同时，提升本国在月球及深空探测领域的自主科研与技术能力，也将成为未来发展的重要优先方向之一。
+此次备忘录的签署，将为双方实施新的联合科技项目奠定基础，并进一步深化哈萨克斯坦与俄罗斯在太空探索及和平利用外层空间领域的合作。</div>
+<ul>
+<li>哈俄签署航天合作备忘录，深化战略伙伴关系</li>
+<li>合作聚焦航天设备技术研究与人才培养</li>
+<li>拓展月球及深空探测项目合作空间</li>
+<li>助力哈萨克斯坦提升自主科研与技术能力</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该协议强化哈俄航天战略合作，提升哈国科研与人才能力，推动航天仪器制造发展，增强其在月球及深空探测领域的自主性，对哈国经济多元化和外交平衡有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/huiguohuizhu-fangjiangjinyizhanguan-0b38ed61/" target="_blank">托卡耶夫总统会见越南国会主席 双方将进一步深化战略伙伴关系</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 17:35<span class="source-link"><a href="https://cn.inform.kz/news/huiguohuizhu-fangjiangjinyizhanguan-0b38ed61/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统会见越南国会主席陈青敏，双方表示将深化战略伙伴关系。明年两国迎来建交35周年。今年前10个月双边贸易额同比增长16%，接近8亿美元。每周有近40个直飞航班，过去三年赴越南旅游的哈萨克斯坦游客增至近30万人次。双方还探讨了将贸易额提升至20亿美元、扩大农产品出口及深化交通物流、数字技术合作。哈最高审计署与越南国家审计署签署谅解备忘录。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统表示，越南是哈萨克斯坦在东南亚地区值得信赖的亲密伙伴。明年，两国将迎来建立外交关系35周年。
+国家元首指出，越共中央总书记苏林去年对哈萨克斯坦的访问，推动两国合作迈上了新的水平。
+托卡耶夫总统强调，议会外交在推动双边合作发展方面发挥着重要作用。
+总统回顾了2023年访问越南期间双方就加强两国立法机构之间的合作达成的共识，并表示哈方愿进一步加强库鲁尔泰与越南国会之间的联系。
+托卡耶夫总统指出，当前哈萨克斯坦与越南在各主要领域的合作均保持快速发展势头。
+今年前10个月，哈萨克斯坦与越南双边贸易额同比增长16%，接近8亿美元。两国文化和人文领域合作也在稳步推进。今年8月，哈萨克斯坦文化日在越南成功举行。互免签证制度进一步拓展了商务合作，促进了两国人员往来。目前，哈萨克斯坦与越南之间每周有近40个直飞航班。得益于此，过去三年间，赴越南旅游的哈萨克斯坦游客人数增至原来的近5倍，接近30万人次。——托卡耶夫总统说。
+陈青敏对托卡耶夫总统致力于进一步巩固两国关系表示感谢，并转达了越共中央总书记苏林的诚挚问候及对哈萨克斯坦总统赴越南进行正式访问的邀请。
+越南国会主席高度评价哈萨克斯坦在国家治理和经济社会发展方面取得的成就。
+我于2009年首次访问哈萨克斯坦。此后，我见证了贵国取得的一系列显著成就，可以肯定地说，哈萨克斯坦正在快速发展。我们高度重视两国之间的友好关系。哈萨克斯坦人民曾给予越南人民大力支持，我们永远不会忘记。此外，阿拉木图市还将一条街道以1959年曾到访这座城市的胡志明主席命名，这对我们而言具有重要意义。我谨代表越南国会，对贵方的这些友好举措表示衷心感谢。——陈青敏说。
+会谈期间，托卡耶夫总统与陈青敏就进一步发展议会间联系，以及拓展经贸、文化和人文领域合作的前景交换了意见。
+据此前报道，陈青敏访哈期间还与哈萨克斯坦政府总理沃勒扎斯·别克帖诺夫举行会谈，双方重点探讨了将双边贸易额提升至20亿美元、扩大哈萨克斯坦对越南农产品出口，以及深化交通物流、数字技术等领域合作的前景。此外，哈萨克斯坦最高审计署与越南国家审计署在阿斯塔纳签署谅解备忘录，为加强两国国家审计领域的经验交流和开展新的联合项目奠定了基础。</div>
+<ul>
+<li>托卡耶夫会见越南国会主席，深化战略伙伴关系</li>
+<li>明年两国迎来建交35周年，议会外交作用重要</li>
+<li>前10个月双边贸易额增16%，近8亿美元</li>
+<li>每周近40直飞航班，赴越游客三年增近5倍</li>
+<li>双方探讨贸易额提升至20亿美元及多领域合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈越战略伙伴关系，议会外交助推政治互信；贸易与旅游增长促进经济多元化，农产品出口和物流合作拓展矿产外运通道；审计备忘录提升治理透明度，平衡哈在东南亚的外交布局。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(7 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/nasderzhivanie-tsen-naprodukti-videlili-106mlrd-tenge-vshimkente-487f049b" target="_blank">奇姆肯特拨款106亿坚戈抑制食品价格</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/11 06:40<span class="source-link"><a href="https://www.inform.kz/ru/nasderzhivanie-tsen-naprodukti-videlili-106mlrd-tenge-vshimkente-487f049b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>奇姆肯特拨款106亿坚戈稳定食品价格，通过约100个社会商业网点和18个“巴格沙”售货亭以规定价格销售。11个月内召开46次委员会会议，分析1351名企业家，对301家采取行政措施，查出72名不良中间商。组织307场农业集市，价格低10-15%。农业播种2.11万公顷，收获8.13万吨，总产值570亿坚戈，实物量指数115%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：奇姆肯特拨款106亿坚戈抑制食品价格
+正文：
+约100个社会商业网点以规定价格销售食品。“巴格沙”售货亭也在运营。特别委员会监控食品市场形势，控制价格和中间商行为。
+——全市有18个“巴格沙”社会售货亭。11个月内举行了46次委员会会议。分析了1351名企业家的活动。对其中301家采取了行政措施，查出72名不良中间商，——市政府农业和兽医局通报。
+自年初以来，在五个场地组织了307场农业集市，200多名企业家参与。那里产品的售价比市场价格低10-15%。
+今年奇姆肯特农民播种了2.11万公顷，前十个月收获约8.13万吨庄稼。为支持种植业拨款4.122亿坚戈。农场还以优惠价格获得了431吨燃油。
+——53家农场在近340公顷土地上采用现代灌溉技术。温室总面积为140公顷。报告期内，全市生产了5.9万吨牛奶和1.968亿枚鸡蛋，——管理局说明。
+1月至10月，奇姆肯特农业总产值达到570亿坚戈。实物量指数为115%。
+7月曾报道，自年初以来在奇姆肯特查获164起非生产性中间商参与和社会重要食品超过最高贸易加价的事实。</div>
+<ul>
+<li>拨款106亿坚戈抑制食品价格</li>
+<li>301家企业被采取行政措施</li>
+<li>查出72名不良中间商</li>
+<li>农业总产值570亿坚戈，指数115%</li>
+<li>307场集市价格低10-15%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策有助于稳定奇姆肯特食品价格，保障民生，抑制通胀；同时扶持本地农业，促进生产，对哈国经济和社会稳定有积极影响，但需关注财政支出和中间商监管效果。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/12yue10ri-herenminqing-37ee6fd7/" target="_blank">12月10日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 22:23<span class="source-link"><a href="https://cn.inform.kz/news/12yue10ri-herenminqing-37ee6fd7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月10日KASE现货市场有29个成员参与。美元兑坚戈平均报466.61，跌2.69，交易额479,910.62千美元；欧元兑坚戈报507.53，跌2.98，交易额6,715.00千欧元；卢布兑坚戈报5.6824，跌0.0113，交易额921,634.88千卢布；人民币兑坚戈报69.9702，跌0.4079，交易额85,324.70千人民币。四种货币兑坚戈均下跌。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月10日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有29个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 466.61 坚戈（较前一交易日下跌 2.69 坚戈）。外汇交易总额为 479,910.62 千美元（减少 134,619.61 千美元）。交易过程中，最高报价为 1 : 468.80 坚戈，最低报价为 1 : 464.89 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 507.53 坚戈（较前一交易日下跌 2.98 坚戈）。外汇交易总额为 6,715.00 千欧元（增加 1,130.00 千欧元）。交易过程中，最高报价为 1 : 509.09 坚戈，最低报价为 1 : 505.90 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.6824 坚戈（较前一交易日下跌 0.0113 坚戈）。外汇交易总额为 921,634.88 千卢布（减少 1,501,061.07 千卢布）。交易过程中，最高报价为 1 : 5.7124 坚戈，最低报价为 1 : 5.6622 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.9702 坚戈（较前一交易日下跌 0.4079 坚戈）。外汇交易总额为 85,324.70 千人民币（增加 59,967.70 千人民币）。交易过程中，最高报价为 1 : 70.1090 坚戈，最低报价为 1 : 69.6990 坚戈。</div>
+<ul>
+<li>美元兑坚戈跌2.69至466.61，交易额减少134,619.61千美元</li>
+<li>欧元兑坚戈跌2.98至507.53，交易额增加1,130.00千欧元</li>
+<li>卢布兑坚戈跌0.0113至5.6824，交易额锐减1,501,061.07千卢布</li>
+<li>人民币兑坚戈跌0.4079至69.9702，交易额增59,967.70千人民币</li>
+<li>29个KASE成员参与，四种货币兑坚戈汇率均下行</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对四币齐升，减轻输入性通胀压力，利好央行控通胀；但卢布交易额锐减或反映俄哈贸易收缩，需关注区域经济联动与外汇储备结构变化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/xingyujingchuzaixing-e95be6ab/" target="_blank">亚行与经合组织报告指出哈萨克斯坦市场竞争存在结构性障碍</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 21:50<span class="source-link"><a href="https://cn.inform.kz/news/xingyujingchuzaixing-e95be6ab/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>亚行与经合组织在阿斯塔纳发布《哈萨克斯坦商品市场监管评估诊断报告》，指出哈经济因政府参与规模大及关键行业竞争不足存在系统性限制，电力、天然气、铁路运输和电信领域尤需关注。报告肯定哈改革成效，建议推进准国有部门改革、开放关键基础设施、营造公平竞争环境，为制定新版《竞争保护和发展构想》提供依据。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">日前，由亚行在经合组织参与下编制的《哈萨克斯坦商品市场监管评估诊断报告》（Product Market Regulation，PMR）在阿斯塔纳正式发布。来自国际组织、国家机关、商界以及科研和专家界的代表出席了发布会。
+竞争保护和发展署署长马拉特·奥马若夫在开幕致辞中指出，这项研究对于落实国家元首《关于经济自由化措施的总统令》以及制定新版《竞争保护和发展构想》具有重要战略意义。
+据悉，上一次同类评估是在八年前进行的。此后，哈萨克斯坦实施了一系列旨在完善监管环境、促进市场竞争的制度和法律改革。
+“亚行发布的这份关于哈萨克斯坦竞争状况的官方报告，对我们在竞争领域推进的改革给予了积极评价。同时，报告特别关注到哈萨克斯坦劳动生产率的提升，并指出这是国家领导层推行各项改革所取得的成果。报告提出了多项重要结论，首先涉及准国有部门改革的质量以及企业文化建设。此外，报告还专门设置了一个重要章节，论述采购领域的竞争发展，包括品类采购管理的质量。我们很高兴能与亚行及经合组织的伙伴共同完成这份报告。报告不仅肯定了现有改革取得的成效，还就进一步深化改革提出了具体建议。这对我们而言十分重要。”奥马若夫表示。
+与此同时，研究结果显示，由于政府在经济活动中的参与规模较大，以及关键行业的市场竞争发展不足，哈萨克斯坦经济中仍存在一些系统性限制。电力、天然气、铁路运输和电信行业尤其需要关注。这些领域的竞争状况会对整个国民经济产生乘数效应，直接影响企业运营成本、投资活跃度以及相关商品市场的发展潜力。
+奥马若夫强调，经济自由化不能仅仅局限于缩减政府参与经济活动的规模，还应包括培育充分竞争的市场体系、保障各类市场主体平等使用关键基础设施，以及为私人经营活动创造良好条件。
+他还特别强调，要重视国际专家建议的实际落实。他表示，PMR研究成果已成为确定新版《竞争保护和发展构想》优先事项、制定商品市场自由化具体措施以及评估现行改革成效的重要分析依据。
+“报告得出的结论，对于推进准国有部门改革同样具有现实意义，其中包括发展机构以及‘萨姆鲁克-卡泽纳’国家福利基金的改革。”他补充道。
+随后，亚行和经合组织代表介绍了报告的主要结论。他们指出，凭借简化营商环境方面取得的显著进展，哈萨克斯坦有望进一步激发私人投资活力，提高劳动生产率，推动经济多元化，并向市场竞争开放关键基础设施领域。
+亚行驻哈萨克斯坦代表处主任乌察夫·库马尔表示，加强市场竞争能够激励企业引入创新、提高运营效率，从而获得并保持竞争优势。
+“因此，为所有企业营造公平的竞争环境，对于充分释放哈萨克斯坦劳动生产率潜力具有决定性意义。”他说。
+活动期间，与会代表还围绕加强哈萨克斯坦市场竞争、促进私营部门发展举行了公共政策高层对话。在竞争保护和发展署署长主持下，来自国际组织、国家机关、企业界及专家界的代表共同探讨了下一阶段结构性改革的优先方向。
+此次商品市场监管国际评估的结果，将为今后制定促进市场竞争、完善监管环境以及消除私营企业发展障碍等相关措施提供依据。</div>
+<ul>
+<li>亚行与经合组织发布PMR报告，指出哈市场竞争存在结构性障碍</li>
+<li>电力、天然气、铁路运输和电信行业竞争不足问题突出</li>
+<li>报告肯定哈改革成效，建议推进准国有部门改革</li>
+<li>PMR成果将用于制定新版《竞争保护和发展构想》</li>
+<li>哈有望通过开放关键基础设施激发私人投资和经济多元化</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">报告为哈经济自由化提供国际依据，推动准国有部门及萨姆鲁克-卡泽纳基金改革，促进关键基础设施向竞争开放，有助于降低企业成本、激发私人投资、提升劳动生产率，但改革触及既得利益，落实面临阻力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/waisuodongdui-128a4554/" target="_blank">乌兹别克斯坦外汇交易所启动坚戈对苏姆直接交易</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 16:13<span class="source-link"><a href="https://cn.inform.kz/news/waisuodongdui-128a4554/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>乌兹别克斯坦外汇交易所启动坚戈对苏姆直接交易，此前兑换需经第三国货币中转。新机制下商业银行可直接双向兑换，无需中间换算，将简化哈乌两国企业资金结算流程，降低双边贸易货币兑换成本。交易所基准汇率由市场供求形成，供商业银行报价参考，市场经营主体可据此规划坚戈支付和结汇。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">此前，乌兹别克斯坦商业银行在办理坚戈与苏姆兑换业务时，通常需要通过第三国货币进行中转，增加了额外的汇兑环节。
+随着直接交易机制的上线，商业银行今后无需经过中间货币换算，即可直接开展坚戈与苏姆的双向兑换操作。此举将显著简化哈萨克斯坦与乌兹别克斯坦两国企业之间的资金结算流程，并有效降低双边贸易中的货币兑换成本。
+乌兹别克斯坦共和外汇交易所表示，商业银行既可以为自身资金业务买卖坚戈，也可以代理与哈萨克斯坦合作伙伴开展经贸往来的企业客户进行交易。
+——根据交易结果，银行及其客户将获得由市场供求关系形成的坚戈兑苏姆交易所基准汇率。商业银行在为客户制定兑换报价时可将其作为重要参考，而市场经营主体也可据此更合理地规划坚戈支付安排以及出口创汇资金结汇。——乌兹别克斯坦共和外汇交易所在声明中指出。</div>
+<ul>
+<li>乌兹别克斯坦启动坚戈对苏姆直接交易</li>
+<li>此前兑换需经第三国货币中转</li>
+<li>直接交易简化哈乌企业结算流程</li>
+<li>降低双边贸易货币兑换成本</li>
+<li>交易所基准汇率由市场供求形成</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举将促进哈乌双边贸易与投资便利化，降低哈国企业汇兑成本，增强坚戈区域使用，对哈国经济与外交关系产生积极影响，但短期内对矿产格局影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/guoyishang736-5695544-1c0278e3/" target="_blank">国内黄金价格一周上涨7.36% 每克报56955.44坚戈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 15:34<span class="source-link"><a href="https://cn.inform.kz/news/guoyishang736-5695544-1c0278e3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行数据显示，截至12月10日，国内每克黄金价格为56955.44坚戈，一周内上涨3902.95坚戈，涨幅约7.36%。与此同时，受美联储利率决议及货币政策收紧信号影响，12月10日国际现货黄金价格下跌1.6%至每盎司3775.39美元，美国黄金期货微跌0.1%至每盎司3797.30美元。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 国内黄金价格一周上涨7.36% 每克报56955.44坚戈
+正文:
+根据哈萨克斯坦国家银行公布的数据，截至12月10日，哈萨克斯坦每克黄金的价格为56955.44坚戈。
+一周前，哈萨克斯坦每克黄金价格为53052.49坚戈。由此计算，短短一周内每克黄金价格上涨了3902.95坚戈，涨幅约为7.36%。
+与此同时，据路透社报道，受市场消化美国联邦储备委员会利率决议及货币政策进一步收紧信号的影响，12月10日国际市场现货黄金价格下跌1.6%，报每盎司3775.39美元；美国黄金期货价格微跌0.1%，报每盎司3797.30美元。</div>
+<ul>
+<li>哈国金价一周涨7.36%至56955.44坚戈/克</li>
+<li>周内每克上涨3902.95坚戈</li>
+<li>国际现货金价跌1.6%至3775.39美元/盎司</li>
+<li>美国黄金期货微跌0.1%至3797.30美元/盎司</li>
+<li>美联储政策信号影响国际金价</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">国内金价逆国际走势大幅上涨，可能推高通胀预期与黄金进口成本，增加央行储备估值波动；若持续背离，或促使政策关注国内市场投机与汇率传导。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/xinggong10riyuzhuyaowaizhijiande-8691c0ef/" target="_blank">央行公布10日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 13:38<span class="source-link"><a href="https://cn.inform.kz/news/xinggong10riyuzhuyaowaizhijiande-8691c0ef/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月10日坚戈对主要外币官方汇率：美元兑坚戈1:469.48，欧元兑坚戈1:510.18，俄罗斯卢布兑坚戈1:5.66，土耳其里拉兑坚戈1:9.19，中国元兑坚戈1:70.34。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率依据16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">根据央行公布的信息，2026年12月10日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：469.48
+欧元兑坚戈（EUR/KZT）- 1：510.18
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.66
+土耳其里拉兑坚戈（TRY / KZT）- 1: 9.19
+中国元兑坚戈（CNY / KZT）- 1：70.34
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:469.48</li>
+<li>欧元兑坚戈汇率为1:510.18</li>
+<li>卢布兑坚戈1:5.66，里拉1:9.19</li>
+<li>人民币兑坚戈汇率为1:70.34</li>
+<li>官方汇率基于交易所加权平均和交叉汇率</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率公布为外贸和投资提供定价基准，坚戈对美元汇率影响通胀和货币政策，对卢布和人民币汇率反映区域经济联系，有助于稳定金融市场预期。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/duiquan-jiangyi-999bac50/" target="_blank">对接全球金融市场 哈萨克斯坦将构建新一代数字金融基础设施</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 12:54<span class="source-link"><a href="https://cn.inform.kz/news/duiquan-jiangyi-999bac50/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与阿联酋签署战略合作备忘录，共同构建对接全球金融市场的国家数字基础设施。该系统整合数字金融工具发行、登记、结算及二级市场交易，兼容多条区块链，支持法定货币、稳定币及数字坚戈结算。合作重点包括面向机构投资者开发政府债券、企业债券、股票及与石油、铀、铜、黄金等大宗商品挂钩的投资工具，吸引国际资本并提高价值留存。新基础设施覆盖全境包括阿拉套市，3ERA Kazakhstan公司任欧亚区域总部，将推动2026年数字资产总统令及联合行动计划落实。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">在哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和阿联酋总统穆罕默德·本·扎耶德·阿勒纳哈扬的共同见证下，各方举行了战略合作备忘录文件交换仪式。
+此次在托卡耶夫总统对阿联酋进行工作访问期间签署的文件，将推动两国数字金融领域合作迈上新台阶，并为建立连接欧亚市场与全球机构资本的投资通道奠定基础。
+备忘录的主要目标是为哈萨克斯坦资本市场构建与全球金融市场相衔接的国家数字基础设施。该系统将数字金融工具发行、国家登记管理、交易结算及二级市场交易等功能纳入统一的生态体系。
+新系统计划与哈萨克斯坦现有金融市场机构实现互联互通，包括中央证券存管机构及各类交易平台。同时，该系统将兼容多条区块链网络，并支持将数字金融工具作为抵押品使用。
+在结算方面，新系统将支持法定货币及获准使用的稳定币。在具备相应监管和运营条件后，还将支持使用数字坚戈进行结算。
+在国家银行的支持下，该系统的建立将使哈萨克斯坦跻身全球少数拥有覆盖数字资本市场全业务流程基础设施的国家行列。
+此次战略合作的重点方向之一，是面向机构投资者开发、设计和发行新型投资工具。各方还计划建立服务于实体经济的融资机制，相关金融产品将涵盖政府债券、准国有部门债券、企业债券、股票、投资基金、私募信贷及基础设施项目等。
+各方将特别重视推出与大宗商品市场挂钩、纳入监管体系的投资工具，涉及石油、铀、铜、黄金及关键矿产资源等领域。
+在哈萨克斯坦司法管辖范围内开发此类金融产品，将有助于吸引国际机构投资者的大规模资本投入，并提高相关金融产品所创造的价值在国内经济中的留存比例。
+各方计划吸引全球领先的金融机构及资产管理公司参与上述投资工具的开发、投资和发行推广。
+新建数字金融基础设施将覆盖哈萨克斯坦全境，包括阿拉套市（Alatau City），使该市的投资项目能够直接对接国际资本市场。总部办公室设在阿斯塔纳的3ERA Kazakhstan有限责任公司将成为该集团在欧亚地区的区域总部。
+备忘录的落实将直接推动哈萨克斯坦总统于2026年7月7日签署的《关于促进和发展哈萨克斯坦共和国数字资产产业的措施》总统令的实施，同时助力落实政府于2026年9月批准的数字资产领域发展联合行动计划。该计划提出进一步扩大实体经济资产代币化的应用范围。
+各方还计划整合哈萨克斯坦与阿布扎比金融生态体系的资源和优势，探索建立未来可推广至中亚、高加索地区及其他市场的合作模式。
+哈萨克斯坦国家银行副行长比努尔·扎列诺夫（Бинұр Жәленов）表示：
+此次合作将使我们的金融机构能够与更多国际投资者建立联系，并为其提供投资哈萨克斯坦战略性产业的机会。同时，我们也能够在监管机构的适当监督下，构建新一代金融基础设施。</div>
+<ul>
+<li>哈阿签署备忘录，共建对接全球市场的数字金融基础设施</li>
+<li>系统整合发行、登记、结算与二级交易，兼容多链和数字坚戈</li>
+<li>重点开发机构投资工具，涵盖债券、股票及大宗商品挂钩产品</li>
+<li>覆盖全境含阿拉套市，3ERA Kazakhstan任欧亚区域总部</li>
+<li>落实2026年数字资产总统令及联合行动计划，扩大资产代币化</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上升级哈阿战略伙伴关系，强化托卡耶夫数字改革议程；经济上吸引机构资本，拓宽融资并提升价值留存；外交上连接欧亚与全球资本，推广至中亚高加索；矿产格局上为石油、铀、铜、黄金等关键矿产提供监管化投资工具，增强定价与资本吸引力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/sangeguotianran-duitianranyingde-073693c8/" target="_blank">西哈州三个边境村庄接入国内天然气管网 摆脱对俄罗斯天然气供应的依赖</a></h3>
+<div class="item-meta">哈通社中文版 · 12/10 10:54<span class="source-link"><a href="https://cn.inform.kz/news/sangeguotianran-duitianranyingde-073693c8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦西哈萨克斯坦州贾尼别克县三个边境村庄正式接入国内天然气管网，结束了依赖俄罗斯天然气供应的历史。项目铺设115公里高压管道，由国家专项基金拨款15亿坚戈建设。州长图列哈利耶夫出席投运仪式，强调此举保障能源独立、缩小城乡差距。目前该州天然气覆盖率已达99.8%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">在哈萨克斯坦独立35周年即将到来之际，贾尼别克县上述三个村庄正式实现国内天然气供应。西哈萨克斯坦州州长纳里曼·图列哈利耶夫（Нариман Төреғалиев）、县政府负责人及当地居民出席了在塔乌村举行的投运仪式。
+项目共铺设总长115公里的高压天然气干线管道，建设资金由国家专项基金拨付，总额为15亿坚戈。
+此前，上述三个边境村庄一直依靠俄罗斯天然气管道获得天然气供应。新建管道的投入使用旨在保障当地能源独立。
+Фото: БҚО әкімінің баспасөз қызметі 州长指出，此类基础设施建设项目有助于缩小城乡基础设施差距，进一步释放农村地区的发展潜力。
+国家元首哈斯穆-卓玛尔特·托卡耶夫高度重视加强国家能源安全、完善基础设施和提高民众生活质量。这是国家发展的战略优先任务之一。今天，随着沃涅格村混合能源发电站正式投运，两个县摆脱了对邻国电力供应的依赖。与此同时，我们通过这一项目将三个村庄接入国内天然气管网。完全可以说，这是一件具有重要战略意义的历史性事件。——纳里曼·图列哈利耶夫说。
+农村天然气供应设施建设不仅有助于提高居民生活质量，也将为当地经济社会发展注入动力。
+目前，西哈萨克斯坦州居民点天然气覆盖率已达99.8%。</div>
+<ul>
+<li>西哈州三个边境村接入国内天然气管网</li>
+<li>项目铺设115公里管道，耗资15亿坚戈</li>
+<li>此前三村依赖俄罗斯天然气供应</li>
+<li>州长称此举具战略意义，保障能源独立</li>
+<li>西哈州天然气覆盖率已达99.8%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该项目增强哈国能源安全，减少对俄天然气依赖，改善边境地区民生，促进农村经济发展。同时体现国家基金对基础设施的投入，有助于提升政府形象和社会稳定。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-11 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
