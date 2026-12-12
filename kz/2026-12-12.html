@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月12日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月12日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月11日早9:00至2026年12月12日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 16 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">12</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">2</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(12 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-isoedinennie-shtati-35-let-doveriya-inovaya-era-vozmozhnostey-9cdb597d" target="_blank">哈萨克斯坦与美国：35年互信与机遇新时代</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/12 05:57<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-isoedinennie-shtati-35-let-doveriya-inovaya-era-vozmozhnostey-9cdb597d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统在哈美建交35周年之际撰文，回顾1991年12月美国在哈独立9天后即承认其主权，奠定伙伴关系基础。他期待在佛罗里达G20峰会与特朗普会晤，称这将是一年多来第四次访美。文章强调哈已成为中亚领先经济体，今年7月1日新宪法生效并推进政治改革与经济现代化，战略目标是建设公正安全国家，同时与俄中战略伙伴及美国扩展战略伙伴关系。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦与美国：35年信任与机遇新时代
+
+二百五十年前，美国人民宣告了自己决定自身命运的权利。
+正如查尔斯三世国王在美国国会演讲中所言：“250年前，或者正如我们在英国所说，就在这几天，他们宣布了独立。”在7月与唐纳德·特朗普总统的电话交谈中，我指出，美国仅用了三代人——他祖父、父亲和他自己这一代——就成为伟大国家。
+哈萨克斯坦在1991年12月做出了同样的历史选择。仅仅九天后，美国承认哈萨克斯坦为主权国家，为我们牢固的伙伴关系奠定了基础。
+我期待在佛罗里达州多拉尔举行的G20峰会上与唐纳德·特朗普总统会晤。这将是我在一年多时间内第四次访问美国。我高度珍视我们密切和建设性的对话，以及美国领导人加强双边合作的个人承诺。
+过去35年，哈萨克斯坦成为中亚领先经济体，确立了负责任、面向未来的中等强国地位。今年7月1日新宪法生效、大规模政治改革和经济现代化，标志着我国发展的历史阶段。
+作为总统，我的战略目标是建设一个公正、安全、清洁和先进的国家，严格确保“法律与秩序”原则，维护社会和谐，让创新成为国家发展的驱动力。实现这一任务需要在国际舞台上建立牢固和长期的伙伴关系。
+哈萨克斯坦与两个大国——俄罗斯和中国——拥有漫长边界，它们是我们的战略伙伴。我长期以来坚信，国家的地理位置应该拓宽而非限制其抱负的视野。我们与美国扩展的战略伙伴关系有力地证明了这一点。
+自早年直接参与哈萨克斯坦外交政策制定以来</div>
+<ul>
+<li>美国在哈独立9天后承认其主权，奠定35年伙伴关系基础</li>
+<li>哈总统期待G20峰会与特朗普会晤，将是一年多来第四次访美</li>
+<li>哈已成为中亚领先经济体，今年7月1日新宪法生效推进改革</li>
+<li>哈与俄中为战略伙伴，同时扩展与美国战略伙伴关系</li>
+<li>总统战略目标是建设公正安全国家，确保法律与秩序</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈美关系强化有助于哈平衡俄中影响，吸引美投资与技术，推动经济现代化；新宪法和改革提升政治稳定性，但需在大国间维持外交平衡，矿产合作或成美哈新增长点。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/dangzhu-2a838e8a/" target="_blank">托卡耶夫祝贺伊尼亚齐奥·卡西斯当选瑞士联邦主席</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 01:16<span class="source-link"><a href="https://cn.inform.kz/news/dangzhu-2a838e8a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫致电祝贺伊尼亚齐奥·卡西斯当选瑞士联邦主席。托卡耶夫表示相信瑞士将继续蓬勃发展并巩固国际地位，重申愿深化两国多方位伙伴关系，并祝愿卡西斯工作顺利、瑞士人民繁荣昌盛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">贺电中，托卡耶夫祝贺伊尼亚齐奥·卡西斯当选瑞士联邦主席。
+国家元首表示，相信瑞士将继续保持蓬勃发展，并进一步巩固其在国际舞台上的地位。他还重申，愿致力于深化两国之间多方位的伙伴关系。
+最后，托卡耶夫总统祝愿伊尼亚齐奥·卡西斯工作顺利，友好的瑞士人民繁荣昌盛。</div>
+<ul>
+<li>托卡耶夫祝贺卡西斯当选瑞士联邦主席</li>
+<li>相信瑞士将继续蓬勃发展并巩固国际地位</li>
+<li>重申深化哈瑞多方位伙伴关系意愿</li>
+<li>祝愿卡西斯工作顺利和瑞士人民繁荣</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电有助于巩固哈瑞双边关系，促进政治对话与经济合作，为哈萨克斯坦拓展欧洲外交空间创造积极氛围。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/diji-2401c30a/" target="_blank">哈萨克斯坦倡议建立亚太地区数字单证互认机制</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 00:25<span class="source-link"><a href="https://cn.inform.kz/news/diji-2401c30a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦在上海举行的联合国亚太经社会圆桌会议上倡议建立亚太地区电子单证、数字签名和证书互认机制，以降低企业成本、简化出口手续。哈方介绍，KEDEN平台使海关通关时间从2024年的11小时缩短至2026年的3.5小时，过境货物通关仅需10分钟；CarGoRuqsat电子排队申请量超470万份。tradeinfo.kz门户汇集80多种商品手续信息，用户近4.9万，2023年获联合国全球最佳贸易信息门户奖。哈方还建议扩大中亚联合试点、建立数字贸易常态化对话机制。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">日前，由联合国亚洲及太平洋经济社会委员会（亚太经社会）主办的为期三天的圆桌会议在上海举行，会议围绕制定数字贸易与人工智能领域区域协定展开讨论。
+
+讨论期间，哈萨克斯坦提出，数字贸易治理应从一般性原则转向具体行动。哈方认为，亟需建立有效机制，降低企业经营成本、简化出口手续，并拓宽企业进入国际市场的渠道。
+
+哈萨克斯坦提出的主要倡议之一，是在各国之间建立电子单证、数字签名和证书互认机制。目前，各国信息系统之间缺乏兼容性，给出口商带来了额外的行政壁垒。
+
+哈方还向与会国际专家介绍了本国在外贸数字化方面积累的实践经验。
+
+例如，随着KEDEN统一海关平台投入运行，哈萨克斯坦的海关通关时间已从2024年的11小时缩短至2026年的3.5小时，过境货物通关仅需约10分钟。与此同时，通过CarGoRuqsat电子排队系统预约通行的申请量已超过470万份。
+
+此外，哈萨克斯坦已与乌兹别克斯坦建立植物检疫证书电子交换机制，目前正与塔吉克斯坦推进货物原产地证书电子交换工作。在欧亚经济联盟框架下，国际电子货运单试点项目也在积极筹备中。
+
+圆桌会议还重点讨论了如何扩大中小企业参与数字贸易的机会。
+
+哈萨克斯坦建议在未来的区域协定中纳入支持企业发展的具体措施，包括便利企业进入国际电子商务平台、提高支付和物流服务的可及性、加强企业家数字技能培训，以及推动人工智能技术在出口业务中的应用。
+
+作为区域合作的成功案例，哈萨克斯坦在会上介绍了tradeinfo.kz贸易信息门户网站。该平台汇集了80多种商品的出口、进口及过境运输手续信息。自上线以来，已有近4.9万名用户使用该平台。
+
+随后，该网站被纳入整合中亚五国贸易门户的Central Asia Gateway区域平台。2023年，联合国在Digital Government Awards评选中将其评为全球最佳贸易信息门户。
+
+此外，哈萨克斯坦还提议扩大与中亚国家的联合试点项目范围，建立数字贸易常态化区域对话机制，并在联合国亚太经社会协调下进一步加强技术合作。
+
+为期三天的会议期间，与会代表还就人工智能应用监管、数字交易安全、贸易便利化以及未来区域协定的具体内容等议题展开讨论。
+
+与会代表还实地了解了中国企业在人工智能、机器人技术和大数据处理领域的实践经验。
+
+对哈萨克斯坦而言，发展区域数字贸易有助于推动非资源类产品出口多元化、减少国际贸易壁垒、提升本国企业竞争力，并进一步加强亚欧之间的交通物流联系。</div>
+<ul>
+<li>哈国倡议建立亚太电子单证和数字签名互认机制</li>
+<li>KEDEN平台使海关通关时间从11小时缩至3.5小时</li>
+<li>CarGoRuqsat电子排队系统申请量超470万份</li>
+<li>tradeinfo.kz门户获2023年联合国全球最佳贸易信息门户奖</li>
+<li>哈国建议扩大中亚联合试点并建立数字贸易对话机制</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，数字贸易便利化将降低出口成本，推动非资源类产品出口多元化，提升企业竞争力。外交上，哈国通过区域合作强化在中亚数字治理中的引领角色，深化与联合国亚太经社会及中国等技术伙伴的合作。矿产格局方面，通关效率提升有助于矿产出口物流畅通，但整体影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/yuzhongguozhongguojiahaoguande-dad48931/" target="_blank">哈萨克斯坦批准与中国及中亚国家建立友好关系的条约</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 21:51<span class="source-link"><a href="https://cn.inform.kz/news/yuzhongguozhongguojiahaoguande-dad48931/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家元首签署法案，批准哈萨克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦、乌兹别克斯坦和中国之间的永久睦邻友好合作条约。法案具体内容将在公开媒体公布。该条约涉及中亚五国与中国共六方，旨在深化长期友好合作关系。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">消息称，国家元首签署了《关于批准哈萨克斯坦共和国、吉尔吉斯共和国、塔吉克斯坦共和国、土库曼斯坦共和国、乌兹别克斯坦共和国和中华人民共和国之间永久睦邻友好合作条约》法案。
+据悉，法案具体内容将在公开媒体上公布。</div>
+<ul>
+<li>哈总统签署批准六方永久睦邻友好合作条约</li>
+<li>条约涵盖哈萨克斯坦等中亚五国与中国</li>
+<li>法案具体内容将在公开媒体公布</li>
+<li>条约旨在促进长期友好合作关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该条约批准将巩固哈萨克斯坦与中国及中亚邻国的政治互信，促进区域经济合作与互联互通，有利于稳定矿产等资源贸易格局，并增强哈国在地区外交中的协调作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/tizhenghuizaixing-chuduozuo-d55f261e/" target="_blank">独联体政府首脑会议在莫斯科举行 哈萨克斯坦提出多项合作倡议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 21:16<span class="source-link"><a href="https://cn.inform.kz/news/tizhenghuizaixing-chuduozuo-d55f261e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>独联体政府首脑会议在莫斯科举行，庆祝独联体成立35周年。哈萨克斯坦总理别克帖诺夫提出制定《2035年前独联体综合发展战略》，强调加强区域经济合作、扩大相互贸易、发展交通线路。会议签署了林业数字化、创新合作、空中交通协调、人文合作、统一教育空间等多项文件，并支持哈萨克斯坦创办“独联体”国际电影节（2027年首次举办）。哈方还提议建立独联体统一数字电影片库，并开放本国电影工业资源。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">独联体政府首脑会议在莫斯科举行 哈萨克斯坦提出多项合作倡议
+会议期间，与会各方就独联体框架下经济合作的热点问题交换了意见，并讨论了经贸合作、交通运输线路发展、工业协作、旅游以及文化人文领域合作等议题。
+别克帖诺夫向与会代表致以诚挚祝贺，庆祝独联体成立35周年暨《阿拉木图宣言》签署35周年。
+别克帖诺夫指出，在地缘政治和贸易矛盾交织、大宗商品及金融市场持续波动的背景下，全球经济正经历深刻的结构性变革。
+“加强区域经济合作、扩大相互贸易规模，以及充分发挥交通和技术潜力具有特殊重要意义。今年10月在阿瓦扎举行的峰会上，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫提议制定《2035年前独联体综合发展战略》。我认为，为确保各方努力的连贯性和延续性，我们必须切实投入这份战略性文件的编制工作。”别克帖诺夫表示。
+Фото: Үкімет 发展独联体区域内国际交通运输线路，是各方合作的优先方向之一。今年5月，在哈萨克斯坦倡议下，独联体通过了关于连接成员国境内干线公路的构想文件。哈方强调，应加快推进相关路线图的协调审批工作，同时顺应包括引入人工智能技术在内的现代发展趋势。
+本次会议还重点讨论了拓展独联体区域内联合电影制作的前景。为此，独联体成员国代表团团长专程参观了“莫斯科电影公园”。
+“如今，哈萨克斯坦影视作品已广泛进入俄罗斯及其他国家市场，并登陆大型流媒体平台。尤其是现代哈萨克斯坦电视剧受到观众欢迎，这令人倍感欣喜。今天，我们参观了‘莫斯科电影公园’的配套基础设施，看到相关投资正在取得商业、文化和精神层面的成果。哈萨克斯坦同样拥有相应的基础设施，并愿在互利的商业条件下向合作伙伴开放本国电影工业的制作资源，包括摄影棚和拍摄场地。目前，我国正在建设新的摄影棚，外国影视公司赴哈萨克斯坦取景拍摄的需求也很大。只要合作伙伴有意愿，我们愿在这一领域开展合作，这也将为哈萨克斯坦吸引更多投资。”别克帖诺夫表示。
+会议还特别关注共同电影遗产的保护工作。自2022年以来，在哈萨克斯坦电影黄金馆藏数字化和修复工程框架下，已有48部影片完成数字化处理，5部影片完成修复。会上提议进一步拓展这一领域的合作，并研究建立独联体各国优秀电影作品统一数字片库的可行性。
+Фото: Үкімет 与会各方签署了一系列旨在深化多边合作的文件，包括《林业综合体各领域数字化转型构想》《2026—2030年创新合作综合行动计划》《国家空中交通管理系统协调行动计划》《2027—2028年人文合作领域优先行动计划》，以及《2027—2035年独联体统一教育空间建设构想实施纲要》。
+在旅游领域，各方就进一步扩大游客互访规模、开发联合旅游线路、完善基础设施和提高服务质量达成共识。各方还计划启动“独联体旅游之都”政府间项目，举办旅游主题年活动，并制定国际旅游活动年度日程表。
+为深化工业合作，会议批准了《高科技工业领域前景材料生产合作发展构想》及其实施行动计划，明确将科技合作、技术转让、生产基地建设和吸引投资作为相互协作的主要方向。
+Фото: Үкімет 此外，与会各方一致支持哈萨克斯坦提出的创办“独联体”国际电影节倡议。这一文化活动计划于2027年首次举办。</div>
+<ul>
+<li>哈方提议制定《2035年前独联体综合发展战略》</li>
+<li>独联体通过连接成员国干线公路构想文件</li>
+<li>签署林业数字化、创新合作、教育空间等多项文件</li>
+<li>支持哈萨克斯坦2027年创办“独联体”国际电影节</li>
+<li>哈方提议建立独联体统一数字电影片库</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国政治外交上提升区域合作话语权，经济上推动交通物流与贸易便利化，矿产领域通过工业协作构想促进技术转让与投资，文化上增强软实力输出。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/jiudonglichu-250ced60/" target="_blank">托卡耶夫总统就“列宁格勒”号核动力破冰船出海向普京致贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 20:02<span class="source-link"><a href="https://cn.inform.kz/news/jiudonglichu-250ced60/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫就俄罗斯“列宁格勒”号核动力破冰船出海向普京致贺电，称这是俄科学和造船业的卓越成就，证明其工业和科技实力。托卡耶夫表示，在复杂地缘政治形势下，俄成功实施高难度项目展现政治经济实力，并相信在普京领导下俄将继续实现战略目标，包括巩固北极地位。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统就“列宁格勒”号核动力破冰船出海向普京致贺电
+
+托卡耶夫在贺电中表示，这是俄罗斯科学和造船业取得的一项卓越成就，也充分证明了俄罗斯强大的工业和科技实力。在当前复杂多变的地缘政治形势下，俄罗斯成功实施这一高难度项目，展现了自身的政治和经济实力，也证明其能够依托雄厚的科研、生产和人才资源，完成重大任务。
+他表示相信，在普京总统的领导下，俄罗斯今后将继续实现既定战略目标，包括稳步巩固其在北极地区的地位。</div>
+<ul>
+<li>托卡耶夫就“列宁格勒”号核动力破冰船出海向普京致贺电</li>
+<li>贺电称该破冰船是俄科学和造船业卓越成就</li>
+<li>托卡耶夫赞俄在复杂地缘政治下展现政治经济实力</li>
+<li>托卡耶夫相信俄将继续巩固北极地区地位</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈方贺电体现对俄友好立场，有利于双边关系稳定；核动力破冰船强化俄北极存在，可能影响哈在北极航道及能源运输中的合作机遇与地缘平衡。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/duidisan-chenghounianlijiang2000-247a772c/" target="_blank">哈萨克斯坦加快建设对华第三条跨境铁路 建成后年运力将达2000万吨</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 17:14<span class="source-link"><a href="https://cn.inform.kz/news/duidisan-chenghounianlijiang2000-247a772c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与中国间铁路货运量双向增长：哈自华接收货物1340万吨（增10%），对华发运2180万吨（增8%）。为扩大运力，哈正建设对华第三条跨境铁路“巴克图—阿亚古兹”，全长303公里，建成后年运力将达2000万吨。该项目已纳入托卡耶夫总统国情咨文的全国行动计划，目前土方工程完成94%，950名人员和550台套设备投入施工。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">数据显示，双向货运量均实现增长。其中，哈萨克斯坦自中国接收货物1340万吨，同比增长10%；经多斯特克铁路口岸接货550万吨（增长14%），经阿腾科里口岸接货790万吨（增长7%）。
+同期，哈萨克斯坦向中国发运货物2180万吨，同比增长8%；经多斯特克口岸发运1430万吨（增长11%），经阿腾科里口岸发运750万吨（增长2%）。
+为进一步扩大铁路路网通行能力，位于阿拜州的对华第三条跨境铁路通道“巴克图—阿亚古兹”项目正在持续推进建设。
+该铁路线全长303公里，建成后有望将相关运输走廊的年货运通行能力提升至2000万吨。这一战略性基础设施项目已纳入落实哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫国情咨文的全国行动计划。
+目前，项目施工现场的土方工程已完成94%，桥梁、牲畜通道及涵洞建设，以及信号、集中和闭塞、通信与供电等基础设施铺设工作正在同步推进，电气集中控制站房的永久性及模块化建筑施工也在有序开展。现场共有950名专业人员和550台套机械设备投入建设。
+“巴克图—阿亚古兹”铁路的建成将进一步拓展国际货运能力，提升哈萨克斯坦的过境运输潜力，并深化哈中两国之间的交通物流合作。</div>
+<ul>
+<li>哈自华接收货物1340万吨，同比增长10%</li>
+<li>哈对华发运货物2180万吨，同比增长8%</li>
+<li>第三条跨境铁路“巴克图—阿亚古兹”全长303公里</li>
+<li>建成后年货运通行能力将提升至2000万吨</li>
+<li>项目土方工程已完成94%，施工稳步推进</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该项目将提升哈过境运输潜力，强化对华经贸联系，促进阿拜州基础设施与就业，并增强哈在欧亚物流格局中的枢纽地位，但需平衡对华依赖与多元外交。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/tong-ce26ca62/" target="_blank">托卡耶夫总统同乌兹别克斯坦总统米尔济约耶夫通电话</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 15:52<span class="source-link"><a href="https://cn.inform.kz/news/tong-ce26ca62/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫与乌兹别克斯坦总统米尔济约耶夫通电话，祝贺乌兹别克斯坦国际象棋特级大师贾沃希尔·辛达罗夫夺得国际象棋世界冠军。托卡耶夫表示这一胜利是乌兹别克斯坦国际象棋界的重大成就和全体人民的骄傲，并强调在米尔济约耶夫领导下乌兹别克斯坦各领域不断取得新成就。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">通话中，托卡耶夫总统就乌兹别克斯坦年轻且极具天赋的国际象棋特级大师贾沃希尔·辛达罗夫（Javokhir Sindarov）夺得国际象棋世界冠军，向米尔济约耶夫总统表示祝贺。
+托卡耶夫总统指出，这一胜利不仅是乌兹别克斯坦国际象棋界的重大成就，也是全体乌兹别克斯坦人民的骄傲。
+哈萨克斯坦总统强调，在米尔济约耶夫总统强有力的领导下，乌兹别克斯坦正不断在各领域取得新的成就。</div>
+<ul>
+<li>托卡耶夫致电祝贺乌兹别克斯坦棋手辛达罗夫夺国际象棋世界冠军</li>
+<li>托卡耶夫称胜利是乌兹别克斯坦国际象棋界重大成就和人民骄傲</li>
+<li>托卡耶夫赞扬米尔济约耶夫领导下的乌兹别克斯坦各领域成就</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次通话强化哈乌双边关系，体现两国高层密切互动，有利于促进中亚地区外交合作与稳定，对政治互信和区域一体化产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/yuguodingjiangding38-2f1377f8/" target="_blank">哈萨克斯坦与德国商定将双边定期客运航班增至每周38班</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 14:55<span class="source-link"><a href="https://cn.inform.kz/news/yuguodingjiangding38-2f1377f8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与德国在ICAN-2026框架下举行线上会谈，哈方由民航委员会主席托姆皮耶娃率领，德方由联邦交通部国际航空运输司司长格贝尔斯率领。双方签署航空运输谅解备忘录，将定期客运航班从每周18班增至38班，货运航班增至每周14班。此举旨在提升交通通达性，深化经贸与旅游往来，加强航空货运物流体系。此前报道称，汉莎航空自2027年3月28日起将用波音787-9执飞哈德航线。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">日前，在国际民航组织航空服务谈判大会（ICAN-2026）框架下，哈萨克斯坦与德国代表团举行了线上会谈。哈方代表团由交通部民航委员会主席萨勒塔娜特·托姆皮耶娃率领，德方代表团由德国联邦交通部国际航空运输司司长弗兰克·格贝尔斯率领。
+会谈期间，双方围绕深化民航领域合作、拓展国际航线网络以及为客货运航空运输发展创造有利条件等议题交换了意见。会后，双方签署了航空运输领域谅解备忘录。
+根据备忘录内容，两国指定航空承运人获准执飞的定期客运航班频次将增加一倍以上，由目前的每周18班扩大至38班；同时，获准执飞的货运航班数量将增至每周14班。
+民航委员会指出，该谅解备忘录的签署将为提升两国交通通达性、深化经贸与旅游往来以及加强哈德航空货运物流体系提供更多机遇。
+此前有报道称，自2027年3月28日起，德国汉莎航空公司（Lufthansa）将使用波音787-9梦想客机执飞哈萨克斯坦与德国之间的定期航班。</div>
+<ul>
+<li>哈德签署航空运输谅解备忘录，客运航班增至每周38班</li>
+<li>货运航班获准增至每周14班，提升物流能力</li>
+<li>会谈在ICAN-2026框架下以线上形式举行</li>
+<li>汉莎航空2027年起用波音787-9执飞哈德航线</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该协议将强化哈德经贸与旅游联系，提升哈萨克斯坦作为中亚航空枢纽的地位，促进货运物流发展，并为其与欧盟航空合作提供示范，对哈国经济与外交有积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/guojia-nianzhongyao-9d09175d/" target="_blank">国家元首致电普京 积极评价俄总统年度“直播连线”重要表态</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 14:32<span class="source-link"><a href="https://cn.inform.kz/news/guojia-nianzhongyao-9d09175d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫致电俄罗斯总统普京，积极评价其年度“直播连线”重要表态，认为有助于外界理解俄方立场并引发国际关注。据塔斯社报道，普京记者会持续3小时57分钟，从超250万条提问中回答88个问题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫表示，俄罗斯总统此次成功发表讲话，对于外界理解俄方在当前国际局势最紧迫问题上的立场具有重要意义，因此也引起了国际社会的特别关注。
+据塔斯社报道，俄罗斯总统普京日前举行的“年度盘点”大型记者会暨“直播连线”活动共持续了3小时57分钟。期间，俄总统从超过250万条民众提问和留言中回答了88个问题。</div>
+<ul>
+<li>托卡耶夫致电普京肯定其年度直播连线表态</li>
+<li>普京记者会持续3小时57分钟回答88问</li>
+<li>民众提问留言超250万条</li>
+<li>表态引发国际社会特别关注</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此通话凸显哈俄紧密关系，有利于哈国在复杂地缘政治中平衡外交，稳定双边经济合作，但对哈国矿产格局无直接显著影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">11</span> <a href="https://cn.inform.kz/news/zuoyujing-zhongyehuizaixing-9c075f1e/" target="_blank">聚焦投资合作与合规经营 哈中企业交流研讨会在阿拉木图举行</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 13:43<span class="source-link"><a href="https://cn.inform.kz/news/zuoyujing-zhongyehuizaixing-9c075f1e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2025年，哈萨克斯坦阿拉木图州政府支持下，“友谊之桥”国际企业家联盟举办哈中企业交流研讨会，中国驻阿拉木图总领事馆副总领事吕毅、阿拉木图州州长办公厅副主任艾巴尔·塔尔哈特吾勒出席。研讨会面向已在哈经营及有意投资的中国企业，围绕合规经营、投资风险防范、政府扶持政策等议题，由税务、移民、劳动部门代表详解税务登记、签证居留、劳动力引进配额及工作许可等规定，旨在搭建沟通平台，促进双边投资合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">此次研讨会由“友谊之桥”国际企业家联盟在阿拉木图州政府支持下举办。中国驻阿拉木图总领事馆副总领事吕毅、阿拉木图州州长办公厅副主任艾巴尔·塔尔哈特吾勒（Айбар Талғатұлы）出席活动并致辞。政府部门代表、行业专家、法律及税务顾问、投资者和企业代表参加了研讨会。
+与会企业主要为已在哈萨克斯坦开展经营活动，以及有意在哈萨克斯坦实施新投资项目的中国企业。
+研讨会围绕企业合规经营、投资风险防范及政府扶持政策等议题展开，旨在帮助外国投资者准确了解哈萨克斯坦现行法律法规，加强政府部门与企业之间的沟通，为双边投资合作创造更加有利的条件。
+Фото: Kazinform 活动期间，阿拉木图州国家收入局代表就外国投资者税务登记、税收政策、海关手续、关税及外汇业务等问题进行了说明。阿拉木图州警察局移民事务部门代表则介绍了签证办理、移民管理及外国公民合法居留等相关规定。
+针对外国企业普遍关注的用工问题，阿拉木图州就业协调与社会事务局副局长叶尔詹·迪尔丹吾勒·拜科尼斯（Ержан Ділданұлы Байқоныс）详细介绍了外国劳动力引进政策、配额管理、工作许可申请及延期手续，以及雇主应履行的法律义务。
+此外，劳动监察部门和税务顾问行业组织代表还就劳动安全保障及《税法典》中的新规定进行了说明。
+Фото: Kazinform 投资合作与企业扶持也是此次研讨会的重要议题。与会人员围绕阿拉木图州投资潜力、区域经济发展机遇、政府扶持政策及投资项目服务保障机制等展开交流，并就外国企业在哈萨克斯坦市场的发展机会和潜在经营风险进行了讨论。
+此次研讨会为中国企业直接了解哈萨克斯坦法律法规及投资政策搭建了交流平台，有助于企业防范经营风险、合理规划投资活动，同时为深化哈中经贸合作、推动投资项目落地和促进区域经济发展创造有利条件。</div>
+<ul>
+<li>哈中企业研讨会在阿拉木图举行，聚焦投资合作与合规经营</li>
+<li>中国驻阿拉木图副总领事吕毅及阿拉木图州官员出席并致辞</li>
+<li>税务、移民、劳动部门详解外国投资者相关法规与手续</li>
+<li>研讨会旨在帮助中国企业防范风险、规划投资</li>
+<li>活动为深化哈中经贸合作和项目落地创造条件</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">研讨会有助于中国企业合规经营，降低投资风险，促进中国对哈投资落地，推动阿拉木图州经济发展，深化哈中经贸合作，同时提升哈国投资环境透明度。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">12</span> <a href="https://cn.inform.kz/news/jingyeye-74c5f3cf/" target="_blank">欧亚经济联盟批准农业产业领域联合项目融资规则</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 10:26<span class="source-link"><a href="https://cn.inform.kz/news/jingyeye-74c5f3cf/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧亚经济联盟批准农业产业领域联合项目融资规则，明确项目遴选标准、借款人及金融机构要求、申请程序与各方责任。贷款利息补贴为基准利率的100%，单个项目每年最高补贴3.5亿俄罗斯卢布，银行贷款利率不得高于基准利率6.5个百分点以上。项目涵盖设备供应、工程服务、科研、土地租赁及种养殖等。该决定将在2026年6月签署的议定书生效后实施。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">该文件明确了欧亚经济联盟成员国企业参与联合项目的条件及获得资金支持的具体程序。
+根据规定，文件对项目遴选标准、借款人和金融机构应满足的要求、申请提交程序，以及各方在实施合作项目过程中的责任作出了明确规定，为农业产业领域资金支持机制的实际运行奠定了基础。
+该机制以欧亚经济联盟现行工业合作支持机制为基础制定，并沿用其主要条件。贷款利息补贴标准为项目融资所使用的本国货币基准（再融资）利率的100%，单个项目每年可获得的最高补贴金额为3.5亿俄罗斯卢布。同时，参与该机制的银行贷款利率不得高于基准利率6.5个百分点以上。
+联合合作项目可涵盖材料和设备供应、工程技术及建筑服务，以及以财产形式出资等内容。考虑到农业产业综合体的行业特点，项目还可涉及科学研究、土地租赁、农作物种植及畜禽养殖等相关服务。
+欧亚经济委员会工业和农业产业综合体事务部长戈阿尔·巴尔谢吉扬表示，将资金支持机制扩大至农业领域，将为实施联合合作项目创造更多机遇。
+我们希望，将合作项目支持机制扩大至农业产业综合体领域，能够为相关行业企业实施高科技项目创造更多机会，并有助于充分释放联盟成员国农业产业综合体的整体发展潜力。——巴尔谢吉扬说。
+上述决定将在《关于修订〈欧亚经济联盟条约〉中有关成员国实施农业产业综合体领域联合合作项目时提供资金支持条款的议定书》正式生效之日起实施。该议定书于2026年6月签署。
+据此前报道，2025年，欧亚经济联盟成员国共获得144亿美元的进口关税收入。</div>
+<ul>
+<li>批准农业联合项目融资规则，明确遴选标准与申请程序</li>
+<li>贷款利息补贴为基准利率100%，单项目年最高3.5亿卢布</li>
+<li>银行贷款利率不得高于基准利率6.5个百分点以上</li>
+<li>项目涵盖设备供应、工程服务、科研及种养殖等</li>
+<li>决定待2026年6月签署的议定书生效后实施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，该规则有助于本国农业企业以优惠贷款参与联盟联合项目，促进农业加工与出口，深化与成员国经济合作，但需平衡本国财政补贴责任与外资竞争。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue10ri-herenminqing-daaa6627/" target="_blank">12月10日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 22:46<span class="source-link"><a href="https://cn.inform.kz/news/12yue10ri-herenminqing-daaa6627/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月10日KASE现货市场24家成员参与交易。美元兑坚戈平均报469.63，涨3.02，交易额580,774.95千美元；欧元兑坚戈报506.29，跌1.24，交易额5,130.00千欧元；卢布兑坚戈报5.6969，涨0.0145，交易额765,919.69千卢布；人民币兑坚戈报70.3571，涨0.3869，交易额23,308.63千人民币。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月10日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有24个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 469.63 坚戈（较前一交易日上涨 3.02 坚戈）。外汇交易总额为 580,774.95 千美元（增加 100,864.33 千美元）。交易过程中，最高报价为 1 : 471.48 坚戈，最低报价为 1 : 467.00 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 506.29 坚戈（较前一交易日下跌 1.24 坚戈）。外汇交易总额为 5,130.00 千欧元（减少 1,585.00 千欧元）。交易过程中，最高报价为 1 : 510.55 坚戈，最低报价为 1 : 503.68 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.6969 坚戈（较前一交易日上涨 0.0145 坚戈）。外汇交易总额为 765,919.69 千卢布（减少 155,715.18 千卢布）。交易过程中，最高报价为 1 : 5.7104 坚戈，最低报价为 1 : 5.6805 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 70.3571 坚戈（较前一交易日上涨 0.3869 坚戈）。外汇交易总额为 23,308.63 千人民币（减少 62,016.07 千人民币）。交易过程中，最高报价为 1 : 70.5140 坚戈，最低报价为 1 : 69.9674 坚戈。</div>
+<ul>
+<li>美元兑坚戈上涨3.02至469.63，交易额增加100,864.33千美元</li>
+<li>欧元兑坚戈下跌1.24至506.29，交易额减少1,585.00千欧元</li>
+<li>卢布兑坚戈上涨0.0145至5.6969，交易额减少155,715.18千卢布</li>
+<li>人民币兑坚戈上涨0.3869至70.3571，交易额减少62,016.07千人民币</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对美元、卢布、人民币走弱，对欧元走强，或加大输入性通胀压力，影响货币政策与外贸结算；人民币交易额骤降反映中哈贸易结算波动，需关注矿产出口计价与外汇储备结构。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/xinggong11riyuzhuyaowaizhijiande-d1ef7b23/" target="_blank">央行公布11日坚戈与主要外币之间的汇率标准</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 13:36<span class="source-link"><a href="https://cn.inform.kz/news/xinggong11riyuzhuyaowaizhijiande-d1ef7b23/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦央行公布2026年12月11日坚戈与主要外币汇率：美元兑坚戈1:466.43，欧元兑坚戈1:507.15，俄罗斯卢布兑坚戈1:5.66，土耳其里拉兑坚戈1:9.14，中国元兑坚戈1:69.91。央行规定，坚戈兑美元官方汇率基于阿斯塔纳时间15:30证券交易所加权平均汇率确定，其他外币汇率依据16:00交叉汇率计算。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">根据央行公布的信息，2026年12月11日，哈萨克斯坦坚戈与国际主要货币之间的兑换汇率标准如下：
+美元兑坚戈（USD/KZT） – 1：466.43
+欧元兑坚戈（EUR/KZT）- 1：507.15
+俄罗斯卢布兑坚戈（RUB / KZT）-1: 5.66
+土耳其里拉兑坚戈（TRY / KZT）- 1: 9.14
+中国元兑坚戈（CNY / KZT）- 1：69.91
+值得一提的是，根据哈萨克斯坦国家银行规定，截至阿斯塔纳时间当日15:30，在哈萨克斯坦证券交易所形成的坚戈兑美元加权平均汇率，将被确定为下一工作日坚戈兑美元官方汇率；坚戈兑其他外币的官方汇率，则依据截至阿斯塔纳时间16:00形成的交叉汇率计算得出。</div>
+<ul>
+<li>美元兑坚戈汇率为1:466.43</li>
+<li>欧元兑坚戈汇率为1:507.15</li>
+<li>卢布兑坚戈汇率为1:5.66</li>
+<li>人民币兑坚戈汇率为1:69.91</li>
+<li>官方汇率基于交易所加权平均和交叉汇率计算</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对主要货币的比价关系，为贸易和投资提供参考。央行汇率形成机制有助于提升汇率市场化程度，对哈萨克斯坦金融稳定和外交经济关系具有积极意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/10lidao30nianfayuchu-4b9df9b5/" target="_blank">累计输油超10亿吨：里海管道联盟30年发展历程与哈萨克斯坦石油出口</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 18:17<span class="source-link"><a href="https://cn.inform.kz/news/10lidao30nianfayuchu-4b9df9b5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>里海管道联盟1996年成立，由俄哈阿曼重组并转让50%股份给私企。1999年启动建设，2001年首艘油轮装载，标志哈石油经黑海出口。管道全长1511公里，哈境内450公里，设四座泵站。2004年卡拉恰甘纳克、2016年卡沙甘油田接入，形成三大油田共用设施。2011年启动扩建至年输6700万吨，2017年哈境内设施投运，2019年通过消除瓶颈计划。累计输油超10亿吨。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">1996年12月6日，里海管道联盟按照现有组织架构正式成立。俄罗斯、哈萨克斯坦和阿曼决定对这一国际公司进行重组，并将50%的股份转让给私营石油生产企业。这一决定使创始成员国得以筹集建设田吉兹—新罗西斯克石油管道系统一期工程所需的资金。
+
+1999年5月12日，里海管道联盟基础设施建设正式启动，项目奠基仪式在新罗西斯克附近的南奥泽列耶夫卡举行。哈萨克斯坦现任总统哈斯穆-卓玛尔特·托卡耶夫也曾出席这一仪式。
+
+项目建设之初，生态环境安全便受到高度重视。按照当时的规划，项目建设总支出的约12%将用于环境保护措施。
+
+2000年11月，石油管道干线工程建设完成。在一年时间内，项目铺设了约750公里的新管道，并建成12处水域穿越工程。建设过程中还采用了通过光纤通信网络连接的监控与数据采集系统（SCADA）、海上单点系泊装置等先进技术。
+
+2001年10月13日，里海管道联盟海运终端开始向首艘油轮装载石油，标志着哈萨克斯坦石油经黑海进入国际市场的新出口通道正式启用。
+
+目前，里海管道系统全长1511公里，其中约450公里位于哈萨克斯坦阿特劳州境内。相关资料显示，联盟在哈萨克斯坦境内设有田吉兹、阿特劳、伊萨泰和库尔曼加兹四座输油泵站。
+
+随着哈萨克斯坦主要油田陆续接入这一管道系统，里海管道联盟在国家能源出口体系中的地位进一步提升。
+
+2004年5月，位于哈萨克斯坦西部的卡拉恰甘纳克油气田开始通过里海管道系统输送石油。同年，管道一期工程达到年输油2820万吨的设计能力。
+
+2016年10月，卡沙甘油田生产的石油也正式接入里海管道系统，并通过阿特劳输油泵站进入管网。至此，田吉兹、卡拉恰甘纳克和卡沙甘三大油田形成了共用的石油出口运输基础设施。
+
+随着哈萨克斯坦石油产量不断增长，扩大运输基础设施规模成为迫切需求。
+
+2011年，里海管道联盟启动扩建项目，旨在将石油管道系统的年运输能力提升至6700万吨。
+
+扩建工程包括对现有输油泵站进行现代化改造，以及建设新的基础设施。在哈萨克斯坦境内，长达88公里的管道被更换为更大口径的输油管道，阿特劳和田吉兹输油泵站完成升级改造，新的输油泵站陆续投入运营，同时建成了外部供电设施。
+
+2014年2月，里海管道联盟海运终端第三套海上单点系泊装置正式投入使用，进一步提升了终端的石油装运能力，为扩大油轮装载作业规模创造了条件。
+
+2017年10月，扩建项目位于哈萨克斯坦境内的全部设施正式投入运营。
+
+此后，联盟继续推进管道运输能力提升工作。2019年，联盟年度股东大会通过了消除运输瓶颈计划，旨在进一步提高田吉兹—新罗西斯克石油管道的运输能力和现有基础设施的运行效率。</div>
+<ul>
+<li>1996年成立，俄哈阿曼重组并转让50%股份给私企</li>
+<li>管道全长1511公里，哈境内450公里，设四座泵站</li>
+<li>2004年卡拉恰甘纳克、2016年卡沙甘油田接入</li>
+<li>2011年启动扩建，年输能力提升至6700万吨</li>
+<li>2019年通过消除运输瓶颈计划，累计输油超10亿吨</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该管道巩固哈国能源出口多元化，降低对俄过境依赖，增强外交议价权；三大油田共用设施提升经济收益；但哈境内仅450公里，矿产出口格局仍受制于俄黑海终端，需平衡对俄合作与自主通道建设。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/lidaoshiguonengzuode-c5a07222/" target="_blank">托卡耶夫总统：里海管道联盟是国际能源领域互利合作的典范</a></h3>
+<div class="item-meta">哈通社中文版 · 12/11 17:42<span class="source-link"><a href="https://cn.inform.kz/news/lidaoshiguonengzuode-c5a07222/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统在里海管道联盟成立30周年之际发表讲话，指出该联盟30年来累计运输石油超10亿吨，去年出口量达创纪录的约6700万吨，占哈萨克斯坦石油出口总量的80%以上。他强调联盟是国际能源互利合作典范，感谢俄罗斯、美国及国际能源企业的支持，并宣布2027年为“全民建设年”，启动大规模基础设施建设项目。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统向与会人员表示祝贺，并指出，30年来，里海管道联盟已成为国际高水平伙伴关系的桥梁。
+联盟的重要意义远不止于此。里海管道是国际社会公认的具有地缘政治意义的基础设施。对于哈萨克斯坦而言，联盟为我国的国家建设和发展壮大作出了巨大贡献。正是里海管道系统为我国石油天然气产业的繁荣发展开辟了道路，为整个国家经济的发展注入了强劲动力。因此，这一独特能源项目迎来的重要里程碑，值得我们共同庆祝。今年是哈萨克斯坦获得主权和独立35周年，这无疑是一个具有历史意义的时刻。35年来，我国人民克服重重困难和障碍，不断攀登新的高峰，取得了令人瞩目的成就。——托卡耶夫总统说。
+国家元首指出，当前，国家经济发展是工作的重中之重。哈萨克斯坦不仅保持了在本地区的经济领先地位，还进一步增强了自身发展潜力。
+我们今后仍须圆满完成这一战略任务。目前，我们已着手实施一系列重大倡议。2027年初，我国将启动国家历史上规模空前的基础设施建设项目——“全民建设”。为此，2027年被确定为哈萨克斯坦“全民建设年”。我们的目标十分明确，就是为年轻一代创造光明的未来。我们必须将一个先进、发达、文明的哈萨克斯坦留给下一代，这是我们的民族责任。为人民福祉而建设的各类设施，特别是社会基础设施，将成为哈萨克斯坦的宝贵财富，在未来多年持续造福国家和人民，并成为我们这个时代的鲜明印记。因此，我们必须高度重视建设项目的质量，专门成立的国家委员会将对建设过程进行监督。——国家元首说。
+谈及里海管道联盟的发展历程，托卡耶夫总统指出，这是一个独特的国际合作项目。自项目奠基之初，各参与方就将其视为所有相关国家开展务实、建设性合作的鲜明象征。
+时至今日，里海管道联盟不仅承担着石油运输的重要职能，也在地缘政治层面发挥着积极作用。
+必须指出，里海管道联盟推动了哈萨克斯坦成为石油生产大国。大家或许还记得，为成立这一联盟，各方曾进行了长达数年的复杂谈判。这一过程凝聚了所有参与方的巨大努力，尤其体现了哈萨克斯坦、俄罗斯和美国领导人的政治意愿。作为那段曲折历史的亲历者，我深知达成共识、兼顾所有合作伙伴的利益是何等困难。尽管如此，各方最终还是达成了协议。1996年12月6日，里海管道联盟股东协议在莫斯科签署，由此迈出了实施这一大型项目的第一步。今天，我们共同庆祝这一历史性事件30周年。它向全世界展示了如何在能源这一具有战略意义的领域开展富有成效、互利共赢的国际合作。——托卡耶夫总统说。
+国家元首向俄罗斯政治领导层和工商界表示感谢，特别提及卢克石油公司前总裁瓦吉特·阿列克佩罗夫（Вагит Алекперов）。
+总统同时对美国表示感谢，并指出，如果没有白宫的支持，里海管道联盟很难发展成为如此大规模的国际合作项目。雪佛龙（Chevron）、埃克森美孚（ExxonMobil）、壳牌（Shell）等国际能源企业的直接参与和积极支持，同样为联盟的发展作出了重要贡献。
+托卡耶夫总统指出，30年来，里海管道联盟累计运输石油超过10亿吨。这一成果充分彰显了该项目在全球同类实践中前所未有的运营成效。
+我要特别强调，这是全体股东齐心协力、共同努力的结果。目前，哈萨克斯坦出口石油总量的80%以上通过里海管道联盟运输。去年，出口量达到创纪录的约6700万吨，主要为高品质轻质原油CPC Blend。在可靠出口运输路线需求日益增长的背景下，我们依然有能力保障供应的稳定性和原油品质。里海管道联盟的发展历程充分证明，只要各方具备合作意愿和决心，即使面对可能造成严重后果的动荡与不稳定局势，富有成效的互利合作依然能够顺利开展。——总统说。
+托卡耶夫总统还借此机会向俄罗斯总统弗拉基米尔·普京表示诚挚感谢。
+得益于俄罗斯总统本人的努力，以及美国总统唐纳德·特朗普领导的白宫政府给予的政治支持，在地缘政治紧张局势加剧、不确定性上升的背景下，这一独特项目的重要性倍增，实际上已成为一条“生命线”。与此同时，有必要再次肯定所有合作伙伴和相关国家作出的巨大贡献。正是各方的共同努力，推动着里海管道联盟持续稳定发展。——国家元首说。
+展望联盟未来发展，托卡耶夫总统指出，世界经济已进入深刻的结构性和技术性变革时期，对能源基础设施的可靠性、设施安全及生态环境安全也提出了更高要求。
+里海管道联盟面临着及时适应全球格局深刻变化的任务。通过引入数字化解决方案和人工智能技术推进技术升级，将为提高生产运营效率创造广阔空间。毫无疑问，在尼古拉·戈尔班（Николай Горбань）的领导下，里海管道联盟管理团队完全有能力完成这些任务。——总统说。</div>
+<ul>
+<li>里海管道联盟30年累计运输石油超10亿吨，去年出口约6700万吨。</li>
+<li>哈萨克斯坦80%以上石油出口通过里海管道联盟运输。</li>
+<li>联盟是哈、俄、美等多方国际合作典范，1996年签署股东协议。</li>
+<li>托卡耶夫宣布2027年为“全民建设年”，启动大规模基建。</li>
+<li>联盟未来将引入数字化和人工智能技术推进升级。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该联盟巩固了哈萨克斯坦作为能源出口大国的地位，保障了其石油出口的稳定通道，增强了哈在复杂地缘政治环境中的经济韧性。同时，哈俄美多方合作模式为哈外交提供了平衡支点，但也凸显哈对单一运输路线的依赖，未来需推动多元化以降低风险。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-12 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
