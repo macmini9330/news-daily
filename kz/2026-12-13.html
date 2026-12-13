@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月13日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月13日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月12日早9:00至2026年12月13日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 12 条</span><span class="stat-chip">2 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">10</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/shtrafi-za-oskorbleniya-v-messendzherah-chto-nuzhno-znat-kazahstantsam-faeb45ce" target="_blank">即时通讯软件中侮辱他人的罚款：哈萨克斯坦民众需要了解什么</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/13 00:59<span class="source-link"><a href="https://www.inform.kz/ru/shtrafi-za-oskorbleniya-v-messendzherah-chto-nuzhno-znat-kazahstantsam-faeb45ce" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦刑法第131条规定，以不体面形式贬低他人荣誉和尊严构成侮辱罪。私人或群聊中均可追责，基本罚款最高100倍月度计算指数或120小时社区劳动；公开或通过网络平台侮辱，罚款可达200倍月度计算指数或180小时社区劳动。语音消息和已删除聊天记录也可作为证据，建议保存完整聊天上下文、时间、账户信息及附件。相互侮辱不免责，各方行为单独评估。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：即时通讯软件中的侮辱行为罚款：哈萨克斯坦人需要了解什么
+正文：
+当消息成为追究责任的依据时
+据科斯塔奈州警察局介绍，在哈萨克斯坦，侮辱行为承担刑事责任。根据哈萨克斯坦共和国刑法第131条，侮辱是指以不体面形式表达的对他人荣誉和尊严的贬低。此类行为可处以最高100倍月度计算指数的罚款、矫正劳动或最长120小时的社区劳动。如果侮辱是公开进行，或使用大众媒体、电信网络或在线平台，罚款可达200倍月度计算指数，社区劳动期限为180小时。同时还规定了矫正劳动。
+此外，冲突发生在私人聊天还是群聊中并无原则性区别。在进行法律评估时，会考虑消息内容、表达形式、事发情况以及信息传播方式。
+——并非每一句粗鲁或不愉快的言论都自动构成侮辱。主要标准是以不体面形式表达的、对他人荣誉和尊严的贬低，——执法人员解释道。
+批评行为、不同意他人意见或表达不满本身并不表明实施了违法行为。同时，针对特定个人使用脏话和侮辱性表达可能成为法律评估的依据。
+相互侮辱的事实也不能免除可能承担的责任。冲突每一方的行为都可能被单独审视。
+语音消息和已删除的聊天记录
+正如警方所指出的，责任不仅限于文本消息。在语音消息中表达的侮辱也可能受到法律评估。同时会确定其真实性、作者身份和内容。
+聊天记录截图可以作为证据使用，但其充分性会结合案件所有情况来评估。
+建议公民保存：
+● 完整的聊天上下文；
+● 消息发送的日期和时间；
+● 发送者账户信息；
+● 语音消息、照片、视频记录和其他附件。
+即使对话者删除了消息或使用了匿名账户，也不能排除追究责任的可能性。在这种情况下，重要的是保存现有截图、屏幕录制、通知和其他证实交流事实的材料。</div>
+<ul>
+<li>侮辱罪定义：以不体面形式贬低他人荣誉和尊严</li>
+<li>基本处罚：最高100倍月度计算指数罚款或120小时社区劳动</li>
+<li>公开或网络侮辱：罚款可达200倍月度计算指数或180小时社区劳动</li>
+<li>语音消息和已删除聊天记录可作为证据，需保存完整上下文</li>
+<li>相互侮辱不免责，各方行为单独评估</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该规定强化网络言论法律边界，可能增加司法案件量，对公民数字通信行为产生约束，影响社会言论环境，但不会直接波及政治经济外交或矿产格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/viplati-poluchayut-13mln-chelovek-kakrabotaet-sistema-sotsstrahovaniya-vkazahsta-57038f62" target="_blank">130万人领取款项：哈萨克斯坦社会保险体系如何运作</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/12 23:49<span class="source-link"><a href="https://www.inform.kz/ru/viplati-poluchayut-13mln-chelovek-kakrabotaet-sistema-sotsstrahovaniya-vkazahsta-57038f62" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家社会保险基金为约130万人提供补贴，覆盖丧失劳动能力、失去供养人、失业、怀孕分娩及育儿至一岁半五种风险。2026年前10个月育儿补贴惠及50.4万人，拨款2870亿坚戈。补贴金额取决于官方收入和工龄，78.4%服务可在线或主动办理。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：130万人领取补贴：哈萨克斯坦社会保险体系如何运作
+
+许多人甚至没有想过这一点，但正是这些钱在一个人失去工作或劳动能力时，以及家庭中孩子出生时，成为支撑。这些资金由国家社会保险基金积累——这是一个非营利组织，其唯一股东是国家。基金的资产存放在哈萨克斯坦共和国国家银行并受其管理。如今，约有130万人从基金领取补贴。
+
+图片：哈萨克斯坦共和国劳动和社会保障部。体系提供帮助的五种情形
+
+重要的是要明白，这是保险赔付。领取者是那些为其缴纳了社会统筹金的人，在符合规定条件并发生以下五种社会风险之一时：
+——丧失劳动能力；——失去供养人（由受其抚养的家庭成员领取补贴）；——失业；——怀孕和分娩；——照顾孩子直至其年满一岁半。
+
+最受欢迎的补贴之一是育儿补贴。以前支付到一岁，现在支付到一岁半。2026年前10个月，有50.4万人领取，为此拨款2870亿坚戈。
+
+图片：哈萨克斯坦共和国劳动和社会保障部。补贴金额取决于什么
+
+补贴金额取决于缴纳统筹金的官方收入，对于一系列补贴——还取决于参与体系的工龄。例如，育儿补贴按最近24个月的平均收入计算。
+
+因此，雇主从真实工资中划转统筹金如此重要。如果部分工资以非官方形式发放，那么在产假、失业或丧失劳动能力时，补贴将按较低金额计算。可以在egov.kz的个人账户或Kaspi和Halyk移动应用程序中检查自己的统筹金。
+
+图片：哈萨克斯坦共和国劳动和社会保障部。在线和主动服务
+
+基金78.4%的服务是在线或主动提供的，即系统本身通过短信建议办理补贴。失业、怀孕和分娩或育儿申请可以通过egov.kz、enbek.kz和移动应用程序提交。</div>
+<ul>
+<li>国家社保基金覆盖五种社会风险，约130万人领取补贴</li>
+<li>育儿补贴延长至一岁半，2026年前10个月支出2870亿坚戈</li>
+<li>补贴金额取决于官方收入和工龄，非正式工资将降低赔付</li>
+<li>78.4%的基金服务可在线或主动办理，通过egov.kz等平台</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该体系强化哈国社会保障网络，提升劳动力市场稳定性，但依赖官方工资缴纳可能掩盖非正式就业问题，对财政可持续性构成压力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(10 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/debretsen-gotov-stat-vorotami-dlyakazahstanskogo-biznesa-vevropu-mer-goroda-156c9bbf" target="_blank">德布勒森市长：该市愿成为哈萨克斯坦企业进入欧洲的“门户”</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/13 07:56<span class="source-link"><a href="https://www.inform.kz/ru/debretsen-gotov-stat-vorotami-dlyakazahstanskogo-biznesa-vevropu-mer-goroda-156c9bbf" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>德布勒森市长拉斯洛·帕普表示，该市愿成为哈萨克斯坦企业进入欧洲的门户，重点合作领域包括工业、制药、物流、农业和教育。目前德布勒森大学有超过100名哈萨克斯坦学生，并与南哈萨克斯坦大学合作。市长期待奇姆肯特代表明年春天回访。德布勒森是匈牙利第二大城市，近年成为中欧和东欧主要工业与投资中心，拥有宝马工厂、宁德时代和Eve Energy电池厂、TEVA制药厂及重要交通物流枢纽。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：德布勒森愿成为哈萨克斯坦企业进入欧洲的“门户”——市长
+
+正文：
+据市长介绍，他看到了双边合作的巨大潜力，并期望德布勒森能够发挥纽带作用，成为哈萨克斯坦合作伙伴进入欧洲的某种“门户”。市长指出，联合项目最具前景的领域包括工业、制药、物流、农业和教育。
+拉斯洛·帕普特别关注人文和学术联系。目前，德布勒森大学有超过100名来自哈萨克斯坦的学生就读，该大学已与南哈萨克斯坦大学建立了密切合作。
+“今天有超过100名哈萨克斯坦学生在德布勒森学习，这意味着未来我们城市在哈萨克斯坦将有超过100名‘大使’。重要的是进一步发展这些关系，”市长强调，并补充说他期待奇姆肯特市代表明年春天回访。
+德布勒森（匈牙利语：Debrecen）是匈牙利第二大城市（仅次于布达佩斯），豪伊杜-比哈尔州首府。位于该国东部，北阿尔弗尔德地区（大中多瑙河低地），距布达佩斯以东约220公里，距罗马尼亚边境35公里。
+近年来，德布勒森已转变为中欧和东欧主要的工业和投资中心之一。
+汽车制造和电动汽车：该市建有宝马集团大型工厂（生产Neue Klasse系列电动汽车），以及全球最大电池制造商的生产基地（包括中国宁德时代和韩国Eve Energy）。
+制药和食品工业：该市拥有大型制药公司TEVA（前身为“Biogal”工厂），以及依托阿尔弗尔德地区农业潜力的农产品加工企业。
+交通和物流：德布勒森拥有连接西欧与乌克兰、罗马尼亚和巴尔干地区的重要铁路和公路走廊。该市设有国际机场（匈牙利第二大机场，仅次于布达佩斯），并正在发展大型多式联运物流终端。
+图片</div>
+<ul>
+<li>德布勒森愿作哈萨克斯坦企业进入欧洲的门户</li>
+<li>重点合作领域：工业、制药、物流、农业、教育</li>
+<li>德布勒森大学有超100名哈萨克斯坦学生</li>
+<li>市长期待奇姆肯特代表明年春天回访</li>
+<li>德布勒森是匈牙利第二大工业与投资中心</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，此合作有助于拓展对欧经济外交，吸引匈牙利投资与技术，推动物流和农业出口；矿产格局影响有限，但可借德布勒森枢纽促进矿产加工品对欧运输。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/vdebretsene-sostoyalsya-ekonomicheskiy-forum-kazahstan-vengriya-ef4193dd" target="_blank">“哈萨克斯坦—匈牙利”经济论坛在德布勒森举行</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/13 06:58<span class="source-link"><a href="https://www.inform.kz/ru/vdebretsene-sostoyalsya-ekonomicheskiy-forum-kazahstan-vengriya-ef4193dd" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦贸易和一体化部部长阿尔曼·沙卡利耶夫率团访问匈牙利，12月12日在德布勒森举行“哈萨克斯坦—匈牙利”经济论坛，签署4份文件。论坛旨在建立企业直接联系、增加哈产品对匈出口、签订出口合同并启动联合投资项目。此前在布达佩斯与匈方举行系列双边谈判，并与EXIM Hungary签署协议，确定签署谅解备忘录意向。匈牙利是哈在欧盟的战略伙伴，明年将迎来建交35周年。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">论坛举办地点为当地商务中心“Kölcsey Központ”。此次活动为哈萨克斯坦贸易和一体化部部长阿尔曼·沙卡利耶夫率领的为期两天的哈萨克斯坦赴匈牙利贸易经济代表团画上句号。匈牙利方面，德布勒森市市长拉斯洛·帕普和匈牙利最大公司的负责人参加了论坛。
+这座位于匈牙利东部的城市被认为是该国的工业中心，并在欧盟范围内拥有广阔的经济前景。
+抵达匈牙利的哈萨克斯坦商务代表团包括在农工综合体、食品加工、加工和轻工业、贸易、物流和旅游领域经营的公司。
+论坛计划包括两国企业家的定向B2B会议和商业文件的签署。
+该平台的主要任务是建立企业之间的直接联系，增加哈萨克斯坦产品对匈牙利市场的供应，签订出口合同并启动联合投资项目。
+前一天，12月11日，哈萨克斯坦代表团在布达佩斯举行了一系列双边谈判——包括与匈牙利经济和能源部对外经济关系国务秘书尤迪特·若尔奈、农业部长萨博尔奇·博纳、议会“哈萨克斯坦—匈牙利”友好小组领导层以及匈牙利进出口银行（EXIM Hungary）总经理扎兰·基什。与EXIM Hungary会谈的结果是签署了一份议定书，确定了匈牙利银行与哈萨克斯坦出口信贷机构之间签署谅解备忘录的意向。
+正如阿尔曼·沙卡利耶夫在布达佩斯会谈后强调的那样，对哈萨克斯坦来说，重要的不仅是增加相互贸易额，还要扩大供应产品的范围，以及实现匈牙利生产的本地化并引进现代技术，以建立出口导向型企业。
+哈萨克斯坦驻匈牙利大使阿内尔·巴克特别克克孜向Kazinform表示，在论坛框架内签署了四份文件，还举行了两国企业之间的直接会议。
+哈萨克斯坦外交官指出，匈牙利是我国在欧盟的战略伙伴。明年将迎来两国建交35周年。</div>
+<ul>
+<li>哈贸易部长率团访匈，在德布勒森举行经济论坛</li>
+<li>论坛签署4份文件，举行B2B对接，推动哈产品出口</li>
+<li>哈方强调扩大贸易额、产品种类及实现匈牙利生产本地化</li>
+<li>布达佩斯会谈与EXIM Hungary签署协议，确定备忘录意向</li>
+<li>匈牙利是哈在欧盟战略伙伴，明年建交35周年</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访深化哈匈经贸合作，推动哈产品对欧出口和匈牙利技术本地化，强化哈在欧盟的战略伙伴网络，为矿产等领域联合投资创造条件，助力哈经济多元化和出口导向型发展。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/xuezheyug20huiqizaiquanjingzhongdedi-3eaddcf8/" target="_blank">学者：哈萨克斯坦通过参与G20峰会巩固其在全球经济中的地位</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 00:26<span class="source-link"><a href="https://cn.inform.kz/news/xuezheyug20huiqizaiquanjingzhongdedi-3eaddcf8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>专家指出，哈萨克斯坦通过参与G20峰会，就国际经济体系发展提出自身见解，并提交了能源安全、水安全、关键矿产、人工智能、人力资本、贸易与供应链韧性、金融稳定等七个重点领域。此举有助于拓展外交关系、吸引能源、矿业、高科技和基础设施等领域的新投资，加速技术转让，并巩固其作为连接亚欧市场物流枢纽的地位，推动经济多元化和多方位外交政策。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">专家指出，参与汇聚世界主要发达经济体和发展中经济体的G20平台，不仅是就全球热点问题交换意见，也是哈萨克斯坦就国际经济体系发展提出自身见解的契机。
+这为维护那些拥有战略资源，且在全球贸易、能源及跨洲通信领域占据重要地理位置的国家的利益，铺平了道路。
+国内的经济改革进一步凸显了这一举措的重要性。哈萨克斯坦一直在系统性地致力于实现经济多元化，减少对原材料出口的依赖，提升投资吸引力，并引进现代技术。
+在此方面，哈萨克斯坦确定了七个重点领域，并将其提交给G20领导人：*能源安全与提升基础设施韧性；*水安全及跨界水资源管理；*关键矿产与加强全球供应链；*人工智能、数字化转型与新经济；*人力资本、就业及专业能力发展；*贸易与全球供应链韧性；*金融稳定、金融素养与数字支付。
+塔拉比克指出，这些领域之间存在着密切的相互联系。具体而言，能源安全影响着全球市场的稳定，而水安全则是一个至关重要的议题，直接关系到整个中亚地区的可持续发展。
+此外，关键矿产领域的发展将巩固哈萨克斯坦在全球产业链中的地位，特别是在向高科技产业和“绿色”能源转型的背景下。与此同时，对人工智能和人力资本的重视表明，仅靠自然资源并不能确保竞争力，这也凸显了同步发展科技潜力的必要性。
+贸易、金融稳定和数字支付等议题旨在加强该国作为连接亚欧市场的物流枢纽的作用。
+国际机遇与经济前景
+参与G20峰会有助于哈萨克斯坦拓展外交关系，并与各大经济体及国际金融机构的领导人建立直接对话。据专家分析，这将增强阿斯塔纳在国际组织谈判中的地位，并为其推行“多方位外交政策”提供助力。
+从经济角度来看，此次峰会为吸引能源、矿业、高科技和基础设施等领域的新投资铺平了道路。与全球大型企业的直接接触将加速技术转让，促进高附加值产业的发展，并推动国内产品进入新市场。
+- 哈萨克斯坦的战略优势在其有效利用自身地理位置和自然资源来增强其在全球经济中地位的能力方面得到了充分体现。该国丰富的能源和矿产资源、位于中国、俄罗斯和欧洲之间的有利位置以及其运输和物流潜力，为哈萨克斯坦成为保障资源安全和实现国际贸易路线多元化的关键伙伴创造了必要条件。-他说。
+专家强调，将水资源、能源及关键矿产相关议题纳入全球议程具有重大意义。
+总而言之，二十国集团（G20）峰会对于哈萨克斯坦而言，不仅是一个外交平台，更是推动国家经济利益、扩大战略伙伴圈的有效工具。</div>
+<ul>
+<li>哈萨克斯坦向G20提交能源、水、矿产等七大重点领域</li>
+<li>参与G20有助于拓展外交关系并建立直接对话</li>
+<li>峰会为吸引能源、矿业、高科技和基础设施投资铺路</li>
+<li>关键矿产发展将巩固哈在全球产业链中的地位</li>
+<li>哈利用地理和资源优势成为保障资源安全的关键伙伴</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">参与G20峰会将提升哈萨克斯坦在国际谈判中的地位，推动多方位外交政策，吸引能源、矿产和高科技领域投资，加速技术转让，巩固其作为亚欧物流枢纽和关键矿产供应国的地位，促进经济多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/jiachug20huijiangchengweizhongdeyigedian-c323b74f/" target="_blank">专家：哈萨克斯坦出席G20峰会将成为中亚的一个转折点</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 23:40<span class="source-link"><a href="https://cn.inform.kz/news/jiachug20huijiangchengweizhongdeyigedian-c323b74f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>巴西专家克英布拉指出，哈萨克斯坦受邀参加12月迈阿密G20峰会对中亚具有转折性意义。哈国可展现欧亚主要发展中经济体地位，贡献全球供应链稳定讨论。凭借资源基础，哈可成为欧亚与全球科技产业枢纽纽带，倡导国内加工与技术转让。哈约40%水资源源自境外，可在水安全合作中发挥引领作用；约90%金融交易电子化，可分享电子政务与数字化转型经验。托卡耶夫应特朗普邀请出席。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">专家指出，作为2026年G20峰会的主席国，美国旨在让该集团重新聚焦于其核心使命：协调经济政策、促进增长以及减少监管壁垒。
+他指出，哈萨克斯坦能够在国际舞台上展现其作为欧亚地区主要发展中经济体的地位，并为有关全球供应链稳定性的讨论做出贡献。
+- 哈萨克斯坦受邀参加将于今年12月在迈阿密举行的G20领导人峰会，这对贵国乃至整个中亚地区而言，都具有转折性意义。阿斯塔纳方面的参与，不仅具有象征意义，更蕴含着深远的现实意义与战略价值。-他说。
+克英布拉指出，在数字化和能源转型的背景下，全球产业既需要碳氢化合物，也需要关键矿产。凭借其雄厚的资源基础，哈萨克斯坦能够成为连接欧亚大陆与全球科技及产业枢纽的纽带。
+- 哈萨克斯坦不仅主张开采原材料，还倡导在国内进行加工、推动技术转让，并确保跨国能源基础设施的实体安全。这些举措旨在保障供应路线的可预测性，使其免受地缘政治压力的影响。-他说。
+巴西专家表示，除了传统的能源和贸易领域外，哈萨克斯坦还在应对现代经济两大关键问题——水安全与人工智能——方面发挥着思想引领作用。
+- 哈萨克斯坦约 40% 的水资源源自境外。因此，阿斯塔纳深知，跨界水资源的管理与粮食安全及经济安全息息相关。在G20经济对话框架下，哈萨克斯坦可以就解决水安全问题提出重要建议，特别是在加强国际合作和推广水循环利用技术方面。-他说。
+克英布拉还强调，在数字化和人工智能发展领域，哈萨克斯坦也可以与其他国家分享其经验。
+- 贵国约90%的金融交易通过电子方式进行。凭借其完善的电子政务生态系统，哈萨克斯坦可以与其他新兴经济体分享宝贵经验，探讨如何在金融领域的快速数字化转型与消费者保护、网络安全以及金融素养提升之间取得平衡。-他说。
+巴西专家指出，哈萨克斯坦参与G20峰会凸显了开展广泛国际对话以克服全球经济挑战的必要性。
+- 通过支持开放贸易、人力资本发展以及务实的国际合作，哈萨克斯坦正确保发展中国家及中亚各国能够参与到构建稳定全球经济的过程中。-他说。
+据此前报道，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。</div>
+<ul>
+<li>哈受邀参加12月迈阿密G20峰会，对中亚具转折性意义</li>
+<li>哈可凭借资源基础连接欧亚与全球科技产业枢纽</li>
+<li>哈约40%水资源源自境外，可引领水安全合作</li>
+<li>哈约90%金融交易电子化，可分享数字化转型经验</li>
+<li>托卡耶夫应特朗普邀请出席G20峰会</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈国以G20平台提升中亚代表性与国际话语权；经济上，推动资源本地加工与技术转让，增强供应链韧性；矿产格局上，强化关键矿产枢纽地位，吸引下游投资。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://www.inform.kz/ru/novie-stazhirovki-i-programmi-dvoynogo-diploma-kazahstan-rasshiril-partnerstvo-s-77728b4c" target="_blank">新实习项目和双学位项目：哈萨克斯坦扩大与亚利桑那大学的合作</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/12 23:11<span class="source-link"><a href="https://www.inform.kz/ru/novie-stazhirovki-i-programmi-dvoynogo-diploma-kazahstan-rasshiril-partnerstvo-s-77728b4c" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦科学和高等教育部与亚利桑那大学签署合作协议，由部长萨亚萨特·努尔别克和校长苏雷什·加里梅拉签署。合作涵盖农业科学、生态与可持续技术、水资源管理、包容性教育和可持续旅游五个优先方向，重点发展联合教育科研项目、学术流动、双文凭项目及科学实习，旨在加强学术联系、培养高素质专家并提升哈国大学研究潜力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">文件由哈萨克斯坦共和国科学和高等教育部部长萨亚萨特·努尔别克与亚利桑那大学校长苏雷什·加里梅拉签署。
+据哈国科学和高等教育部消息，该协议旨在为高等教育和科学领域的合作发展提供额外动力，加强学术联系，并扩大培养高素质专家的机会。
+合作将涵盖五个优先方向：农业科学与粮食安全、生态与可持续技术、水资源管理、包容性教育和可持续旅游。
+主要任务包括：发展联合教育和科研项目、学术流动、交流先进经验和技术，以及加强国内大学的研究潜力。
+照片：哈萨克斯坦共和国科学和高等教育部 伙伴关系中的重要位置在于扩大哈萨克斯坦学生和专家学习和进行科学实习的机会，发展联合双文凭项目，以及实施联合研究和专业教育倡议。还计划发展大学、科研组织和经济部门代表之间的互动。
+——签署协议是扩大该部国际学术互动和加强与美国领先研究型大学合作的重要一步。实施所规定的倡议将有助于发展人力资本、提高高等教育质量、加强科学潜力，并扩大国内科学家和大学在国际科学教育空间中的参与，——哈国科学和高等教育部指出。
+此前，亚利桑那大学指出了对哈萨克斯坦学生的三个关键优先事项。</div>
+<ul>
+<li>哈国与亚利桑那大学签署高等教育合作协议</li>
+<li>合作覆盖农业、生态、水资源等五大优先方向</li>
+<li>重点发展双文凭项目和学生科学实习</li>
+<li>旨在加强学术联系并培养高素质专家</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该协议将提升哈国高等教育质量和科研潜力，促进人力资本发展，加强哈美学术合作，为农业、生态和水资源等领域提供人才支撑，助力可持续发展。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/yingdezijiangchug20hui-0265b8fc/" target="_blank">阿斯塔纳——迈阿密：托卡耶夫应特朗普的亲自邀请将出席G20峰会</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 22:35<span class="source-link"><a href="https://cn.inform.kz/news/yingdezijiangchug20hui-0265b8fc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫应美国总统特朗普亲自邀请，将出席在迈阿密举行的G20峰会。这是哈萨克斯坦第三次参加G20峰会。峰会期间，哈方将就能源安全、交通走廊、国际贸易、数字化、人工智能及吸引投资等议题展开讨论，并计划就稳定供应链、发展交通与数字互联互通、加强战略矿产资源合作阐明立场。此次访问被视为拓展哈美经济伙伴关系、推动新投资及工业项目的重要平台。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">阿斯塔纳——迈阿密：托卡耶夫应特朗普的亲自邀请将出席G20峰会
+
+G20峰会能为哈萨克斯坦带来什么？
+
+在峰会上，全球主要经济体将就能源、交通走廊、国际贸易、数字化、人工智能以及吸引投资等议题展开讨论。这为阿斯塔纳在国际舞台上推进其国家利益提供了契机。
+
+哈萨克斯坦与美国之间的高层对话，进一步凸显了此次访问的重要性。去年11月，托卡耶夫访问华盛顿后，两国关系获得了新的发展动力。此后，哈萨克斯坦国家元首与唐纳德·特朗普进行了通话，双方就经贸关系及国际议题交换了意见。随后，哈萨克斯坦总统收到了出席G20峰会的邀请。
+
+美国总统于去年12月23日在其“真实社交”（Truth Social）社交媒体主页上宣布了这一消息。据他所述，双方讨论了国际冲突的解决、贸易额的增长以及双边合作的扩大。
+
+此前已有消息提及哈萨克斯坦为参加此次峰会所做的准备工作。今年9月，在新德里举行的金砖国家峰会期间，美国总统南亚和中亚事务特别代表塞尔吉奥·戈尔（Sergio Gor）转达了唐纳德·特朗普向托卡耶夫发出的贺信，祝贺哈萨克斯坦独立35周年。在会晤中，哈萨克斯坦国家元首确认，他正准备出席G20峰会。
+
+- 我目前正准备前往迈阿密参加G20峰会。我认为，这是一个讨论双边议程相关议题的良好契机。我们主张在推动互利合作方面，从言谈转向具体行动。-托卡耶夫说。
+
+国际舞台上的经济机遇
+
+哈萨克斯坦今年将第三次参加G20峰会。本届峰会召开之际，全球经济正处于转型期。全球供应链正在重组，各国纷纷将战略资源和可靠的物流通道置于优先地位。在此背景下，哈萨克斯坦的地理位置及其丰富的自然资源，为其开启了新的经济机遇。
+
+此次迈阿密之行的重点之一，是哈萨克斯坦参与有关经济增长、能源安全和技术发展的多边讨论。哈萨克斯坦外交部下属外交政策研究所董事会副主席马纳尔别克·哈巴滋耶夫在接受哈通社采访时作出了上述表述。
+
+据他介绍，此次会议可能会涉及全年所达成协议的落实情况，以及未来的联合项目。在峰会期间，哈萨克斯坦计划就建立稳定的供应链、发展交通与数字互联互通，以及加强战略矿产资源领域的合作阐明其立场。
+
+- 哈萨克斯坦在这些领域拥有自身的经济利益。此外，哈萨克斯坦积累的实践经验对伙伴国家也极具价值。哈萨克斯坦作为中亚领先国家之一，其推进项目并为邻国带来经济效益的能力也体现了这一点。-他说。
+
+Фото: Акорда 然而，仅仅拥有自然资源和地理优势，并不能自动确保获得国际影响力。最关键的因素在于能否将这些机遇转化为切实可见的经济与外交成果。这是纳尔霍兹大学（Narxoz University）基础与跨学科项目学院副教授叶尔梅克·托合塔尔沃夫的观点。
+
+- 我国始终积极参与塑造国际议程。我们在核裁军、不同信仰间对话、水安全、预防性外交以及国际人道法等领域的倡议，彰显了我国致力于解决超越自身国家和地区利益问题的决心。区域合作的加强，为这一进程注入了新的动力。中亚国家在贸易、交通、能源和安全等议题上，正日益形成并表达共同立场，这提升了它们在国际舞台上的地位。-他说。
+
+除了投资，还需要什么？
+
+对哈萨克斯坦而言，参加G20峰会的意义不仅限于外交层面。它还是一个拓展与美国经济伙伴关系、推动新投资及工业项目的平台。</div>
+<ul>
+<li>托卡耶夫应特朗普邀请出席迈阿密G20峰会</li>
+<li>哈萨克斯坦今年第三次参加G20峰会</li>
+<li>峰会聚焦能源、交通、贸易、数字化与投资</li>
+<li>哈方计划推动供应链和矿产领域合作</li>
+<li>访问旨在拓展哈美经济伙伴关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">出席G20峰会将提升哈萨克斯坦国际政治地位，深化哈美经济外交关系，推动交通走廊和矿产领域合作，吸引投资并促进经济多元化，同时增强其在中亚区域合作中的引领作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/jiangchug20hui-e6be0c56/" target="_blank">哈萨克斯坦总统将赴美出席G20峰会</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 21:13<span class="source-link"><a href="https://cn.inform.kz/news/jiangchug20hui-e6be0c56/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫将赴美出席G20峰会，并在讨论经济增长、能源和创新议题的会议上发言。峰会期间，托卡耶夫将与多国元首举行会谈，访问行程还包括与美国大型企业高管的会晤。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦总统将赴美出席G20峰会
+正文:
+据了解，哈萨克斯坦总统将在讨论经济增长、能源和创新议题的会议上发言。
+此外，托卡耶夫将在G20峰会期间与多国元首举行会谈。
+访问行程还包括与美国大型企业高管的会晤。</div>
+<ul>
+<li>托卡耶夫赴美出席G20峰会</li>
+<li>将在会上发言谈经济增长、能源和创新</li>
+<li>峰会期间与多国元首会谈</li>
+<li>行程包括会见美国大型企业高管</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访有助哈萨克斯坦拓展外交空间，吸引美企投资能源与创新领域，推动经济多元化，并平衡与大国关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/yiwaidashi-9a6d9def/" target="_blank">托卡耶夫总统任免一批驻外大使</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 14:20<span class="source-link"><a href="https://cn.inform.kz/news/yiwaidashi-9a6d9def/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫签署总统令，任免一批驻外大使。黑拉巴耶夫被任命为驻亚美尼亚特命全权大使；穆萨耶夫被任命为驻巴西特命全权大使，同时免去其驻西班牙、安道尔大使及常驻联合国世界旅游组织代表职务；努斯波夫被免去驻巴西、阿根廷、智利大使职务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫总统任免一批驻外大使
+正文:
+根据总统令：
+阿勒穆·赛热克吾勒·黑拉巴耶夫（Әлім Серікұлы Қирабаев）被任命为哈萨克斯坦共和国驻亚美尼亚共和国特命全权大使；
+达纳特·沃穆尔拜吾勒·穆萨耶夫（Данат Өмірбайұлы Мұсаев）被任命为哈萨克斯坦共和国驻巴西联邦共和国特命全权大使，同时免去其哈萨克斯坦共和国驻西班牙王国特命全权大使，以及兼任哈萨克斯坦共和国驻安道尔公国特命全权大使、哈萨克斯坦共和国常驻联合国世界旅游组织代表职务。
+根据国家元首令，免去波拉特·图拉尔吾勒·努斯波夫（Болат Тұрарұлы Нүсіпов）的哈萨克斯坦共和国驻巴西联邦共和国特命全权大使，以及兼任哈萨克斯坦共和国驻阿根廷共和国、智利共和国特命全权大使职务。</div>
+<ul>
+<li>黑拉巴耶夫出任驻亚美尼亚大使</li>
+<li>穆萨耶夫转任驻巴西大使，免去驻西班牙等职务</li>
+<li>努斯波夫被免去驻巴西、阿根廷、智利大使职务</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次调整优化了哈国驻外使节布局，强化对亚美尼亚及拉美外交，同时集中资源于巴西，可能促进双边经贸与矿产合作，对哈国外交多元化有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/guojia-c29514d6/" target="_blank">国家元首向肯尼亚总统致贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 13:18<span class="source-link"><a href="https://cn.inform.kz/news/guojia-c29514d6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫向肯尼亚总统威廉·鲁托致贺电，祝贺肯尼亚独立日。托卡耶夫指出该节日彰显肯尼亚人民的民族精神与团结，以及对民主和进步的承诺。他特别强调鲁托今年5月访哈的重要意义，称此访为双边合作注入新动力。最后祝愿鲁托工作顺利、肯尼亚人民繁荣昌盛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">贺电中，哈萨克斯坦总统就肯尼亚共和国国庆日——独立日向该国总统表示祝贺。
+托卡耶夫总统在贺电中指出，这一节日彰显了肯尼亚人民的民族精神与团结，以及他们对民主和进步的坚定承诺。
+国家元首强调了肯尼亚总统今年5月访问哈萨克斯坦的重要意义，指出此次访问为双边合作注入了新的动力。
+最后，托卡耶夫总统祝愿威廉·鲁托工作顺利，友好的肯尼亚人民繁荣昌盛。</div>
+<ul>
+<li>托卡耶夫致电祝贺肯尼亚独立日</li>
+<li>贺电赞扬肯尼亚民族精神与民主承诺</li>
+<li>强调肯尼亚总统5月访哈注入新动力</li>
+<li>祝愿鲁托工作顺利、肯尼亚繁荣</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电巩固哈肯双边关系，为矿产与能源合作营造友好氛围，助力哈拓展非洲外交，但短期实质影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/wenyuguo35niandeyujideshi-c52c82f4/" target="_blank">托卡耶夫总统署名文章：哈萨克斯坦与美国——35年的互信与充满新机遇的时代</a></h3>
+<div class="item-meta">哈通社中文版 · 12/12 11:00<span class="source-link"><a href="https://cn.inform.kz/news/wenyuguo35niandeyujideshi-c52c82f4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发表署名文章，纪念哈美建交35周年。文章回顾了1991年美国承认哈主权、哈关闭塞梅核试验场并放弃世界第四大核武库、纳恩—卢格计划及“蓝宝石”项目等合作历程。托卡耶夫将于G20峰会期间在佛罗里达州与特朗普会晤，这是其一年多内第四次访美。哈方决定加入《亚伯拉罕协议》并参与和平委员会，支持特朗普推动中东和平与结束乌克兰冲突的努力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">以下为文章全文：
+250年前，美国人民为争取自主决定自身命运的权利而斗争，并最终取得了胜利。
+英国国王查尔斯三世在美国国会发表演讲时曾十分贴切地说道：“他们在250年前宣布独立，或者用我们英国人的话来说，就在昨天。”今年7月，我在同美国总统唐纳德·特朗普通电话时曾谈到，美国仅用了三代人的时间，也就是他的祖父、父亲和他本人所经历的时代，便发展成为一个伟大的国家。
+1991年12月，哈萨克斯坦也作出了自己的历史性选择。仅仅九天之后，美国便承认哈萨克斯坦的国家主权，为两国建立长期伙伴关系奠定了基础。
+不久之后，我将在美国佛罗里达州多拉尔市举行的二十国集团（G20）峰会上与唐纳德·特朗普总统会晤。这将是我一年多的时间里第四次访问美国。我高度重视同美国总统保持的密切而富有建设性的对话，也十分赞赏他进一步加强两国合作的意愿。
+35年来，哈萨克斯坦已发展成为中亚地区领先的经济体，同时也成为一个负责任、具有广阔发展前景的中等强国。
+我们已经迈入国家发展的一个历史性阶段。今年7月1日，哈萨克斯坦新宪法正式生效。与此同时，我国正在推进大规模政治改革和经济现代化建设。
+作为总统，我的战略目标是将哈萨克斯坦建设成为一个公平、安全、清洁、先进的国家。在这里，法律与秩序得到切实维护，社会保持团结和谐，创新成为推动国家发展繁荣的动力。
+哈萨克斯坦与俄罗斯和中国两个大国接壤。这两个国家都是我们的战略伙伴。我始终认为，一个国家的地理位置不应成为实现其远大抱负的障碍，反而应当为其拓展更广阔的发展空间。我们与美国建立的扩大战略伙伴关系，正是这一理念的鲜明体现。
+作为自独立之初便直接参与制定我国外交政策的人，我亲眼见证了哈萨克斯坦与美国关系的发展历程。两国关系最初建立在加强全球安全的共同愿望之上。
+多年核试验造成的严重后果，促使哈萨克斯坦于1991年关闭塞梅核试验场，随后自愿放弃从苏联继承的、规模位居世界第四的核武库。
+得到美国两党共同支持的“合作减少威胁计划”（纳恩—卢格计划），为双方实施将浓缩铀运出哈萨克斯坦境内的联合行动——“蓝宝石”项目奠定了基础。
+如今，我们继续在防止核武器扩散、打击恐怖主义和维护地区稳定等领域开展合作。
+在全球地缘政治紧张局势不断加剧的背景下，美国总统唐纳德·特朗普、中国国家主席习近平和俄罗斯总统弗拉基米尔·普京不久前在深圳举行的会晤，重新点燃了希望。这场三方会晤再次清楚地表明，大国之间保持持续对话、共同承担维护国际稳定的责任，具有何等重要的意义。
+哈萨克斯坦欢迎特朗普总统为结束乌克兰冲突所作出的积极努力。我们已决定加入《亚伯拉罕协议》，并参与建立和平委员会的倡议，以此表达对美国总统推动中东和平所作努力的支持。同时，我们坚信，对话、相互尊重和经济合作能够促使任何敌对各方实现和解、消除分歧。</div>
+<ul>
+<li>哈美建交35年，美国1991年率先承认哈主权</li>
+<li>哈自愿弃核，关闭塞梅试验场，参与“蓝宝石”项目</li>
+<li>托卡耶夫一年内四访美国，将在G20与特朗普会晤</li>
+<li>哈加入《亚伯拉罕协议》，支持中东和平倡议</li>
+<li>哈推进新宪法与政治经济改革，定位中等强国</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈深化对美战略伙伴关系，平衡中俄影响，提升中等强国地位；经济上，扩大对美合作吸引投资；矿产格局上，铀合作巩固哈能源出口多元化，增强议价能力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-13 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
