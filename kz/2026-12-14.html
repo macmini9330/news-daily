@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月14日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月14日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月13日早9:00至2026年12月14日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 21 条</span><span class="stat-chip">2 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">20</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">1</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(20 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/guojiahuiopenairen-7010adb3/" target="_blank">国家元首会见OpenAI创始人</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 08:17<span class="source-link"><a href="https://cn.inform.kz/news/guojiahuiopenairen-7010adb3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫会见OpenAI创始人萨姆·奥特曼，指出人工智能发展是哈战略重点，哈已成立人工智能与数字发展部并颁布中亚首部人工智能法。托卡耶夫邀请OpenAI成为哈创建现代化数据处理中心的战略技术合作伙伴，提议在阿斯塔纳Alem.ai国际人工智能中心设立OpenAI Lab，并强调将ChatGPT融入国家教育体系。据OpenAI今年6月数据，哈萨克语成为过去三年ChatGPT活跃用户占比增长最快的三种语言之一。双方确认建立合作伙伴关系、共同开展创新项目的意愿。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首会见OpenAI创始人
+正文：
+会晤期间，托卡耶夫总统指出，人工智能发展是哈萨克斯坦的战略重点之一。
+哈萨克斯坦已成立人工智能与数字发展部，并颁布了中亚首部人工智能法。
+托卡耶夫总统特别强调了与OpenAI快速发展的合作的重要性，并指出双方拥有巨大的合作拓展潜力。
+Фото: Ақорда 总统邀请OpenAI成为哈萨克斯坦创建现代化数据处理中心的战略技术合作伙伴。
+国家元首强调，他高度重视将 ChatGPT 融入国家教育体系。
+此外，哈萨克斯坦总统提议考虑在阿斯塔纳的 Alem.ai 国际人工智能中心设立 OpenAI Lab 实验室，作为一项极具潜力的合作领域。
+根据 OpenAI 今年 6 月提供的数据，哈萨克语已成为过去三年 ChatGPT 活跃用户占比增长最快的三种语言之一。
+同时，托卡耶夫认为，双方可以开展合作，改进 ChatGPT 服务，提升其哈萨克语数据处理能力，并加深对哈萨克语文化背景的理解。
+Фото: Акорда 萨姆·奥特曼高度赞赏哈萨克斯坦为构建现代化人工智能生态系统、创造先进技术引进有利条件所做的努力。
+最后，托卡耶夫总统和 OpenAI 负责人确认了双方建立合作伙伴关系、共同开展创新项目的意愿。</div>
+<ul>
+<li>托卡耶夫会见OpenAI创始人，AI发展为哈战略重点</li>
+<li>哈已设AI与数字发展部，颁布中亚首部人工智能法</li>
+<li>哈邀请OpenAI共建数据处理中心并设OpenAI Lab</li>
+<li>托卡耶夫重视ChatGPT融入国家教育体系</li>
+<li>哈萨克语成ChatGPT用户增长最快三语种之一</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上升级哈数字治理形象，经济上吸引AI投资并推动数据处理中心建设，外交上深化与美科技巨头合作，矿产格局短期无直接影响，但AI技术或助力资源勘探与数据管理。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/glava-gosudarstva-obsudil-s-gossekretarem-ssha-marko-rubio-investitsii-i-ii-02111b1c" target="_blank">投资与基础设施项目：托卡耶夫与鲁比奥讨论了什么</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/14 07:55<span class="source-link"><a href="https://www.inform.kz/ru/glava-gosudarstva-obsudil-s-gossekretarem-ssha-marko-rubio-investitsii-i-ii-02111b1c" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫与美国总统南亚和中亚事务特使鲁比奥会谈，讨论加强扩大战略伙伴关系。双方强调哈美合作处于前所未有的高水平，经济、贸易和投资互动蓬勃发展，实施大量联合项目。鲁比奥高度评价交通物流、数字化和人工智能领域合作，关注全球能源和关键矿产供应链稳定及C5+1形式。托卡耶夫指出大规模基础设施项目前景。美方确认支持哈独立、主权和领土完整。托卡耶夫应特朗普邀请赴美参加G20峰会。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：投资与基础设施项目：托卡耶夫与鲁比奥讨论了什么
+
+正文：
+会谈中讨论了进一步加强哈萨克斯坦与美国之间扩大战略伙伴关系的前景。双方强调，哈美合作处于前所未有的高水平。经济、贸易和投资互动蓬勃发展，各行业正在实施大量联合项目。
+
+马尔科·鲁比奥指出了我国元首访问计划的密集性，欢迎总统卡西姆-若马尔特·托卡耶夫与最大美国公司代表举行的一系列重要会晤的成果。
+
+图片：阿克奥尔达 国家元首满意地指出，国际公司对发展与哈萨克斯坦合作表现出高度兴趣，在实施的经济和投资政策框架内，这些公司正迎来新的机遇和有利条件。
+
+总统提请关注外国伙伴在实施大规模基础设施项目方面的巨大前景。
+
+会谈中，马尔科·鲁比奥高度评价了哈萨克斯坦与美国在交通和物流、数字化和人工智能领域已达到的互动水平，指出其对双方的战略意义。
+
+此外，双方就国际和地区议程的紧迫问题交换了意见。最后，双方确认了深化扩大战略伙伴关系和持续落实已达成协议的共同利益。
+
+图片：阿克奥尔达 出席会议的有美国总统南亚和中亚事务特使塞尔吉奥·戈尔、美国财政部长斯科特·贝森特、美国武装部队中央司令部司令查尔斯·库珀、美国国际开发公司总裁本·布莱克、美国驻秘鲁大使伯尼·纳瓦罗。
+
+值得指出的是，鲁比奥主张进一步加强哈萨克斯坦与美国之间的扩大战略伙伴关系。在正式接触中，他多次确认美方致力于哈萨克斯坦的独立、主权和领土完整。
+
+他特别关注该地区的经济潜力、确保全球能源资源和关键矿产供应链的稳定性，以及发展“C5+1”形式。
+
+回顾，国家元首卡西姆-若马尔特·托卡耶夫应唐纳德·特朗普个人邀请，正在美国参加G20峰会。国家元首的工作访问计划（原文截断）</div>
+<ul>
+<li>托卡耶夫与鲁比奥讨论加强哈美扩大战略伙伴关系</li>
+<li>双方强调经济、贸易和投资合作处于前所未有的高水平</li>
+<li>鲁比奥高度评价交通物流、数字化和AI领域合作</li>
+<li>美方关注全球能源和关键矿产供应链稳定及C5+1</li>
+<li>托卡耶夫应特朗普邀请赴美参加G20峰会</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈美战略伙伴关系，有利于吸引美资和先进技术，推动基础设施与数字化发展；美方关注关键矿产和能源供应链，可能提升哈在全球矿产格局中的地位，同时平衡中俄影响，增强哈外交多元性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/jiangzaig20huishangyuzhonghegaoguojiahe-3effd074/" target="_blank">特朗普将在G20峰会上与中亚和高加索国家签署和平宣言</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 07:33<span class="source-link"><a href="https://cn.inform.kz/news/jiangzaig20huishangyuzhonghegaoguojiahe-3effd074/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>白宫副新闻秘书安娜·凯利宣布，特朗普将在G20峰会上与中亚和高加索国家领导人签署和平宣言，强调持久和平与繁荣，并推进2025年亚美尼亚-阿塞拜疆和平峰会上达成的“特朗普国际和平与繁荣之路”（TRIPP）。特朗普将于周一在多拉尔迎接G20领导人，主持经济增长和放松管制辩论会，出席工作午餐会，与土耳其总统埃尔多安双边会晤，并与越南签署贸易协议。因主持三场峰会，双边会谈时间有限，但会有非正式会谈。乌克兰冲突问题也可能被提及。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 特朗普将在G20峰会上与中亚和高加索国家签署和平宣言
+正文:
+- 这些领导人将签署一份宣言，强调确保中亚和南高加索地区持久和平与繁荣的重要性。-白宫副新闻秘书安娜·凯利在电话简报会上告诉记者。
+据阿纳多卢通讯社报道，凯利表示，各国领导人还将致力于进一步推进特朗普在白宫主持召开的2025年亚美尼亚-阿塞拜疆和平峰会上达成的“特朗普国际和平与繁荣之路”（TRIPP）。
+- 特朗普总统将于周一在多拉尔迎接G20领导人，并就经济增长和放松管制问题举行全体辩论会。-她说。
+白宫副秘书表示，特朗普将于周一出席G20领导人工作午餐会，与土耳其总统雷杰普·塔伊普·埃尔多安举行双边会晤，并与越南签署贸易协议。
+一位不愿透露姓名的美国高级官员表示，由于特朗普将主持全部三场峰会，他将没有太多时间与各国领导人举行双边会谈。不过，峰会期间他将有机会与其他领导人进行非正式会谈。
+据非官方消息，乌克兰冲突问题也可能在峰会上被提及。</div>
+<ul>
+<li>特朗普将在G20与中亚和高加索领导人签署和平宣言</li>
+<li>宣言强调持久和平与繁荣，推进TRIPP倡议</li>
+<li>特朗普主持三场峰会，双边会谈时间有限</li>
+<li>与埃尔多安会晤，与越南签署贸易协议</li>
+<li>乌克兰冲突问题可能被提及</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，和平宣言有助于稳定中亚安全环境，促进区域经济合作；TRIPP推进可能影响里海能源运输格局，哈国需平衡与美俄关系，外交上迎来更多博弈空间。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/glava-gosudarstva-obsudil-s-glavoy-openai-semom-altmanom-partnerstvo-v-sfere-ii-d916a81f" target="_blank">托卡耶夫邀请OpenAI成为哈萨克斯坦建设数据中心的合作伙伴</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/14 07:27<span class="source-link"><a href="https://www.inform.kz/ru/glava-gosudarstva-obsudil-s-glavoy-openai-semom-altmanom-partnerstvo-v-sfere-ii-d916a81f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在访美参加G20峰会期间，强调人工智能为国家战略优先方向，并指出哈已成立人工智能和数字发展部、通过中亚首部人工智能法。他邀请OpenAI作为战略技术合作伙伴，参与哈现代化数据中心建设项目，认为双方合作前景广阔。托卡耶夫系应特朗普个人邀请赴美参会。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：卡瑟姆-若马尔特·托卡耶夫邀请OpenAI成为哈萨克斯坦创建数据中心的合作伙伴
+
+正文：
+在会谈中，国家元首强调，人工智能的发展是哈萨克斯坦的战略优先方向之一。哈萨克斯坦已成立人工智能和数字发展部，通过了中亚首部人工智能法。在此背景下，总统指出与OpenAI逐步发展的合作具有特殊意义，并认为进一步扩大合作拥有广阔前景。卡瑟姆-若马尔特·托卡耶夫邀请OpenAI作为哈萨克斯坦的战略技术合作伙伴，参与实施创建现代化数据中心的项目。
+需要指出的是，国家元首卡瑟姆-若马尔特·托卡耶夫应唐纳德·特朗普亲自邀请抵达美国参加G20峰会。关于我国如何将国家利益融入“二十国集团”和全球经济议程，请阅读Kazinform记者的材料。</div>
+<ul>
+<li>托卡耶夫强调人工智能是哈战略优先方向</li>
+<li>哈已设AI与数字发展部，通过中亚首部AI法</li>
+<li>托卡耶夫邀请OpenAI任数据中心战略技术伙伴</li>
+<li>托卡耶夫应特朗普邀请赴美参加G20峰会</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举将推动哈国数字经济和AI基础设施建设，强化与美科技合作，提升外交多元平衡，并可能带动数据中心相关矿产与能源需求。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/huigongli-b9c00bb9/" target="_blank">托卡耶夫总统会见约翰迪尔公司管理层</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 06:04<span class="source-link"><a href="https://cn.inform.kz/news/huigongli-b9c00bb9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统会见约翰迪尔公司管理层，称赞该公司在高科技农业机械等领域领先。双方强调落实战略伙伴关系协议，计划五年内生产至少3000台农业机械。今年哈萨克斯坦粮食收成超过2450万吨。约翰迪尔有意将哈萨克斯坦打造为面向中亚的农业机械技术中心，并已与AgromashHolding和Eurasia Group合作启动组装生产。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统会见约翰迪尔公司管理层
+
+托卡耶夫称赞约翰迪尔是美国机械制造业的佼佼者。总统认为，该公司在高科技农业机械、自动化以及科学耕作领域占据着绝对的领先地位。
+
+总统表示，在提高我国农业生产力、生产高附加值产品以及将哈萨克斯坦企业融入该公司全球供应链等任务中，哈方将约翰迪尔视为重要的合作伙伴。
+
+对此，国家元首指出，该公司为提高哈萨克斯坦的粮食收成作出了重要贡献。今年，我国收获了超过2450万吨粮食。
+
+此外，托卡耶夫还强调了落实与约翰迪尔公司战略伙伴关系协议的重要性。根据该协议，计划在五年内生产至少3000台农业机械。
+
+国家元首确认，政府将为该项目提供支持。
+
+迪安娜·科瓦尔表示，对约翰迪尔公司而言，哈萨克斯坦不仅是前景广阔的市场，更是长期的战略合作伙伴。
+
+她强调，公司有意将哈萨克斯坦打造成为面向中亚国家的农业机械制造、售后服务、零配件供应及其他领域的技术中心。
+
+目前，该公司已与哈萨克斯坦国内的“AgromashHolding”（Агромаш Холдинг）和“Eurasia Group”企业合作，启动了农业机械的组装生产。
+
+- 去年，在您的见证下，我们签署了关于在哈萨克斯坦大规模生产农业机械的战略协议。贵国一贯推行的工业政策为此创造了条件。面向农民的普惠融资渠道和国家支持措施，有助于推动哈萨克斯坦农业机械设备的更新换代。-她说。
+
+此外，迪安娜·科瓦尔还指出，双方在农工综合体领域应用高科技产品和人工智能方面，具有广阔的合作前景。</div>
+<ul>
+<li>托卡耶夫会见约翰迪尔管理层，称其为美国机械制造业佼佼者。</li>
+<li>双方强调落实战略协议，五年内生产至少3000台农业机械。</li>
+<li>今年哈国粮食收成超2450万吨，约翰迪尔作出重要贡献。</li>
+<li>约翰迪尔拟将哈国打造为面向中亚的农机技术中心。</li>
+<li>该公司已与AgromashHolding和Eurasia Group合作组装生产。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">深化哈美经贸合作，引入美国农机技术提升农业生产力；推动哈国成为中亚农机制造中心，促进经济多元化；增强外交平衡，减少对单一伙伴依赖；但矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/chengweidi79gedingdeguojia-12af64a7/" target="_blank">白宫：哈萨克斯坦成为第79个签署《阿尔忒弥斯协定》的国家</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 05:12<span class="source-link"><a href="https://cn.inform.kz/news/chengweidi79gedingdeguojia-12af64a7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总理兼人工智能与数字发展部长加斯兰·马迪耶夫在迈阿密G20峰会期间签署《阿尔忒弥斯协定》，成为第79个签署国。NASA局长贾里德·艾萨克曼和美国助理国务卿保罗·卡普尔出席仪式。NASA称2026年将有创纪录的20国签署。哈总统托卡耶夫在会晤艾萨克曼前宣布加入。两国会谈始于今年年初艾萨克曼访问拜科努尔并参与联盟MS-29发射。NASA与哈联系可追溯至1995年3月宇航员诺姆·萨加德从拜科努尔升空。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 白宫：哈萨克斯坦成为第79个签署《阿尔忒弥斯协定》的国家
+正文:
+据美国国家航空航天局（NASA）称，2026年将有创纪录的20个国家签署该协议。
+哈萨克斯坦副总理兼人工智能与数字发展部长加斯兰·马迪耶夫在迈阿密举行的G20峰会期间签署了该协议。NASA局长贾里德·艾萨克曼和美国负责南亚和中亚事务的助理国务卿保罗·卡普尔出席了签署仪式。
+美国宇航局（NASA）代表指出，该协议的签署是美国和哈萨克斯坦在G20峰会上取得的一项正式成果。
+哈萨克斯坦总统托卡耶夫与贾里德·艾萨克曼会晤开始之前，宣布哈萨克斯坦加入该协议。
+据报道，两国会谈始于今年年初，当时艾萨克曼访问了拜科努尔航天发射场，参与了联盟MS-29飞船的发射。该飞船将美国宇航局宇航员阿尼尔·梅农和俄罗斯宇航员彼得·杜布罗夫、安娜·基基娜送往国际空间站。
+值得一提的是，美国宇航局利用拜科努尔航天发射场向国际空间站运送宇航员是与俄罗斯国家航天集团公司（Roscosmos）合作进行的。
+美国宇航局与哈萨克斯坦的联系可以追溯到1995年3月，当时宇航员诺姆·萨加德从拜科努尔发射升空。
+- 一个在人类航天史上占据如此重要地位的国家，如今参与谱写这段历史的下一个伟大篇章，可谓顺理成章。-他说。</div>
+<ul>
+<li>哈萨克斯坦成为第79个签署《阿尔忒弥斯协定》的国家</li>
+<li>副总理马迪耶夫在G20峰会期间签署，NASA局长出席</li>
+<li>NASA称2026年将有创纪录的20国签署该协议</li>
+<li>两国航天合作可追溯至1995年拜科努尔发射</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈国加入协定提升其航天外交地位，巩固拜科努尔发射场战略价值，促进美哈科技合作，但需平衡与俄罗斯的航天伙伴关系，对矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/zhongyao-2b801809/" target="_blank">哈萨克斯坦总统邀请富兰克林邓普顿投资重要项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 04:48<span class="source-link"><a href="https://cn.inform.kz/news/zhongyao-2b801809/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫会见富兰克林邓普顿首席执行官珍妮·约翰逊，称该公司为哈全球资产管理重要合作伙伴，并邀请其投资“全民建设”大型基础设施项目和“数据处理中心谷”项目。托卡耶夫强调扩大国际私人资本市场渠道和吸引机构投资者是最具前景的合作领域。约翰逊表示双方合作已持续多年，与哈国家银行合作近15年，并指出美国政府和特朗普总统高度重视中亚地区，有意进一步扩大在哈投资。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦总统邀请富兰克林邓普顿投资重要项目
+正文:
+会晤期间，托卡耶夫总统称富兰克林邓普顿是哈萨克斯坦在全球资产管理领域的重要合作伙伴之一。
+国家元首高度赞赏与该公司建立的良好关系，并确认有意扩大合作范围。
+托卡耶夫表示，哈萨克斯坦已启动“全民建设”大型基础设施项目和“数据处理中心谷”项目。
+总统呼吁该公司投资这些对哈萨克斯坦具有战略意义的项目。
+Фото: Ақорда 托卡耶夫总统称，扩大哈萨克斯坦进入国际私人资本市场的渠道，以及吸引机构投资者进入国民经济，是与富兰克林邓普顿合作最具前景的领域。
+珍妮·约翰逊指出，富兰克林邓普顿与哈萨克斯坦的合作已持续多年。
+其中包括与哈萨克斯坦国家银行建立的合作关系，该合作已持续近15年。
+Фото: Ақорда 富兰克林邓普顿首席执行官强调了利用公司在资产管理方面的国际经验、吸引外资以及在哈萨克斯坦开发投资产品的前景。
+珍妮·约翰逊指出，美国政府和唐纳德·特朗普总统高度重视中亚地区，并表示有意进一步扩大在哈萨克斯坦的投资活动。</div>
+<ul>
+<li>托卡耶夫邀请富兰克林邓普顿投资两大战略项目</li>
+<li>哈方视该公司为全球资产管理重要合作伙伴</li>
+<li>双方合作已持续多年，与哈国家银行合作近15年</li>
+<li>美方高度重视中亚，有意扩大对哈投资</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上吸引美资进入基础设施和数字领域，拓宽私人资本渠道；外交上强化哈美关系，呼应美方对中亚重视；矿产格局短期无直接影响，但资本流入或间接助力相关开发。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/huinasaren-4c3ba297/" target="_blank">托卡耶夫总统会见NASA负责人</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 03:31<span class="source-link"><a href="https://cn.inform.kz/news/huinasaren-4c3ba297/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫会见NASA局长贾里德·艾萨克曼，双方确认加强科学、先进技术和太空探索合作。托卡耶夫称哈加入《阿尔忒弥斯协定》是重要及时的决定。艾萨克曼转达美国总统问候，提及加加林从哈领土升空的历史及今夏拜科努尔发射。副总理马迪耶夫与艾萨克交换哈加入协定的文件。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">托卡耶夫总统在会谈中指出，哈萨克斯坦高度重视加强与美国在科学、先进技术和太空探索领域的伙伴关系。
+托卡耶夫称，哈萨克斯坦加入《阿尔忒弥斯协定》是一项重要且及时的决定。该协定旨在探索月球、火星和其他天体，造福人类。
+Фото: Ақорда 贾里德·艾萨克曼向哈萨克斯坦总统转达了美国总统的热情问候。会晤前，他与唐纳德·特朗普讨论了哈萨克斯坦加入“阿尔忒弥斯”计划相关协议的事宜。
+- 我向总统介绍了这一事件的历史意义。我还提醒他，尤里·加加林正是从贵国领土发射升空的。这段著名的太空历史与哈萨克斯坦息息相关。-他说。
+Photo credit: Akorda NASA负责人深情地回忆起今年夏天访问哈萨克斯坦的经历。当时，一枚载有美国宇航局宇航员的火箭从拜科努尔航天发射场发射升空。他还表示相信，两国在航天领域的合作将进一步加强。
+- 如今，在“阿尔忒弥斯协议”的框架下，我们坚信，未来我们将携手探索月球表面，共同谱写辉煌历史。-他说。
+会谈期间，总统和NASA局长确认了双方有意加强在科学研究和技术开发领域的合作。
+Фото: Ақорда 最后，哈萨克斯坦副总理兼人工智能与数字发展部部长加斯兰·马迪耶夫和NASA局长贾里德·艾萨克交换了《哈萨克斯坦加入阿尔忒弥斯协定》的文件。</div>
+<ul>
+<li>托卡耶夫会见NASA局长艾萨克曼，强调深化太空合作</li>
+<li>哈加入《阿尔忒弥斯协定》，探索月球火星等天体</li>
+<li>艾萨克曼提及加加林从哈升空及拜科努尔发射历史</li>
+<li>双方确认加强科学研究和技术开发合作</li>
+<li>马迪耶夫与艾萨克交换哈加入协定的文件</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈加入《阿尔忒弥斯协定》提升其太空外交地位，强化与美科技合作，巩固拜科努尔航天发射场战略价值，为矿产与科技领域带来新机遇，但需平衡与俄罗斯的传统太空关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://www.inform.kz/ru/vengerskiy-biznes-planiruet-postroit-zavod-popererabotke-semyan-nayuge-kazahstan-1c151226" target="_blank">匈牙利企业计划在哈萨克斯坦南部建设种子加工厂</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/14 02:52<span class="source-link"><a href="https://www.inform.kz/ru/vengerskiy-biznes-planiruet-postroit-zavod-popererabotke-semyan-nayuge-kazahstan-1c151226" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>匈牙利家族种子公司计划在哈萨克斯坦南部投资种子产业，已成功进行品种测试并启动试点项目。公司专注于向日葵和饲料作物种子，目标是在哈本地生产种子供应国内和中亚市场，并再出口欧洲。未来2-3年增加加工量，3-5年建设新加工厂。论坛汇集20多家哈国公司和60名匈牙利商界代表，由哈贸易部长阿尔曼·沙卡利耶夫率领，德布勒森市长拉斯洛·帕普出席。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">论坛参与者特别关注匈牙利农业企业关于在共和国发展种子产业的计划。
+
+匈牙利家族种子公司代表米克洛什·法泽卡什在接受Kazinform独家采访时表示，该企业已在哈萨克斯坦成功进行品种测试，启动了试点项目，并准备大规模扩大生产能力。
+
+“起初，我们开始测试我们的品种，以了解它们在哈萨克斯坦气候条件下的表现。现在我们清晰地看到了发展路径：对我们来说，重要的是建立本地生产，以供应本地农民。我们未来的目标是直接在哈萨克斯坦生产种子，既供应国内市场，也供应整个中亚市场，并有可能进一步再出口到欧洲，”米克洛什·法泽卡什指出。
+
+据他介绍，公司专注于向日葵和饲料作物种子——从高粱到苜蓿。主要投资平台考虑在哈萨克斯坦南部，那里的活动积温和有利的物流位置最适合种子种植和随后出口到邻国。未来2-3年，投资者打算增加在共和国的加工量，并在3-5年内考虑建设新的自有种子加工厂。
+
+论坛在“Kölcsey Központ”商务中心举行，汇集了20多家哈萨克斯坦公司和60名匈牙利商界代表，结束了由哈萨克斯坦贸易和一体化部长阿尔曼·沙卡利耶夫率领的为期两天的哈萨克斯坦赴匈牙利贸易经济使命。匈牙利方面，德布勒森市长拉斯洛·帕普和大型工业及农业企业负责人参加了活动。
+
+哈萨克斯坦代表团包括从事农工业综合体、食品加工、加工和轻工业、贸易、物流和旅游的公司。计划包括有针对性的B2B会议和签署商业协议。
+
+正如德布勒森市长拉斯洛·帕普在接受Kazinform机构采访时指出的，举办论坛的重要基础是</div>
+<ul>
+<li>匈牙利种子公司计划在哈南部投资种子产业</li>
+<li>公司专注向日葵和饲料作物种子</li>
+<li>未来2-3年增加加工量，3-5年建新厂</li>
+<li>论坛汇集20多家哈国公司和60名匈商界代表</li>
+<li>哈贸易部长率团结束为期两天贸易经济使命</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">匈牙利投资将促进哈国南部农业加工能力提升，增加种子本地化生产，减少进口依赖，并增强哈国作为中亚种子出口枢纽的地位，深化哈匈经济合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/guojiahuiyong-bb65eb93/" target="_blank">国家元首会见通用电气医疗集团总裁</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 02:05<span class="source-link"><a href="https://cn.inform.kz/news/guojiahuiyong-bb65eb93/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫会见通用电气医疗集团总裁菲利普·拉特克利夫，讨论加强医疗卫生合作。托卡耶夫感谢特朗普邀请其参加G20峰会，指出哈美关系提升至新高度。双方重点讨论医疗器械本地化生产项目，托卡耶夫表示哈方对技术转让和提升本地产品占比感兴趣，愿成为GE医疗的区域生产和服务中心。2023年GE医疗学院将在阿斯塔纳Sharmanov国立医科大学落成。托卡耶夫邀请GE医疗参与“全民建设”规划下的医疗设施建设。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">国家元首会见通用电气医疗集团总裁
+
+会谈中，双方探讨了加强医疗卫生领域合作的前景。
+
+托卡耶夫表示，哈萨克斯坦高度重视与美国的战略伙伴关系，并对唐纳德·特朗普总统邀请他参加二十国集团峰会表示衷心感谢。
+
+Фото: Ақорда 国家元首指出，哈萨克斯坦与美国充满活力的关系已提升至新高度，两国在能源、人工智能和交通运输领域签署的重要双边协议为此注入了强劲动力。
+
+托卡耶夫总统指出，通用电气医疗集团是世界领先的医疗技术公司之一，也是我国值得信赖的合作伙伴，经受住了时间的考验。
+
+2023年，GE医疗学院将在阿斯塔纳的Sharmanov国立医科大学落成，旨在提升超声诊断专家的技能。这清晰地表明了双方合作关系的持续发展。
+
+会谈中，双方重点讨论了哈萨克斯坦政府与GE医疗合作开展的医疗器械本地化生产项目框架下的各项协议落实情况。
+
+Фото: Акорда 托卡耶夫指出，哈萨克斯坦方面不仅对在哈萨克斯坦组装医疗器械感兴趣，还对技术转让、提高本地产品在产品组合中的占比以及发展自身的工程技术能力抱有浓厚的兴趣。
+
+总统表示，哈萨克斯坦可以成为通用电气医疗集团的区域生产和服务中心，确保向中亚及周边市场供应产品。
+
+托卡耶夫强调了及时落实已达成协议的重要性，并宣布将全力支持联合项目的实施。
+
+国家元首还表示，将在“全民建设”规划框架下，在全国范围内建设医院、康复中心和其他医疗设施，并邀请通用电气医疗集团参与这一大型项目。
+
+菲利普·拉特克利夫表示，通用电气医疗集团很荣幸能与哈萨克斯坦建立长期合作伙伴关系。
+
+此外，他分享了通用电气医疗集团在该国发展生产的计划。
+
+- 我们致力于发展公私合作，为哈萨克斯坦人民提供世界一流的医疗服务，并拓展贵国的出口机会。-他说。</div>
+<ul>
+<li>托卡耶夫会见GE医疗总裁，讨论医疗卫生合作</li>
+<li>哈美关系提升至新高度，涉及能源、AI、交通协议</li>
+<li>GE医疗学院2023年将在阿斯塔纳国立医科大学落成</li>
+<li>哈方推动医疗器械本地化生产和技术转让</li>
+<li>哈国可成为GE医疗区域生产和服务中心</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">深化哈美战略伙伴关系，吸引美资医疗技术转移，推动医疗器械本地化生产，提升哈国在中亚医疗市场地位，助力“全民建设”医疗设施，拓展出口潜力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">11</span> <a href="https://www.inform.kz/ru/ge-healthcare-rasschitivaet-sodeystvovat-razvitiyu-eksporta-iz-kazahstana-402d7c91" target="_blank">GE HealthCare致力于促进哈萨克斯坦出口发展</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/14 01:50<span class="source-link"><a href="https://www.inform.kz/ru/ge-healthcare-rasschitivaet-sodeystvovat-razvitiyu-eksporta-iz-kazahstana-402d7c91" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦卫生部与GE HealthCare交换医疗设备生产本地化意向协议，GE HealthCare计划在哈发展生产能力。该公司为美国医疗设备巨头，2023年从通用电气分拆，在纳斯达克上市（代码GEHC），总部芝加哥，服务160多国，员工约5.4万。2026年第二季度重组业务为三大板块：高级成像解决方案、药物诊断和患者护理解决方案。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">他分享了GE HealthCare在我国发展生产能力的计划。
+会议结束后，哈萨克斯坦共和国卫生部与GE HealthCare公司交换了关于医疗设备生产本地化的意向协议。
+图片：Akorda GE HealthCare（GE HealthCare Technologies Inc.）是一家美国公司，是全球高科技医疗设备、药物诊断工具和数字医疗解决方案的领先生产商之一。该公司于2023年1月3日从通用电气分拆出来；自2023年1月4日起，其股票在纳斯达克交易所以GEHC为代码交易。总部位于伊利诺伊州芝加哥。
+公司为160多个国家的客户提供服务，员工约5.4万人。2026年第二季度，公司重组了业务结构，合并了成像和高级可视化解决方案部门。目前，公司业务分为三个板块：高级成像解决方案（先进医疗可视化技术）、药物诊断（药物诊断）和患者护理解决方案（患者医疗服务解决方案）。</div>
+<ul>
+<li>哈卫生部与GE HealthCare交换医疗设备本地化生产意向协议</li>
+<li>GE HealthCare计划在哈发展生产能力</li>
+<li>GE HealthCare为美国医疗设备巨头，2023年从通用电气分拆</li>
+<li>公司服务160多国，员工约5.4万，总部芝加哥</li>
+<li>2026年第二季度重组为三大业务板块</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国影响：经济上促进医疗设备本地化生产，减少进口依赖；外交上深化与美企合作；政治社会层面提升医疗卫生水平。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">12</span> <a href="https://cn.inform.kz/news/dingguo-cfc48958/" target="_blank">哈萨克斯坦加入《阿尔忒弥斯协定》国际太空探索计划</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 01:41<span class="source-link"><a href="https://cn.inform.kz/news/dingguo-cfc48958/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总理兼人工智能与数字发展部部长加斯兰·马迪耶夫代表哈方签署加入《阿尔忒弥斯协定》。该协定由NASA和美国国务院于2020年发起，已有超过75国加入，旨在确立月球、火星等天体探测的国际合作原则。加入后，哈萨克斯坦可参与月球科学项目，如建造天文望远镜并送上月球，推动哈美太空合作升级，标志着哈太空合作从近地空间开发转向月球和深空探测。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据哈萨克斯坦人工智能与数字发展部新闻处消息，哈萨克斯坦副总理兼人工智能与数字发展部部长加斯兰·马迪耶夫代表哈萨克斯坦签署了加入《阿尔忒弥斯协定》的文件。
+《阿尔忒弥斯协定》由美国国家航空航天局（NASA）和美国国务院于2020年发起。目前，已有超过75个国家加入该协定。
+这些协议确立了在月球、火星和其他天体探测领域开展国际合作的共同原则。它们规定了科学数据的交换、空间技术的互操作性、确保空间活动的安全、保护空间遗产以及负责任地利用空间资源。
+加入《阿尔忒弥斯协定》为哈萨克斯坦拓展航天领域的国际合作开辟了新的机遇。具体而言：
+新的合作领域之一可能是哈萨克斯坦参与月球科学项目，包括建造天文望远镜并将其送上月球。
+- 哈萨克斯坦加入《阿尔忒弥斯协定》表明我们致力于和平、安全、负责任地探索太空，造福全人类。我们希望通过与美国国家航空航天局及其他参与国的合作，将这一举措转化为具体的实际项目，并将哈萨克斯坦与美国之间的太空合作提升到一个新的水平。-马迪耶夫说。
+值得一提的是，《阿尔忒弥斯协定》并非具有法律约束力的国际条约。加入该倡议并不限制哈萨克斯坦与其他国家在航天领域的合作。
+哈萨克斯坦持续推进和平利用太空领域的多方位国际合作。同时，哈萨克斯坦也优先加强本国的科技实力。
+加入《阿尔忒弥斯协定》将使哈萨克斯坦的国际太空合作迈上新的台阶。这标志着哈萨克斯坦太空合作进入了一个新阶段，从近地空间开发转向参与月球和深空探测项目。</div>
+<ul>
+<li>哈副总理马迪耶夫签署加入《阿尔忒弥斯协定》</li>
+<li>协定由NASA发起，已有超75国加入</li>
+<li>协定非法律约束，不限制哈与他国合作</li>
+<li>哈或参与月球天文望远镜等科学项目</li>
+<li>哈太空合作从近地转向月球和深空探测</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈向美及西方靠拢，提升国际太空合作地位；经济上，为航天科技与创新产业带来项目机会；矿产格局短期无直接影响，但深空资源开发原则或为未来参与铺路。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">13</span> <a href="https://cn.inform.kz/news/huigonggong-39255db1/" target="_blank">托卡耶夫总统会见空气化工产品公司副总裁</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 01:15<span class="source-link"><a href="https://cn.inform.kz/news/huigonggong-39255db1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统会见空气化工产品公司副总裁瓦茨拉夫·哈兰特，回顾6月与首席执行官爱德华多·梅内塞斯的会晤。双方重点讨论在阿特劳州建设天然气加工和石化产业集群项目，使用卡沙甘油田原材料。总统强调能源部、QazaqGaz与该公司签署的框架协议重要性，视其为战略伙伴。哈兰特赞赏哈投资环境，指出商界关注总统国情咨文和《国会山报》文章。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">国家元首回顾，今年6月他在阿斯塔纳与空气化工产品公司首席执行官爱德华多·梅内塞斯举行了富有成果的会晤。会晤期间，双方就一些具有发展前景的合作领域达成了重要协议。
+托卡耶夫指出，我国高度重视自然资源的深度开发和高附加值产品的扩大生产。
+总统称，这些目标与美国担任二十国集团（G20）轮值主席国期间的优先事项相一致，例如刺激经济增长、提供能源资源和引入创新。
+会议期间，双方重点讨论了在阿特劳州建设天然气加工和石化产业集群的联合项目前景。新的生产基地将使用卡沙甘油田的原材料。
+国家元首强调了能源部、哈萨克斯坦天然气公司（QazaqGaz）和空气化工产品公司签署的《哈萨克斯坦共和国天然气加工和天然气化学项目合作框架协议》的重要性。
+总统称，哈萨克斯坦方面不仅将空气化工产品公司视为技术供应商和投资者，更视其为助力国家工业现代化的战略伙伴。
+瓦茨拉夫·哈兰特祝贺托卡耶夫总统出席G20峰会这一重要盛会，并指出这充分体现了哈萨克斯坦领导人和国家的高度威望。
+空气化工产品公司副总裁感谢托卡耶夫总统对联合项目实施的支持，并指出双方合作进展顺利，已与相关行业政府机构和哈萨克斯坦天然气公司签署了必要的协议。
+瓦茨拉夫·哈兰特还指出，商界代表密切关注哈萨克斯坦的繁荣发展，尤其是在认真阅读了总统的国情咨文和《国会山报》发表的文章之后。
+美国企业家表示，这些举措清晰地表明，哈萨克斯坦正在打造一个安全合法、秩序井然的国家，这对于希望进入哈萨克斯坦市场的公司而言至关重要。
+他高度赞赏哈萨克斯坦良好的投资环境以及为企业家提供的可靠保障。</div>
+<ul>
+<li>托卡耶夫会见空气化工产品公司副总裁哈兰特</li>
+<li>讨论阿特劳州天然气加工和石化产业集群项目</li>
+<li>项目将使用卡沙甘油田原材料</li>
+<li>签署天然气加工和天然气化学合作框架协议</li>
+<li>哈兰特赞赏哈萨克斯坦投资环境与保障</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">深化哈美能源合作，推动天然气深加工和石化产业发展，提升矿产资源附加值，助力工业现代化；吸引美资和技术，改善投资环境形象，增强外交经济纽带。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">14</span> <a href="https://www.inform.kz/ru/air-products-otmetil-garantii-dlya-biznesa-i-investitsionniy-klimat-kazahstana-469ab75b" target="_blank">空气化工产品公司强调哈萨克斯坦的商业保障和投资环境</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/14 00:30<span class="source-link"><a href="https://www.inform.kz/ru/air-products-otmetil-garantii-dlya-biznesa-i-investitsionniy-klimat-kazahstana-469ab75b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>Air Products副总裁瓦茨拉夫·哈兰特感谢哈总统支持联合项目，称合作进展顺利，已与相关国家机构和QazaqGaz达成协议。他指出商界关注哈总统国情咨文及在《The Hill》的文章，认为这向投资者表明哈萨克斯坦正建设安全法治国家，并高度评价哈投资环境和商业保障。此会见是哈总统访美日程的首场活动。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：Air Products 指出哈萨克斯坦为企业提供保障并拥有良好投资环境
+
+正文：
+Air Products 副总裁感谢总统对实施联合项目的支持，并表示合作进展非常顺利，已与相关国家机构和 QazaqGaz 公司达成必要协议。
+瓦茨拉夫·哈兰特表示，商界密切关注哈萨克斯坦的进展，特别指出了总统的国情咨文及其在《The Hill》刊物上的文章。
+图片：Akorda 据这位商人称，这些举措向有意进入哈萨克斯坦市场的公司生动表明，哈萨克斯坦正在建设一个安全且法治的国家，法律发挥作用，秩序得到保障。
+他还高度评价了我国良好的投资环境和对企业活动的可靠保障。
+如前所述，哈萨克斯坦总统美国工作访问的日程以会见美国 Air Products 公司副总裁瓦茨拉夫·哈兰特开始。
+关于我国如何将国家利益融入“二十国集团”议程和全球经济，请阅读 Kazinform 记者的材料。
+是什么将哈萨克斯坦和美国联系在一起：35年合作的关键数据在此呈现。</div>
+<ul>
+<li>Air Products副总裁感谢哈总统支持联合项目</li>
+<li>合作进展顺利，已与QazaqGaz等达成协议</li>
+<li>商界关注哈总统国情咨文及《The Hill》文章</li>
+<li>哈投资环境和商业保障获高度评价</li>
+<li>此会见为哈总统访美日程首场活动</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此表态增强国际投资者对哈法治和投资环境的信心，有利于吸引美资进入能源和矿产领域，巩固哈美经济合作，并提升哈萨克斯坦在外国商界中的信誉。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">15</span> <a href="https://cn.inform.kz/news/guojialiwen-0e3dd208/" target="_blank">国家元首向塞尔维亚代理总统致慰问电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/14 00:26<span class="source-link"><a href="https://cn.inform.kz/news/guojialiwen-0e3dd208/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫就塞尔维亚巴里奇镇国防工厂爆炸事件向塞尔维亚代理总统丘皮奇致慰问电，对遇难者表示哀悼，向伤者及遇难者家属表示慰问。爆炸发生于12月12日凌晨，截至12月13日已造成13人死亡、逾1700人受伤。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首向塞尔维亚代理总统致慰问电
+
+正文：
+托卡耶夫总统就巴里奇镇国防工厂发生的爆炸造成重大人员伤亡，向丘皮奇及全体塞尔维亚人民表示慰问。
+此外，哈萨克斯坦总统向失去亲人的家庭表示诚挚的慰问，并祝愿伤者早日康复。
+据此前报道，12月12日凌晨，塞尔维亚首都贝尔格莱德西南郊区巴里奇镇一家军工厂发生严重连环爆炸，截至12月13日死亡人数已升至13人，另有逾1700人受伤。</div>
+<ul>
+<li>托卡耶夫就塞尔维亚军工厂爆炸向塞方致慰问电</li>
+<li>爆炸造成13人死亡、逾1700人受伤</li>
+<li>事件发生于12月12日凌晨贝尔格莱德郊区巴里奇镇</li>
+<li>哈总统向遇难者家属表示慰问并祝愿伤者康复</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此事件对哈萨克斯坦政治外交影响有限，但凸显哈方对国际人道事务的关切，有助于巩固与塞尔维亚的双边关系；对哈经济与矿产格局无直接冲击。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">16</span> <a href="https://cn.inform.kz/news/yufortinetgongquanzuo-9652a8d4/" target="_blank">哈萨克斯坦与Fortinet公司签署网络安全领域合作备忘录</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 20:38<span class="source-link"><a href="https://cn.inform.kz/news/yufortinetgongquanzuo-9652a8d4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦人工智能与数字发展部与Fortinet公司在迈阿密G20峰会期间签署网络安全合作备忘录，旨在促进网络安全、人工智能系统及关键数字基础设施保护领域的知识交流。合作涉及探索新型网络防御方案、保护AI环境及数据中心、支持初创企业、开展培训与网络演习，并重点保护关键信息通信基础设施。备忘录不涉及财务义务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据人工智能与数字发展部消息，该文件旨在为双方在网络安全、基于人工智能的系统以及关键数字基础设施保护等领域的知识交流与潜在合作探讨奠定基础。
+哈萨克斯坦人工智能与数字发展部副部长马里克·沃勒扎别科夫（Malik Olzhabekov）与Fortinet公司企业事务副总裁休·P·卡罗尔（Hugh P. Carroll）在迈阿密举行的二十国集团（G20）峰会期间签署了该备忘录。
+Фото: ҚР Жасанды интеллект және цияфрлық даму министрлігі Fortinet 是网络安全领域的全球领导者，致力于开发将网络技术与安全工具相融合的解决方案。
+据了解，该文件旨在促进信息安全领域的知识与经验交流。潜在的合作领域包括：探索新型网络防御解决方案、分享各类方法与最佳实践，以及探讨各类新兴威胁——例如由人工智能广泛应用所引发的威胁。
+双方还计划研究保护人工智能环境及数据处理中心基础设施的方法，这些设施对哈萨克斯坦的数字经济、技术创新以及核心公共服务的持续稳定运行具有重要意义。
+此外，该备忘录还探讨了网络安全和人工智能领域的研究计划，并研究了支持哈萨克斯坦相关初创企业的机遇。双方计划探讨开展各类培训项目、研讨会、网络演习及事件响应演练的可能性。
+Фото: ҚР Жасанды интеллект және цифрлық даму министрлігі 重点关注领域包括保护关键信息与通信基础设施，涵盖工业控制系统及运营技术。其他潜在的合作领域还包括打击网络诈骗、网络钓鱼、针对移动设备的攻击，以及防范社会工程学手段。
+值得一提的是，该备忘录不涉及任何财务义务。双方可另行就具体的合作举措与形式进行细化。
+- 在 Fortinet，我们坚信，安全的数字环境是实现经济增长与国家稳定的必要前提。我们致力于支持哈萨克斯坦的数字化转型，通过分享我们在网络安全领域的国际专业经验，增强该国的网络韧性，并协助保护公民和企业所依赖的关键基础设施及数字服务。此次合作体现了双方共同的承诺，即携手为哈萨克斯坦构建一个安全且可持续的数字未来。- Fortinet代表说。</div>
+<ul>
+<li>哈数字发展部与Fortinet在G20峰会期间签署备忘录</li>
+<li>合作聚焦网络安全、AI系统及关键数字基础设施保护</li>
+<li>计划开展培训、网络演习及事件响应演练</li>
+<li>重点关注工业控制系统及运营技术安全</li>
+<li>备忘录不涉及财务义务，具体合作另行细化</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该合作将提升哈萨克斯坦网络安全能力，助力数字经济发展，保护关键基础设施；引入国际经验增强网络韧性，为AI和数据处理中心提供安全保障，同时为本土初创企业创造发展机遇。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">17</span> <a href="https://cn.inform.kz/news/yuzhengzaiyuxiangzhongdeguan-ba906f82/" target="_blank">总统府：托卡耶夫与特朗普正在建立基于相互尊重的伙伴关系</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 18:49<span class="source-link"><a href="https://cn.inform.kz/news/yuzhengzaiyuxiangzhongdeguan-ba906f82/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统府在托卡耶夫出席G20峰会前夕发布视频，强调哈美正建立基于相互尊重的伙伴关系。两国双边投资额超1000亿美元，超600家美国公司在哈运营，双边贸易额约170亿美元。双方在能源、贸易、交通和数字技术领域实施联合项目，并庆祝35年合作成就。托卡耶夫应特朗普邀请赴美出席G20峰会。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：总统府：托卡耶夫与特朗普正在建立基于相互尊重的伙伴关系
+
+该帖子指出，两国双边投资额已超过1000亿美元。此外，哈萨克斯坦和美国正在能源、贸易、交通和数字技术领域实施联合项目。
+
+在托卡耶夫总统出席二十国集团峰会前夕，总统府公布一短视频，重点介绍了哈萨克斯坦和美国35年来卓有成效的合作所取得的几项重要成就。
+
+Presidents @TokayevKZ and @realDonaldTrump are shaping a partnership built on mutual respect&amp;shared interests. 💵 Over $100 billion bilateral investments. 🤝 Joint projects across energy, trade, transport, and digital technologies. Ahead of President Kassym-Jomart Tokayev’s participation in the @g20org Summit, we highlight some of the key achievements of 35 years of productive cooperation between 🇰🇿&amp;🇺🇸
+
+-哈萨克斯坦与美国的关系务实且注重实效。哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和美国总统唐纳德·特朗普将发展基于相互尊重和共同利益的伙伴关系作为优先事项。哈萨克斯坦是美国的重要合作伙伴。两国正在能源、贸易、交通运输和过境以及数字技术领域开展联合项目。哈萨克斯坦与美国之间的投资总额超过1000亿美元。超过600家美国公司在哈萨克斯坦开展业务，双边贸易额已达约170亿美元。-总统府写道。
+
+据此前报道，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。</div>
+<ul>
+<li>哈美双边投资额超1000亿美元，贸易额约170亿美元</li>
+<li>超600家美国公司在哈萨克斯坦开展业务</li>
+<li>两国在能源、贸易、交通、数字技术领域合作</li>
+<li>托卡耶夫应特朗普邀请出席G20峰会</li>
+<li>总统府强调35年合作成就与相互尊重伙伴关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，深化对美伙伴关系有助于吸引投资、拓展能源与过境运输合作，平衡多边外交；但需谨慎处理与中俄关系，避免过度倾斜。矿产领域或引入美资竞争，推动开发多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">18</span> <a href="https://cn.inform.kz/news/zaig20deji-ac7abf93/" target="_blank">韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 13:41<span class="source-link"><a href="https://cn.inform.kz/news/zaig20deji-ac7abf93/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>专家韦尔伯·巴拉尔评估哈萨克斯坦在G20框架内的机遇。G20峰会议程涉及关键矿产市场国际监管、消除贸易壁垒、国际投资与数字基础设施等议题。巴拉尔指出哈萨克斯坦在油气和矿产领域具战略意义，地理位置和中亚关键作用为其参与讨论创造先决条件。托卡耶夫总统应特朗普邀请将赴美出席G20峰会。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">专家介绍，即将召开的G20峰会议程中，包含多项与哈萨克斯坦经济利益直接相关的问题。具体而言，鉴于哈萨克斯坦在油气及矿业领域拥有巨大潜力，此次会议的讨论议题将涵盖关键矿产市场相关的国际监管问题。
+
+“哈萨克斯坦在石油、天然气和矿产资源领域占据重要地位。从未来投资的角度来看，这些领域正变得愈发具有战略意义。”他说。
+
+巴拉尔指出的另一个重要方向是消除阻碍国际贸易及国家间经济联系发展的壁垒。他认为，探讨降低技术性和监管性限制的可能性对哈萨克斯坦也具有特别重要的意义。
+
+此外，G20议程将高度重视国际投资与新兴经济领域发展之间的相互联系。具体而言，这涉及全球数字基础设施，包括人工智能、数据处理中心以及互联网连接。
+
+巴西前外贸局长指出，哈萨克斯坦的地理位置及其在中亚地区所发挥的关键作用，为该国积极参与相关议题的讨论创造了额外的先决条件。
+
+据此前报道，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。</div>
+<ul>
+<li>G20峰会议程涵盖关键矿产市场国际监管问题</li>
+<li>哈萨克斯坦油气和矿产领域具战略投资意义</li>
+<li>消除贸易壁垒和降低监管限制对哈尤为重要</li>
+<li>G20关注国际投资与数字基础设施互联</li>
+<li>托卡耶夫应特朗普邀请将赴美出席G20峰会</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">G20议题直接关联哈国矿产和能源利益，有助于哈方参与关键矿产国际规则制定，吸引投资并拓展外交空间，强化其中亚枢纽地位。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">19</span> <a href="https://cn.inform.kz/news/yidajiakezaig20dangfangyuzhijiande-4a701255/" target="_blank">意大利专家：哈萨克斯坦可在G20框架内充当西方与亚洲之间的桥梁</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 11:33<span class="source-link"><a href="https://cn.inform.kz/news/yidajiakezaig20dangfangyuzhijiande-4a701255/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>意大利专家帕尔米耶里指出，哈萨克斯坦作为原材料、能源和铀供应国在全球经济中作用重要，通过参与G20峰会可成为全球议题积极参与者。托卡耶夫总统正制定人工智能全球治理提案，哈国可贡献于AI国际议程。哈在中亚作用增强，有潜力成为连接西方与亚洲的桥梁。托卡耶夫应特朗普邀请将赴美出席G20峰会。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">专家指出，哈萨克斯坦作为原材料、能源和铀的供应国，在全球经济中发挥着重要作用。此外，通过参与G20峰会，哈萨克斯坦不仅能被视为资源合作伙伴，还能被认可为全球议题讨论的积极参与者。
+帕尔米耶里指出，哈萨克斯坦可以在塑造人工智能领域的国际议程方面做出贡献。
+- 我认为，哈萨克斯坦完全有能力在即将举行的会议上脱颖而出，成为积极的参与者。据我所知，托卡耶夫总统目前正在制定一项关于人工智能全球治理的提案。-他说。
+他还指出，哈萨克斯坦在中亚地区的作用日益增强，并有潜力加强西方与亚洲之间的对话。
+意大利学者表示，哈萨克斯坦在中亚地位的提升，使其能够成为连接西方与亚洲的桥梁，从而为促进国际对话与巩固和平做出贡献。
+据此前报道，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。</div>
+<ul>
+<li>哈国是原材料、能源和铀的重要供应国</li>
+<li>托卡耶夫正制定人工智能全球治理提案</li>
+<li>哈国可成为西方与亚洲之间的桥梁</li>
+<li>托卡耶夫应特朗普邀请出席G20峰会</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">哈国借G20提升国际地位，以资源伙伴和AI治理参与者身份增强外交影响力，桥梁角色有助于平衡西方与亚洲关系，巩固中亚领导地位，同时为矿产和能源合作拓展空间。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">20</span> <a href="https://cn.inform.kz/news/guo-jiangchug20hui-6d42383a/" target="_blank">托卡耶夫总统飞抵美国 将出席G20峰会</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 09:43<span class="source-link"><a href="https://cn.inform.kz/news/guo-jiangchug20hui-6d42383a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫应美国总统特朗普邀请飞抵美国出席G20峰会。访问期间，他将在经济增长、能源和创新领域专题会议上发表讲话，并与多国元首及美国大型企业领导人举行会晤。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫总统飞抵美国 将出席G20峰会
+正文:
+在访问期间，国家元首将在经济增长、能源和创新领域专题会议上发表讲话。
+峰会期间，托卡耶夫将与多国国家元首及美国大型企业领导人举行会晤。
+Фото: Ақорда 据此前报道，国家元首哈斯穆-卓玛尔特·托卡耶夫将应美国总统唐纳德·特朗普的邀请前往美国，出席二十国集团（G20）峰会。</div>
+<ul>
+<li>托卡耶夫应特朗普邀请赴美出席G20峰会</li>
+<li>将在经济增长、能源和创新专题会议发言</li>
+<li>峰会期间与多国元首会晤</li>
+<li>与美大型企业领导人举行会谈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访有助于哈萨克斯坦深化与美国的经贸合作，吸引能源与创新领域投资，提升其在中亚地缘政治中的外交地位，并推动矿产资源的多元化开发合作。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/hejiangyiwei5000de-38f5c1c7/" target="_blank">哈萨克斯坦和丝路创新枢纽将设立一支规模为5000万美元的风险投资基金</a></h3>
+<div class="item-meta">哈通社中文版 · 12/13 21:40<span class="source-link"><a href="https://cn.inform.kz/news/hejiangyiwei5000de-38f5c1c7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦人工智能与数字发展部宣布，丝路创新枢纽将设立首支面向哈萨克斯坦及中亚欧地区初创企业的美国风险投资基金，规模5000万美元，由Alem Capital Management支持。该基金旨在推动当地科技企业进入美国市场，延续丝路创新枢纽已投资60多家初创企业（包括哈国首家独角兽Higgsfield）的经验。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦和丝路创新枢纽将设立一支规模为5000万美元的风险投资基金
+
+正文：
+据人工智能与数字发展部消息，该基金将成为首支投资于哈萨克斯坦及中亚欧地区各国初创企业的美国风险投资基金，同时也将支持这些企业在美国市场的发展。
+该基金由丝路创新枢纽发起设立，并获得了哈萨克斯坦共和国人工智能与数字发展部以及阿列穆资产管理（Alem Capital Management）的支持。该公司计划向该基金投入5000万美元，作为初始投资承诺。
+- 发展初创企业生态系统，并推动哈萨克斯坦科技企业进入国际市场，是我们数字化领域政策的核心要素。我们正在系统性地创造必要条件，助力初创企业在国内市场开发产品并积累经验。Higgsfield 及其他初创企业的成功，充分展现了与我们地区相关的科技企业所蕴藏的巨大潜力。通过支持设立这一基金，我们旨在为这些企业在向美国市场扩张的过程中，提供获取风险投资的渠道。对于哈萨克斯坦而言，这些企业在海外的成长意义重大——它不仅有助于推动其国内团队的发展，还能提升国际投资者对我们本土科技行业的关注与兴趣。-人工智能与数字发展部部长加斯兰·马迪耶夫说。
+Фото: Министерство искусственного интеллекта и цифрового развития РК 丝路风险投资基金的设立，旨在延续丝路创新枢纽的投资活动。目前，该创新枢纽的生态系统汇集了超过500家初创企业，其投资组合则涵盖了来自该地区的60多家公司。
+- 我们在硅谷开展业务期间，已投资了60多家初创企业。其中包括哈萨克斯坦首家“独角兽”企业Higgsfield，以及DeepInfra和Alma——这些公司在获得我们投资的同时，也得到了其他美国风险投资基金的注资。我们观察到，来自我们所在地区的优秀创业者已做好准备，将业务拓展至美国市场。正是在这一进入市场的关键阶段，他们格外需要投资与支持。我们很高兴宣布成立“丝绸之路风险投资基金”，这是首支专门面向我们所在地区初创企业的美国风险投资基金。通过设立该基金，我们将运用自身的投资经验，助力更多创业团队在美国市场实现业务规模化发展。-丝路创新枢纽创始人兼首席执行官阿赛特·阿布杜阿里耶夫说。
+是美国境内针对中亚及欧亚地区（Central Eurasia）规模最大的创业生态系统，总部位于硅谷。该平台汇集了 500 多家初创企业。迄今为止，该机构已向来自该地区的 60 多家初创企业投资了约 200 万美元，其中包括 Higgsfield、DeepInfra、Alma、Kodif 和 Perceptis 等公司。通过与 Astana Hub、乌兹别克斯坦 IT Park（IT Park Uzbekistan）及其他区域合作伙伴的协作，该平台推出了“Alchemist Silkroad x Silicon Valley Residency”和“GoAbroad”等加速计划，旨在助力来自中亚及欧亚地区的创业者。
+Alem Capital Management Limited (ACM) 是一家在阿斯塔纳国际金融中心 (AIFC) 注册的管理公司，持有阿斯塔纳金融服务管理局 (AFSA) 颁发的牌照并据此开展业务。其唯一股东为 阿斯塔纳枢纽（Astana Hub）。
+ACM 专注于风险投资管理，致力于发展哈萨克斯坦的投资生态系统。目前，该公司管理着两支基金，资产总值达 1.15 亿美元。
+其中包括专注于投资国际及区域性风险投资基金、并对科技公司进行直接联合投资的“Alem Ventures”基金，以及专门投资数字资产的“Alem Crypto”基金。</div>
+<ul>
+<li>基金规模5000万美元，首支投资中亚欧初创企业的美国风投基金</li>
+<li>获哈国AI与数字发展部及Alem Capital Management支持</li>
+<li>丝路创新枢纽已投资60多家初创企业，含独角兽Higgsfield</li>
+<li>基金旨在助哈国科技企业拓展美国市场并提升国际关注</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该基金将强化哈国初创企业融资渠道，推动科技企业国际化，提升哈国在区域创新生态中的地位，并深化与硅谷及美国风投的联系，助力经济多元化与数字转型。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-14 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
