@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月17日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月17日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月16日早9:00至2026年12月17日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 13 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">8</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">1</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/otprodovolstvennoy-bezopasnosti-doii-kakizmenilos-selskoe-hozyaystvo-kazahstana--2a17cf74" target="_blank">从粮食安全到人工智能：哈萨克斯坦农业35年来的变化</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/17 02:40<span class="source-link"><a href="https://www.inform.kz/ru/otprodovolstvennoy-bezopasnosti-doii-kakizmenilos-selskoe-hozyaystvo-kazahstana--2a17cf74" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>独立35年来，哈萨克斯坦粮食安全显著增强。2026年1—10月农业总产值增长5.2%，达8.9万亿坚戈。农业部监测29种主要食品，23种国产保障率达80%以上，其中小麦面粉、面包、土豆、大米、牛羊肉等12种实现完全自给；牛奶、鸡蛋、猪肉等11种保障率超80%。禽肉、鱼、苹果、香肠、奶酪、糖6类仍依赖进口，正通过新建产能、优惠贷款和补贴降低依赖，计划到2028年建25家肉禽养殖场。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：从粮食安全到人工智能：哈萨克斯坦农业35年间如何变化
+
+正文：
+独立以来，哈萨克斯坦显著加强了粮食安全，扩大了农产品出口地域，并启动了农业综合体的规模化数字化。与此同时，该行业仍面临降低进口依赖、发展农村地区和吸引年轻专业人才等任务。
+——阿扎特·西拉日丁诺维奇，独立以来哈萨克斯坦在多大程度上加强了粮食安全？在哪些产品种类上国家实现了完全自给？
+——独立以来，哈萨克斯坦显著加强了粮食安全。国内农业生产规模持续扩大，加工工业和农产品储存基础设施不断发展。
+根据2026年1—10月的结果，农业总产值增长5.2%，达到8.9万亿坚戈。
+目前，农业部对29种主要食品的国内市场保障水平进行监测。其中23个品种的国产保障水平达到80%及以上。
+12种食品实现了完全自给。包括小麦面粉、面包、通心粉制品、土豆、洋葱、胡萝卜、辣椒、大米、羊肉、荞麦米、葵花籽油和牛肉。
+另有11个品种的保障水平达到80%及以上。包括牛奶、番茄、黄瓜、卷心菜、食用甜菜、鸡蛋、马肉、猪肉、酸乳制品、黄油和盐。
+图片：Kazinform / 人工智能 ——哈萨克斯坦目前在哪些食品上仍依赖进口，正在采取哪些措施降低依赖？
+——在六种食品上仍存在一定进口依赖：禽肉、鱼、苹果、香肠制品、奶酪和凝乳，以及糖。
+在这些方向上，正通过新建和扩建现有生产设施、优惠贷款和对本国农业生产者补贴，系统性地开展工作以降低进口依赖。
+特别是，计划到2028年建设25家肉用禽类养殖场</div>
+<ul>
+<li>2026年1—10月农业总产值增5.2%，达8.9万亿坚戈</li>
+<li>29种主要食品中23种国产保障率达80%以上</li>
+<li>12种食品完全自给，含面粉、土豆、大米、牛羊肉</li>
+<li>禽肉、鱼、苹果、奶酪、糖等6类仍依赖进口</li>
+<li>计划到2028年建设25家肉禽养殖场降低进口依赖</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">农业产值增长和多数食品自给巩固了哈国粮食安全与政治稳定；降低禽肉、糖等进口依赖有助于减少外汇支出、增强经济韧性；扩大出口地域和数字化将提升外交与农业竞争力，但农村发展和人才短缺仍是长期挑战。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/467nianyishiyongguojiaweile-107-11062b52/" target="_blank">近46.7万名哈萨克斯坦青年已使用“国家基金—为了儿童”项目资金 总额逾1.07亿美元</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 16:19<span class="source-link"><a href="https://cn.inform.kz/news/467nianyishiyongguojiaweile-107-11062b52/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2024年2月1日至2026年12月1日，哈萨克斯坦“国家基金—为了儿童”项目共有466,814名受益人支取专项储蓄，累计金额超1.0753亿美元。其中307,099人用于改善住房（6995万美元），159,715人用于支付学费（3758万美元）。仅今年年初至12月1日，271,417人领取7626万美元。2025年度每名儿童获计提130.71美元，连续参与3年累计370.56美元。资金可一次性或分次支取，未支取余额保留10年。授权运营机构包括家庭银行、人民银行和中央信贷银行。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 近46.7万名哈萨克斯坦青年已使用“国家基金—为了儿童”项目资金 总额逾1.07亿美元
+正文:
+数据显示，2024年2月1日至2026年12月1日期间，在“国家基金—为了儿童”项目框架下，共有466,814名受益人支取专项储蓄，累计金额超过1.0753亿美元。其中，307,099人将共计6995万美元用于改善住房条件，159,715人将3758万美元用于支付学费。
+基金方面指出，仅今年年初至12月1日，就有271,417名哈萨克斯坦公民领取了总额7626万美元的专项储蓄，其中185,094人用于改善住房条件（逾5052万美元），86,323人用于支付教育费用（2574万美元）。
+相关资金已划转至授权运营机构，并计入申请人的银行账户。根据规定，受益人可一次性支取全部资金，也可分次使用部分资金；未支取的余额将在专项储蓄账户中保留10年，期满后自动转入受益人的自愿养老金个人账户。
+在改善住房条件方向上，最受青睐的用途是补充住房建设储蓄存款以便继续积累购房资金，共有183,040人选择该项用途，累计拨付4978万美元。此外，1071名青年领取了26.662万美元用于支付按揭购房首付款，632人领取了15.812万美元用于民事法律交易下的全款购房结算。
+在教育支出方向上，资金主要流向哈萨克斯坦境内教育机构的学费支付（可按学期、学年分期支付，或一次性支付全期学费），共有81,585人获拨2440万美元。同时，3535人将94.139万美元用于补充教育储蓄存款，1135人将30.392万美元用于支付境外教育机构学费。
+基金还提醒，若专项资金参与人去世或经法院宣告死亡，资金计提随即终止，其合法继承人可按哈萨克斯坦政府规定程序向统一累积养老基金申请领取。截至今年12月1日，已有258名继承人领取了共计8.319万美元。
+据此前公布的数据，按2025年度核算结果，每名哈萨克斯坦儿童获计提130.71美元（2024年为129.38美元，2023年为100.52美元）。未满18周岁儿童每年获拨的资金保留在国家基金资产池中继续参与投资，每年产生的投资收益将自动计入个人账户。计入年度投资收益后，不同参保年限儿童账户内的累计总额分别为：
+连续参与3年：370.56美元；
+连续参与2年：263.93美元；
+首次参与（第1年）：130.71美元。
+未满18周岁儿童的父母或法定监护人可通过 kids.enpf.kz 网站输入儿童个人识别号（IIN）、登录电子政务门户网站 eGov.kz 个人中心，或通过 eGov Mobile 及部分二级银行手机应用查询账户信息。若未显示2025年度计提记录，可在手机应用中更新数字证照列表。
+对于2026年年满18周岁的青年，其名下资金已由“专项计提”转为“专项储蓄”，相关信息不再显示于监护人账户内，需由本人登录统一累积养老基金官网或电子政务门户个人中心查询。年满18周岁后，受益人须向授权运营机构申请开立美元银行账户并在线提交支取申请。目前授权运营机构包括：
+“家庭银行”（Otbasy Bank）股份公司（受理住房及教育用途）；
+“人民银行”（Halyk Bank）股份公司（受理教育用途）；
+“中央信贷银行”（Bank CenterCredit）股份公司（受理教育用途）。</div>
+<ul>
+<li>46.7万青年已使用项目资金，总额超1.0753亿美元</li>
+<li>住房用途占主导：30.7万人支取6995万美元</li>
+<li>教育支出15.97万人，金额3758万美元</li>
+<li>2025年每名儿童获计提130.71美元，连续3年累计370.56美元</li>
+<li>未支取余额保留10年，期满转入自愿养老金账户</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策有效缓解青年住房与教育支出压力，提升民众对“国家基金—为了儿童”项目的信任度，有助于社会稳定与人力资本积累；资金集中流向住房储蓄和学费，将刺激房地产与教育消费，对哈国经济形成温和拉动，同时强化国家基金的社会再分配功能。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/35nianzhengjingyuduowaiquan-7b1c200b/" target="_blank">独立35周年：哈萨克斯坦政治改革、经济转型与多边外交全景</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 14:38<span class="source-link"><a href="https://cn.inform.kz/news/35nianzhengjingyuduowaiquan-7b1c200b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>在独立35周年之际，哈萨克斯坦通过新宪法，将“独立”“主权”“领土完整”确立为核心价值，并纳入“公正的哈萨克斯坦”理念及“法治与秩序”原则。总统托卡耶夫直接参与宪法起草，强调“以人为本”和青年国家意识培养。专家认为新宪法延续了1991年以来的法治发展，优化了总统、议会、政府和人民理事会的协同。经济上，哈国已完成从计划经济向市场经济转型，油气、采矿、建筑、交通物流、电信和金融成为支柱产业，原料领域重大项目对投资规模起到关键作用。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">独立35周年：哈萨克斯坦政治改革、经济转型与多边外交全景
+
+独立以来政治发展的重要里程碑之一是宪法现代化进程。在国家迎来独立35周年之际，政治法律体系也迎来了系统性重塑。今年通过的新宪法明确将“独立”、“主权”和“领土完整”确立为国家的核心价值。
+
+国家元首哈斯穆-卓玛尔特·托卡耶夫曾表示，他本人直接参与了新宪法文本的起草工作。在“哈萨克语”协会第十次代表大会上，总统强调自己对文件中的每一个词句和条款都给予了高度重视。
+
+托卡耶夫说：
+“对我而言，这首先是一份公民责任。例如，在宪法中，我们决定将对我们民族而言神圣的‘独立’（Тәуелсіздік）和‘主权’（Егемендік）一词大写。这蕴含着深远意义。我们借此对每一个概念秉持高度负责的态度，将国家意识深深植入全社会尤其是年轻一代的心中。”
+
+新宪法将人及其生命、权利与自由确立为国家的最高价值，同时纳入了“公正的哈萨克斯坦”理念、“法治与秩序”原则，以及团结合作、教育、科学和创新等核心发展方向。
+
+法学副博士、副教授阿勒玛斯·卡纳托夫认为，此次修宪是独立哈萨克斯坦法治发展的延续。
+
+他表示：
+“1991年的法律奠定了国家制度的基石，而2026年通过的新宪法则在更新后的政治法律框架下进一步推动了国家发展。”
+
+Фото: Алмас Қанатовтың жеке мұрағатынан 此外，宪法法院负责保障国家法制的统一与遵守。卡纳托夫补充道：
+“这一切都围绕着‘以人为本’的核心理念展开。1991年确立的个人权利与自由优先原则，如今已成为国家政策的根本导向。”
+
+国家公共政策学院院长库阿特·博拉什也就政治体制中的制度性变革发表了看法。他指出，新的治理架构旨在优化国家机关之间的协同运作。
+
+博拉什说：
+“总统、库鲁尔泰（议会）、政府和人民理事会之间的协同互动，将进一步完善国家权力的制度结构。”
+
+Фото: qalamger.kz 从市场经济体制到产业多元化 构建自主经济体系始终是国家发展的核心任务。独立初期，哈萨克斯坦完成了从计划经济向市场经济的转型，发行了本国货币，建立了银行与金融机构，发展了私有制，并为吸引外资创造了条件。随着时间推移，油气、采矿、建筑、交通物流、电信和金融业逐步成为国民经济的支柱产业。
+
+市场化改革的成效直接体现在投资规模上，其中原料领域的重大项目发挥了关键作用。</div>
+<ul>
+<li>新宪法将独立、主权、领土完整确立为核心价值，托卡耶夫直接参与起草。</li>
+<li>新宪法纳入“公正的哈萨克斯坦”理念和“法治与秩序”原则，强调以人为本。</li>
+<li>专家称2026年新宪法延续1991年法治基石，优化国家权力机构协同。</li>
+<li>经济转型完成从计划经济到市场经济，油气采矿等成为支柱产业。</li>
+<li>原料领域重大项目对投资规模发挥关键作用，推动产业多元化。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新宪法强化主权与领土完整，巩固托卡耶夫政权合法性，优化权力协同；经济上延续市场化与原料导向，利于吸引外资但依赖资源；外交上突出独立自主，多边平衡；矿产格局中油气采矿支柱地位稳固，原料项目主导投资。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/guojiafari35nian-bfd9643a/" target="_blank">国家元首发表独立日祝贺致辞：庆祝哈萨克斯坦独立35周年</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 11:00<span class="source-link"><a href="https://cn.inform.kz/news/guojiafari35nian-bfd9643a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在独立35周年致辞中回顾1991年12月16日独立以来的历程，肯定首任总统纳扎尔巴耶夫的主导作用，强调国家从零建立市场体系、军队和货币，维护和平团结。今年通过全民公投通过新宪法，成立一院制库鲁尔泰和人民理事会，更新政权体系。他提出推动创新经济、引入数字技术和人工智能，开展“清洁哈萨克斯坦”运动和“全民建设”大型社会项目，打击腐败，巩固独立。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首发表独立日祝贺致辞：庆祝哈萨克斯坦独立35周年
+
+正文：
+托卡耶夫在致辞中表示：
+“亲爱的同胞们，祝贺大家迎来我们神圣的独立35周年！1991年12月16日是载入国家史册、具有全民意义的历史性日子。从这一天起，我们的人民获得了自主确定国家发展主方向的权利，这也是历代先辈梦寐以求并为之不懈奋斗的目标。”
+他指出，独立初期的经济与社会动荡曾给国家未来带来严峻挑战，但团结一致的哈萨克斯坦人民成功克服了种种艰难险阻。在现代哈萨克斯坦国家制度的形成过程中，首任总统努尔苏丹·纳扎尔巴耶夫发挥了无可争议的主导作用。在历史长河中颇为短暂的时期内，哈萨克斯坦人民走过了充满考验的道路，社会活跃度与民族精神实现了显著提升。国家几乎从零起步建立了市场关系体系，组建了政权机构和军队，发行了本国货币，国家边界在法律上得到确立并获得国际承认。最重要的是，国家维护了和平与和谐，巩固了人民团结。
+托卡耶夫强调，独立35周年是总结整个历史时代的重要节点，今年也成为哈萨克斯坦编年史中开启新一轮历史发展周期的标志。通过全民公投，新宪法得以通过并生效，一院制库鲁尔泰和最高咨询机构——哈萨克斯坦人民理事会开始履职，地方议会选举也顺利举行，由此实现了整个国家政权体系的更新。
+他表示，在当今世界，真正的独立属于具有竞争力的民族。为跟上先进国家的发展步伐，哈萨克斯坦正推动经济走上创新发展轨道，在各领域引入数字技术和人工智能，依照“法治与秩序”原则为积极进取、富有才干的公民创造施展才华的良好条件，切实保障公民权利与自由。根据宪法，维护国家主权与独立，发展科学、创新、教育与文化，巩固民族和睦与宗教和谐，已成为国家工作的优先方向。宪法明确规定哈萨克斯坦为世俗国家，哈萨克语为哈萨克斯坦共和国国语。全国范围内开展了“清洁哈萨克斯坦”（Таза Қазақстан）全民运动，青年一代积极参与其中，其中包括历史上首次获得宪法地位的志愿者群体。国家还在对腐败犯罪开展毫不妥协的打击。
+托卡耶夫指出，他在今年国情咨文中宣布启动具有特殊战略意义的重要项目——“全民建设”（Халықтық құрылыс）行动，这将成为国家历史上规模最大的社会规划。在这一项目中，将新建和改建学校、医院、文体中心、公用设施管网、公路、铁路、车站和机场等民用基础设施，这些设施将长期服务民众并留给后代。
+他在致辞最后说：
+“巩固独立是一项需要持续付出辛勤劳动的伟大使命。真诚的爱国主义、法治精神、勤劳品格，文化、教育、科学与创新价值观，以及公民对自然的关爱、健康的生活方式和纯正的善念，都将成为我们创造性事业的根基。独立高于一切！只要我们坚守这一神圣信念，为国家福祉紧密团结起来，就一定能够建设起公正、强大、先进、清洁的哈萨克斯坦，对此我深信不疑。除了哈萨克斯坦，我们没有别的祖国。祝愿我们人民的团结更加稳固，未来更加光明，主权国家蒸蒸日上！独立自主的哈萨克斯坦万岁！”</div>
+<ul>
+<li>托卡耶夫祝贺独立35周年，强调1991年12月16日的历史意义</li>
+<li>肯定纳扎尔巴耶夫在国家制度形成中的主导作用</li>
+<li>今年全民公投通过新宪法，成立库鲁尔泰和人民理事会</li>
+<li>推动创新经济，引入数字技术和人工智能，打击腐败</li>
+<li>启动“全民建设”大型社会项目，新建改建基础设施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上新宪法和政权体系更新巩固托卡耶夫执政基础；经济上创新与数字技术推动转型；外交上强调主权独立与竞争力；矿产格局未直接涉及，但基础设施项目可能带动资源开发。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(8 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/es-i-indiya-zaklyuchili-istoricheskoe-soglashenie-o-svobodnoy-torgovle-dea157b9" target="_blank">欧盟与印度签署历史性自由贸易协定</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/17 06:23<span class="source-link"><a href="https://www.inform.kz/ru/es-i-indiya-zaklyuchili-istoricheskoe-soglashenie-o-svobodnoy-torgovle-dea157b9" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧盟与印度签署历史性自由贸易协定，结束近20年谈判。双边年贸易额超1800亿欧元，协定预计2027年生效。欧盟将逐步降低汽车、酒类、药品等关税，印度汽车关税从110%降至10%；欧盟对印度纺织品等开放市场，平均关税从3.8%降至0.1%。牛肉、大米、糖等敏感农产品被排除。预计到2037年欧盟对印出口增长54%，企业年省40亿欧元关税。印度此前还与美达成5000亿美元贸易协定。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：欧盟与印度签署历史性自由贸易协定
+
+正文：
+双方谈判断断续续持续了近20年。双边贸易额每年超过1800亿欧元。该协定预计在完成必要程序后于2027年全面生效。
+该条约规定逐步降低对欧洲汽车、酒类、设备、药品和化学品的关税。具体而言，价值超过1.5万欧元的欧盟汽车关税应在年度配额内从110%降至10%。
+欧盟方面则将向印度纺织品、服装、鞋类、珠宝、化学品和海产品开放市场。印度产品的平均关税将从3.8%降至0.1%。
+同时，双方保留了对一系列敏感农产品的限制。协定排除了牛肉、禽肉、大米、糖、乳制品和谷物等。
+欧盟委员会预计，到2037年，欧洲对印度出口将增长54%。欧盟企业每年还可节省约40亿欧元的关税。
+此前，印度还与美国达成了一项金额不低于5000亿美元的大规模贸易协定。</div>
+<ul>
+<li>欧盟与印度结束近20年谈判，签署自贸协定</li>
+<li>双边年贸易额超1800亿欧元，协定预计2027年生效</li>
+<li>欧盟汽车关税从110%降至10%，印度产品平均关税降至0.1%</li>
+<li>牛肉、大米、糖等敏感农产品被排除在协定外</li>
+<li>预计2037年欧盟对印出口增54%，企业年省40亿欧元</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，欧印自贸协定将重塑贸易流向，可能分流哈国对欧能源矿产出口的议价空间；印度市场开放或为哈国农产品、矿产提供替代机遇，但需警惕竞争加剧。哈国应加快与欧亚经济联盟协调，拓展对印合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/35-let-nezavisimosti-35-shagov-kazahstana-kmiru-iglobalnoy-bezopasnosti-d576a6a1" target="_blank">通过对话实现和平：独立以来哈萨克斯坦的主要国际倡议</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/17 03:46<span class="source-link"><a href="https://www.inform.kz/ru/35-let-nezavisimosti-35-shagov-kazahstana-kmiru-iglobalnoy-bezopasnosti-d576a6a1" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦独立后自愿放弃世界第四大核武库（超1400枚战略核弹头），1994年加入《不扩散核武器条约》，1995年完成核弹头运出。1991年8月29日关闭塞米巴拉金斯克核试验场，联合国2009年将8月29日定为国际反对核试验日。托卡耶夫强调此举体现对和平与后代的责任。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">对话促和平：独立以来哈萨克斯坦的主要国际倡议
+
+自愿放弃核武器
+独立之初，哈萨克斯坦面临历史性选择。苏联解体后，共和国境内遗留了世界第四大核武库——超过1400枚战略核弹头，以及用于部署和维护的基础设施。
+然而，这个年轻的国家没有保留核地位，而是选择了裁军之路。1994年，哈萨克斯坦作为无核武器国家加入了《不扩散核武器条约》。1995年，战略核弹头从该国领土的运出工作即告完成。
+这一决定成为世界历史上国家自愿放弃继承核武库的最著名范例之一，并确定了哈萨克斯坦在防扩散领域今后的外交政策方向。
+——自愿放弃全球第四大核武库，哈萨克斯坦作出了有利于和平、安全和可持续发展的历史性选择。这一决定实现了哈萨克斯坦人民的愿望，并展示了我国对子孙后代命运的责任感，——卡西姆-若马尔特·托卡耶夫在纪念国际反对核试验日之际的致辞中指出。
+图片：gov.kz 塞米巴拉金斯克核试验场关闭
+哈萨克斯坦历史上最重要的决定之一是在正式宣布独立之前作出的。1991年8月29日，关闭塞米巴拉金斯克核试验场的法令签署。
+对哈萨克斯坦而言，这一日期不仅是国家决定的象征，也是全球反核运动史上最引人注目的事件之一。2009年，联合国宣布8月29日为国际反对核试验日。
+如今，35年过去，哈萨克斯坦谈论这一经验——已不仅是作为本国历史的一页，更是作为核安全仍是关键问题之一的世界中国家行为的典范。
+关闭世界最大核试验场之一的决定成为哈萨克斯坦对……的历史性贡献（原文截断）</div>
+<ul>
+<li>独立后放弃世界第四大核武库，超1400枚战略核弹头</li>
+<li>1994年加入《不扩散核武器条约》，1995年完成核弹头运出</li>
+<li>1991年8月29日关闭塞米巴拉金斯克核试验场</li>
+<li>联合国2009年将8月29日定为国际反对核试验日</li>
+<li>托卡耶夫称弃核是利于和平与可持续发展的历史选择</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">巩固哈国无核国家形象与防扩散外交品牌，提升国际道义地位；吸引和平利用核能合作，但需平衡安全关切；强化与联合国及大国互信，为地区安全对话提供范例。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/chto-dast-kazahstanu-razvitie-mezhdunarodnih-transportnih-koridorov-mnenie-polit-61a2875d" target="_blank">发展国际运输走廊将给哈萨克斯坦带来什么——政治学家观点</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/17 01:27<span class="source-link"><a href="https://www.inform.kz/ru/chto-dast-kazahstanu-razvitie-mezhdunarodnih-transportnih-koridorov-mnenie-polit-61a2875d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>政治学家卡纳特·奥斯帕诺夫指出，发展中间走廊和“南北”方向等国际运输走廊对哈萨克斯坦具有战略意义。经济上，通过仓储、加工、维修等配套服务增加收入并创造就业；政治上，扩大贸易路线和合作伙伴选择，减少对单一方向的依赖。托卡耶夫总统参加G20峰会有助于吸引国际投资。提高走廊效率、缩短交货时间可增强哈国竞争优势。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国际运输走廊的发展将给哈萨克斯坦带来什么——政治学家观点
+
+正文：
+据专家称，发展国际运输走廊，包括中间走廊和“南北”方向，对哈萨克斯坦具有战略意义，有助于释放其经济潜力。
+
+——从经济角度来看，我们的任务是在服务货物流量上赚取更多收入。除了运输本身，还包括仓储、加工和商品分配、设备维修、在交通枢纽附近发展生产。这样就能创造就业机会并为当地企业带来订单，——卡纳特·奥斯帕诺夫指出。
+
+发展物流基础设施对国内生产商也特别重要，因为这扩大了它们进入国外市场的机会。政治学家还强调，形成新的运输路线有助于加强国际合作并扩大哈萨克斯坦的经济独立性。
+
+——我看到政治意义在于扩大选择。哈萨克斯坦拥有的可行贸易路线和合作伙伴越多，对单一方向局势的依赖就越小。同时，发展新走廊完全可以与保持现有联系相结合，——专家解释道。
+
+据奥斯帕诺夫说，国家元首参加G20峰会将为吸引国际合作伙伴和投资实施运输物流项目开辟额外机会。
+
+同时，提高运输走廊效率、缩短交货时间和优化物流成本将使哈萨克斯坦能够加强其竞争优势，并为国内企业提供额外经济效益。
+
+此前，专家伊琳娜·苏利缅科向Kazinform记者讲述了托卡耶夫与OpenAI负责人会面开辟了哪些机会。</div>
+<ul>
+<li>发展中间走廊和南北走廊对哈具有战略意义</li>
+<li>物流配套服务可创造就业并带来本地订单</li>
+<li>新运输路线扩大哈贸易选择，降低单一依赖</li>
+<li>托卡耶夫参加G20有助吸引国际投资</li>
+<li>提高走廊效率可增强哈竞争优势</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，运输走廊发展将带动物流、仓储、维修等配套产业，创造就业并扩大出口市场；政治上，多元路线增强哈经济独立性，减少对单一通道依赖；外交上，G20参与助力吸引国际投资，提升哈作为欧亚交通枢纽的地位。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/shinianxieguojiaduiqianqianshigong-f22beea8/" target="_blank">近十年哪些国家对哈直接投资居前？前十榜单公布</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 17:43<span class="source-link"><a href="https://cn.inform.kz/news/shinianxieguojiaduiqianqianshigong-f22beea8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦投资者协会等基于国家银行数据发布《2026年投资分析报告》，公布2016—2025年对哈直接投资排名。近十年外资总流入2220亿美元（毛流入），前十国累计1843亿美元，占83%。荷兰以636亿美元居首（多为转道投资），美国252亿、瑞士214亿、俄罗斯196亿、中国157亿、比利时104亿、法国87亿分列其后。投资高度集中于油气、采矿冶金及物流领域。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 近十年哪些国家对哈直接投资居前？前十榜单公布
+正文:
+需要指出的是，这2220亿美元并非全部沉淀在哈萨克斯坦经济体系内或用于新建工厂的净存量，而是2016年至2025年间流入哈萨克斯坦的外国直接投资总流入量（毛流入）。其中既包括新增资本，也涵盖外资企业在哈留存利润以及向子公司提供的内部贷款，部分资金随后以股息或偿还贷款的形式回流。
+由哈萨克斯坦投资者协会、DASCO Group等机构基于国家银行数据编制的《2026年投资分析报告》，公布了2016—2025年对哈最大投资国排名。前十强国家累计对哈投资达1843亿美元，约占近十年外资总流入量（2220亿美元）的83%。
+1. 荷兰——636亿美元
+荷兰位居近十年对哈投资榜首，投资额是第二名美国的2.5倍。荷兰资本在哈主要投向油气领域，例如壳牌（Shell）是卡沙甘油田开发财团的股东之一。不过，这一数字不能完全视为荷兰本土企业的自有投资——由于荷兰是国际控股公司和特殊目的实体（SPV）集中的金融枢纽，来自其他国家的资金经由荷兰注册平台转投哈萨克斯坦时，通常也会计入荷兰名下。
+2. 美国——252亿美元
+美国以252亿美元投资位列第二。自哈萨克斯坦独立初期起，美资便持续进入油气行业，主要投资者包括雪佛龙（Chevron）和埃克森美孚（ExxonMobil）。雪佛龙是“田吉兹雪佛龙”合资企业股东，埃克森美孚则同时参与田吉兹和卡沙甘两大油田项目，因此美国对哈投资高度集中于能源板块。
+3. 瑞士——214亿美元
+瑞士以214亿美元投资跻身前三。瑞士资本主要活跃在哈萨克斯坦采矿冶金、大宗商品贸易及金融领域。瑞士嘉能可集团（Glencore）深度参与哈萨克斯坦冶金工业，其生产资产与大宗商品贸易业务已成为两国经贸合作的重要组成部分。
+4. 俄罗斯——196亿美元
+俄罗斯以196亿美元排名第四。两国资本往来涵盖工业、能源、冶金、商贸和交通等领域，俄企广泛参与哈萨克斯坦工业企业及合资项目。共同边界、欧亚经济联盟框架以及长期形成的产业协作网络，为双边投资合作提供了稳固支撑。2024年，俄罗斯曾以41亿美元的年度外资总流入量跃居对哈投资首位。
+5. 中国——157亿美元
+中国以157亿美元位居第五。中国资本重点投向能源、油气、交通物流、采矿业及制造业，油气管道基础设施、工业制造与过境物流项目是双边合作的重点方向。中国对哈经济参与不仅限于双边贸易，更深入拓展至产能合作与基础设施建设领域。
+6. 比利时——104亿美元
+比利时以104亿美元排在第六位，两国经济联系主要集中在工业、冶金和原材料领域。比利时进入前十，显示出除传统欧洲投资大国外，其他欧洲金融中心也在积极参与哈萨克斯坦市场。
+7. 法国——87亿美元</div>
+<ul>
+<li>荷兰636亿美元居首，多为国际控股公司转道投资</li>
+<li>美国252亿、瑞士214亿，聚焦油气与采矿冶金</li>
+<li>俄罗斯196亿、中国157亿，侧重能源与交通物流</li>
+<li>前十国累计1843亿美元，占外资总流入83%</li>
+<li>外资统计为毛流入，含留存利润和内部贷款</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">外资高度集中于油气和矿产，巩固哈国资源型经济格局；荷兰通道凸显离岸金融依赖；中俄投资强化区域互联与产能合作，但哈国需平衡多元外交，降低对单一领域和转道资本的依赖。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/jiuguoriguo-e268bf89/" target="_blank">托卡耶夫总统就巴林国庆日向巴林国王致贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 15:32<span class="source-link"><a href="https://cn.inform.kz/news/jiuguoriguo-e268bf89/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫就巴林国庆日向巴林国王谢赫哈马德·本·伊萨·阿勒哈利法致贺电。托卡耶夫表示，国庆日象征国家主权，是民族团结与可持续发展的根基。他相信基于深厚友谊和相互理解的哈巴关系将造福两国人民并稳步发展，并祝愿巴林国王取得新成就、巴林人民幸福安康。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统就巴林国庆日向巴林国王致贺电
+正文：托卡耶夫在贺电中指出，这一天象征着国家主权，也是民族团结与可持续发展的坚实根基。同时，他表示相信，建立在深厚友谊和相互理解基础上的哈巴两国关系，将造福两国人民并持续稳步发展。
+托卡耶夫祝愿谢赫哈马德·本·伊萨·阿勒哈利法在崇高岗位上取得新的更大成就，祝愿巴林人民幸福安康。</div>
+<ul>
+<li>托卡耶夫就巴林国庆日向巴林国王致贺电</li>
+<li>贺电强调国庆日象征主权与民族团结</li>
+<li>相信哈巴关系将造福两国人民并稳步发展</li>
+<li>祝愿巴林国王取得新成就、人民幸福安康</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电属例行外交礼仪，有助于巩固哈萨克斯坦与巴林的海湾外交关系，为双边经贸与投资合作营造友好氛围，对哈国政治稳定和矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/huizhu2027nianjiangchengweiyuguannian-fc876c9b/" target="_blank">欧盟委员会主席：2027年将成为哈萨克斯坦与欧盟伙伴关系年</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 13:21<span class="source-link"><a href="https://cn.inform.kz/news/huizhu2027nianjiangchengweiyuguannian-fc876c9b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧盟委员会主席冯德莱恩宣布2027年为哈萨克斯坦与欧盟伙伴关系年。双方计划于2027年春季举行欧盟—中亚峰会，并在保加利亚瓦尔纳召开互联互通主题峰会；冯德莱恩将于2027年4月访问阿斯塔纳。她表示，双方有条件推动交通物流互联互通迈上新台阶，并将关键原材料和清洁能源领域伙伴关系提升至全新水平。此前托卡耶夫总统与她会见，就拓展全面伙伴关系交换意见。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：欧盟委员会主席：2027年将成为哈萨克斯坦与欧盟伙伴关系年
+
+据冯德莱恩介绍，明年将围绕深化哈萨克斯坦与欧盟合作举办一系列重要活动。具体而言，双方计划于2027年春季举行欧盟—中亚峰会，并将在保加利亚瓦尔纳市召开互联互通主题峰会。
+
+此外，欧盟委员会主席还透露，她将于2027年4月访问阿斯塔纳。
+
+冯德莱恩在社交平台X上发文表示：
+
+“我们完全有条件推动交通物流互联互通迈上新台阶，并将双方在关键原材料和清洁能源领域的伙伴关系提升至全新水平！”
+
+此前，托卡耶夫总统在会见欧盟委员会主席时，就进一步拓展哈萨克斯坦与欧盟全面伙伴关系深入交换了意见。
+
+与@TokayevKZ总统进行了良好会谈。2027年将是🇪🇺🇰🇿伙伴关系年！从明年春天的欧盟—中亚峰会，到我们在瓦尔纳的互联互通峰会，再到我4月访问阿斯塔纳。我们能够将双方在互联互通、关键原材料和清洁能源领域的合作提升至新水平！</div>
+<ul>
+<li>2027年定为哈萨克斯坦与欧盟伙伴关系年</li>
+<li>2027年春季举行欧盟—中亚峰会</li>
+<li>保加利亚瓦尔纳将召开互联互通主题峰会</li>
+<li>冯德莱恩2027年4月访问阿斯塔纳</li>
+<li>重点合作领域：互联互通、关键原材料、清洁能源</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈欧关系升级为年度伙伴关系，提升哈国在欧盟中亚战略中的地位；经济上，互联互通与清洁能源合作有望带动过境运输和绿色投资；矿产格局上，关键原材料伙伴关系或使哈国成为欧盟供应链多元化的重要节点。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/nengquanzhuzaig20huidiertianzhongdianleme-9ec33292/" target="_blank">签署“特朗普路线”宣言、阐述能源安全主张——托卡耶夫在G20峰会第二天重点谈了什么？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 12:32<span class="source-link"><a href="https://cn.inform.kz/news/nengquanzhuzaig20huidiertianzhongdianleme-9ec33292/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫在G20峰会第二天签署TRIPP多边宣言，表示哈方准备增加经“特朗普路线”的货运量，并愿在阿斯塔纳设立区域协调办公室。特朗普宣布哈萨克斯坦和乌兹别克斯坦承诺投入超3.5亿美元，确保至少1100万吨货运量，该路线计划2027年开通。托卡耶夫向特朗普授予“金鹰”勋章。在能源安全会议上，托卡耶夫指出欧盟约13%石油进口和全球约40%铀产量来自哈萨克斯坦，去年哈方供应美国核电工业所需铀的28%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">在TRIPP多边宣言签署仪式上，托卡耶夫就阿塞拜疆总统伊利哈姆·阿利耶夫和亚美尼亚总理尼科尔·帕希尼扬的建设性立场表达了看法。
+“我对为实现和平而迈出妥协果敢步伐的朋友们——阿塞拜疆和亚美尼亚领导人怀有崇高敬意。这是我们多年来一直期盼的。哈萨克斯坦一贯支持旨在促成两个友好国家实现和解的任何努力。我们曾多次提供平台，供两国外长开展直接谈判。”托卡耶夫说。
+托卡耶夫表示，哈萨克斯坦准备增加经由“特朗普路线”的货运量，这将为“中间走廊”的发展注入新动力。
+“此外，我们还可以直接参与‘特朗普路线’的开发。我们的大型企业已准备好承担铁路和公路建设工作，同时还能供应机车车辆、铁路所需设备及建筑材料。不仅如此，如有需要，我们愿在阿斯塔纳设立区域协调办公室，统筹参与各方的工作。这一战略平台将有助于促进区域互联互通、吸引投资，并推动中亚与高加索基础设施建设。”
+仪式最后，托卡耶夫向美国总统唐纳德·特朗普授予了哈萨克斯坦最高国家奖章——“金鹰”勋章。托卡耶夫谈及这一勋章的寓意时表示，在哈萨克斯坦人民的认知中，雄鹰象征着自由、强大力量与崇高精神。
+美国总统特朗普特别强调了哈萨克斯坦和乌兹别克斯坦对这条计划于2027年正式开通的交通路线所作的贡献。
+“我很高兴地宣布，哈萨克斯坦和乌兹别克斯坦这两个伟大的国家已承诺投入超过3.5亿美元，用于‘特朗普路线’沿线铁路及其他重大基础设施建设，并确保至少1100万吨的货运量。1100万吨是一个极其庞大的规模。我要感谢托卡耶夫总统和米尔济约耶夫总统作出这些重要承诺。我们将携手确保这一繁荣经济区取得成功，造福各方民众。”特朗普说。
+阿塞拜疆总统阿利耶夫在谈及“特朗普路线”框架下的后续合作时表示：
+“我认为，为了不浪费时间，将我们即将签署的项目、这份政治宣言——即特朗普宣言转化为实际行动，应当考虑成立一个常设工作组，即某种咨询委员会。为了确保这一进程在短期内顺利推进，有必要定期召开该咨询委员会的会议，或许每年至少一次，审议与贸易、技术和政治发展相关的所有问题。”
+土耳其总统雷杰普·塔伊普·埃尔多安表示完全支持TRIPP倡议。
+“这是一个契合我们在南高加索问题上立场与愿景的项目。对此我们毫无疑问。核心目标是实现阿塞拜疆与亚美尼亚之间的持久和平，今后我们也将继续支持这一方向上的所有倡议。TRIPP项目意义重大，因为它有助于加强地区国家间的联系，这与我们推动全区域交通物流互联互通的理念高度一致。”埃尔多安说。
+阿塞拜疆总统阿利耶夫、亚美尼亚总理帕希尼扬、土耳其总统埃尔多安以及乌兹别克斯坦总统沙夫卡特·米尔济约耶夫出席了TRIPP仪式。
+托卡耶夫还在由特朗普主持的G20峰会“丰富的能源资源”专场会议上发言，向与会者阐述了哈萨克斯坦在全球能源安全问题上的立场。
+“欧盟进口石油的约13%以及全球铀产量的约40%来自哈萨克斯坦。仅去年一年，哈萨克斯坦就提供了美国核电工业所需铀的28%。我们与雪佛龙、埃克森美孚、埃尼、壳牌、道达尔能源等石油巨头，以及中国和俄罗斯企业开展的长期合作清楚表明，长期投资与互信能够带来怎样的成果。”托卡耶夫说。
+谈及本国能源部门发展规划，托卡耶夫表示：</div>
+<ul>
+<li>托卡耶夫签署TRIPP宣言，支持阿亚和平进程</li>
+<li>哈方拟增加“特朗普路线”货运量并设协调办公室</li>
+<li>哈乌承诺投入超3.5亿美元，保障1100万吨货运量</li>
+<li>托卡耶夫向特朗普授予“金鹰”勋章</li>
+<li>哈供应欧盟13%石油进口、全球40%铀产量</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上，哈国借TRIPP提升区域枢纽地位，深化与美土阿亚合作；经济上，3.5亿美元投资和1100万吨货运将带动交通基建与过境收入；矿产能源上，凸显哈国铀油供应关键地位，增强对美欧议价能力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/yuguokaidian-6104ff2f/" target="_blank">哈萨克斯坦计划与英国联合开展甲烷监测试点项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/16 09:50<span class="source-link"><a href="https://cn.inform.kz/news/yuguokaidian-6104ff2f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦生态与自然资源部长库安特洛夫应英国国王查理三世邀请，出席在温莎城堡举行的近零甲烷对话会议，提出与英国联合开展甲烷监测试点项目。哈方介绍，2006至2024年天然气产量增至590亿立方米，但燃烧量减少90%以上，从31亿立方米降至约3亿立方米。未来计划统一甲烷测量核算方法、测试监测泄漏技术并独立评估成果。会议还讨论了“Altyn Dala”保护倡议，该倡议因恢复高鼻羚羊种群获2024年“为地球奋斗奖”。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦计划与英国联合开展甲烷监测试点项目
+正文:
+据哈萨克斯坦生态与自然资源部新闻处消息，这一倡议是在温莎城堡举行的一场国际对话中提出的，该对话旨在探讨如何将甲烷排放量降至近乎零的水平。
+应国家元首指示并应英国国王查理三世邀请，哈萨克斯坦生态与自然资源部长阿勒别克·库安特洛夫在工作访问期间出席了高级别近零甲烷对话会议。
+在与英国国王的交谈中，部长转达了哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的问候与良好祝愿，并对国王陛下为推动国际环境合作所作出的贡献表示感谢。
+Фото: ҚР Экология және табиғи ресурстар министрігі 会谈中，库安特洛夫介绍了哈萨克斯坦为减少甲烷排放所开展的工作，其中包括在石油和天然气行业采取的举措。国际能源署执行署长法提赫·比罗尔（Fatih Birol）也特别提到了哈萨克斯坦在这一领域所积累的经验。
+尽管哈萨克斯坦2006年至2024年间天然气产量增至590亿立方米，但天然气燃烧量却减少了90%以上。具体而言，这一数字已从31亿立方米降至约3亿立方米。
+部长还重点关注了制定第一个减少甲烷排放的国家行动计划、实施卫星监测系统以及扩大与国际合作伙伴的沟通的工作。
+未来的计划包括：在国际层面统一甲烷排放的测量、核算及核查方法，并建立技术合作伙伴关系。在拟议的试点项目框架内，计划对相关技术进行测试，以监测甲烷扩散、识别泄漏并消除泄漏。此外，该倡议还设想对项目成果进行独立评估，并探讨在整个区域内推广所积累经验的可能性。
+Фото: ҚР Экология және табиғи ресурстар министрлігі 会议期间，各方还讨论了“Altyn Dala”保护倡议。该倡议因在恢复高鼻羚羊（赛加羚羊）种群方面所作的贡献，荣获了2024年“为地球奋斗奖”（The Earthshot Prize）。
+库安特洛夫强调了英国王室——特别是查尔斯三世国王和威尔士亲王威廉在支持哈萨克斯坦自然保护项目方面所发挥的作用。这些共同努力旨在恢复高鼻羚羊的种群数量，并保护普氏野马和库兰野驴等珍稀动物。
+哈萨克斯坦重申，愿继续与英国在减少甲烷排放、应用现代化监测技术以及保护自然遗产等领域开展合作。</div>
+<ul>
+<li>哈英拟联合开展甲烷监测试点项目，测试泄漏监测技术</li>
+<li>2006至2024年哈天然气产量增至590亿立方米，燃烧量降90%以上</li>
+<li>哈将制定首个国家甲烷减排行动计划并实施卫星监测</li>
+<li>“Altyn Dala”倡议因恢复高鼻羚羊种群获2024年“为地球奋斗奖”</li>
+<li>哈重申与英国在减排、监测技术和自然保护领域继续合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治外交上深化哈英环境合作，提升哈国际绿色形象；经济上推动油气行业减排技术升级，降低资源浪费；矿产格局上强化天然气开发环保标准，为区域甲烷治理提供示范。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/bivshiy-glava-banka-ispanii-smenit-kristin-lagard-vo-glave-etsb-007e65f3" target="_blank">西班牙央行前行长将接替克里斯蒂娜·拉加德出任欧洲央行行长</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/17 07:45<span class="source-link"><a href="https://www.inform.kz/ru/bivshiy-glava-banka-ispanii-smenit-kristin-lagard-vo-glave-etsb-007e65f3" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧盟领导人批准任命西班牙央行前行长巴勃罗·埃尔南德斯·德科斯为欧洲央行行长，接替克里斯蒂娜·拉加德。德科斯2018至2024年执掌西班牙银行，后任国际清算银行总经理，其候选人资格于2026年11月获欧洲领导人初步同意。拉加德将于2027年2月7日提前卸任，并计划于2027年3月下旬领导达沃斯世界经济论坛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：西班牙央行前行长将接替克里斯蒂娜·拉加德出任欧洲央行行长
+
+正文：
+欧盟国家领导人批准了任命决定。埃尔南德斯·德科斯将接替克里斯蒂娜·拉加德担任该职务。
+巴勃罗·埃尔南德斯·德科斯于2018年至2024年担任西班牙银行行长，随后出任位于巴塞尔的国际清算银行总经理。这位西班牙经济学家的欧洲央行行长候选人资格已于2026年11月获得欧洲领导人初步同意。
+此前有报道称，现任欧洲央行行长克里斯蒂娜·拉加德将于2027年2月7日提前卸任。同时，她计划于2027年3月下旬领导达沃斯世界经济论坛。</div>
+<ul>
+<li>欧盟领导人批准德科斯出任欧洲央行行长</li>
+<li>德科斯曾任西班牙银行行长及国际清算银行总经理</li>
+<li>拉加德将于2027年2月7日提前卸任</li>
+<li>拉加德计划2027年3月领导达沃斯世界经济论坛</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">欧洲央行领导层更迭将影响欧元区货币政策走向，对哈萨克斯坦与欧盟的经贸、投资及金融合作环境产生间接影响，哈方需关注欧央行政策调整对坚戈汇率和外部融资条件的外溢效应。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-17 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
