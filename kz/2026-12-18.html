@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月18日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月18日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月17日早9:00至2026年12月18日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 17 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">5</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">9</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">1</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(5 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/seyfulla-smaylov-naznachen-vitse-ministrom-prosvesheniya-rk-65b2aef2" target="_blank">塞富拉·斯迈洛夫被任命为哈萨克斯坦共和国教育部副部长</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/18 01:05<span class="source-link"><a href="https://www.inform.kz/ru/seyfulla-smaylov-naznachen-vitse-ministrom-prosvesheniya-rk-65b2aef2" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦教育部任命谢富拉·斯迈洛夫为副部长。斯迈洛夫生于1971年9月26日，1993年毕业于鄂木斯克国立师范学院和巴甫洛达尔师范大学，职业生涯始于地理教师。2001—2024年任教于巴甫洛达尔国立大学，2004—2021年在巴甫洛达尔国立师范学院历任高级讲师、副院长、处长、副主任、系主任。2021—2025年任国家教育学院中等教育内容研究所首席研究员、所长。2025—2026年任教育部教育内容鉴定共和国科学实践中心副主任，2026年6月起任该中心主任。此前阿尔曼·卡巴耶夫被任命为杰特苏州阿拉科尔区区长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：谢富拉·斯迈洛夫被任命为哈萨克斯坦共和国教育部副部长
+正文：
+谢富拉·斯迈洛夫生于1971年9月26日。1993年毕业于鄂木斯克国立师范学院、以阿尔凯·马尔古兰命名的巴甫洛达尔师范大学。
+职业生涯始于地理教师。
+2001—2024年——以S.托赖吉罗夫命名的巴甫洛达尔国立大学教师。
+2004—2021年——巴甫洛达尔国立师范学院高级讲师、副院长、处长、副主任、系主任。
+2021—2025年——以Y.阿尔腾萨林命名的国家教育学院中等教育内容研究所首席研究员、所长。
+2025—2026年——哈萨克斯坦共和国教育部教育内容鉴定共和国科学实践中心副主任。
+自2026年6月至今担任哈萨克斯坦共和国教育部教育内容鉴定共和国科学实践中心主任。
+此前，阿尔曼·卡巴耶夫被任命为杰特苏州阿拉科尔区区长。</div>
+<ul>
+<li>斯迈洛夫被任命为哈教育部副部长</li>
+<li>生于1971年，1993年毕业于两所师范院校</li>
+<li>2001—2024年任教于巴甫洛达尔国立大学</li>
+<li>2021—2025年任国家教育学院研究所所长</li>
+<li>2026年6月起任教育内容鉴定中心主任</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次任命强化教育部对教育内容鉴定的专业领导，有利于推进中等教育课程改革与质量评估。斯迈洛夫长期从事师范教育与教育内容研究，预计将提升教育政策制定的科学性与执行效率，对哈国教育体系现代化产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/rahimzhan-isakulov-osvobozhden-otdolzhnosti-vitse-ministra-promishlennosti-istro-40a57006" target="_blank">拉希姆然·伊萨库洛夫被解除哈萨克斯坦共和国工业和建设部副部长职务</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/18 01:01<span class="source-link"><a href="https://www.inform.kz/ru/rahimzhan-isakulov-osvobozhden-otdolzhnosti-vitse-ministra-promishlennosti-istro-40a57006" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦工业和建设部副部长拉希姆然·伊萨库洛夫被解职。伊萨库洛夫生于1987年11月5日，奇姆肯特人，通过“博拉沙克”计划毕业于伦敦大学皇家霍洛威学院，并在日本国立研究生院政策研究大学院大学深造。他曾任总统办公厅领导职务，领导过西哈萨克斯坦州和首都阿基姆办公厅、文化和信息部及工业和建设部办公厅。2024年11月，哈通社曾报道其被任命为工业和建设部副部长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：拉希姆然·伊萨库洛夫被解除哈萨克斯坦共和国工业和建设部副部长职务
+正文：
+拉希姆然·伊萨库洛夫于1987年11月5日出生在奇姆肯特。他通过“博拉沙克”计划毕业于伦敦大学皇家霍洛威学院，并在日本国立研究生院政策研究大学院大学深造。
+多年来，他曾在哈萨克斯坦共和国总统办公厅担任领导职务，并领导过西哈萨克斯坦州和首都阿基姆（市长）办公厅、哈萨克斯坦文化和信息部、工业和建设部的办公厅。
+回顾，2024年11月，哈通社曾报道，拉希姆然·伊萨库洛夫被任命为哈萨克斯坦共和国工业和建设部副部长。</div>
+<ul>
+<li>伊萨库洛夫被解除工业和建设部副部长职务</li>
+<li>他生于1987年11月5日，奇姆肯特人</li>
+<li>曾留学英国和日本，获“博拉沙克”计划支持</li>
+<li>历任总统办公厅及多个部委办公厅领导职务</li>
+<li>2024年11月刚被任命为副部长，任职时间较短</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次人事变动可能影响哈工业和建设部政策连续性，尤其涉及建筑与工业项目推进。伊萨库洛夫有总统办公厅背景，其去职或反映内部调整，对矿产与建设领域决策效率带来短期不确定性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/bubuchang-332bd8da/" target="_blank">托卡耶夫总统接见内务部部长</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 20:48<span class="source-link"><a href="https://cn.inform.kz/news/bubuchang-332bd8da/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统接见内务部部长萨德诺夫，听取治安形势与年度工作汇报。今年以来犯罪率下降13%，案件减少11,610起；侦破既往案件2,794起，摧毁53个犯罪团伙，立案50余起（含3起跨国），追究260余人刑责。抓获在逃嫌犯1261名（境外186名），拘留684名他国通缉人员。诈骗案件减少6500起，拦截8000万次诈骗电话，追回69亿坚戈。捣毁制毒窝点数量几乎翻番，截获超33吨毒品。青少年犯罪降12%，家庭犯罪降6%。交通事故降4%，受伤降6%，死亡降16%。总统就加强治安作出指示。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统接见内务部部长
+
+会谈期间，萨德诺夫向总统汇报了国内治安形势及内务部今年的工作成果。
+
+萨德诺夫表示，全国治安形势保持稳定。得益于各项预防违法行为及打击犯罪综合措施的落实，今年以来犯罪率下降了13%。从绝对数值来看，这意味着犯罪案件数量较去年同期减少了11,610起。
+
+据他介绍，各类犯罪案件的破案率均有所提升。有关方面重点加强了对既往犯罪案件的侦破工作，以确保实现公平正义。在报告期内，共侦破此类案件 2,794 起。
+
+在打击有组织犯罪的行动中，53个涉嫌实施严重及特别严重犯罪的犯罪团伙被摧毁。
+
+针对组建、领导或参与有组织犯罪集团的行为，已立案50余起，其中3起涉及跨国犯罪集团。共有260余人被追究刑事责任。
+
+“责任不可避免”这一原则正得到一贯坚持。今年以来，共抓获在逃犯罪嫌疑人1261名，其中186名在境外落网。此外，在国际合作框架下，我国境内还拘留了684名被其他国家通缉的人员。
+
+国家元首听取了关于打击网络诈骗所获重大成果的报告。具体而言，公民遭遇诈骗的案件数量减少了6500起。此外，共拦截了8000万次诈骗电话，并为受害者追回了69亿坚戈的损失。
+
+打击涉毒犯罪的力度进一步加强。被捣毁的制毒窝点数量几乎翻了一番，超过33吨各类毒品在流通环节被截获。
+
+针对性预防工作已成为内务部重点开展的领域之一。为保障儿童安全而采取的各项综合措施，已使青少年犯罪率降低了12%。
+
+得益于预防措施，发生在家庭环境中的犯罪数量减少了6%。
+
+道路安全领域也呈现出积极趋势。道路交通事故数量减少了4%，受伤人数减少了6%，死亡人数则减少了16%。
+
+此外，叶尔詹·萨德诺夫还谈到了移民领域的数字化、部门教育体系的现代化、与国外专业高等教育机构合作开发现代化教学项目，以及系统性地强化各项措施，以确保内务部门内部严格遵守法律和职业纪律。
+
+最后，托卡耶夫总统就进一步加强治安与公共安全作出了一系列指示。</div>
+<ul>
+<li>犯罪率下降13%，案件减少11,610起</li>
+<li>摧毁53个犯罪团伙，立案50余起含3起跨国</li>
+<li>抓获在逃嫌犯1261名，境外落网186名</li>
+<li>拦截8000万次诈骗电话，追回69亿坚戈</li>
+<li>截获超33吨毒品，制毒窝点数量几乎翻番</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">治安数据全面向好，有助于巩固托卡耶夫政府的社会治理合法性；反诈与禁毒成果改善营商环境，但跨国犯罪与境外追逃凸显需深化国际执法合作，对矿产等关键领域安全环境构成间接保障。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/minchengminduiguodefayulezhengmian-e2427b57/" target="_blank">民调：八成哈萨克斯坦民众对国内的法治与秩序状况给予了正面评价</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 19:49<span class="source-link"><a href="https://cn.inform.kz/news/minchengminduiguodefayulezhengmian-e2427b57/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦战略研究所2026年10月5日至11月5日对8105名18岁以上受访者开展民调，覆盖17个地区及阿斯塔纳、阿拉木图、奇姆肯特三市。结果显示，81.9%受访者对“法律与秩序”原则落实情况给予正面评价，72.4%将其解读为法律面前人人平等，81.2%认为家庭教育是培养公共秩序习惯的主要因素，82.1%了解“清洁哈萨克斯坦”项目。调查还揭示乱扔垃圾、禁烟区吸烟、排队秩序破坏等公共秩序问题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：民调：八成哈萨克斯坦民众对国内的法治与秩序状况给予了正面评价
+
+正文：应哈萨克斯坦战略研究所的委托所开展的一项调查结果显示，81.9%的受访者对国内“法律与秩序”原则的落实情况给予了正面评价。
+
+绝大多数受访者（72.4%）将这一原则解读为“全体公民在法律面前一律平等”。三分之一的受访者认为，“法律与秩序”主要意味着对公民权利和自由的保障；五分之一的受访者则认为，它涵盖了警察和法院的廉洁性及其公正运作。其他被视为实现这一原则之关键要素的还包括：国家机构内部的秩序、社会治安，以及对违法行为人依法追究责任。
+
+值得一提的是，受访者表示，落实“法治与秩序”原则的必要条件之一，就是公民自身能够遵守普遍适用的规则。
+
+此外，81.2%的哈萨克斯坦人认为家庭教育是培养他们在公共场所保持秩序习惯的主要因素。
+
+公民树立的个人榜样、学校和学院的教育努力、罚款的实施以及视频监控的使用，都被认为是维护公共秩序的辅助因素。
+
+根据调查结果，每两名居民中就有一名对公共场所乱扔垃圾的行为感到不满，每三名居民中就有一名目睹过在禁烟区吸烟（包括使用电子烟）的情况。
+
+超过三分之一的受访者指出，公共场所的排队秩序经常遭到破坏。
+
+此外，哈萨克斯坦民众还对以下几个问题表示担忧：司机在居民区庭院或人行横道附近超速行驶；在公共场所大声打电话或不戴耳机听音乐；未经他人同意拍摄或录制陌生人；在音乐会、戏剧表演或电影放映期间大声喧哗；以及在公共交通工具上，乘客阻塞出口通道或不给他人让座。
+
+爱护环境的原则对哈萨克斯坦人来说也十分重要。
+
+根据调查结果，82.1%的受访者了解“清洁哈萨克斯坦”（Taza Qazaqstan）项目。哈萨克斯坦民众认为，该项目取得的切实成果包括植树造林、养护树木，以及庭院、公园和公共空间的绿化和改善。在“清洁哈萨克斯坦”项目实施的具体措施中，受访者提到了以下几点：建立庭院、街道、城市和地区的清洁度排名；组织公众志愿者活动；定期清理大型垃圾；以及清洁河流、湖泊及其岸线。
+
+总体而言，这项研究深入探讨了哈萨克斯坦民众对核心宪法价值观的看法，揭示出他们将这些价值观与旨在提升整体行为准则的具体项目及举措联系起来看待。
+
+本次民意调查由哈萨克斯坦战略研究所（KazISS）委托开展，于2026年10月5日至11月5日期间进行。样本包括8105名18岁及以上的受访者。受访者来自17个地区以及阿斯塔纳、阿拉木图和奇姆肯特这三个国家级重点城市。</div>
+<ul>
+<li>81.9%受访者正面评价“法律与秩序”落实情况</li>
+<li>72.4%将法治与秩序解读为法律面前人人平等</li>
+<li>81.2%认为家庭教育是培养公共秩序习惯主因</li>
+<li>82.1%了解“清洁哈萨克斯坦”项目及其环保成果</li>
+<li>调查覆盖8105人，含17地区及三大重点城市</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">民调高正面评价强化托卡耶夫“法治与秩序”改革的社会合法性，为执法与司法廉洁建设提供民意支撑；环保项目高认知度利于动员社会参与，助推绿色治理；公共秩序短板提示需加强城市管理与公民教育，对政治稳定和社会治理具有参考价值。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/jiu1986nianshieryueshi40nianfa-ee391dd9/" target="_blank">铭记历史，共建公正的哈萨克斯坦——国家元首就“十二月事件”40周年发表致辞</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 12:02<span class="source-link"><a href="https://cn.inform.kz/news/jiu1986nianshieryueshi40nianfa-ee391dd9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家元首在“十二月事件”40周年发表致辞，强调铭记历史、传承集体记忆，指出该事件为民主变革开辟道路。致辞回顾了大规模政治改革成果，包括新宪法中30个条款保障公民权利与自由，库鲁尔泰和人民理事会开展工作，地方议会选举顺利举行。当前战略任务是推动经济可持续发展，即将启动国家历史上规模空前的“全民建设”基础设施现代化计划，以促进人力资本发展和提升国家竞争力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">致辞全文如下：
+亲爱的同胞们！
+今年是为民主变革开辟道路、激发社会创造潜力的“十二月事件”40周年。
+铭记数百年来为保卫故土而英勇奋斗的先辈们的丰功伟绩，向他们的精神致以崇高敬意，是我们对祖国肩负的神圣责任。
+这对于国家迈上先进发展道路、满怀信心地走向未来至关重要，也是我们巩固国家根基、不断迈向新高度的必然要求。
+我们高度重视传承这一民族历史重要事件的集体记忆。
+全国多地的街道以“十二月事件”英雄的名字命名，并修建了纪念碑和纪念建筑群，以缅怀他们。
+国内还定期举办旨在深入研究“十二月事件”历史意义的学术会议和爱国主义活动。
+如今，哈萨克斯坦已迈上全面革新的道路。
+我国实施了大规模政治改革，国家权力机构实现革新，库鲁尔泰和哈萨克斯坦人民理事会正式开展工作，各级地方议会选举顺利举行。
+保障公民合法权利和自由已成为国家宪法的核心内容。这也是获得绝大多数民众支持的新宪法最鲜明的特点。
+宪法中共有30个条款专门涉及这一主题，构成宪法篇幅最大的部分。宪法尤其重视公平与法治、责任与勤劳等原则。
+当前，摆在我们面前的战略任务，是推动国家经济迈上可持续发展的新台阶。
+国家历史上规模空前的基础设施现代化建设计划——“全民建设”项目即将启动。凭借人民的创造精神建成的每一座设施，都将成为整个民族的共同成就，任何人都无法将其从我们手中夺走。
+毫无疑问，在“全民建设”框架下兴建的社会基础设施，将促进我国最宝贵的财富——人力资本的发展，进一步提升国家竞争力。</div>
+<ul>
+<li>“十二月事件”40周年，国家元首强调铭记历史、传承集体记忆</li>
+<li>已实施大规模政治改革，新宪法30个条款保障公民权利与自由</li>
+<li>库鲁尔泰和人民理事会正式工作，各级地方议会选举顺利举行</li>
+<li>战略任务是推动经济可持续发展，启动“全民建设”基础设施计划</li>
+<li>“全民建设”旨在促进人力资本发展，提升国家竞争力</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治方面，通过纪念“十二月事件”强化历史合法性与社会凝聚力，巩固改革成果；经济方面，“全民建设”计划将拉动基础设施投资，促进人力资本积累；外交上展示稳定改革形象，增强国际信心；矿产格局暂无直接关联，但基础设施改善可能间接利好资源开发。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(9 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/duilaidechu-a63e27d2/" target="_blank">哈萨克斯坦计划增加对马来西亚的农产品出口</a></h3>
+<div class="item-meta">哈通社中文版 · 12/18 01:59<span class="source-link"><a href="https://cn.inform.kz/news/duilaidechu-a63e27d2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与马来西亚举行会谈，讨论双边贸易、经济和投资合作优先领域及2027年联合项目实施计划。双方商定安排部长访问阿斯塔纳，召开2027年经济合作联合委员会（JCEC）下次会议，并重振哈萨克斯坦-马来西亚商业理事会工作。投资领域重点发展产业合作、生产本地化，吸引马来西亚投资和技术进入农产品加工（包括清真产业）。会议特别关注扩大对马农产品出口及长期供应能源煤前景，并强调发展交通物流联系和扩大直航航线。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦计划增加对马来西亚的农产品出口
+正文:
+据外交部消息，会议讨论了双边贸易、经济和投资合作的优先领域以及2027年联合项目实施计划。
+会谈中，双方达成共识，将安排部长访问阿斯塔纳，旨在召开2027年经济合作联合委员会（JCEC）下一次会议。此外，双方强调了重振哈萨克斯坦-马来西亚商业理事会工作的重要性，并表示希望在上述访问期间，促成两国商界代表举行会晤，就具有前景的贸易与投资项目进行具体磋商。
+在投资领域，双方概述了未来发展产业合作、在哈萨克斯坦实现生产本地化以及吸引马来西亚投资和技术进入农产品加工领域（包括清真产业）的计划。
+图片：哈萨克斯坦共和国外交部 会议特别关注扩大哈萨克斯坦对马来西亚市场的出口种类和数量，尤其是农产品，以及规划从哈萨克斯坦长期供应能源煤的前景。
+双方强调了发展交通物流联系及扩大直航航线的重要性。这将有助于加强商业往来，并为在东南亚市场推广哈萨克斯坦产品创造更多机遇。
+根据会谈结果，双方重申愿进一步加强经济伙伴关系，并特别强调要切实落实各项贸易与投资合作举措。</div>
+<ul>
+<li>双方商定2027年在阿斯塔纳召开JCEC下次会议</li>
+<li>重振哈萨克斯坦-马来西亚商业理事会工作</li>
+<li>吸引马来西亚投资和技术进入农产品加工及清真产业</li>
+<li>扩大对马农产品出口种类和数量，规划长期供应能源煤</li>
+<li>发展交通物流联系，扩大直航航线以拓展东南亚市场</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访将深化哈马经济伙伴关系，推动农产品加工和清真产业本地化，吸引马来西亚投资技术；扩大能源煤出口和直航物流有助于哈国拓展东南亚市场，优化矿产出口格局，增强外交多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/zhongguoheyikai-a82aae6e/" target="_blank">中亚各国和阿塞拜疆已开始建立区域支付枢纽</a></h3>
+<div class="item-meta">哈通社中文版 · 12/18 01:19<span class="source-link"><a href="https://cn.inform.kz/news/zhongguoheyikai-a82aae6e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行新闻处消息称，中亚五国（哈萨克斯坦、乌兹别克斯坦、吉尔吉斯斯坦、塔吉克斯坦、土库曼斯坦）和阿塞拜疆联合工作组首次会议在阿拉木图召开，计划2027年初步试运行区域支付枢纽。该枢纽将连接五国支付系统，初期推出二维码支付功能，哈国居民可在塔什干、比什凯克、杜尚别或巴库扫码支付。国家银行副行长扎列诺夫表示已着手落实协议，技术专家讨论通用标准，会议于12月17-18日举行，项目分阶段实施。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 中亚各国和阿塞拜疆已开始建立区域支付枢纽
+正文:
+据哈萨克斯坦国家银行新闻处消息，联合工作组首次会议已在阿拉木图召开。计划于2027年进行初步试运行交易。
+该区域支付枢纽将连接五个国家的支付系统，初期阶段将推出二维码支付功能。例如，哈萨克斯坦居民前往塔什干、比什凯克、杜尚别或巴库时，可以通过其银行的手机应用程序扫描二维码进行支付。
+- 今天，我们已着手落实此前在这一领域达成的各项协议。-国家银行副行长比努尔·扎列诺夫说。
+Фото: ҰБ 据了解，技术专家团队也参加此次会议，讨论将作为各国支付系统互操作性基础的通用标准和原则。
+会议定于12月17日和18日举行，为期两天。
+该项目将分阶段实施。在引入二维码支付功能之后，该枢纽还将纳入以下功能：
+支付系统的整合有望简化公民旅行时的支付流程，并为企业与外国合作伙伴的结算提供更清晰的依据。据比努尔·扎列诺夫称，该项目是区域一体化共同努力的延续。</div>
+<ul>
+<li>中亚五国和阿塞拜疆联合工作组首次会议在阿拉木图召开</li>
+<li>区域支付枢纽计划2027年初步试运行，初期推出二维码支付</li>
+<li>哈国居民可在塔什干、比什凯克、杜尚别、巴库扫码支付</li>
+<li>技术专家讨论支付系统互操作性的通用标准和原则</li>
+<li>项目分阶段实施，旨在简化跨境支付并促进区域一体化</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上降低跨境交易成本，促进区域贸易与旅游；外交上强化中亚及阿塞拜疆互联互通，推动一体化；政治上有助增强哈国区域金融枢纽地位；矿产格局短期无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/jiazhengbuqizaiguoduizhongdezuoyong-a88ed905/" target="_blank">俄罗斯专家：哈萨克斯坦正不断加强其在国际对话中的作用</a></h3>
+<div class="item-meta">哈通社中文版 · 12/18 00:20<span class="source-link"><a href="https://cn.inform.kz/news/jiazhengbuqizaiguoduizhongdezuoyong-a88ed905/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>俄罗斯科学院中国与现代亚洲研究所中亚研究中心主任佩尔米诺娃接受哈通社采访时表示，世界主要大国均认可哈萨克斯坦在全球经济进程中的重要参与作用。她指出，托卡耶夫总统访美表明华盛顿对中亚兴趣日益浓厚；哈参与欧亚经济联盟和独联体等一体化组织带来贸易与产业合作机遇；哈总统在迈阿密与NASA领导层磋商并加入《阿尔忒弥斯协定》，航天领域成为哈国际舞台重要优势；哈领导人在《国会山报》发文积极评价美俄中对话，体现其多方位外交政策。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：俄罗斯专家：哈萨克斯坦正不断加强其在国际对话中的作用
+
+正文：
+俄罗斯科学院中国与现代亚洲研究所（ИКСА РАН）中亚研究中心主任亚历山德拉·佩尔米诺娃在接受哈通社驻莫斯科记者采访时做出了上述表示。
+
+- 对于国际秩序的未来持有不同看法的世界主要大国，如今都认可哈萨克斯坦在讨论全球经济进程中的重要参与作用。这是一个非常重要的信号。-她说。
+
+专家指出，托卡耶夫总统对美国的访问，表明华盛顿对中亚地区的兴趣日益浓厚，并有意与该地区各国发展经济合作。
+
+- 哈萨克斯坦的另一个优势在于其参与了多个一体化组织——主要是欧亚经济联盟和独立国家联合体（独联体）。这些框架为发展货物与服务贸易，以及建立产业合作提供了多种机遇。-佩尔米诺娃说。
+
+专家特别提到了哈萨克斯坦总统在迈阿密会晤期间与美国国家航空航天局（NASA）领导层进行的磋商，以及哈萨克斯坦加入《阿尔忒弥斯协定》（Artemis Accords）一事。她分析，航天领域是哈萨克斯坦在国际舞台上占据重要地位的领域之一。与NASA建立联系并参与各项国际倡议，将为在高科技领域开展合作创造更多机遇。
+
+佩尔米诺娃还提到了哈萨克斯坦领导人在美国媒体《国会山报》（The Hill）上发表的文章。文中，哈萨克斯坦国家元首对美、俄、中三方之间的对话给予了积极评价。
+
+专家分析，哈萨克斯坦的“多方位外交”政策不仅限于与各大力量中心保持关系，还涵盖了在这些力量中心之间培育共同经济利益的能力。</div>
+<ul>
+<li>世界主要大国认可哈萨克斯坦在全球经济进程中的重要参与作用</li>
+<li>托卡耶夫访美表明华盛顿对中亚地区兴趣日益浓厚</li>
+<li>哈参与欧亚经济联盟和独联体，为贸易与产业合作提供机遇</li>
+<li>哈加入《阿尔忒弥斯协定》，航天领域成国际合作新增长点</li>
+<li>哈“多方位外交”涵盖在各大力量中心间培育共同经济利益</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈多方位外交，提升其在大国间的斡旋地位；航天合作与《阿尔忒弥斯协定》拓展高科技经济机遇；参与欧亚经济联盟和独联体巩固区域经济一体化；积极评价美俄中对话有助于维护外交平衡，增强哈国际话语权。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zhijiandezhanguanyidaoqiansuoyoude-6f21c4bc/" target="_blank">总统新闻秘书：哈美之间的战略伙伴关系已达到前所未有的水平</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 19:15<span class="source-link"><a href="https://cn.inform.kz/news/zhijiandezhanguanyidaoqiansuoyoude-6f21c4bc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统新闻秘书斯玛迪亚尔沃夫表示，哈美战略伙伴关系已达到前所未有的水平。托卡耶夫总统应美国总统特朗普邀请，于13日抵达美国出席迈阿密G20峰会，并与多国元首及全球商界领袖达成政治、经济、投资和技术协议。访问首日重点讨论人工智能、数字基础设施建设、投资合作及深化战略伙伴关系。哈方还巩固了跨大陆运输走廊地位，为吸引科技企业和机构投资者奠定基础。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：总统新闻秘书：哈美之间的战略伙伴关系已达到前所未有的水平
+
+正文：
+斯玛迪亚尔沃夫表示，除了在原材料和能源领域的传统合作外，高科技转让、数字化以及人工智能的发展也正变得愈发重要。
+
+- 总体而言，托卡耶夫总统出席迈阿密G20峰会凸显了他作为受邀嘉宾的外交地位，他与多位国家元首和全球商界领袖达成了具体的政治、经济、投资和技术协议，充分证明了这一点。此次访问的成果证明，哈萨克斯坦与美国之间不断加强的战略伙伴关系已达到前所未有的高度。-总统新闻秘书在官方社交主页上写道。
+
+他同时还指出，哈萨克斯坦已巩固了其在跨大陆运输走廊中的地位，并为吸引领先科技企业和机构投资者奠定了基础，以推动旨在实现国家数字化与基础设施现代化的各类大型项目落地。
+
+据此前报道，应美国总统唐纳德·特朗普的邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
+
+访问首日，人工智能、数字基础设施建设、投资合作以及深化哈美战略伙伴关系成为一系列高层会晤的重点议题。
+
+此外，哈萨克斯坦总统还在G20第二十一次峰会第二阶段会议发表了讲话。
+
+国际媒体广泛关注哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的美国之行及其在二十国集团（G20）峰会上提出的倡议。</div>
+<ul>
+<li>哈美战略伙伴关系达到前所未有的高度</li>
+<li>托卡耶夫应特朗普邀请出席迈阿密G20峰会</li>
+<li>访问首日聚焦AI、数字基建与投资合作</li>
+<li>哈方巩固跨大陆运输走廊地位并吸引科技投资</li>
+<li>国际媒体广泛关注托卡耶夫美国之行及G20倡议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈美战略伙伴关系，推动高科技转让与数字化合作，有助于哈国经济多元化和基础设施现代化；同时提升哈国在跨大陆运输和矿产能源之外的外交地位，吸引科技投资，但可能加剧大国博弈中的平衡压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/yuguocheng428jiangshixie-9e02494d/" target="_blank">与美国达成428亿美元协议：哈萨克斯坦将实施哪些项目？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 18:56<span class="source-link"><a href="https://cn.inform.kz/news/yuguocheng428jiangshixie-9e02494d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫访美期间与多国领导人会晤，并与美国企业达成总价值约428亿美元的协议及投资倡议。协议涵盖天然气化工、航空合作、可持续航空燃料、数据处理中心、混合云基础设施、网络安全、医疗器械和药品本地化生产、灌溉系统本地化、数字医疗、投资伙伴关系、丝路风险投资基金、UFC赛事举办以及加入《阿尔忒弥斯协定》等领域。托卡耶夫还会见了空气产品公司、GE医疗、约翰迪尔、富兰克林邓普顿、亚马逊云科技、OpenAI及NASA负责人，讨论能源、医疗、机械、金融、数字技术、航天和人工智能合作前景。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">斯玛迪亚尔沃夫表示，哈萨克斯坦国家元首与荷兰首相罗布·耶滕、芬兰总统亚历山大·斯塔布、波兰总统卡罗尔·纳罗茨基、法国总统埃马纽埃尔·马克龙、英国首相安迪·伯纳姆、亚美尼亚总理尼科尔·帕希尼扬、欧盟委员会主席乌苏拉·冯德莱恩举行了会晤。
+此外，他还与土耳其总统雷杰普·塔伊普·埃尔多安、日本首相高市早苗、德国联邦总理弗里德里希·默茨、阿塞拜疆总统伊尔哈姆·阿利耶夫、埃及总统阿卜杜勒-法塔赫·塞西、巴西总统路易斯·伊纳西奥·卢拉·达席尔瓦、肯尼亚总统威廉·鲁托以及欧洲理事会主席安东尼奥·科斯塔进行了简短交谈。
+Фото: Ақорда Фото: Ақорда 托卡耶夫与多国领导人就扩大经贸及投资联系、重振产业合作，以及在关键矿产和绿色能源领域开展相互协作等议题进行了探讨。
+会谈中，双边及区域议程中的关键议题进行了讨论。此外，在与英国首相会晤后，双方通过了一项联合声明，表达了进一步加强哈萨克斯坦与英国之间战略伙伴关系的意愿。
+Фото: Ақорда 在访问迈阿密期间，总统还会见了美国一些大型企业的负责人。
+具体来说，托卡耶夫会见了美国空气产品公司（Air Products）、GE医疗（GE Healthcare）、约翰迪尔（John Deere）、富兰克林邓普顿（Franklin Templeton）、亚马逊云科技（Amazon Web Services）和OpenAI的负责人，以及美国国家航空航天局（NASA）的负责人。
+Фото: Ақорда 在能源、医疗卫生、机械工程、金融、数字技术、航天及人工智能等领域加强合作的前景，成为了此次讨论的核心议题。
+根据会谈结果，双方达成了一系列协议，旨在落实重大投资项目，并进一步加强战略伙伴关系。
+此外，两国达成的协议及投资倡议总价值约为428亿美元。
+Фото: Ақорда 主要协议包括：空气化工产品公司（Air Products and Chemicals）在哈萨克斯坦开展的天然气加工和天然气化学项目；与普惠公司（Pratt &amp; Whitney）在航空领域的合作；与KBR公司合作的航空燃料可持续生产项目；与Firebird公司合作建立数据处理中心的项目；与亚马逊网络服务（AWS）合作推出AWS Outposts混合云基础设施；与Fortinet公司在网络安全领域开展合作；与GE医疗和辉瑞公司合作，实现医疗器械和药品本地化生产；与Lindsay公司和Valmont Industries公司合作，实现灌溉系统本地化生产；与克利夫兰诊所在医学和数字医疗领域开展合作；与美国主要投资基金和银行建立投资伙伴关系；成立丝路风险投资基金；2027-2028年在哈萨克斯坦举办UFC赛事；以及哈萨克斯坦加入《阿尔忒弥斯协定》。
+Фото: Акорда Фото: Акорда 据此前报道，应美国总统唐纳德·特朗普的邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
+访问首日，人工智能、数字基础设施建设、投资合作以及深化哈美战略伙伴关系成为一系列高层会晤的重点议题。
+此外，哈萨克斯坦总统还在G20第二十一次峰会第二阶段会议发表了讲话。
+国际媒体广泛关注哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫的美国之行及其在二十国集团（G20）峰会上提出的倡议。
+Фото: Ақорда</div>
+<ul>
+<li>托卡耶夫访美与多国领导人会晤，讨论经贸、投资、关键矿产和绿色能源合作</li>
+<li>哈美达成协议及投资倡议总价值约428亿美元，涉及多个重大投资项目</li>
+<li>协议涵盖天然气化工、航空、可持续燃料、数据中心、云计算、网络安全等领域</li>
+<li>与GE医疗、辉瑞合作实现医疗器械和药品本地化生产，与Lindsay、Valmont合作灌溉系统本地化</li>
+<li>哈萨克斯坦加入《阿尔忒弥斯协定》，并计划2027-2028年举办UFC赛事</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访强化哈美战略伙伴关系，428亿美元协议推动哈国经济多元化，促进矿产加工、绿色能源和数字基础设施建设，提升其在中亚的地缘经济地位，并拓展与西方国家的外交合作空间。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/g20-huiduiguogongzuowendezhuyaoshiyouxie-403cd2c5/" target="_blank">G20 峰会：总统对美国工作访问的主要优先事项有哪些</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 18:22<span class="source-link"><a href="https://cn.inform.kz/news/g20-huiduiguogongzuowendezhuyaoshiyouxie-403cd2c5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月12日至15日，哈萨克斯坦总统托卡耶夫应美国总统特朗普邀请，对迈阿密进行工作访问并出席G20峰会。托卡耶夫在峰会上阐述增强经济韧性、消除贸易壁垒、确保关键矿产畅通运输等立场，强调水资源与能源安全、人工智能发展，并推介“全民建设”基础设施计划。访问期间，美方高官出席午宴，双方签署“特朗普国际和平与繁荣之路”（TRIPP）交通项目宣言，巩固哈作为欧亚交通物流枢纽地位。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：G20峰会：总统对美国工作访问的主要优先事项有哪些
+
+正文：
+- 12月12日至15日，应美国总统唐纳德·特朗普的邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫对迈阿密进行工作访问，出席二十国集团领导人峰会。参加如此高级别的论坛，凸显了我国作为负责任的中等强国的声誉日益提升。在以经济增长、能源和创新为主题的会议上，托卡耶夫总统阐述了阿斯塔纳关于增强国民经济韧性、消除贸易壁垒以及确保关键矿产畅通运输的立场。-斯玛迪亚尔沃夫在官方社交主页上写道。
+他还指出，总统特别强调了水资源与能源安全、先进技术的应用以及人工智能的发展等领域。
+- 此外，国家元首向G20成员介绍了“全民建设”国家基础设施计划，并邀请外国伙伴本着互利共赢的原则参与该规划的实施。在非G20成员国中，哈萨克斯坦受邀出席此次峰会，这表明华盛顿有兴趣在战略层面深化与阿斯塔纳的多方面合作。-斯玛迪亚尔沃夫说。
+总统新闻秘书表示，在峰会开幕前夕，美国国务卿马可·鲁比奥为哈萨克斯坦总统举办了正式午宴。
+他还指出，美国政府多位高级官员出席了此次活动，包括财政部长斯科特·贝森特、美国总统南亚和中亚事务特别代表塞尔吉奥·戈尔、美国中央司令部司令查尔斯·库珀、美国国际发展金融公司首席执行官本·布莱克以及美国驻秘鲁大使伯尼·纳瓦罗。
+斯玛迪亚尔沃夫强调，签署关于发展“特朗普国际和平与繁荣之路”（TRIPP）交通项目的宣言，是此次访问的关键事件之一，具有特殊的地理经济意义。
+- 哈萨克斯坦参与该项目，进一步巩固了其作为欧亚大陆关键交通物流枢纽的地位。此外，这也有助于实现跨大陆运输通道的多元化。该项目使哈萨克斯坦国内的大型企业能够参与铁路和公路建设，并提供机车车辆、铁路产品及建筑材料。-他说。
+据此前报道，应美国总统唐纳德·特朗普的邀请，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫13日飞抵美国。
+访问首日，人工智能、数字基础设施建设、投资合作以及深化哈美战略伙伴关系成为一系列高层会晤的重点议题。
+此外，哈萨克斯坦总统还在G20第二十一次峰会第二阶段会议发表了讲话。</div>
+<ul>
+<li>托卡耶夫12月12-15日访美出席G20峰会，凸显中等强国地位</li>
+<li>峰会阐述增强经济韧性、消除贸易壁垒、关键矿产运输立场</li>
+<li>推介“全民建设”基础设施计划，邀请外国伙伴参与</li>
+<li>签署TRIPP交通项目宣言，巩固欧亚物流枢纽地位</li>
+<li>美方多位高官出席午宴，显示深化哈美战略合作意愿</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访提升哈萨克斯坦国际政治地位，深化哈美战略伙伴关系；TRIPP项目促进交通物流多元化，带动基建和矿业运输，强化关键矿产出口通道，增强经济韧性，但需平衡与中俄等邻国关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/chengdequanguodahuidi-85303a8a/" target="_blank">哈萨克斯坦倡议成立的伊斯兰粮食安全组织获联合国大会观察员地位</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 15:07<span class="source-link"><a href="https://cn.inform.kz/news/chengdequanguodahuidi-85303a8a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>第81届联合国大会一致通过决议，授予哈萨克斯坦倡议成立的伊斯兰粮食安全组织观察员地位，该决议草案由哈方发起，60个联合国会员国共同提案。该组织2013年成立，总部阿斯塔纳，有43个成员国，长期在阿富汗、加沙地带及非洲开展农业发展和粮食援助。获得观察员地位后，可常态化参与联大工作，并与联合国粮农组织、世界粮食计划署等深化合作，共享风险信息、协调危机援助。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦倡议成立的伊斯兰粮食安全组织获联合国大会观察员地位
+正文:
+在第81届联合国大会全体会议上，各国以协商一致方式通过了授予伊斯兰粮食安全组织观察员地位的决议。该决议草案由哈萨克斯坦发起起草，共有60个联合国会员国参与共同提案。
+获得观察员地位后，伊斯兰粮食安全组织将能够常态化参与联合国大会工作，同联合国会员国交流实践经验，并在审议粮食安全与农业可持续发展议题时提出自身建议。
+新地位还将进一步拓展伊斯兰粮食安全组织与联合国系统各机构的合作空间，包括联合国粮农组织（FAO）和世界粮食计划署（WFP）。深化互动合作有助于各方共享粮食安全风险信息、协调危机情况下的民众援助工作，并联合制定扶持农业生产者的项目。
+伊斯兰粮食安全组织于2013年由哈萨克斯坦倡议成立，总部设在阿斯塔纳，现有43个成员国。该组织长期致力于推进农业发展、专业人才培养及粮食援助项目，覆盖阿富汗、加沙地带以及部分非洲成员国。</div>
+<ul>
+<li>联大一致通过授予伊斯兰粮食安全组织观察员地位</li>
+<li>决议草案由哈萨克斯坦发起，60国共同提案</li>
+<li>该组织2013年成立，总部阿斯塔纳，有43个成员国</li>
+<li>可常态化参与联大，并与FAO、WFP等深化合作</li>
+<li>长期在阿富汗、加沙地带及非洲开展粮食援助</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈萨克斯坦在中亚及伊斯兰世界的粮食安全话语权，强化其多边外交影响力；观察员地位有助于该组织获取联合国资源，拓展农业合作与粮食援助渠道，增强哈国在区域粮食治理中的枢纽作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/yezainian48-a7923107/" target="_blank">匈牙利企业拟在哈萨克斯坦建年产4.8万吨饲料添加剂厂</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 14:56<span class="source-link"><a href="https://cn.inform.kz/news/yezainian48-a7923107/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与匈牙利深化农业合作，匈牙利UBM Group公司计划在阿拉木图州投资3500万美元建设预混料（饲料添加剂）工厂，年设计产能4.8万吨，采用欧洲技术，技术合作伙伴为荷兰Van Aarsen公司，哈方合作伙伴为KazFoodProducts。项目2027年初开工，2028年一季度投产，旨在提升哈本土预混料产能、降低进口依赖。哈农业部表示将提供支持，双方还提议组建联合工作组推进合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 匈牙利企业拟在哈萨克斯坦建年产4.8万吨饲料添加剂厂
+正文:
+萨帕若夫强调了哈匈战略伙伴关系的重要性，并表示哈萨克斯坦有意进一步深化两国农业联系。优先合作方向包括扩大哈萨克斯坦农产品对匈牙利市场出口、设立联合生产企业以及实施投资项目。
+他表示：
+“我们希望在传统贸易往来的基础上，进一步深化产业合作。哈萨克斯坦愿吸引匈牙利投资，引入现代技术方案，并共同实施面向国内市场及出口的联合项目。充分利用现有潜力，以切实的经济成果巩固双边伙伴关系至关重要。”
+费伦茨·琼博什则指出，历史渊源与共同的经济利益拉近了匈哈两国的距离，农业是两国合作的重要方向之一。他表示，匈牙利愿进一步巩固双边关系并推进联合倡议。
+为共同研究优先合作方向，萨帕若夫提议组建由两国行业主管部门及企业代表参加的联合工作组。
+作为双方投资合作的具体项目之一，匈牙利 UBM Group 公司计划在阿拉木图州建设预混料（饲料添加剂）生产工厂。该公司首席执行官彼得·霍瓦特汇报了项目筹备进展。
+据介绍，该项目总投资额达3500万美元，年设计产能为4.8万吨，生产过程将采用现代欧洲技术。项目技术合作伙伴为荷兰 Van Aarsen 公司，哈萨克斯坦合作伙伴为 KazFoodProducts 有限责任公司。
+项目计划于2027年初启动建设，并于2028年第一季度投产。工厂建成后，将有助于提升哈萨克斯坦本土预混料产能，夯实畜牧业饲料基础，通过国产产品满足国内市场需求并降低对进口的依赖。
+萨帕若夫强调了该项目对发展本国制造业的重要意义，表示农业部愿为项目实施提供必要支持，并提到国家已出台鼓励投资建设配合饲料及预混料生产企业的扶持措施。
+会谈结束后，双方商定继续深化经贸往来，在吸引投资及推进具有前景的合作项目方面进一步加强协作。</div>
+<ul>
+<li>匈牙利UBM Group拟在阿拉木图州建预混料厂，投资3500万美元</li>
+<li>年设计产能4.8万吨，采用欧洲技术，2028年一季度投产</li>
+<li>技术合作伙伴为荷兰Van Aarsen，哈方合作伙伴为KazFoodProducts</li>
+<li>哈匈提议组建联合工作组，深化农业投资与贸易合作</li>
+<li>项目旨在提升哈本土产能，降低饲料添加剂进口依赖</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上提升哈饲料添加剂自给率、降低进口依赖并带动畜牧业；外交上巩固哈匈战略伙伴关系，拓展与欧盟成员国农业合作；产业格局上引入欧洲技术，推动本国制造业升级。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/quantig20huifaguan-573b7c74/" target="_blank">全球媒体聚焦哈萨克斯坦：托卡耶夫总统访美及G20峰会倡议引发关注</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 11:00<span class="source-link"><a href="https://cn.inform.kz/news/quantig20huifaguan-573b7c74/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在G20峰会前夕访美，与多家美国企业会晤，推动人工智能、数字基础设施、太空探索及工业合作。托卡耶夫提议在阿斯塔纳Alem.ai中心设立OpenAI Lab实验室；与约翰迪尔公司计划五年内生产至少3000台农业机械；与通用电气医疗集团讨论医疗设备本地化生产。哈计划2029年前从国家基金拨出约6.5万亿坚戈（约143亿美元）用于基础设施建设。托卡耶夫还与乌兹别克斯坦总统米尔济约耶夫在峰会前夕达成新协议，并与美国国务卿鲁比奥会晤。哈萨克斯坦成为《阿尔忒弥斯协定》第79个签署国。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：全球媒体聚焦哈萨克斯坦：托卡耶夫总统访美及G20峰会倡议引发关注
+
+正文：
+欧洲新闻台（Euronews）：托卡耶夫在G20峰会前夕与美国企业探讨航天、人工智能及工业合作
+欧洲新闻台近日报道称，哈萨克斯坦正将加强科技产业发展置于优先位置。
+文章指出，在G20峰会前夕，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与多家美国大型企业负责人举行了一系列会晤，重点讨论人工智能、数字基础设施、太空探索及工业合作等议题。
+此外，托卡耶夫总统还提议研究在阿斯塔纳Alem.ai国际人工智能中心设立OpenAI Lab实验室的可能性。
+图片来源：Akorda 在与约翰迪尔公司（John Deere）全球农业机械业务部门总裁迪安娜·科瓦尔（Деанна Ковар）举行会谈期间，双方讨论了在库斯塔奈开展农业机械生产及推进生产本地化等问题。根据2025年11月签署的战略协议，未来五年内计划生产至少3000台农业机械。
+托卡耶夫总统还与通用电气医疗集团（GE HealthCare）总裁菲利普·拉克利夫（Филип Рэклифф）讨论了医疗卫生领域合作。会晤期间，双方就实施医疗设备生产本地化联合项目交换了意见。
+《中亚时报》（The Times of Central Asia）：托卡耶夫在G20峰会上支持扩大美国企业在哈工业生产规模
+据《中亚时报》报道，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在迈阿密举行的G20峰会开幕式上发表讲话，介绍了哈萨克斯坦建设医院、学校及其他公共基础设施的相关计划。
+图片：Ақорда 文章指出，托卡耶夫总统分别会见了富兰克林邓普顿（Franklin Templeton）和通用电气医疗集团负责人，就吸引私人资本以及在哈萨克斯坦生产面向国内市场和出口市场的医疗设备等问题进行了讨论。
+据该媒体报道，为推进基础设施现代化建设，哈萨克斯坦计划在2029年前从国家基金拨出约6.5万亿坚戈（约合143亿美元）。
+欧亚新闻网（Eurasianet）：哈萨克斯坦与乌兹别克斯坦在G20峰会前夕达成新协议
+专注于政治和经济领域报道的欧亚新闻网刊文指出，亚美尼亚、阿塞拜疆、哈萨克斯坦和乌兹别克斯坦领导人充分利用在迈阿密的时间，在12月14日开幕、为期两天的G20峰会前夕，重点推动相关合作协议的达成。
+拼图：Kazinform 文章作者指出，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫和乌兹别克斯坦总统沙夫卡特·米尔济约耶夫提前抵达迈阿密。12月13日，两国领导人分别与美国国务卿马尔科·鲁比奥及特朗普政府其他高级官员举行会晤。
+托卡耶夫总统与美国工商界代表举行的会谈促成了一系列合作协议，有望为其推动哈萨克斯坦数字化转型的相关计划提供助力。
+创新新闻网（Innovation News Network）：哈萨克斯坦成为《阿尔忒弥斯协定》第79个签署国</div>
+<ul>
+<li>托卡耶夫G20前夕访美，推动AI、数字基建、航天及工业合作</li>
+<li>提议在阿斯塔纳Alem.ai中心设立OpenAI Lab实验室</li>
+<li>与约翰迪尔签战略协议，五年内生产至少3000台农机</li>
+<li>计划2029年前从国家基金拨6.5万亿坚戈（约143亿美元）用于基建</li>
+<li>哈乌领导人G20前夕达成新协议，哈成为《阿尔忒弥斯协定》第79个签署国</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">托卡耶夫访美及G20倡议强化哈国多元外交，深化与美科技和工业合作，吸引私人资本，推动数字化转型和基础设施现代化；农业机械与医疗设备本地化生产将促进经济多元化，减少进口依赖；加入《阿尔忒弥斯协定》拓展航天合作，提升哈国在中亚及全球矿产与科技格局中的战略地位。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue17ri-herenminqing-f432c0d5/" target="_blank">12月17日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 22:22<span class="source-link"><a href="https://cn.inform.kz/news/12yue17ri-herenminqing-f432c0d5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月17日KASE现货市场34个成员参与交易。美元兑坚戈平均报463.93，跌3.57，交易额521,315.89千美元（减31,482.80千美元）；欧元兑坚戈报495.82，跌5.06，交易额4,784.91千欧元（增3,302.01千欧元）；卢布兑坚戈报5.5683，跌0.0688，交易额1,042,953.96千卢布（增298,609.33千卢布）；人民币兑坚戈报69.0710，跌0.8321，交易额40,000.00千人民币（减152,100.00千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月17日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有34个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 463.93 坚戈（较前一交易日下跌 3.57 坚戈）。外汇交易总额为 521,315.89 千美元（减少 31,482.80 千美元）。交易过程中，最高报价为 1 : 467.00 坚戈，最低报价为 1 : 462.38 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 495.82 坚戈（较前一交易日下跌 5.06 坚戈）。外汇交易总额为 4,784.91 千欧元（增加 3,302.01 千欧元）。交易过程中，最高报价为 1 : 497.43 坚戈，最低报价为 1 : 494.74 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5683 坚戈（较前一交易日下跌 0.0688 坚戈）。外汇交易总额为 1,042,953.96 千卢布（增加 298,609.33 千卢布）。交易过程中，最高报价为 1 : 5.5927 坚戈，最低报价为 1 : 5.5474 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.0710 坚戈（较前一交易日下跌 0.8321 坚戈）。外汇交易总额为 40,000.00 千人民币（减少 152,100.00 千人民币）。交易过程中，最高报价为 1 : 69.4000 坚戈，最低报价为 1 : 68.8980 坚戈。</div>
+<ul>
+<li>美元兑坚戈平均报463.93，跌3.57，交易额521,315.89千美元</li>
+<li>欧元兑坚戈平均报495.82，跌5.06，交易额4,784.91千欧元</li>
+<li>卢布兑坚戈平均报5.5683，跌0.0688，交易额1,042,953.96千卢布</li>
+<li>人民币兑坚戈平均报69.0710，跌0.8321，交易额40,000.00千人民币</li>
+<li>34个KASE成员参与现货交易，四种货币兑坚戈均下跌</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对美元、欧元、卢布、人民币全线升值，减轻输入性通胀压力，利好哈国进口与外币债务偿付；卢布交易额大增反映区域贸易活跃，人民币交易额锐减或影响中哈本币结算推进，需关注外汇市场流动性变化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/hewaigong-98fa97e5/" target="_blank">阿斯塔纳和阿拉木图最新外币汇率公布</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 13:34<span class="source-link"><a href="https://cn.inform.kz/news/hewaigong-98fa97e5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>据Kurs.kz网站数据，哈萨克斯坦阿斯塔纳和阿拉木图两市公布最新外币兑换汇率。阿斯塔纳美元买入价464.00坚戈、卖出价471.00坚戈，欧元买入价498.00坚戈、卖出价508.00坚戈，卢布买入价5.35坚戈、卖出价5.55坚戈，人民币买入价68.62坚戈、卖出价72.34坚戈。阿拉木图美元买入价467.47坚戈、卖出价469.60坚戈，欧元买入价498.78坚戈、卖出价504.07坚戈，卢布买入价5.34坚戈、卖出价5.46坚戈，人民币买入价69.14坚戈、卖出价71.84坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳和阿拉木图最新外币汇率公布
+正文:
+据Kurs.kz网站数据，目前，阿斯塔纳市各货币兑换点的外币兑换汇率如下：
+美元：买入价464.00坚戈，卖出价471.00坚戈；
+欧元：买入价498.00坚戈，卖出价508.00坚戈；
+俄罗斯卢布：买入价5.35坚戈，卖出价5.55坚戈；
+人民币：买入价68.62坚戈，卖出价72.34坚戈。
+阿拉木图市各货币兑换点的外币兑换汇率如下：
+美元：买入价467.47坚戈，卖出价469.60坚戈；
+欧元：买入价498.78坚戈，卖出价504.07坚戈；
+俄罗斯卢布：买入价5.34坚戈，卖出价5.46坚戈；
+人民币：买入价69.14坚戈，卖出价71.84坚戈。</div>
+<ul>
+<li>阿斯塔纳美元买入464.00坚戈，卖出471.00坚戈</li>
+<li>阿拉木图美元买入467.47坚戈，卖出469.60坚戈</li>
+<li>两市欧元汇率相近，买入约498坚戈，卖出约504-508坚戈</li>
+<li>人民币汇率：阿斯塔纳68.62/72.34，阿拉木图69.14/71.84</li>
+<li>卢布汇率稳定，买入约5.34-5.35坚戈，卖出5.46-5.55坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率差异反映区域外汇市场流动性差异，阿斯塔纳美元买卖价差较大，或影响进口成本与投资决策；人民币汇率稳定有利于中哈贸易结算，卢布汇率平稳维护双边经贸关系。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/nengbuchangwomenjianggonggao4000-1fc33c5d/" target="_blank">能源部长：我们计划将石油加工量提高至4000万吨</a></h3>
+<div class="item-meta">哈通社中文版 · 12/17 23:17<span class="source-link"><a href="https://cn.inform.kz/news/nengbuchangwomenjianggonggao4000-1fc33c5d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦能源部长阿克肯杰诺夫宣布，2026年炼油总量预计达1920万吨，炼油深度提升至92%，主要石油产品产量1570万吨，沥青产量突破110万吨。计划到2040年将炼油能力从1850万吨提高至4000万吨，新建千万吨级炼油厂。天然气化率已达64.8%，目标2035年达80%。前11个月天然气产量约220亿立方米，液化石油气产量超300万吨。石化产品产量预计达53万吨，阿特劳州125万吨聚乙烯项目总投资74亿美元。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：能源部长：我们计划将石油加工量提高至4000万吨
+正文：
+今年炼油量将增加一百万吨
+- 在石油炼制领域，国内炼油厂的各项指标预计将在2026年创下历史新高。炼油深度首次从90%提升至92%，达到行业历史最高水平。我们预计炼油总量将达到1920万吨，超出既定目标100万吨。作为对比，20世纪90年代时，炼油总量曾一度降至590万吨。如今，在国家独立35周年之际，这一数字已增长至当年的三倍以上。-能源部长说。
+Фото: Ағыбай Аяпбергенов/Kazinform 阿克肯杰诺夫表示，主要石油产品的产量达到1570万吨。这表明汽油、柴油、航空煤油和沥青的国内产量均有所增长。
+- 我们已将燃料和润滑油储备增加至120万吨。确保国内市场供应充足，使得我们能够向中亚国家出口剩余的AI-92汽油。凝析油炼厂的运行负荷增加了四倍，航空煤油的产量也得到了提升。进口来源多元化以及实现飞机直接加油，有助于将航空煤油价格维持在中亚平均水平以下。-他说。
+部长表示，道路沥青的产量也创下了历史新高。国内炼油厂沥青产量首次突破110万吨，不仅完全满足了道路建设的需求，还有剩余可供出口。
+到2040年，石油炼制规模将达到每年4000万吨
+- 计划到2040年将炼油能力从1850万吨提高到4000万吨。目前，三座现有炼油厂的扩建工程已经启动。此外，一座年产能1000万吨的新炼油厂的初步可行性研究也正在进行中。-阿克肯杰诺夫说。
+Фото: Нұрбибі Теміртасова /Kazinfrom 能源部长指出，已根据“公私合作”原则建立并认证了一家专业研究机构——“炼油与石油化学研究所”。
+- 我们正在系统性地拓展出口运输路线。经由“阿克套—巴库—第比利斯—杰伊汉”线路的运输量预计将比2023年增长50%，达到165万吨。此外，双方已签署协议，将经由哈萨克斯坦领土向中国输送的石油过境量，在2043年前从1000万吨提升至1250万吨。-他说。
+据他介绍，天然气领域的首要任务是实现各地区的天然气化。2026年，天然气基础设施已延伸至另外52个居民点，使12.6万居民能够用上天然气。全国天然气化率的最初目标是64.5%；然而，由于追加了资金，实际结果超过了这一目标，达到了64.8%。此外，还设定了到2035年使全国80%的人口都能用上天然气的目标。自独立以来，已建成超过9.3万公里的天然气管道。
+Фото: Kazinform - 为确保天然气及液化气市场在接入、计量和运营流程方面实现最大程度的透明化，今年在天然气领域出台了23项监管法规。国内市场持续获得了充足的天然气和液化气供应。今年前11个月，全国天然气产量约为220亿立方米，国内消费量近190亿立方米。液化石油气（LPG）年产量超过300万吨；今年，已有194万吨液化石油气被分配至国内市场。此外，为满足高峰时期的需求，另有17万吨燃气被及时调配至各地区，同时还有超过10.5万吨燃气被用于满足石油化工行业的需求。-部长说。
+阿克肯杰诺夫表示，为满足日益增长的消费需求，相关方将继续致力于提高天然气产量及加工量。西普罗尔瓦（West Prorva）油气田已有新设施投入使用，中央沃热克套（Central Oriktau）油气田的投产准备工作也已启动。卡沙甘（Kashagan）和扎瑙津（Zhanaozen）的天然气加工厂正在建设之中。此外，卡沙甘和卡拉恰加纳克（Karachaganak）油气田的大规模新产能建设工作也正在推进。
+石油化工与国际合作
+能源部管辖的另一个重点领域是高附加值产品的国内生产。预计到2026年底，石化产品的产量将达到53万吨。12月，马日利斯（议会下院）一读通过了由该部制定的《石化工业法》草案。
+- 多个重大项目已进入实际实施阶段。在阿特劳州，一座年产125万吨聚乙烯的综合设施的“零周期”（初期建设阶段）已完成——桩基已全部完工。该项目总投资74亿美元。建成投产后，该设施将创造800多个永久性就业岗位，预计对国家国内生产总值（GDP）的贡献率为0.5%。在巴甫洛达尔州，计划于2027年底前投产一座年产10万吨烷基化物的工厂。总体而言，大型油气化工项目的实施将在建设阶段创造超过1.5万个就业岗位，同时还将为相关行业提供约3000个就业机会。-他说。</div>
+<ul>
+<li>2026年炼油总量预计1920万吨，炼油深度提升至92%创历史新高</li>
+<li>计划2040年炼油能力提至4000万吨，新建年产能1000万吨炼油厂</li>
+<li>天然气化率已达64.8%，目标2035年达80%，建成管道超9.3万公里</li>
+<li>前11个月天然气产量约220亿立方米，液化石油气产量超300万吨</li>
+<li>阿特劳州125万吨聚乙烯项目投资74亿美元，预计贡献GDP 0.5%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">炼油扩能及石化项目将增强哈国能源自主与高附加值产品出口能力，巩固其在中亚能源市场地位；对华过境石油增至1250万吨及跨里海线路扩容，深化与中阿合作，提升外交议价空间；天然气化推进改善民生，但需平衡出口与内需。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-18 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
