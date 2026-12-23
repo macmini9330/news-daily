@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月23日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月23日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月22日早9:00至2026年12月23日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 23 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">10</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">11</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(10 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kontrafakt-na-118-mln-tenge-izyali-v-shimkente-90f66138" target="_blank">奇姆肯特查获价值1180万坚戈的假冒商品</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 08:54<span class="source-link"><a href="https://www.inform.kz/ru/kontrafakt-na-118-mln-tenge-izyali-v-shimkente-90f66138" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦奇姆肯特市司法部门通报，当地法院对商标侵权违法者处以总额超680万坚戈罚款，查获假冒商品价值1176万6915坚戈。此前该市查获一个以TAZA品牌分装漂白剂的假冒车间，并在仓库发现非法加贴Ariel、Tide和“МИФ”商标的洗衣粉。相关部门强调，未经许可使用他人商标须承担法律责任，保护知识产权是工作重点之一。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：奇姆肯特查获价值1180万坚戈的假冒商品
+正文：
+据该市司法部门数据，法院对违法者处以总额超过680万坚戈的罚款。被查获产品的价值为1176万6915坚戈。
+——未经权利人许可使用他人商标将承担法律规定的责任。保护知识产权仍是我们工作的方向之一，该部门指出。
+此前在奇姆肯特发现了一个车间，该车间以TAZA品牌分装漂白剂，有假冒迹象。在该市的一个仓库中还发现了非法加贴Ariel、Tide和“МИФ”商标的洗衣粉。</div>
+<ul>
+<li>奇姆肯特查获假冒商品价值1176万坚戈</li>
+<li>法院对侵权者罚款总额超680万坚戈</li>
+<li>查获TAZA漂白剂分装车间及Ariel等假冒洗衣粉</li>
+<li>司法部门强调保护知识产权是工作方向</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次执法行动彰显哈国加强知识产权保护，有助于规范市场秩序、改善营商环境，对吸引外资和推动经济多元化具有积极意义，但短期内可能增加相关行业合规成本。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/dolgi-po-alimentam-dostigli-146-mlrd-tenge-v-shimkente-e42e07b9" target="_blank">奇姆肯特抚养费欠款达14.6亿坚戈</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 07:18<span class="source-link"><a href="https://www.inform.kz/ru/dolgi-po-alimentam-dostigli-146-mlrd-tenge-v-shimkente-e42e07b9" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>奇姆肯特市司法部门数据显示，该市现有14,099起抚养费追索执行案件，其中6,996起欠款超过三个月，占比近半。今年法院作出94项判决：44起因大赦免罚，38人获限制自由及100小时强制劳动，9起和解终止，3人判监。另有367人受行政处罚，含317名债务人和50名雇主。通过14场招聘会帮助308人就业，以保障抚养费履行。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：奇姆肯特市抚养费欠款达14.6亿坚戈
+正文：
+据司法部门数据，目前该市正在执行14,099起抚养费追索执行案件。其中6,996起案件的欠款超过三个月，几乎占所有案件的一半。
+对欠款人采取行政和刑事措施。今年法院已作出94项判决。在44起案件中，债务人因大赦而免于处罚。另有38人被限制自由并判处100小时强制社区劳动。9起案件因双方和解而终止，3名欠款人被判处监禁。
+此外，367人被追究行政责任，其中包括317名债务人和50名雇主。
+——除了追索抚养费欠款外，还关注债务人的就业问题。为此举办了14场招聘会，帮助308名公民就业。这些措施旨在为他们形成稳定的收入来源，以履行抚养义务，——奇姆肯特市司法部门负责人艾努尔·伊萨别科娃表示。
+在哈萨克斯坦是否可以追索往年抚养费——请点击此处阅读。</div>
+<ul>
+<li>奇姆肯特抚养费欠款达14.6亿坚戈，执行案件14,099起</li>
+<li>6,996起欠款超三个月，占全部案件近一半</li>
+<li>今年94项判决：44起大赦免罚，38人限制自由，3人判监</li>
+<li>367人受行政处罚，含317名债务人和50名雇主</li>
+<li>举办14场招聘会，帮助308名债务人就业</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该新闻反映哈国地方司法执行压力大，抚养费欠款问题突出。强化行政刑事措施与就业帮扶并举，有助于缓解社会矛盾，但近半案件长期拖欠显示执行效能仍需提升，对地方治理和家庭稳定构成挑战。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/bolee-600-vladeltsev-oruzhiya-nakazali-v-pavlodarskoy-oblasti-ad13007d" target="_blank">巴甫洛达尔州600多名武器持有者受到处罚</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 06:47<span class="source-link"><a href="https://www.inform.kz/ru/bolee-600-vladeltsev-oruzhiya-nakazali-v-pavlodarskoy-oblasti-ad13007d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>巴甫洛达尔州警察局定期检查民用和公务武器流通，共检查10197名民用武器持有者，626人因违规被追究行政责任。其中176人因未按时登记或重新登记受罚，321人因违反存放条件受罚，常见问题是保险柜固定不牢或警报系统不完好。哈萨克斯坦已对民用武器持有者实施新规。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：巴甫洛达尔州600多名武器持有者受到处罚
+
+正文：
+据该地区警察局数据，对民用和公务武器流通的监管是定期进行的。检查期间，警察查看武器存放地点，并检查其登记和重新登记要求的遵守情况。
+——已检查10197名民用武器持有者，其中626人因各种违规行为被追究行政责任。176人因未遵守武器登记和重新登记期限受到处罚，321名持有者因违反存放条件受到处罚，——巴甫洛达尔州警察局通报称。
+存放规则违规最常见的情况是武器保险柜固定不够牢固或未配备完好的警报系统。
+提醒一下，哈萨克斯坦已对民用武器持有者实施新规。</div>
+<ul>
+<li>巴甫洛达尔州检查10197名武器持有者，626人受行政处罚</li>
+<li>176人因未按时登记或重新登记武器被罚</li>
+<li>321人因违反武器存放条件被罚</li>
+<li>常见违规：保险柜固定不牢或警报系统不完好</li>
+<li>哈萨克斯坦已实施民用武器持有者新规</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次执法体现哈国对民用武器监管趋严，新规落地后地方执法力度加大，有助于提升公共安全，但短期内可能增加持枪者合规成本，对地方治安管理形成压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/16-chelovek-zaderzhali-podelu-operevodah-cherez-chuzhie-bankovskie-scheta-vshimk-ce55f956" target="_blank">奇姆肯特通过他人银行账户转账案拘留16人</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 04:20<span class="source-link"><a href="https://www.inform.kz/ru/16-chelovek-zaderzhali-podelu-operevodah-cherez-chuzhie-bankovskie-scheta-vshimk-ce55f956" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦奇姆肯特市在检察院协调下，打击网络犯罪部门查获一个16人团伙，该团伙长期利用他人名义的银行卡和账户接收、转移资金，为游戏和博彩类互联网平台提供支付技术支持。组织者来自俄罗斯，租用办公室并招募当地居民。警方搜查办公室和八套公寓，缴获309部手机、8台笔记本电脑、11台系统主机和58张SIM卡。调查仍在继续。此前阿拉木图州也破获一起跨境“钱骡”网络案件，涉案资金超36亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：奇姆肯特市查处利用他人银行账户转账案件，16人被拘留
+
+正文：
+在检察院协调下，打击网络犯罪部门工作人员查获了一个16人团伙。据警方消息，该团伙成员长期从事通过以他人名义办理的银行卡和账户接收和转移资金的活动。
+组织者来自俄罗斯联邦，他们在奇姆肯特租用了一间办公室，并招募当地居民参与工作。
+——该团伙的活动涉及为游戏和博彩类互联网平台提供支付操作的技术支持。参与者通过以第三方名义办理的银行账户和银行卡，确保资金的接收、处理和转移，——奇姆肯特市警察局表示。
+在调查过程中，警方对办公室和八套租用公寓进行了搜查。缴获了309部手机、8台笔记本电脑、11台系统主机和58张SIM卡。
+调查仍在继续。
+11月，阿拉木图州结束了一起为在线赌场服务的跨境“钱骡”网络案件的调查。通过第三方银行账户流转的资金超过36亿坚戈。该计划吸引了吉尔吉斯斯坦公民参与，并为他们支付了前往哈萨克斯坦的路费和住宿费。</div>
+<ul>
+<li>奇姆肯特查处16人团伙，利用他人账户转移资金</li>
+<li>组织者来自俄罗斯，租用办公室并招募当地居民</li>
+<li>团伙为游戏和博彩平台提供支付技术支持</li>
+<li>警方缴获309部手机、8台笔记本、11台主机和58张SIM卡</li>
+<li>阿拉木图州另案涉案资金超36亿坚戈，涉及吉尔吉斯斯坦公民</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此案显示哈国正加大打击非法支付和跨境“钱骡”网络力度，有助于遏制博彩资金外流、维护金融秩序，并强化与俄罗斯、吉尔吉斯斯坦在跨境犯罪治理上的协作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/yeguominjingnianjiangru-95a363a8/" target="_blank">制造业增速加快：国民经济今年将如何收官</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 00:44<span class="source-link"><a href="https://cn.inform.kz/news/yeguominjingnianjiangru-95a363a8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年1-11月哈萨克斯坦实际GDP增长4.7%，增速逐季加快。非原材料行业增长5.7%，贡献最大；制造业产量增长9.9%，增速为工业平均两倍多，而采矿业下降2.9%。制造业占GDP比重达12.9%，超过采矿业1.5个百分点，产值30.06万亿坚戈略高于采矿业29.98万亿坚戈。机械制造、化工、金属制品和食品制造分别增长21.2%、27%、35.2%和12.5%。经济多元化战略成效显现，生产链逐步扩张。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 制造业增速加快：国民经济今年将如何收官
+正文:
+制造业为经济增长提供动力
+根据哈萨克斯坦国家统计局的数据，2026年1月至11月期间，哈萨克斯坦实际GDP增长率达到4.7%。经济增长速度也在逐步加快：前九个月的增长率为4.2%，前十个月达到4.5%。
+值得一提的是，哪些行业对这一结果做出了贡献。非原材料行业对国内生产总值（GDP）增长贡献最大。初步估计显示，该行业的增长率达到5.7%。建筑业、交通运输业和贸易业也出现了较高的增长率。然而，从长远发展的角度来看，工业部门内部正在发生的转变尤为重要。
+根据前11个月的统计结果，制造业产量增长了9.9%，这一增速是整个工业部门平均增速的两倍多。与此同时，采矿业同期产量下降了2.9%。
+对于哈萨克斯坦而言，这种平衡至关重要。非原材料行业占比的提升，使得国家即便在矿业部门出现不利趋势时，仍能保持经济增长。这表明其经济发展模式正在发生渐进式转变——旨在降低对原材料的依赖，同时增强制造业的作用。
+经济多元化一直是哈萨克斯坦的首要任务。国家元首哈斯穆-卓玛尔特·托卡耶夫提出的目标——发展国内工业、深化原材料加工、提升哈萨克斯坦企业的竞争力——目前已体现在经济增长速度和国内生产总值（GDP）结构的变化中。
+制造业在经济中的占比正在增长
+制造业增长速度的加快，并非仅限于单一年份的表现。该行业的产值在2022年增长了3.6%，2025年增长了7.1%；而在2026年的前11个月里，这一增速达到了9.9%。
+这种动态也体现在国民经济结构中。根据2026年前九个月的数据，制造业占GDP的比重达到12.9%，比采矿业高出1.5个百分点。
+这两个行业的产值规模已趋于相当。1月至11月期间，制造业企业的产值为30.06万亿坚戈，而采矿业的产值则为29.98万亿坚戈。
+值得注意的是，多个行业的工业增长同时实现。机械制造业产量增长21.2%，化学工业增长27%，金属制品制造业增长35.2%，食品制造业增长12.5%。
+这些行业的发展也会在经济的其他领域产生乘数效应。与单纯增加原材料开采量不同，制造业的扩张能为材料和零部件供应商、运输公司，以及工程和服务型企业创造出更多的市场需求。
+因此，工业增长正成为推动经济其他领域发展的动力因素。
+生产链正在扩张
+2026年的重要成果之一，是国内工业产品种类的日益丰富。哈萨克斯坦正逐步掌握生产链中此前由国外负责的特定环节。</div>
+<ul>
+<li>2026年前11个月GDP增长4.7%，增速逐季加快</li>
+<li>制造业增长9.9%，采矿业下降2.9%，结构转变明显</li>
+<li>制造业占GDP 12.9%，产值30.06万亿坚戈超采矿业</li>
+<li>机械制造增21.2%、化工增27%、金属制品增35.2%</li>
+<li>非原材料行业增长5.7%，经济多元化战略见效</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济结构渐进转型，降低原材料依赖，增强制造业韧性；托卡耶夫工业化目标落地，政治稳定性增强；制造业扩张带动供应链和就业，但需关注矿业下滑对财政的短期压力；矿产格局从单纯开采向深加工延伸，提升附加值。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/nianqian11geyuegongyeshengchang41-a1cc1f01/" target="_blank">今年前11个月哈萨克斯坦工业生产增长4.1%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 23:17<span class="source-link"><a href="https://cn.inform.kz/news/nianqian11geyuegongyeshengchang41-a1cc1f01/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年1-11月哈萨克斯坦工业生产增长4.1%，多数地区实现增长，杰特苏州（27.9%）、突厥斯坦州（23.2%）等增幅领先。植物油产量110万吨（+23.8%），菜籽油增44.6%；牛肉7.52万吨（+10.7%），饲料430万吨（+14.5%）；棉花产量增1.8倍，棉织物增超三倍；钢管空心型材增30.8%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 今年前11个月哈萨克斯坦工业生产增长4.1%
+正文:
+数据显示，2026年1月至11月，全国大部分地区的工业生产均实现增长。其中，杰特苏州（27.9%）、突厥斯坦州（23.2%）、阿拉木图州（22%）、阿拉木图市（19.6%）和江布尔州（17.1%）的增幅最高。
+此外，北哈萨克斯坦地区（12.3%）、阿斯塔纳市（12.8%）、巴甫洛达尔（7.7%）、乌勒套（7.6%）、曼格斯套（4.5%）、克孜勒奥尔达（4.8%）、卡拉干达（4.2%）、阿拜（2.2%）、库斯塔奈（1.8%）和阿克托别 (1.2%)也出现了积极的动态。
+报告期内，多种制成品的产量均有所增长。其中，植物油产量达到110万吨，较2025年1月至11月期间增长23.8%。菜籽油产量增长44.6%，未精炼葵花籽油增长23.9%，精炼葵花籽油增长16.5%。
+食品生产也呈现积极趋势。鲜牛肉和冷藏牛肉产量达到7.52万吨，同比增长10.7%。牲畜饲料产量达到430万吨，同比增长14.5%。
+纺织业也录得增长。棉花产量增长了1.8倍，棉织物产量增长超过三倍。无纺布产量增长了30.6%。
+在其他产品类别中，矿泉水和碳酸水的产量增长了17.1%，预制混凝土结构件增长了11.9%，钢管和空心型材增长了30.8%。</div>
+<ul>
+<li>前11个月工业增长4.1%，杰特苏州增27.9%领跑</li>
+<li>植物油产量110万吨，同比增长23.8%</li>
+<li>牛肉产量7.52万吨增10.7%，饲料430万吨增14.5%</li>
+<li>棉花产量增1.8倍，棉织物增超三倍</li>
+<li>钢管空心型材增30.8%，建材与食品加工齐升</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">工业全面增长强化哈国制造业基础，食品与纺织产能提升有助于进口替代和出口多元化；区域增幅差异显示南部与东部工业化提速，或推动就业与地方财政改善，增强经济韧性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/waiguojiangyaozai-ba40fe8d/" target="_blank">外国电商平台将被要求在哈萨克斯坦设立代表处</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 20:48<span class="source-link"><a href="https://cn.inform.kz/news/waiguojiangyaozai-ba40fe8d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦贸易和一体化部消费者权益保护委员会主席波拉特·塔纳别尔艮诺夫宣布，新法律草案要求外国电子商务平台在哈境内设立代表处，以简化消费者退换货和退款流程。他指出，Kaspi、Halyk、Ozon和Wildberries等主要平台已有完善退换货机制，但消费者使用大型海外电商平台时仍遇困难。新规将便于委员会及地方分支机构直接对接企业，及时处理投诉，加强电商领域消费者权益保护。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 外国电商平台将被要求在哈萨克斯坦设立代表处
+正文:
+哈萨克斯坦贸易和一体化部消费者权益保护委员会主席波拉特·塔纳别尔艮诺夫表示，新法律草案包含一项条款，要求外国电子商务平台在哈萨克斯坦境内设立代表处。这将简化消费者退换货和退款流程。
+据他介绍，Kaspi、Halyk、Ozon 和 Wildberries 等主要电商平台目前已建立完善的退换货机制。然而，消费者在使用大型海外电商平台时可能会遇到一些困难。
+- 根据这项新法律草案，大型外国电商平台将被要求在哈萨克斯坦设立代表处。这将有助于及时处理消费者投诉。在涉及退货、退款或换货的情况下，我们将能够通过委员会及其地方分支机构，直接与这些企业对接，从而为公民提供协助。-塔纳别尔艮诺夫说。
+据他介绍，这些条款已纳入新版法律草案。其主要目的是加强消费者保护，维护电子商务领域消费者的权益。</div>
+<ul>
+<li>新法律草案要求外国电商平台在哈设立代表处</li>
+<li>旨在简化退换货和退款流程，及时处理消费者投诉</li>
+<li>Kaspi、Halyk、Ozon和Wildberries等平台已有完善机制</li>
+<li>消费者使用大型海外电商平台时仍面临困难</li>
+<li>委员会及地方分支机构将直接对接企业提供协助</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该草案将强化哈国对跨境电商的监管，提升消费者保护水平，可能增加外国平台合规成本，影响其市场进入策略；同时有助于规范电商市场秩序，促进本地平台与外国平台公平竞争，对哈国数字经济和消费者权益保护产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/guo81-a34ea019/" target="_blank">哈萨克斯坦国内贸易额达81万亿坚戈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 17:13<span class="source-link"><a href="https://cn.inform.kz/news/guo81-a34ea019/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国内贸易额达81万亿坚戈，批发贸易54.2万亿坚戈（实物量指数106.9%），零售贸易26.3万亿坚戈（指数105%），食品销售额增长25.5%，非食品增长13%。阿拉木图、阿斯塔纳、奇姆肯特、阿特劳和卡拉干达五地贡献71.3%贸易额。贸易占GDP约20%，吸纳近150万就业人员。2026年前11个月贸易固定资产投资1.1万亿坚戈，增长11.2%。2025-2026年680个项目获贷款补贴72亿坚戈，举办超8000场农产品集市。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据哈萨克斯坦贸易和一体化部新闻处消息，按贸易类型划分，批发贸易额达54.2万亿坚戈，实物量指数为106.9%；零售贸易额达26.3万亿坚戈，实物量指数为105%。
+
+其中，食品类商品销售额增长25.5%，非食品类商品销售额增长13%。
+
+阿拉木图市、阿斯塔纳市、奇姆肯特市以及阿特劳州和卡拉干达州为贸易增长作出了突出贡献。今年前11个月，上述五个地区的贸易总额达57.8万亿坚戈，占全国总贸易额的71.3%。
+
+目前，贸易行业占哈萨克斯坦国内生产总值（GDP）的比重约为20%，对经济增长的贡献率仅次于制造业，位居第二。该行业吸纳了近150万名从业人员，相当于每六名就业的哈萨克斯坦人中就有一人从事贸易相关工作。
+
+此外，2026年1月至11月，贸易领域固定资产投资总额达1.1万亿坚戈，较2025年同期增长11.2%。固定资产投资额居前的地区包括阿拉木图市、阿斯塔纳市、奇姆肯特市、突厥斯坦州和卡拉干达州。
+
+自2025年起，贸易和一体化部持续扶持贸易基础设施建设。根据国内贸易主体国家支持计划，政府对用于新建和改造贸易设施的贷款提供部分利率补贴。2025年至2026年间，共有680个项目获得补贴，涉及贷款总额1110亿坚戈，补贴金额达72亿坚戈。企业家将这些资金用于新建和升级农贸市场、推进贸易流程自动化以及补充流动资金。
+
+与此同时，本土农产品生产商的直销渠道也在不断拓宽。2026年，全国共举办超过8000场农产品集市，其中2000多场在“草原之味”（Дала дәмі）统一品牌框架下组织开展。自11月起，各地区还结合传统冬季备肉季（соғым）举办了“Соғым-FEST”肉类集市。这类活动不仅帮助农户绕过中间商直接销售产品，也让民众能够以更实惠的价格买到本土食品。</div>
+<ul>
+<li>国内贸易额81万亿坚戈，批发54.2万亿、零售26.3万亿</li>
+<li>食品销售额增长25.5%，非食品增长13%</li>
+<li>五地区贡献71.3%贸易额，贸易占GDP约20%</li>
+<li>贸易业吸纳近150万人就业，每六名就业者中一人</li>
+<li>2026年前11月贸易投资1.1万亿坚戈，增长11.2%</li>
+<li>680个项目获72亿坚戈贷款补贴，举办超8000场集市</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">贸易占GDP约20%且吸纳近150万就业，稳居经济第二大支柱，有助于稳定就业与消费；五地区集中71.3%贸易额，区域格局仍不均衡；农产品直销与集市补贴强化本土供应链，减少中间环节，对民生和农业经济形成支撑。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/guojiajiguanbuyou159124-2db07a83/" target="_blank">哈萨克斯坦国家机关部门奖项由159项缩减至124项</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 15:48<span class="source-link"><a href="https://cn.inform.kz/news/guojiajiguanbuyou159124-2db07a83/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家机关部门奖项数量从159项缩减至124项，部门奖励制度规范化持续推进。会议听取了文化和信息部长阿尔曼·克雷克巴耶夫关于国家象征宣传推广和规范使用的汇报，并重点讨论了2027年国家象征确立35周年纪念活动筹备工作。副总统卡林强调国家象征的重要性，要求培育尊重国家象征的文化，并就完善国家象征、奖励制度及纹章事务作出指示。此前卡林曾指出“独立高于一切”理念已成为新时代口号之一。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">卡林在会上指出，部门奖励制度的规范化工作正在持续推进。今年，国家机关部门奖项目录得到进一步优化，奖项数量由159项缩减至124项。此外，有关社会性奖项的规范管理工作也在有序开展。
+会议还听取了文化和信息部长阿尔曼·克雷克巴耶夫（Арман Қырықбаев）关于国家象征宣传推广、规范使用等方面工作进展的汇报。
+2027年是哈萨克斯坦共和国国家象征正式确立35周年。会议重点讨论了相关纪念活动的筹备工作。
+卡林强调，国家象征是国家主权与独立、人民团结以及共同历史命运的象征。在此背景下，他特别指出，在全社会培育尊重国家象征的文化具有重要意义。
+会议结束后，副总统就进一步完善国家象征、奖励制度及纹章事务等领域的工作作出一系列指示。
+此前，在纪念哈萨克斯坦独立35周年的“哈萨克斯坦新时代”科学实践会议上，卡林曾指出，国家元首提出的“独立高于一切”这一理念，已成为近年来哈萨克斯坦新的时代口号之一。</div>
+<ul>
+<li>部门奖项由159项缩减至124项，奖励制度规范化持续推进</li>
+<li>文化和信息部长汇报国家象征宣传推广及规范使用进展</li>
+<li>2027年为国家象征确立35周年，重点筹备纪念活动</li>
+<li>副总统强调培育尊重国家象征文化，并作出一系列指示</li>
+<li>“独立高于一切”理念成为哈萨克斯坦新时代口号之一</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">奖项缩减体现行政精简与财政节约导向，强化国家象征管理有助于凝聚社会共识、巩固政权合法性，为2027年纪念活动营造氛围，对政治稳定和社会整合具有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/quanguoye45-jiuyeren940-3b614d89/" target="_blank">全国失业率降至4.5% 就业人口达940万</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 15:10<span class="source-link"><a href="https://cn.inform.kz/news/quanguoye45-jiuyeren940-3b614d89/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦劳动和社会保障部数据显示，全国劳动力人口达980万，同比增加7.03万；失业人口44.56万，同比减少3000人；失业率从2024年4.7%降至今年三季度4.5%。受雇就业人员增至720万，自雇人员降至215万。就业人口53.2%集中在贸易、教育、工业和农业，其中贸易占16.8%。求职者可通过Enbek.kz平台和就业服务中心获得支持。年初制定2026年促进50万余人就业目标。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 全国失业率降至4.5% 就业人口达940万
+正文:
+据哈萨克斯坦劳动和社会保障部消息，全国劳动力人口规模持续扩大。就业人口和正在寻找工作的人员总数较去年同期增加7.03万人，达到980万人。
+与此同时，全国失业人口数量有所减少。截至今年第三季度，失业人口为44.56万人，较2025年同期减少3000人。
+近年来，全国失业率呈持续下降趋势，从2024年的4.7%降至2025年的4.6%，今年第三季度进一步降至4.5%。
+劳动力市场的增长主要得益于受雇就业人员数量的增加。过去一年，全国受雇就业人员增加9.23万人，达到720万人；自雇人员则减少1.9万人，降至215万人。
+受雇就业人员数量的增加也有助于提升劳动者的社会保障水平。通过签订劳动合同，劳动者的养老金缴费和社会保险缴费能够得到更稳定的保障，同时有利于改善劳动安全条件，维护劳动者合法权益。
+从行业分布来看，全国53.2%的就业人口集中在贸易、教育、工业和农业四大领域。
+其中，贸易行业吸纳就业人数最多，占全国就业人口总数的16.8%；其次为教育行业，占13.3%；工业和农业分别占12.6%和10.5%。
+目前，求职人员可通过Enbek.kz电子劳动力交易平台查询适合自己的招聘岗位，也可向居住地所在的就业服务中心寻求帮助，获得就业指导、职业技能培训以及参与各类就业促进计划等方面的支持。
+据了解，哈萨克斯坦年初制定了2026年促进50万余人就业的目标。</div>
+<ul>
+<li>失业率降至4.5%，劳动力人口达980万</li>
+<li>受雇就业增至720万，自雇人员降至215万</li>
+<li>就业人口53.2%集中在贸易、教育、工业和农业</li>
+<li>贸易行业吸纳就业最多，占16.8%</li>
+<li>2026年目标促进50万余人就业</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">就业结构向受雇化转型，有助于扩大社保覆盖、稳定消费与税收，支撑经济温和增长；失业率低位运行利于社会稳定，但自雇减少可能带来非正规就业压力，需关注行业集中度与就业质量。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(11 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/hexinghui-ed004f4d/" target="_blank">哈萨克斯坦总统和俄罗斯总统举行会晤</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 02:23<span class="source-link"><a href="https://cn.inform.kz/news/hexinghui-ed004f4d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫与俄罗斯总统普京在圣彼得堡会晤，总结2026年工作并确定未来优先事项。托卡耶夫强调5月普京国事访问签署多项文件，双方庆祝里海天然气管道项目30周年，哈国GDP达3980亿美元。俄罗斯是哈第二大贸易伙伴和最大投资来源国。托卡耶夫提及迈阿密G20峰会和深圳俄美中峰会《和平宣言》。普京感谢哈方对双边关系的重视，称所有联合项目按计划推进。双方还就地区和国际热点交换意见。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦总统和俄罗斯总统举行会晤
+正文:
+会谈中，两国元首总结了2026年共同开展的工作，并确定了未来一段时间的优先事项。
+托卡耶夫指出，今年在最高级别达成的重要协议为加强哈萨克斯坦和俄罗斯之间的战略伙伴关系和联盟奠定了坚实的基础。
+- 首先，我想重点提及您五月份对我国的国事访问。此次访问非常成功，双方签署了多项重要文件。目前，两国政府正在努力全面落实这些文件。此外，我们还庆祝了里海天然气管道项目成立30周年。俄罗斯联邦政府首脑出席了在阿斯塔纳举行的隆重会议。我认为这也是互利合作的典范。目前，该管道项目是全球同类项目中规模最大的项目之一。今年对哈萨克斯坦来说是硕果累累的一年。在我看来，俄罗斯联邦也圆满完成了这一年。哈萨克斯坦今年的国内生产总值达到了3980亿美元。这不仅在我们所在的中亚地区，而且在世界范围内都是一个相当高的数字。俄罗斯经济也表明，尽管面临特殊情况，但其发展势头依然良好。-他说。
+Фото: Ақорда 托卡耶夫表示，与俄罗斯联邦的密切合作在一定程度上对哈萨克斯坦经济增长产生了积极影响。
+- 俄罗斯是哈萨克斯坦第二大贸易和经济伙伴，多年来，可以说俄罗斯在吸引的投资额方面一直稳居领先地位。我们两国关系高度重视，并且始终如一。我们是真正的战略伙伴，我相信这一政策将继续下去。-国家元首说道。
+哈萨克斯坦总统谈及他近期参加了在迈阿密举行的二十国集团峰会。他表示，许多国家和国际组织领导人都对弗拉基米尔·普京怀有敬意，认为他是一个大国的领导人，没有他的参与，当今世界的任何国际难题都无法得到解决。
+托卡耶夫认为，近期在深圳举行的俄、美、中三国领导人峰会便是这一点的明证。峰会期间签署的《和平宣言》，是对当前动荡全球局势做出的最恰当评价。
+Фото: Ақорда 弗拉基米尔·普京特别指出了联合项目的实施进展，并强调了双边合作的巨大潜力。
+- 双边关系在各个方向上都发展顺利。我谨代表我本人、总统办公厅以及俄罗斯联邦政府的同事们，感谢您对发展国家间联系所给予的特别关怀。我们对此高度评价，并对所取得的成果感到满意。正如我刚才所说，所有领域都在取得进展。年初制定的计划正在得到全面落实。没有任何一个项目或任何一项联合工作，因实施过程中出现问题或工期延误而需要紧急干预。因此，我对您专程来到圣彼得堡表示感谢。-俄罗斯总统说道。
+此外，双方还就地区和国际议程上的热点问题交换了意见。
+Фото: Акорда</div>
+<ul>
+<li>托卡耶夫与普京总结2026年合作，确定未来优先事项</li>
+<li>哈国GDP达3980亿美元，俄罗斯为第二大贸易伙伴和最大投资来源国</li>
+<li>里海天然气管道项目庆祝30周年，为全球同类最大项目之一</li>
+<li>托卡耶夫提及深圳俄美中峰会《和平宣言》评价全球局势</li>
+<li>普京称所有联合项目按计划推进，无延误需紧急干预</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">会晤巩固哈俄战略伙伴关系，强化俄罗斯作为哈最大投资来源国地位，利好哈经济增长。里海管道30周年凸显能源合作韧性。托卡耶夫借G20和俄美中峰会表态提升哈国际能见度，平衡多边外交。矿产与能源格局中，哈继续依托俄通道，但多元外交信号值得关注。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/putin-otmetil-uspeshnuyu-realizatsiyu-sovmestnih-proektov-kazahstana-i-rossii-bda691a2" target="_blank">普京指出哈萨克斯坦与俄罗斯联合项目成功实施</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 02:23<span class="source-link"><a href="https://www.inform.kz/ru/putin-otmetil-uspeshnuyu-realizatsiyu-sovmestnih-proektov-kazahstana-i-rossii-bda691a2" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>俄罗斯总统普京积极评价哈俄联合项目落实情况，称双边关系几乎所有方向都发展顺利，年初规划的计划基本全部执行，未发现需要立即干预的拖延项目。普京感谢哈方领导人对俄哈关系的亲自关注。双方还就区域和国际议程交换意见。哈萨克斯坦总统强调，今年最高级别达成的协议为加强两国战略伙伴关系和同盟关系奠定坚实基础。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：普京指出哈萨克斯坦与俄罗斯联合项目成功落实
+
+正文：
+弗拉基米尔·普京积极评价联合项目的落实情况，并指出双边合作潜力巨大。
+
+“至于双边关系，它们几乎在所有方向上都发展顺利。我想以我个人的名义，并以俄罗斯联邦总统办公厅和政府同事的名义，感谢您对发展俄哈关系的亲自关注。这种关注弥足珍贵，并带来了良好成果。正如我所说，我们正在所有方向上推进，并且实质上正在执行年初所规划的所有计划。我几乎不知道有任何一个项目、任何一个合作方向，存在因某事未执行或执行拖延而需要立即干预的问题。因此，我想感谢您的来访以及这一共同工作，”弗拉基米尔·普京强调。
+
+双方还就区域和国际议程的紧迫问题交换了意见。
+
+会谈中，我国总统强调，今年在最高级别达成的各项重要协议，为进一步加强哈萨克斯坦与俄罗斯的战略伙伴关系和同盟关系奠定了坚实基础。</div>
+<ul>
+<li>普京积极评价哈俄联合项目落实，称所有方向进展顺利</li>
+<li>普京表示年初规划计划基本全部执行，无拖延项目</li>
+<li>普京感谢哈方领导人对俄哈关系的亲自关注</li>
+<li>双方就区域和国际议程紧迫问题交换意见</li>
+<li>哈总统称今年最高级别协议奠定战略伙伴关系基础</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此表态巩固哈俄战略伙伴与同盟关系，有利于双边经贸与能源矿产合作项目推进，强化哈在欧亚经济联盟框架内与俄协调，但亦可能加深哈对俄经济依赖，影响其多元外交平衡。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/tokaev-nazval-rossiyu-odnim-iz-klyuchevih-partnerov-kazahstana-b9c5205a" target="_blank">托卡耶夫称俄罗斯是哈萨克斯坦关键伙伴之一</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/23 02:21<span class="source-link"><a href="https://www.inform.kz/ru/tokaev-nazval-rossiyu-odnim-iz-klyuchevih-partnerov-kazahstana-b9c5205a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在与俄罗斯领导人会谈中称俄罗斯为哈关键伙伴，总结年度合作并规划未来。他指出今年5月俄总统国事访问成功，签署重要文件；双方庆祝里海管道财团成立30周年，称其为全球行业最成功项目。哈今年GDP达3980亿美元，为地区最高。俄罗斯是哈第二大经贸伙伴和最大投资来源国。托卡耶夫还提及G20峰会，称多国领导人尊重普京。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫称俄罗斯是哈萨克斯坦的关键伙伴之一
+
+正文：
+两国元首在会谈中总结了即将过去一年的共同工作成果，并确定了下一阶段的优先方向。
+我国总统强调，今年在最高级别达成的各项重要协议，为进一步加强哈萨克斯坦与俄罗斯的战略伙伴关系和同盟关系奠定了坚实基础。
+——首先我想指出您今年5月的国事访问。访问非常成功，签署了重要文件，目前我们两国政府正在努力全面执行这些文件。此外，我们庆祝了里海管道财团成立30周年。我认为这也是互利合作的一个非常好的范例。也许，目前这个管道财团作为一个大型项目，在全球范围内是其行业中最成功的项目。这一年对哈萨克斯坦来说是成功的，据我理解，对俄罗斯联邦也是如此。哈萨克斯坦将以3980亿美元的国内生产总值结束这一年。这不仅是我们所在的中亚地区，而且在更广泛的范围内都是最高的指标。俄罗斯经济在特殊条件下表现出非常好的状态，——我国元首表示。
+卡西姆-若马尔特·托卡耶夫指出，哈萨克斯坦的经济增长在很大程度上得益于与俄罗斯联邦的成功合作。
+——事实上，俄罗斯是哈萨克斯坦的第二大经贸伙伴，而从这些年来吸引投资的规模来看，可以确信地说，俄罗斯是对我国经济投资方向的领先者。我们两国之间关系的性质值得最高评价，并且没有发生任何变化。我们确实是战略伙伴，我认为这一政策将继续下去，——国家元首说。
+哈萨克斯坦总统谈到了他最近参加在迈阿密举行的G20峰会，并指出许多国家和国际组织的领导人真诚地尊重弗拉基米尔·普京作为大国的领导人，在现代世界没有这个大国，任何国际问题都无法解决。</div>
+<ul>
+<li>托卡耶夫称俄罗斯为哈关键战略伙伴和同盟</li>
+<li>今年5月俄总统国事访问成功，签署重要文件</li>
+<li>里海管道财团成立30周年，为全球行业最成功项目</li>
+<li>哈GDP达3980亿美元，创地区最高纪录</li>
+<li>俄是哈第二大经贸伙伴和最大投资来源国</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此表态巩固哈俄战略同盟，强化经济与投资依赖，里海管道合作保障能源出口。哈在平衡外交中明确对俄优先，可能影响其与西方关系及矿产开发合作格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zhongguo-zhongyingyongzuozhongxinzai-0b828819/" target="_blank">中国-中亚北斗应用合作中心在阿拉木图揭牌</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 01:22<span class="source-link"><a href="https://cn.inform.kz/news/zhongguo-zhongyingyongzuozhongxinzai-0b828819/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>中国-中亚北斗应用合作中心在阿拉木图揭牌，哈萨克斯坦外交部无所任大使、驻阿拉木图代表处主任阿布德拉舍夫出席。国家大地测量与空间信息中心与中国时空信息集团有限公司签署合作协议，共同建立枢纽。阿布德拉舍夫表示，该中心是加强哈中战略伙伴关系、发展数字技术和拓展区域合作的重要一步，将促进经验交流、人才培养，并推动北斗导航在交通、物流、农业等领域的应用。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 中国-中亚北斗应用合作中心在阿拉木图揭牌
+正文:
+哈萨克斯坦外交部无所任大使、外交部驻阿拉木图代表处主任贾尼别克·阿布德拉舍夫出席了揭牌仪式。
+在此次活动框架内，国家大地测量与空间信息中心（National Center for Geodesy and Spatial Information, RSE）与中国时空信息集团有限公司（China Space-Time Information Co., Ltd., CSTI）签署了一项合作协议，旨在共同建立一个枢纽。
+图片：哈萨克斯坦共和国外交部驻阿拉木图市代表处
+阿布德拉舍夫在揭幕仪式上指出，该中心的成立是加强哈萨克斯坦与中国战略伙伴关系、发展数字技术以及拓展区域合作的重要一步。
+他同时还表示，该新平台将促进经验交流、专业人才培养，并推动“北斗”导航解决方案在交通、物流、农业等多个经济领域的应用。
+图片：哈萨克斯坦共和国外交部驻阿拉木图市代表处
+图片：哈萨克斯坦共和国外交部驻阿拉木图市代表处</div>
+<ul>
+<li>中国-中亚北斗应用合作中心在阿拉木图正式揭牌</li>
+<li>哈外交部代表阿布德拉舍夫出席揭牌仪式</li>
+<li>哈国家大地测量与空间信息中心与中方签署合作协议</li>
+<li>中心将推动北斗在交通、物流、农业等领域应用</li>
+<li>合作旨在加强哈中战略伙伴关系与数字技术发展</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该中心将深化哈中数字技术合作，提升哈国导航应用能力，促进交通物流农业现代化，并增强哈在中亚区域合作中的枢纽地位，对哈经济多元化和外交平衡有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zaijinggaolishihuidahuifa-5e1155e7/" target="_blank">托卡耶夫总统在欧亚经济最高理事会扩大会议发表讲话</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 00:21<span class="source-link"><a href="https://cn.inform.kz/news/zaijinggaolishihuidahuifa-5e1155e7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统在欧亚经济最高理事会扩大会议上讲话，指出全球经济结构变革下欧亚经济联盟作用凸显。联盟成员国间贸易额已翻倍，今年有望突破1000亿美元；哈萨克斯坦与联盟伙伴前十个月贸易额增长7%至约270亿美元。哈方担任轮值主席国期间推动人工智能、交通物流、数字化等五项重点工作，通过人工智能联合声明、电子商务协议，启用导航封条完成超25万批次运输，消除71项壁垒中的69项，并拓展与蒙古、阿联酋等对外经贸关系。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫总统在欧亚经济最高理事会扩大会议发表讲话
+正文:
+- 即将过去的一年表明，全球经济正在经历根本性的结构变革。在地缘政治紧张局势下，保护主义日益加剧，国际生产与物流链的布局也在发生调整。人工智能及各项新技术的迅猛发展，正对全球竞争产生愈发深远的影响。在这一复杂的时期，各类经济联盟发挥重要作用是顺理成章的。这些合作框架使各国能够维护并发展既有的经济联系，共同应对外部挑战，并为商业活动创造有利条件。欧亚经济联盟已在国际经济关系体系中占据了重要地位，发展成为一个备受尊重且广受欢迎的互利合作平台。如今，欧亚经济联盟不仅是一个具有经济吸引力的枢纽，无疑也是成员国实现稳定与繁荣的保障。-托卡耶夫说。
+托卡耶夫总统表示，哈萨克斯坦与欧亚经济联盟成员国之间的外贸总额增长了7%。
+Фото: Ақорда 国家元首指出，欧亚经济联盟成员国拥有行之有效的机制，能够借此加强经贸联系，并找到对各方均互利共赢的解决方案。
+- 自欧亚经济联盟成立以来，成员国间的贸易额已增长至原来的两倍多。我们希望今年贸易额能突破1000亿美元大关。值得注意的是，尽管地缘政治局势复杂，我们的经济增长前景依然向好。哈萨克斯坦与其他成员国之间的对外贸易额也呈现出稳步增长态势。今年前十个月，哈萨克斯坦与欧亚经济联盟伙伴的贸易额增长了7%，达到约270亿美元。作为欧亚一体化进程的先行者，哈萨克斯坦始终致力于加强该联盟的建设，使其成为一个能够促进成员国可持续发展的有效经济联合体。-他说。
+哈萨克斯坦总统表示，在欧亚经济联盟框架内签署关于货物电子商务的协议，是数字经济发展进程中的重要一步。
+托卡耶夫回顾道，一年前哈萨克斯坦担任欧亚经济委员会轮值主席国期间他提出了五项重点工作。这些举措包括：发展人工智能，加强交通与物流联系，推动制造业和农工产业的数字化，在国内市场构建无障碍环境，以及拓展对外经济关系。
+- 得益于各成员国的建设性参与以及欧亚经济委员会的系统性工作，我们在上述各个领域都取得了显著成就。在诸多成果中，我想特别指出我们在数字化和人工智能领域所制定的解决方案。5月在阿斯塔纳举行的欧亚经济论坛上，我们通过了《关于负责任地发展人工智能的联合声明》&amp;mdash;&amp;mdash;这是一项由哈萨克斯坦提出的倡议。该倡议对于当前这一领域的发展具有高度现实意义。通过这一举措，我们明确了应用先进技术的核心路径，确保其能够服务于我们经济联盟的利益。此外，近期还通过了一项关于审查和实施数字化倡议及项目的新程序，这将进一步充实我们在该领域合作的务实内涵。欧亚经济联盟内部电子商务协议的签署，标志着我们在发展数字经济方面迈出了重要一步。通过引入统一规则，我们旨在帮助中小企业更顺畅地进入联盟各成员国市场，同时进一步加强对消费者的保护。-他说。
+Фото: Ақорда 国家元首指出，在担任主席国期间，哈萨克斯坦特别强调了要提升欧亚经济联盟内部市场的效率。此外，他还强调了交通与物流领域所取得的成就。具体来说，有关在欧亚经济联盟成员国境内统一车辆参数的各项协议，以及涉及第三方的统一海关过境制度，均已正式生效。在这些协议的框架下，启用了导航封条。截至今年11月中旬，已累计完成超过25万批次的货物运输。
+此外，哈萨克斯坦总统指出，工业合作的机遇已经扩大。
+- 联合工业项目的支持机制已显着完善，规范欧亚技术平台活动的法规已获得批准。 6月，签署了欧亚经济联盟协定议定书，该议定书为农工业部门的合作项目提供财政援助，费用由本组织预算承担。 12月，两国政府批准了此类项目的选择和融资规则。由此，为农业联合行动提供财政支持奠定了法律基础。-他说。
+托卡耶夫表示，自该组织成立以来，已确定存在71项阻碍相互贸易的壁垒。
+- 迄今为止，其中69项障碍已得到消除。令人欣慰的是，欧亚经济联盟市场内部的障碍往往能够通过调解程序得到解决。今年，我们通过这种方式减少了在税收政策、公共采购和海关监管方面不必要的障碍。委员会必须保持这一工作节奏。此外，相关决策已经出台，旨在维护公平竞争并加强监管，以确保产品符合既定要求。-总统说。
+Фото: Акорда 国家元首强调，欧亚经济联盟对外经济关系地理范围的扩大，是另一项重要成就。
+- 与蒙古和阿拉伯联合酋长国的贸易协定已经生效。与印度和埃及的相关工作正在积极推进。此外，已决定与突尼斯启动相关谈判。这些新协定为我们的出口商提供了新的机遇。同时，这也表明外国合作伙伴与本组织开展合作的兴趣日益浓厚。-他说。
+托卡耶夫表示，需要开展系统性的联合努力，以巩固欧亚经济联盟作为欧亚大陆重要交通枢纽的地位。此外，哈萨克斯坦总统就未来一段时间提出了若干紧迫任务。他表示，开发欧亚经济联盟的物流潜力是优先合作领域之一。</div>
+<ul>
+<li>欧亚经济联盟成员国间贸易额翻倍，今年有望突破1000亿美元</li>
+<li>哈萨克斯坦与联盟伙伴前十个月贸易额增长7%至约270亿美元</li>
+<li>哈担任主席国推动人工智能、数字化等五项重点工作取得成果</li>
+<li>联盟消除71项贸易壁垒中的69项，启用导航封条完成超25万批次运输</li>
+<li>联盟拓展对外经贸，与蒙古、阿联酋协定生效，推进与印度、埃及谈判</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，贸易增长与壁垒消除强化哈国在联盟内的枢纽地位，助力出口多元化；外交上，哈国通过倡议人工智能声明和拓展对外协定提升区域话语权；矿产与物流格局上，交通物流合作及导航封条应用增强欧亚过境潜力，为哈国资源出口提供更稳定通道。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/guojiachujinggaolishihuixiaohui-3c0a10c1/" target="_blank">国家元首出席欧亚经济最高理事会小范围会谈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 21:40<span class="source-link"><a href="https://cn.inform.kz/news/guojiachujinggaolishihuixiaohui-3c0a10c1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫出席欧亚经济最高理事会小范围会谈，感谢普京的热情款待。托卡耶夫总结哈担任欧亚经济联盟主席国期间的工作，指出各成员国共同努力为多边合作注入新动力，提升了组织效能。他强调重点落实《欧亚经济联盟条约》和《关于进一步发展至2030年经济进程宣言》，推进数字化、人工智能及工业、农业、交通领域举措，启动联合项目和减少海关过境机制，关注消除贸易壁垒，预计今年双边贸易增长10%。欧亚经济联盟外部经济版图不断扩大，新贸易协定加强与第三方关系。普京、帕希尼扬、卢卡申科、贾帕罗夫及萨金塔耶夫出席会谈。各方回顾过去一年工作，听取国际合作报告，明确未来一体化战略方向，讨论紧迫议题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首出席欧亚经济最高理事会小范围会谈
+
+正文：
+讲话中，托卡耶夫向与会者致以问候，并感谢弗拉基米尔·普京的热情款待，以及为举办此次重要活动所做的高水平筹备工作。
+
+国家元首指出，在哈萨克斯坦担任主席国期间，各成员国的共同努力为多边合作注入了新动力，增强了该组织的潜能，提升了其效能，并使各方对这一一体化组织各项活动的需求日益增长。
+
+- 重点落实《欧亚经济联盟条约》和《关于进一步发展至2030年经济进程宣言》等战略文件规定的目标和目标。持续推进数字化、人工智能以及工业、农业和交通领域的举措。支持联合项目和减少海关过境的机制已经启动。特别关注消除贸易壁垒。今年，双边贸易水平预计将增长10%。欧亚经济联盟的外部经济版图不断扩大。新的贸易协定加强了本组织与第三方的关系。-托卡耶夫说。
+
+Фото: Ақорда 托卡耶夫总统表示，作为欧亚经济联盟的主席国，哈萨克斯坦完成了自身设定的各项任务，并为推进既定优先事项付出了巨大努力。在此过程中，它为该组织的进一步发展作出了重要贡献。
+
+在此方面，总统向各成员国表示感谢，感谢它们在哈萨克斯坦担任主席国期间，为落实各项倡议所给予的支持与积极参与。
+
+Фото: Акорда Фото: Акорда Фото: Акорда 哈萨克斯坦总统托卡耶夫、俄罗斯总统普京、亚美尼亚总理帕希尼扬、白俄罗斯总统卢卡申科、吉尔吉斯斯坦总统萨德尔·贾帕罗夫以及欧亚经济委员会理事会主席巴赫特詹·萨金塔耶夫出席了小范围会谈。
+
+会谈期间，各方回顾了欧亚经济联盟过去一年的工作情况，听取了关于该组织国际合作发展情况的报告，并明确了未来进一步推进一体化的战略方向。
+
+此外，与会者还讨论了经济联盟议程上的紧迫议题。</div>
+<ul>
+<li>托卡耶夫出席欧亚经济最高理事会小范围会谈，感谢普京款待</li>
+<li>哈担任欧亚经济联盟主席国期间，多边合作获新动力，组织效能提升</li>
+<li>重点落实《欧亚经济联盟条约》和2030年经济进程宣言</li>
+<li>推进数字化、人工智能及工业、农业、交通领域举措，消除贸易壁垒</li>
+<li>预计今年双边贸易增长10%，外部经济版图扩大，新贸易协定加强第三方关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次会议巩固了哈萨克斯坦在欧亚经济联盟中的主席国角色，推动一体化进程和贸易便利化，预计双边贸易增长10%将促进哈国经济增长。同时，哈方通过多边平台平衡与俄罗斯等成员国关系，扩大外部经济版图，增强外交影响力，并有助于吸引数字化和工业领域投资，优化矿产等资源贸易格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/wenzhongxin-9db719be/" target="_blank">穆合塔尔·特列吾别尔德参访北京哈萨克斯坦文化中心</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 19:56<span class="source-link"><a href="https://cn.inform.kz/news/wenzhongxin-9db719be/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外交部官员穆合塔尔·特列吾别尔德参访北京哈萨克斯坦文化中心。该中心由总统托卡耶夫于2025年9月2日揭幕，是哈国海外首个官方文化中心，定期举办展览、音乐会、电影放映、圆桌会议及大师班，并设哈萨克语课程、冬不拉教学和图书馆，旨在向中国公众介绍哈国历史文化遗产，推广哈萨克语言与民族传统，促进两国人文交流。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 穆合塔尔·特列吾别尔德参访北京哈萨克斯坦文化中心
+正文:
+该中心由国家元首哈斯穆-卓玛尔特·托卡耶夫于2025年9月2日揭幕，现已成为向中国公众介绍哈萨克斯坦丰富历史文化遗产、推广哈萨克语言及民族艺术与传统，并促进两国间文化与人文联系的重要平台。
+北京哈萨克斯坦文化中心定期举办各类主题展览、音乐会、电影放映、创意交流会、圆桌会议以及大师班。
+图片：外交部 这里特别注重推广哈萨克语及民族传统。馆内设有语言课程和冬不拉演奏教学，并配有一座图书馆，馆藏涵盖哈萨克语文学作品以及各类有关哈萨克斯坦的书籍。
+据悉，位于北京的这一中心是哈萨克斯坦在海外设立的首个官方文化中心。
+图片：外交部</div>
+<ul>
+<li>特列吾别尔德参访北京哈萨克斯坦文化中心</li>
+<li>中心于2025年9月2日由托卡耶夫总统揭幕</li>
+<li>系哈萨克斯坦海外首个官方文化中心</li>
+<li>定期举办展览、音乐会、电影放映及大师班</li>
+<li>设哈萨克语课程、冬不拉教学和图书馆</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该中心强化哈中人文纽带，提升哈国在华文化软实力，为双边关系注入民意基础；同时以文化推广带动语言与艺术传播，服务哈国外交多元化布局，对经贸与矿产合作亦具间接促进作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/shikaiguobuying-d9975100/" target="_blank">哈萨克斯坦何时开通直飞美国航班？交通部回应</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 18:44<span class="source-link"><a href="https://cn.inform.kz/news/shikaiguobuying-d9975100/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦交通部副部长拉斯塔耶夫表示，应国家元首指示，哈方正推进开通直飞美国航线。美国要求外国航企获得CAT-1安全评级方可执飞，FAA审计小组9月已访哈，最终结果预计明年2月初公布。阿斯塔纳航空已获纽约机场起降时刻。因波音787交付推迟至明年第一季度末，直飞航班计划于2027年底前开通。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦何时开通直飞美国航班？交通部回应
+正文:
+“国家元首已下达指示，要求开通直飞美国的航线，这是一个非常重要的方向。目前相关工作正在推进中，涉及多个环节。就安全、监管与监督问题而言，美国是少数要求外国航企通过专门认证并获得一类（CAT-1）安全评定许可后，方能执飞其领土的国家之一。CAT-1评级允许航空公司飞往美国，而CAT-2评级则会受到一定限制。”拉斯塔耶夫说。
+据他介绍，今年9月，美国联邦航空管理局（FAA）审计小组曾到访哈萨克斯坦并开展审查工作，目前最终报告的编制工作仍在继续。
+“我们与美方保持着密切沟通。12月初，我们与FAA的一位副局长以及美国交通部代表举行了会晤。对方表示，由于涉及多个国家的工作量较大，且FAA目前正处于改革阶段，最终会议及审计结果的公布计划安排在明年2月初。这都是围绕监管问题所开展的工作。”副部长表示。
+在航线筹备方面，阿斯塔纳航空（Air Astana）已获得纽约机场的相关起降时刻（slot），并达成了协议。
+“至于波音787‘梦想客机’（Boeing 787 Dreamliner）的交付时间，原计划于今年9月和12月交付。但波音公司面临生产和物流方面的难题，目前供应链仍存在一定困难。根据我们从波音公司获得的最新信息，首架飞机的交付时间现已调整至明年第一季度末。综合考虑上述所有因素，我们计划在2027年底前开通直飞美国的航班。”塔勒哈特·拉斯塔耶夫补充道。</div>
+<ul>
+<li>国家元首指示开通直飞美国航线，相关工作推进中</li>
+<li>美国要求CAT-1安全评级，FAA审计结果明年2月初公布</li>
+<li>阿斯塔纳航空已获纽约机场起降时刻并达成协议</li>
+<li>波音787交付推迟至明年第一季度末</li>
+<li>直飞美国航班计划于2027年底前开通</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">直飞美国将提升哈国国际航空连通性与外交地位，促进对美经贸和人员往来；但依赖FAA评级和波音交付，时间表存在不确定性，短期内对矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/bujiangzhongjian-3e688b3a/" target="_blank">哈萨克斯坦交通部：“特朗普路线”将加速“中间走廊”货运交付</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 16:12<span class="source-link"><a href="https://cn.inform.kz/news/bujiangzhongjian-3e688b3a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦交通部副部长塔勒哈特·拉斯塔耶夫表示，G20峰会期间签署的多边宣言是推动“中间走廊”发展的重要一步，对提升走廊通行能力、缩短货运时间及增强竞争力意义重大。哈国同时推进航空基础设施现代化，包括组建国家货运航空公司、扩建航站楼及提升机场吞吐能力，阿拉木图和阿斯塔纳正实施大型航空枢纽项目。此前，托卡耶夫总统在迈阿密G20峰会期间出席了“特朗普国际和平与繁荣路线”（TRIPP）联合宣言签署仪式，该路线计划于2027年开通。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦交通部：“特朗普路线”将加速“中间走廊”货运交付
+
+拉斯塔耶夫指出，在二十国集团（G20）峰会期间签署的多边宣言，是推动该方向发展的重要一步。
+
+“这确实是‘中间走廊’极其关键的一段。对于哈萨克斯坦而言，它对进一步提升该走廊的通行能力、缩短货物运输时间并增强其竞争力具有重大意义。”塔勒哈特·拉斯塔耶夫表示。
+
+在发展国际运输走廊的同时，哈萨克斯坦正重点推进航空基础设施的现代化升级。面对客货运输量持续增长的趋势，相关部门正在推进组建国家货运航空公司、扩建航站楼及提升机场吞吐能力等工作。
+
+“目前阿拉木图正在实施一个大型项目，同时阿斯塔纳也确立了建设大型航空枢纽（巨型枢纽）的任务，相关工作正全面推进。”副部长介绍道。
+
+塔勒哈特·拉斯塔耶夫强调，当前的核心任务是确保国内基础设施做好应对过境、出口及进口货运量增长的准备，实现货物高效处理，并全面提升物流服务质量。他表示，上述所有举措均旨在落实国家元首关于巩固哈萨克斯坦作为欧亚地区领先交通物流中心地位的指示。
+
+此前，在迈阿密举行的G20峰会期间，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫出席了关于发展“特朗普国际和平与繁荣路线”（TRIPP）交通项目的联合宣言签署仪式。美国总统唐纳德·特朗普曾表示，该路线计划于2027年正式开通。</div>
+<ul>
+<li>G20峰会多边宣言推动“中间走廊”发展，提升通行能力与竞争力</li>
+<li>哈国重点推进航空基础设施现代化，组建国家货运航空公司</li>
+<li>阿拉木图和阿斯塔纳正实施大型航空枢纽项目</li>
+<li>托卡耶夫出席TRIPP联合宣言签署仪式，路线计划2027年开通</li>
+<li>核心任务是确保基础设施应对货运量增长，巩固欧亚交通物流中心地位</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">TRIPP与“中间走廊”对接将强化哈国过境运输枢纽地位，促进欧亚货运分流，带动物流经济；同时深化与美合作，平衡中俄影响，但需关注地缘博弈风险及对矿产运输通道的潜在重塑。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/chu92wai1300-b8f858d9/" target="_blank">麻籽出口增92%！哈萨克斯坦外贸额破1300亿美元</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 15:31<span class="source-link"><a href="https://cn.inform.kz/news/chu92wai1300-b8f858d9/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外贸总额突破1300亿美元，出口765亿美元，进口543亿美元，贸易顺差扩大至222亿美元。出口增量约86%由出口拉动，主要得益于石油、铜、铀、白银等价格上涨。原油出口占比从51.1%降至49.2%，高附加值产品出口稳步增长。农工产品表现亮眼：小麦增24.4%至16亿美元，葵花籽油增54.8%至8.237亿美元，亚麻籽增92%至4.971亿美元。中国、俄罗斯、意大利为前三大贸易伙伴，合计占外贸总额52.2%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：麻籽出口增92%！哈萨克斯坦外贸额破1300亿美元
+
+正文：据哈萨克斯坦贸易和一体化部新闻处消息，全国出口总额达到765亿美元，进口额为543亿美元。受此推动，贸易顺差由上年同期的126亿美元扩大至222亿美元。
+
+数据显示，对外贸易总额增量的约86%由出口拉动。出口收入的增加主要得益于石油、铜、铀、白银等商品价格的上涨。与此同时，原油在总出口中的占比从51.1%下降至49.2%。
+
+高附加值产品出口也在稳步增长，主要包括冶金产品以及农产品深加工制品。
+
+其中，农工产品出口表现尤为亮眼：
+小麦：增长24.4%，达16亿美元；
+葵花籽油：增长54.8%，达8.237亿美元；
+饲料：增长49.3%，达7.418亿美元；
+小麦粉：增长32.8%，达5.313亿美元；
+亚麻籽：增长92%，达4.971亿美元。
+
+今年前10个月，葵花籽油成功跻身哈萨克斯坦十大出口商品之列。累计对海外出口葵花籽油82.37万吨，较上年同期增长40%。此外，哈萨克斯坦还出口了近700万吨小麦、180万吨面粉以及320万吨饲料。
+
+在贸易伙伴方面，中国、俄罗斯和意大利继续位居哈萨克斯坦主要贸易伙伴前列。报告期内，哈萨克斯坦与中国的贸易额为306亿美元，与俄罗斯为235亿美元，与意大利为142亿美元。上述三国合计占哈萨克斯坦对外贸易总额的52.2%。
+
+此外，土耳其、法国、荷兰和乌兹别克斯坦也是哈萨克斯坦的重要贸易伙伴。</div>
+<ul>
+<li>外贸总额破1300亿美元，顺差扩大至222亿美元</li>
+<li>出口增量86%由出口拉动，原油占比降至49.2%</li>
+<li>农工产品出口亮眼，亚麻籽增92%、葵花籽油增54.8%</li>
+<li>中俄意三大贸易伙伴合计占外贸总额52.2%</li>
+<li>高附加值产品出口稳步增长，结构持续优化</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">外贸顺差扩大增强哈国财政与外汇储备，出口结构多元化降低对原油依赖，农工产品增长利好农业经济。中俄意主导贸易格局，哈国对华贸易依存度较高，外交上需平衡多边关系。铀、铜等矿产出口仍受价格波动影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">11</span> <a href="https://cn.inform.kz/news/2028nianqizhongsandanianxingnenglijiang1-63c22f5c/" target="_blank">哈铁：2028年起哈中边境三大铁路口岸年通行能力将达1亿吨</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 14:55<span class="source-link"><a href="https://cn.inform.kz/news/2028nianqizhongsandanianxingnenglijiang1-63c22f5c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家铁路公司今年货运指标全面增长，过境货运量增15.8%至3820万吨。五大走廊中四条增长，跨里海走廊增80%达110万吨。哈中边境口岸存在瓶颈，多斯特克站日通行60对列车而阿拉山口仅24对。哈方正推进多斯特克—阿拉山口复线及巴克特—塔城新线建设，巴克特—阿亚古兹段2027年12月投运，2028年起哈中三大铁路口岸年通行能力将达1亿吨。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据纳哈斯帕耶夫介绍，与去年实际数据相比，今年各项生产指标均保持良好增长势头：
+计费货运周转量：增长3.8%，达2998亿吨公里；
+货运总量：增长3.3%，达3.3亿吨；
+出口量：增长3.6%，达9250万吨；
+过境货运量：增长15.8%，达3820万吨。
+“按照国家元首的指示，哈萨克斯坦国家铁路公司正全力推动我国建设成为全面一体化的经济和物流枢纽。根据全年结果，五大走廊中有四条实现过境量增长，总量达3820万吨，其中50%集中在中亚走廊。”他表示。
+数据显示，俄罗斯—白俄罗斯—中亚走廊过境货运量达1990万吨，同比增长25%。这一成绩得益于乌兹别克斯坦边境萨雷阿加什车站的扩能升级——该站日均通行列车数量已由26对提升至36对。此外，按照总理指示，达尔巴扎—马克塔阿拉尔新铁路线已于10月27日正式通车，通行能力最高可达每日10对列车。
+纳哈斯帕耶夫补充说：“同时，坎德阿加什—托博尔、沙尔卡尔—贝涅乌以及尼克尔套—阿林别特路段的现代化改造工作也已接近尾声。”
+据哈铁方面数据，中国—俄罗斯—白俄罗斯—欧洲走廊过境货运量达1100万吨，维持在2025年水平。全长836公里的多斯特克—莫因特复线建设已全面竣工，克孜勒扎尔—塞克塞乌尔路段的改造工程也即将完成。
+“目前主要的瓶颈仍集中在边境口岸路段。尽管多斯特克站已具备每日通行60对列车的能力，但阿拉山口站的接收能力仅为24对。为打破这一瓶颈，我们正在推进多斯特克—阿拉山口复线以及巴克特—塔城新铁路线建设。全长303公里的巴克特—阿亚古兹路段计划于2027年12月投入运营。届时，自2028年起，哈中边境三大铁路口岸的年通行总量将提升至1亿吨。”纳哈斯帕耶夫说道。
+此外，中国—中亚走廊过境货运量达540万吨，增长15%。该方向正推进达尔巴扎—马克塔阿拉尔新线、阿拉木图绕城铁路以及阿勒腾科里—热特根路段改造等重点基础设施项目。得益于经由萨雷阿加什站新通道的开通，集装箱发运量较去年激增9倍。
+纳哈斯帕耶夫表示，跨里海国际运输走廊（TITR）过境货运量达110万吨，同比大增80%。年内共开行605列集装箱班列，较2025年增长70%。
+据介绍，该走廊沿线全长1269公里的新铁路线建设和1880公里的线路改造工程已进入收尾阶段。同时，位于阿克套市的集装箱枢纽已投入运行，设计年吞吐能力达14万标准箱（TEU）。
+“‘特朗普路线’项目的实施，将进一步扩大跨里海国际运输走廊的货运规模，为我们打通一条经由南高加索通往土耳其和欧洲的补充运输通道。”纳哈斯帕耶夫表示。
+纳哈斯帕耶夫强调，根据国家元首指示，哈萨克斯坦正在实施总里程约5000公里的铁路新建与现代化改造大型规划。今年，莫因特—克孜勒扎尔及达尔巴扎—马克塔阿拉尔路段已实现通车；总长约3000公里的7个路段完成了综合改造及自动闭塞系统部署，通行能力平均提升两倍以上。</div>
+<ul>
+<li>今年过境货运量增15.8%至3820万吨，五大走廊四条增长</li>
+<li>跨里海走廊货运量增80%达110万吨，集装箱班列增70%</li>
+<li>哈中边境口岸瓶颈：多斯特克60对/日，阿拉山口仅24对</li>
+<li>2028年起哈中三大铁路口岸年通行能力将达1亿吨</li>
+<li>总里程约5000公里铁路新建与改造规划正在实施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">提升哈国过境物流枢纽地位，强化对华贸易通道，促进出口与财政收入；深化哈中及跨里海走廊合作，降低对单一通道依赖，增强外交议价能力；铁路扩能带动沿线矿产与资源运输效率，优化矿产出口格局。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue22ri-herenminqing-8482d013/" target="_blank">12月22日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 22:21<span class="source-link"><a href="https://cn.inform.kz/news/12yue22ri-herenminqing-8482d013/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月22日哈萨克斯坦KASE现货市场交易中，32个成员参与。美元兑坚戈平均报463.99，涨0.14，交易额588,546.92千美元；欧元兑坚戈报495.94，涨0.07，交易额5,680.70千欧元；卢布兑坚戈报5.6209，涨0.0362，交易额4,557,378.83千卢布；人民币兑坚戈报69.1043，跌0.0555，交易额62,331.00千人民币。各币种交易额均较前日增加。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月22日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有32个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 463.99 坚戈（较前一交易日上涨 0.14 坚戈）。外汇交易总额为 588,546.92 千美元（增加 119,693.35 千美元）。交易过程中，最高报价为 1 : 465.00 坚戈，最低报价为 1 : 462.87 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 495.94 坚戈（较前一交易日上涨 0.07 坚戈）。外汇交易总额为 5,680.70 千欧元（增加 3,896.70 千欧元）。交易过程中，最高报价为 1 : 497.41 坚戈，最低报价为 1 : 494.97 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.6209 坚戈（较前一交易日上涨 0.0362 坚戈）。外汇交易总额为 4,557,378.83 千卢布（增加 3,373,769.28 千卢布）。交易过程中，最高报价为 1 : 5.6352 坚戈，最低报价为 1 : 5.5344 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 69.1043 坚戈（较前一交易日下跌 0.0555 坚戈）。外汇交易总额为 62,331.00 千人民币（增加 22,549.20 千人民币）。交易过程中，最高报价为 1 : 69.4700 坚戈，最低报价为 1 : 68.9739 坚戈。</div>
+<ul>
+<li>美元兑坚戈平均463.99，微涨0.14，交易额增119,693.35千美元</li>
+<li>欧元兑坚戈平均495.94，微涨0.07，交易额增3,896.70千欧元</li>
+<li>卢布兑坚戈平均5.6209，涨0.0362，交易额增3,373,769.28千卢布</li>
+<li>人民币兑坚戈平均69.1043，跌0.0555，交易额增22,549.20千人民币</li>
+<li>32个KASE成员参与现货交易，各币种交易额均增加</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对美元、欧元、卢布微贬，对人民币微升，整体汇率基本稳定。交易额普遍增加反映市场活跃度上升，卢布交易量激增或与俄哈贸易结算扩大有关，对哈国外汇市场结构和区域经济联系产生温和影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/hewaigong-f4e22a9e/" target="_blank">阿斯塔纳和阿拉木图最新外币汇率公布</a></h3>
+<div class="item-meta">哈通社中文版 · 12/22 13:35<span class="source-link"><a href="https://cn.inform.kz/news/hewaigong-f4e22a9e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>据Kurs.kz网站数据，哈萨克斯坦阿斯塔纳和阿拉木图两市公布最新外币兑换汇率。阿斯塔纳美元买入价460.00坚戈、卖出价467.00坚戈，欧元买入价491.00坚戈、卖出价501.00坚戈，卢布买入价5.25坚戈、卖出价5.45坚戈，人民币买入价68.23坚戈、卖出价72.10坚戈。阿拉木图美元买入价463.60坚戈、卖出价465.47坚戈，欧元买入价493.60坚戈、卖出价498.14坚戈，卢布买入价5.31坚戈、卖出价5.42坚戈，人民币买入价68.89坚戈、卖出价71.40坚戈。12月21日日间交易美元平均汇率上涨0.67坚戈至463.77坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳和阿拉木图最新外币汇率公布
+正文:
+据Kurs.kz网站数据，目前，阿斯塔纳市各货币兑换点的外币兑换汇率如下：
+美元：买入价460.00坚戈，卖出价467.00坚戈；
+欧元：买入价491.00坚戈，卖出价501.00坚戈；
+俄罗斯卢布：买入价5.25坚戈，卖出价5.45坚戈；
+人民币：买入价68.23坚戈，卖出价72.10坚戈。
+阿拉木图市各货币兑换点的外币兑换汇率如下：
+美元：买入价463.60坚戈，卖出价465.47坚戈；
+欧元：买入价493.60坚戈，卖出价498.14坚戈；
+俄罗斯卢布：买入价5.31坚戈，卖出价5.42坚戈；
+人民币：买入价68.89坚戈，卖出价71.40坚戈。
+值得一提的是，根据12月21日日间交易结果，美元平均汇率上涨0.67坚戈，达到463.77坚戈。</div>
+<ul>
+<li>阿斯塔纳美元买入460坚戈，卖出467坚戈</li>
+<li>阿拉木图美元买入463.60坚戈，卖出465.47坚戈</li>
+<li>两市人民币买入价约68.2-68.9坚戈，卖出价71.4-72.1坚戈</li>
+<li>卢布汇率稳定在5.25-5.45坚戈区间</li>
+<li>12月21日美元平均汇率上涨0.67坚戈至463.77坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率波动反映坚戈面临一定贬值压力，可能影响哈国进口成本和通胀预期；美元走强或促使央行关注货币政策，对中哈贸易结算和人民币区域化带来小幅影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-23 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
