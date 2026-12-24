@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月24日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月24日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月23日早9:00至2026年12月24日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 15 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">8</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">5</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(8 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/nam-vazhno-chtobi-vkazahstane-bilo-vigodno-netolko-prodavat-noiproizvodit-deputa-174a9dcf" target="_blank">议员：哈萨克斯坦吸引投资者的不仅是自然资源</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/24 01:40<span class="source-link"><a href="https://www.inform.kz/ru/nam-vazhno-chtobi-vkazahstane-bilo-vigodno-netolko-prodavat-noiproizvodit-deputa-174a9dcf" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦议员阿希莫娃指出，截至2026年12月18日，哈已启动190个工业项目，总价值1.6万亿坚戈，将创造1.37万个就业岗位。制造业前11个月增长9.9%，为2010年以来最高，占GDP比重已超采矿业。外国直接投资中加工部门份额增加。Fufeng Group在江布尔州投产15亿美元项目，使哈在中亚率先生产亮氨酸和异亮氨酸。议员强调应从原料出口转向国内加工，将附加值留在国内，并认为大型投资项目带动地区发展。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦吸引投资者的不仅是自然资源——议员
+
+正文：
+
+在她看来，即将过去的一年的成果使人们能够乐观地评估国家的经济前景。同时，从投资协议转向实际落实具有特殊意义。
+
+“尤其令人高兴的是，我们不仅看到投资者的意向，还看到了具体成果。根据政府数据，截至2026年12月18日，哈萨克斯坦已启动190个工业项目，总价值1.6万亿坚戈。这些企业达到设计产能后将创造1.37万个工作岗位，”议员指出。
+
+阿希莫娃还注意到制造业创纪录的动态。前11个月，该行业增长9.9%，达到2010年以来的最高水平。同时，其在GDP结构中的占比已超过采矿业。
+
+据议员称，加工部门在外国直接投资结构中的份额增加是该国经济中最显著的变化之一。
+
+她举例说，总投资15亿美元的Fufeng Group工业综合体一期在江布尔州投产。得益于该项目，哈萨克斯坦在中亚率先掌握了亮氨酸和异亮氨酸氨基酸的生产。
+
+阿希莫娃还提到其他重要项目：阿拉木图州的PepsiCo工厂、巴甫洛达尔州的油料作物加工企业以及突厥斯坦州的农用无人机生产。
+
+“当然，现在谈论完全从原料型经济模式转型还为时过早。但方向选择正确。对我们来说，重要的不仅是出口种植或开采的原料，而是在国内加工，创造最终产品，将附加值留在哈萨克斯坦，”她强调。
+
+议员认为，在地区实施大型投资项目是同样重要的成果。据她称，每个州都有自己的竞争优势，合理利用这些优势可以形成新的工业发展中心。
+
+“大型投资者的到来为整个地区的发展提供动力。围绕一个大企业可以发展数十个中小型企业， обе（原文截断）</div>
+<ul>
+<li>截至2026年12月18日，哈启动190个工业项目，总价值1.6万亿坚戈，将创造1.37万个就业岗位</li>
+<li>制造业前11个月增长9.9%，为2010年以来最高，占GDP比重已超采矿业</li>
+<li>Fufeng Group在江布尔州投产15亿美元项目，哈在中亚率先生产亮氨酸和异亮氨酸</li>
+<li>议员强调从原料出口转向国内加工，将附加值留在哈萨克斯坦</li>
+<li>大型投资项目带动地区发展，围绕大企业可发展数十个中小企业</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，制造业占比超采矿业，标志结构转型起步，有助于降低资源依赖。外交上，吸引Fufeng、PepsiCo等外资，深化与中、美经贸合作。矿产格局上，加工环节强化，附加值留存增加，但采矿业仍重要，转型尚需时日。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/renminlishihuichengchuchangweiyefaledongli-8d1c6bb8/" target="_blank">人民理事会成员：出口量增长为区域商业发展注入了新动力</a></h3>
+<div class="item-meta">哈通社中文版 · 12/24 01:24<span class="source-link"><a href="https://cn.inform.kz/news/renminlishihuichengchuchangweiyefaledongli-8d1c6bb8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外贸总额增长11.3%至1308亿美元，出口增速为进口的五倍，贸易顺差222亿美元。人民理事会成员阿萨诺夫强调扩大农工产品出口，指出原油出口份额从51.1%降至49.2%，高附加值产品出口增长。他呼吁扶持中小企业，发展区域创业，创造就业和税收，推动农村可持续发展，并逐步摆脱原材料出口模式，转向深加工和高附加值产品，人民理事会应发挥积极作用。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 人民理事会成员：出口量增长为区域商业发展注入了新动力
+正文:
+根据贸易和一体化部数据，哈萨克斯坦外贸总额增长11.3%，达到1308亿美元。值得注意的是，出口增速是进口增速的五倍。同时，贸易顺差为222亿美元。
+阿萨诺夫指出，应特别重视扩大农工产品的出口。这体现了国内农工综合体所蕴藏的巨大潜力。
+- 我想强调一下农产品出口的增长，其中包括小麦、葵花籽油、面粉及各类加工产品。这充分展现了我国农业产业体系所蕴藏的巨大潜力。我们接下来的任务，不仅是要增加原材料出口，更要在各地建立现代化的加工企业。此外，我们还必须为农业生产者提供支持，帮助他们获取融资、应用新技术，并协助他们拓展产品销售市场。-他说。
+数据显示，原油在哈萨克斯坦出口中所占份额已从51.1%下降至49.2%，而高附加值产品出口量则有所增长。
+阿萨诺夫在谈到这些变化时，强调了扶持中小企业的重要性。他表示，发展区域创业精神有助于创造新的就业机会，增加税收，并促进农村地区的可持续发展。
+- 哈萨克斯坦必须逐步摆脱以出口原材料为主的发展模式，系统性地转向产品深加工、制造具有竞争力的商品，并创造高附加值产品。这是实现区域发展和支持创业的关键目标。我认为，哈萨克斯坦人民委员会应在这一进程中发挥积极作用。-他说。</div>
+<ul>
+<li>外贸总额增11.3%至1308亿美元，出口增速是进口五倍</li>
+<li>贸易顺差222亿美元，原油出口份额从51.1%降至49.2%</li>
+<li>强调扩大农工产品出口，支持农业生产者融资和技术应用</li>
+<li>扶持中小企业，发展区域创业以创造就业和税收</li>
+<li>逐步摆脱原材料出口模式，转向深加工和高附加值产品</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上推动出口结构优化和区域商业发展；政治上强化人民理事会作用；外交上增强贸易顺差优势；矿产格局上降低原油出口依赖，促进高附加值产品增长。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/wengongzuoguanchuzi-088ec138/" target="_blank">减少文书工作，加快边境通关：哈萨克斯坦推出电子入境信息系统</a></h3>
+<div class="item-meta">哈通社中文版 · 12/24 00:53<span class="source-link"><a href="https://cn.inform.kz/news/wengongzuoguanchuzi-088ec138/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦推出电子入境信息系统（eTIR），首批货运车辆从中哈边境“光明大道”检查站出发，前往塔什干和土库曼斯坦。该系统实现运输路线沿线各国货物预先信息电子交换，减少纸质文件处理，简化海关程序，缩短边境通关时间。交通部称这是国际公路运输数字化和简化过境程序的重要一步。哈国还与IRU达成协议，继续在物流枢纽建设和驾驶员培训方面合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 减少文书工作，加快边境通关：哈萨克斯坦推出电子入境信息系统
+正文:
+消息称，利用这套系统，首批货运车辆从中哈边境的“光明大道”检查站出发，途经哈萨克斯坦，前往塔什干和土库曼斯坦的目的地。
+- eTIR系统实现了运输路线沿线各国之间货物预先信息的电子交换。因此，减少了在每个边境口岸重新处理纸质文件的需要，简化了海关程序，并缩短了通过边境检查站所需的时间。-交通部说。
+交通部指出，eTIR系统的实施是国际公路运输数字化和简化过境程序的重要一步。
+此外，哈萨克斯坦与国际道路运输联盟（IRU）达成协议，将继续在物流枢纽建设及按照国际标准开展驾驶员培训方面展开合作。</div>
+<ul>
+<li>哈推出eTIR电子入境系统，首批货车经中哈边境“光明大道”检查站出发</li>
+<li>eTIR实现沿线各国货物信息电子交换，减少纸质文件，简化海关程序</li>
+<li>交通部称eTIR是国际公路运输数字化和简化过境程序的重要一步</li>
+<li>哈与IRU达成协议，合作建设物流枢纽并按国际标准培训驾驶员</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">eTIR系统提升哈国过境效率，巩固其欧亚物流枢纽地位，促进对华及中亚贸易；与IRU合作推动物流基建和人才标准国际化，增强外交经济合作，利好矿产等大宗商品运输。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/quanminjiangshinaxie-f3951191/" target="_blank">“全民建设”规划：北哈州将落实那些基建项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 23:14<span class="source-link"><a href="https://cn.inform.kz/news/quanminjiangshinaxie-f3951191/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>北哈州州长努尔穆罕别托夫宣布，在“全民建设”倡议框架下，该州规划了总价值超过3920亿坚戈的基建项目，其中医疗卫生领域获得最大份额资金。重点项目包括：一座480张床位的多学科区域性医院，资金已落实，计划2027年9月投用；在彼得罗巴甫尔建设年处理呼叫量10万次的区域性急救医疗服务站；以及建设国家儿童康复中心分中心，设60张床位，配备机械疗法室、机器人辅助治疗室、感官训练室和治疗型游泳池，初步预计成本28亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：“全民建设”规划：北哈州将落实那些基建项目
+正文:
+州长表示，根据国家元首在国情咨文中的指示，必须加快医疗设施的建设。在区域中心，重点在于发展专业化医疗服务，并确保当地居民能够获得医疗服务。
+- 一座设有480张床位的多学科区域性医院，其资金问题已得到解决。该医院计划于2027年9月投入使用。-他说。
+努尔穆罕别托夫表示，在“全民建设”倡议框架下，已规划了一系列总价值超过3920亿坚戈的项目。其中，医疗卫生领域获得了最大份额的资金投入。具体而言，计划在彼得罗巴甫尔建设一个区域性急救医疗服务站，设计年处理呼叫量为10万次。
+- 我们计划建设国家儿童康复中心的一处分中心，设置60张床位。该中心将配备机械疗法室、机器人辅助治疗室、感官训练室以及治疗型游泳池。-他说。
+州长指出，该项目的初步预计成本为28亿坚戈。该中心的启用将使许多儿童能够在本地直接获得专业的康复护理服务。</div>
+<ul>
+<li>北哈州“全民建设”规划项目总价值超3920亿坚戈，医疗领域获最大份额资金</li>
+<li>480张床位多学科区域性医院资金已解决，计划2027年9月投入使用</li>
+<li>彼得罗巴甫尔将建区域性急救站，设计年处理呼叫量10万次</li>
+<li>国家儿童康复中心分中心设60张床位，预计成本28亿坚戈，配备先进康复设施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该规划将显著改善北哈州医疗卫生基础设施，提升区域医疗服务可及性与专业化水平，尤其惠及儿童康复需求。大规模基建投资有助于拉动地方经济、创造就业，并体现国家对社会领域的政策倾斜，增强民众对政府民生承诺的信任。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zhengzaishi2500dezhongda-9bc028d7/" target="_blank">北哈州正在实施总值2500亿坚戈的重大项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 20:50<span class="source-link"><a href="https://cn.inform.kz/news/zhengzaishi2500dezhongda-9bc028d7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>北哈州州长努尔穆罕别托夫23日宣布，该州正在实施总值2500亿坚戈的重大项目，包括恢复奥布霍夫联合企业钛锆矿开采（2027年一季度启动）、建设斯热姆别特锡矿选矿厂（1500亿坚戈，2028年投产）以及巴彦矿床钨精矿企业（1000亿坚戈，年产4800吨，2028年投产，创造600个岗位）。目标到2029年将工业生产总值提升至2万亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 北哈州正在实施总值2500亿坚戈的重大项目
+正文:
+北哈州州长高吾孜·努尔穆罕别托夫23日在地方新闻发布会上表示，这些举措是在国家元首所设定的任务框架内开展的，旨在推动深加工并提高劳动生产率。
+- 在矿业冶金综合体领域，奥布霍夫联合企业（Обуховский комбинат）正准备恢复运营。钛锆矿的开采计划于2027年第一季度启动。该企业已获得钛锆矿的开采许可证，并办理了必要的环保审批结论。目前，企业正在加工此前库存的矿石。-他说。
+州长介绍，锡矿区斯热姆别特又启动了一项重大投资项目。该矿床是世界十大锡矿之一。一座价值1500亿坚戈的选矿厂正在该矿区建设中。该项目共有161名员工参与，预计将于2028年投产。
+Фото: СҚО әкімдігі 努尔穆罕别托夫表示，“Resurs 2018”有限责任公司（LLP）计划在巴彦矿床投资1000亿坚戈，建设一家年产4800吨钨精矿的企业。该项目预计产值为800亿坚戈，并将创造600个就业岗位。项目计划于2028年投产。
+- 我们已设定目标，到2029年将工业生产总值提升至2万亿坚戈。为实现这一目标，必须启动规划中的生产设施，为其配备必要的基础设施和人员，并拓展销售市场。-他说。
+新企业的建立将有助于实现区域经济多元化，并提升工业生产总量。</div>
+<ul>
+<li>北哈州实施总值2500亿坚戈矿业项目</li>
+<li>奥布霍夫企业2027年启动钛锆矿开采</li>
+<li>斯热姆别特锡矿选矿厂投资1500亿坚戈</li>
+<li>巴彦钨矿项目投资1000亿坚戈，年产4800吨</li>
+<li>目标2029年工业生产总值达2万亿坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">这些项目将推动北哈州矿业深加工，促进经济多元化，增加就业和产值，助力实现2029年工业目标，并增强哈萨克斯坦钛、锡、钨等战略矿产的供应能力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/fachuxierenkeyi-b38b917c/" target="_blank">哈萨克斯坦立法推出“黄金签证”：哪些人可以申请？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 17:15<span class="source-link"><a href="https://cn.inform.kz/news/fachuxierenkeyi-b38b917c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦通过修正案推出“黄金签证”，面向四类外籍人士：投资者及商业移民、高素质专业人才、国有及准国有部门董事会成员和高级管理人员、拥有国际级或国家级杰出成就的人士。有关部门将分别制定审核标准，重点考量投资经商、创造就业、专业资质、工作经验和独特技能。获签者及家属可在哈合法工作，不受外籍劳工配额限制，用人单位无需专门申请聘用外籍劳工许可证。同时保留严格监管，明确拒签和吊销签证的法定情形。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦立法推出“黄金签证”：哪些人可以申请？
+正文：
+根据修正案，以下四类外籍人士有权申请“黄金签证”：
+投资者及商业移民；
+高素质专业人才；
+受聘于国有及准国有部门的董事会成员和高级管理人员；
+拥有国际级或国家级杰出成就的人士。
+针对上述不同类别，有关部门将分别制定具体的审核标准，重点考量申请人的投资与经商活动、为哈萨克斯坦公民创造就业岗位的情况、专业资质、工作经验以及是否具备独特技能。
+获颁“黄金签证”的人士及其家属，可在哈萨克斯坦合法工作，不受现行外籍劳工配额限制，用人单位也无需为此专门申请聘用外籍劳工许可证。
+与此同时，国家层面仍保留严格的监管机制。法律明确了拒签和吊销签证的法定情形，包括不符合既定标准、所申报的活动存在虚假成分以及违反哈萨克斯坦法律法规等。</div>
+<ul>
+<li>黄金签证面向投资者、高素质人才、国企高管、杰出成就者四类外籍人士</li>
+<li>审核标准分类制定，重点考量投资、就业创造、专业资质与独特技能</li>
+<li>获签者及家属可在哈合法工作，不受外籍劳工配额限制</li>
+<li>用人单位无需专门申请聘用外籍劳工许可证</li>
+<li>保留严格监管，明确拒签和吊销签证的法定情形</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策有助于吸引外资和高素质人才，促进经济发展和就业，提升哈国对外籍专业人士的吸引力；同时严格监管机制可防范虚假申报，维护法律秩序，对矿产等关键领域的人才引进也可能产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/nianzaihuizhongyouduoquanyuxian-19a39b65/" target="_blank">青年在议会中拥有多少话语权？全球数据与哈萨克斯坦现状</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 16:23<span class="source-link"><a href="https://cn.inform.kz/news/nianzaihuizhongyouduoquanyuxian-19a39b65/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>报告显示，18至40岁人群占全球人口35%，但仅占议会席位19%。全球约70%的议会院设有高于投票年龄的参选门槛，竞选经费（7000至500万美元）和政治经验也制约青年参政。调查中77%青年政治人士认为其意见在重大决策中未获足够重视。76%的15至30岁青年希望决策者更重视其意见，但64%不认为自己是正式政治参与者。报告强调青年并非要取代年长一代，而是寻求平等参与和代际传承。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">这份以“新一代：赋予青年塑造未来的能力”为主题的报告指出，青年在立法和民意代表机构中的代表性仍有较大提升空间。
+研究数据显示，18至40岁人群占全球人口的35%，但这一年龄段人群所占议会席位比例仅为19%。
+目前，许多国家仍对议员候选人的年龄设有限制。从全球平均水平来看，公民获得选举权与获得议员参选资格之间的年龄差距超过4岁。
+全球约70%的议会院设有高于投票年龄的参选年龄门槛。其中，19个国家将议会上院议员候选人的最低年龄规定为30岁，9个国家规定为40岁，另有两个国家分别规定为45岁和50岁。
+除法律规定外，竞选经费和政治经验也是影响青年参政的重要因素。一项在6个国家开展的专项研究显示，组织竞选活动、开展竞选宣传及维持竞选团队运作的费用介于7000美元至500万美元之间。
+在一项针对100名青年政治人士开展的调查中，77名受访者认为，尽管青年政治人士和议员获得了一定的社会支持，但在重大政策和战略决策过程中，他们的意见仍需得到更多重视。
+此外，联合国在可持续发展目标第16.7项框架下收集的2020年至2025年数据显示，青年和女性在财政、国防及外交事务等重要议会委员会中的领导作用仍有待加强。
+报告指出，全球青年对参与公共事务表现出较高的积极性，但仍需要更加现代化、便捷的意见表达和政治参与渠道。
+联合国秘书长青年问题特使办公室在26个国家对超过2.7万名15至30岁青年开展的调查显示，76%的受访者希望决策者更加重视青年的意见和建议。
+在7247名活跃于和平与安全领域的青年领导者中，70%的受访者曾在所在社区组织重要公共活动，但64%的人并不认为自己是正式的政治参与者，78%的人尚未利用相关机制与国家级民意代表机构建立直接联系。
+研究还显示，青年对国家机构的信任程度与其社会经济状况密切相关。
+一项综合近4000项研究、涵盖480万人意见的全球性研究发现，在青年能够获得稳定就业、可负担住房和优质公共服务的国家，青年群体对社会政治机构的信任度和满意度明显较高。
+报告指出，当代青年正通过数字化和创新方式参与社会发展。从地方志愿服务项目到依托数字平台开展的教育、生态环保及社会创业活动，青年在多个领域发挥着积极作用。
+报告特别强调，青年并非寻求取代年长一代，而是希望在平等交流和代际传承的基础上，与其他年龄群体共同参与社会发展和未来规划。
+联合国专家认为，将年长一代的生活经验与青年群体的长远战略视野相结合具有重要意义。</div>
+<ul>
+<li>18-40岁占全球人口35%，仅占议会席位19%</li>
+<li>约70%议会院设高于投票年龄的参选门槛</li>
+<li>竞选费用7000至500万美元，制约青年参政</li>
+<li>77%青年政治人士认为意见未获足够重视</li>
+<li>76%青年希望决策者更重视其意见建议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国而言，报告凸显青年政治代表性不足的全球共性。哈国若优化参选年龄门槛、降低竞选成本并拓宽数字参与渠道，可提升青年政治信任，增强议会决策包容性，并有助于在矿产与外交等关键领域吸纳青年长远视角。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/jijikewaifayi-879e1295/" target="_blank">手机机票可退、规管海外电商：哈萨克斯坦新消保法一读通过</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 15:36<span class="source-link"><a href="https://cn.inform.kz/news/jijikewaifayi-879e1295/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦贸易和一体化部部长沙卡利耶夫介绍，因消费投诉增长、现有法律难以覆盖线上购物等新业态，新消保法一读通过，包含五大核心变革：确立跨行业统一最低保障标准，禁止误导和强制搭售；规管跨境电商，要求外国平台在哈境内注册并指定授权代表，目前哈电商规模约4万亿坚戈、占零售总额15%；将智能手机和医疗器械纳入14天可退换清单，取消机票及旅游服务“拒绝全额退款”条款权限。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 手机机票可退、规管海外电商：哈萨克斯坦新消保法一读通过
+正文:
+哈萨克斯坦贸易和一体化部部长阿尔曼·沙卡利耶夫在会上介绍，今年以来国内消费投诉持续增长，现有法律已难以覆盖线上购物等新业态。新法案主要包含以下五大核心变革：
+一、确立统一最低保障标准，禁止误导与强制搭售 新法案首次确立了跨行业的统一消费者权益最低保障标准，各行业法规只能提高而不能降低这一标准。具体包括：
+严禁误导消费者及强制捆绑销售额外付费服务，必须完整披露商品和服务的最终价格；
+明确禁止在合同中强制指定特定的庭外纠纷解决机构，或规避《民事诉讼法典》变更管辖法院；
+要求企业充分考虑残障人士需求，确保其无障碍获取商品和服务；
+强化消费者个人数据保护权（注：金融及支付服务领域适用专项保护机制）。
+二、规管跨境电商：外国平台须在境内设授权代表 目前，哈萨克斯坦电子商务规模已达约4万亿坚戈，占零售总额的15%。针对议员提出的拼多多（Pinduoduo）、Temu、淘宝（Taobao）等海外平台维权难问题，沙卡利耶夫坦言，国内外平台目前在法律环境上存在失衡。
+新法案规定：
+在哈萨克斯坦运营的外国电商平台，必须在境内注册并指定授权代表，负责商品质量监督及处理消费者投诉；
+根据直接合同负责商品配送的法人实体将承担直接责任；
+强化线上交易透明度，电商平台须公开卖家信息、及时通报技术故障并响应投诉，同时将建立统一的“商品与卖家评价体系”规范；
+消费者在收到商品前有权取消订单（须补偿卖家合理费用）。
+Фото: Podrobno.uz 三、手机与医疗器械纳入14天可退换清单，明确礼品卡规则 针对民众长期反映强烈的退换货难题，新法案作出了多项突破性调整：
+智能手机与医疗器械：只要商品保持完好、具备二次销售条件，且原厂标识、标签及品牌包装完整，即可在14天内享受退货、换货或全额退款服务（此前属于不可退换品类；但药品仍维持不可退换规定）；
+机票与旅游服务：取消商家在购买机票及旅游服务时“拒绝全额退款”的条款权限；</div>
+<ul>
+<li>新消保法一读通过，确立跨行业统一最低消费者保障标准</li>
+<li>禁止误导消费者、强制搭售及合同强制指定庭外纠纷机构</li>
+<li>外国电商平台须在哈境内注册并指定授权代表，处理投诉</li>
+<li>智能手机和医疗器械纳入14天可退换清单，药品除外</li>
+<li>取消机票及旅游服务“拒绝全额退款”条款权限</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新法强化消费者保护，规范电商市场秩序，要求外国平台设境内代表，将提升监管透明度，平衡国内外平台竞争，对哈数字经济、跨境电商格局及消费者权益保护产生积极影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(5 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/amerikanskie-zakonodateli-prizvali-otmenit-popravku-dzheksona-venika-dlyakazahst-fde0919a" target="_blank">美国议员呼吁取消对哈萨克斯坦的杰克逊-瓦尼克修正案</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/24 01:38<span class="source-link"><a href="https://www.inform.kz/ru/amerikanskie-zakonodateli-prizvali-otmenit-popravku-dzheksona-venika-dlyakazahst-fde0919a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>美国立法者呼吁取消对哈萨克斯坦的杰克逊-瓦尼克修正案，并提议授予其永久正常贸易关系（PNTR）地位，相关声明被收录进美国国会官方公报，恰逢哈独立35周年及哈美建交35周年。声明提及托卡耶夫总统参加迈阿密G20峰会、2025年11月访美签署29项协议总额约170亿美元、哈加入《阿尔忒弥斯协定》和《亚伯拉罕协议》等。参议员麦考密克强调哈关闭塞米巴拉金斯克核试验场及自愿弃核的历史意义。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：美国立法者呼吁取消对哈萨克斯坦的杰克逊-瓦尼克修正案
+
+正文：
+他们还提议授予哈萨克斯坦永久正常贸易关系（PNTR）地位。相关声明恰逢该国独立35周年及哈美建交35周年。这些声明被收录进美国国会官方公报（Congressional Record）。
+图片：哈萨克斯坦外交部 哈萨克斯坦仍是美国在中亚最大的贸易伙伴。
+立法者指出，高层政治对话不断发展。其证明是总统卡瑟姆-若马尔特·托卡耶夫应美国总统唐纳德·特朗普邀请，参加了在迈阿密举行的G20领导人峰会。
+还指出了国家元首2025年11月访问华盛顿的成果。当时宣布签署了29项协议，总金额约170亿美元。
+声明作者还指出，哈萨克斯坦加入了《阿尔忒弥斯协定》，并签署了关于发展“特朗普国际和平与繁荣路线”（TRIPP）的联合宣言。他们欢迎该国加入《亚伯拉罕协议》，并指出了在技术、农业、水资源管理、能源、教育和投资领域合作的新机遇。
+图片：哈萨克斯坦外交部 立法者提醒，美国是第一个承认哈萨克斯坦独立的国家。在三十五年间，双边关系达到了扩大战略伙伴关系水平。
+图片：哈萨克斯坦外交部
+大卫·麦考密克强调了关闭塞米巴拉金斯克核试验场以及哈萨克斯坦自愿放弃世界第四大核武库的历史意义。这位参议员称这些决定是负责任地确保全球安全的典范。
+——最后，国会议员们祝贺哈萨克斯坦人民独立35周年，强调了两国友谊纽带的牢固性，——哈萨克斯坦外交部通报称。
+此前，Kazinform曾报道，2025年2月，美国国会提交了一项关于取消对哈萨克斯坦修正案的法案。</div>
+<ul>
+<li>美立法者呼吁取消杰克逊-瓦尼克修正案并授予哈PNTR地位</li>
+<li>声明恰逢哈独立35周年及哈美建交35周年，收录国会公报</li>
+<li>托卡耶夫参加迈阿密G20峰会，2025年11月访美签29项协议约170亿美元</li>
+<li>哈加入《阿尔忒弥斯协定》《亚伯拉罕协议》并签署TRIPP宣言</li>
+<li>美参议员强调哈关闭塞米巴拉金斯克核试验场及自愿弃核意义</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">若修正案取消并获PNTR，将消除哈美贸易法律障碍，巩固哈作为美在中亚最大贸易伙伴地位，利好170亿美元协议落地及技术、能源、矿产等领域投资合作，强化哈多元外交与经济安全。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/waibuzhongguoqiheyidadeyezaiguoledefa-df058cfe/" target="_blank">外交部：中国、土耳其和意大利的企业在哈国投运了新的发电厂</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 23:49<span class="source-link"><a href="https://cn.inform.kz/news/waibuzhongguoqiheyidadeyezaiguoledefa-df058cfe/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年，在哈萨克斯坦投资公司（KAZAKH INVEST）支持下，哈国实施五个能源项目，总价值7.045亿美元，占该公司支持项目总数的12.5%。重点项目包括杰特苏州1吉瓦风电厂（与中国三一重能合作）、克孜勒奥尔达州240兆瓦联合循环电厂（土耳其阿克萨能源投资4.2亿美元）以及曼格斯套州新电厂（意大利埃尼公司建造）。哈外交部称此举旨在引进先进工程方案、加强区域能源安全并奠定工业基础设施基础。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：外交部：中国、土耳其和意大利的企业在哈国投运了新的发电厂
+
+正文：
+据外交部新闻处消息，能源领域依然是吸引外资的主要方向之一。
+2026年，在“哈萨克斯坦投资公司”（KAZAKH INVEST）的支持下，五个能源领域的项目得以实施，总价值达7.045亿美元。这些项目占该公司支持项目总数的12.5%。
+重点项目之一是位于杰特苏州的一座1吉瓦（GW）风力发电厂，该项目正通过与中国企业三一重能（SANY Renewable Energy）合作进行开发。
+此外，今年，由土耳其阿克萨能源公司（Aksa Energy）投资4.2亿美元兴建的240兆瓦联合循环发电厂在克孜勒奥尔达州投入运营。同时，由意大利埃尼公司（Eni）在曼格斯套州建造的一座新电厂也正式投产。
+哈萨克斯坦外交部在这一领域的对外经济活动，旨在引进先进的工程解决方案，加强区域能源安全，并为启动新的工业生产设施奠定可持续的基础设施根基。</div>
+<ul>
+<li>2026年哈国实施5个能源项目，总价值7.045亿美元</li>
+<li>项目占KAZAKH INVEST支持项目总数的12.5%</li>
+<li>杰特苏州1吉瓦风电厂与中国三一重能合作开发</li>
+<li>土耳其阿克萨能源投资4.2亿美元建240兆瓦电厂</li>
+<li>意大利埃尼公司在曼格斯套州新电厂投产</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，7.045亿美元外资注入能源领域，强化电力供应并推动绿色转型；外交上，深化与中、土、意三国能源合作，多元平衡格局更明显；政治上，能源安全提升有助于稳定工业基础；矿产格局方面，风电与联合循环项目降低对传统能源依赖，但未直接改变矿产开发格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/waiweiguochang-0615b8e2/" target="_blank">哈萨克斯坦外交官首次被任命为联合国秘书长特别代表</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 21:55<span class="source-link"><a href="https://cn.inform.kz/news/waiweiguochang-0615b8e2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外交部宣布，哈外交官马尔古兰·拜穆汗首次被任命为联合国秘书长特别代表，将领导设在阿拉木图的联合国中亚及阿富汗可持续发展目标区域中心，该中心隶属于联合国经济和社会事务部。拜穆汗现任哈驻泰国大使、驻联合国亚太经社会代表兼驻缅甸大使。这是哈萨克斯坦代表首次担任联合国系统内此类重要领导职务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦外交官首次被任命为联合国秘书长特别代表
+正文:
+据外交部消息，联合国秘书长特别代表一职属于联合国系统内的重要领导职务。这是哈萨克斯坦代表首次获任此类职务。
+马尔古兰·拜穆汗将在其新职位上，负责领导联合国中亚及阿富汗可持续发展目标区域中心。该中心设在阿拉木图，隶属于联合国经济和社会事务部。
+据悉，马尔古兰·巴赫特吾勒·拜穆汗目前担任哈萨克斯坦共和国驻泰国王国特命全权大使、驻联合国亚洲及太平洋经济社会委员会代表兼任哈萨克斯坦共和国驻缅甸联邦共和国特命全权大使。</div>
+<ul>
+<li>哈外交官首次获任联合国秘书长特别代表</li>
+<li>拜穆汗将领导联合国中亚及阿富汗可持续发展目标区域中心</li>
+<li>该中心设在阿拉木图，隶属联合国经社部</li>
+<li>拜穆汗现任驻泰国大使、驻联合国亚太经社会代表兼驻缅甸大使</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此任命提升哈萨克斯坦在联合国系统内的地位与话语权，强化阿拉木图作为中亚外交枢纽的角色，有利于哈在阿富汗问题及区域可持续发展合作中发挥更大作用，增强其多边外交影响力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/guojiaxingyuzhongguorenminxingkaizuofenhuihui-a8a4be1d/" target="_blank">哈萨克斯坦国家银行与中国人民银行召开金融合作分委会会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 19:49<span class="source-link"><a href="https://cn.inform.kz/news/guojiaxingyuzhongguorenminxingkaizuofenhuihui-a8a4be1d/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行与中国人民银行召开金融合作分委会会议，由哈央行副行长巴依玛哈穆别托夫与中国人民银行副行长陆磊共同主持。双方宣布成立四个联合工作组，聚焦央行运作重点领域，指出本币结算呈积极趋势，讨论了货币互换协议落实及中资银行对哈经济信贷问题，并同意在支付基础设施和央行数字货币开发方面继续合作，重申深化双边金融合作意愿。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦国家银行与中国人民银行召开金融合作分委会会议
+
+会议由哈萨克斯坦央行副行长阿克勒詹·巴依玛哈穆别托夫和中国人民银行副行长陆磊共同主持召开，两国金融监管机构，以及来自准公共部门、二级银行和金融组织的代表出席。
+
+会上，哈萨克斯坦国家银行与中国人民银行宣布成立四个联合工作组，聚焦于中央银行运作的重点领域。
+
+图片：哈萨克斯坦国家银行
+
+双方指出，在相互结算中使用本币呈现出积极趋势。双方讨论了货币互换协议的落实情况，以及两国间金融合作的其他方面。双方特别关注了在哈萨克斯坦运营的中资银行向哈萨克斯坦经济提供信贷的问题。
+
+与会者同意在支付基础设施和央行数字货币的开发方面继续开展合作。双方重申，愿进一步深化双边金融合作。
+
+图片：哈萨克斯坦国家银行</div>
+<ul>
+<li>哈中央行成立四个联合工作组，聚焦央行运作重点领域</li>
+<li>双方指出本币结算呈积极趋势，讨论货币互换协议落实</li>
+<li>关注在哈中资银行向哈经济提供信贷问题</li>
+<li>同意在支付基础设施和央行数字货币开发方面继续合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上推动本币结算与中资银行信贷，便利双边贸易投资；外交上深化哈中金融互信；政治上有助哈降低对单一货币依赖；矿产格局影响有限，但融资渠道拓宽或间接利好资源开发。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zhongchang-gongriguangao-c277a8c2/" target="_blank">哈中跨境运输持续增长 霍尔果斯公路口岸单日通关量创新高</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 12:52<span class="source-link"><a href="https://cn.inform.kz/news/zhongchang-gongriguangao-c277a8c2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>霍尔果斯公路口岸11月10日至12月10日通关车辆10.3万辆次，同比增长27.9%，商品车4.4万辆，增长21.6%，单日最高2143辆。哈中建立常态化口岸协调机制，实行7×24小时通关，推进Smart Cargo与易贸通系统对接，实现“一单两报”。欧耶国际货运代理公司累计发运出口车辆4700辆，贸易额增长20%，计划2027年在哈建自有仓库。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈中跨境运输持续增长 霍尔果斯公路口岸单日通关量创新高
+
+霍尔果斯经济开发区口岸管理局数据显示，11月10日至12月10日，该口岸通关车辆总量达10.3万辆次，同比增长27.9%。其中，商品车通关量达4.4万辆，同比增长21.6%，单日最高通关量达2143辆。
+
+为应对不断增长的跨境运输需求，哈中双方建立了常态化口岸协调机制，通过每日线上会商，共享车辆通行数据、研判口岸运行情况，并协调解决跨境运输过程中出现的问题。
+
+目前，中国霍尔果斯公路口岸已实行每周7天、每天24小时通关机制，并通过提前申报、自动化查验、商品车快速通关等措施，提高车辆通行效率。
+
+与此同时，哈中两国企业也在推进跨境物流信息系统对接。
+
+哈萨克斯坦Smart Cargo Technologies公司与中国北京保京启航科技有限公司开展合作，推动哈方Smart Cargo系统与中方易贸通系统实现对接，并依托霍尔果斯口岸商品车专用快速通道，促进两国跨境物流信息共享及通关流程衔接。
+
+2026年10月4日起，易贸通系统正式接入霍尔果斯口岸商品车快速通关业务。通过该系统，企业可实现跨境运输信息共享及“一单两报”，减少重复申报环节，提高单证流转和通关效率。
+
+口岸通行效率的提升，也为开展跨境运输业务的企业创造了便利条件。
+
+据霍尔果斯欧耶国际货运代理有限公司负责人介绍，今年以来，该公司每天发运20至30辆货运车辆，累计发运出口车辆4700辆，出口商品以日用百货和设备为主，目的地包括哈萨克斯坦、乌兹别克斯坦、俄罗斯和阿塞拜疆等国，贸易额同比增长20%。
+
+该公司计划于2027年在哈萨克斯坦建立自有仓库，开展转关及清关业务，进一步提高经哈萨克斯坦运往第三国的货物运输效率。
+
+据报道，中国霍尔果斯口岸管理部门将继续完善跨境协调机制，优化通关流程，并结合冬季气候条件，落实道路清雪除冰、设备防寒等措施，保障跨境物流运输安全顺畅。</div>
+<ul>
+<li>霍尔果斯口岸通关车辆10.3万辆次，同比增长27.9%</li>
+<li>商品车通关4.4万辆，单日最高2143辆创新高</li>
+<li>哈中建立常态化协调机制，实行7×24小时通关</li>
+<li>Smart Cargo与易贸通系统对接，实现“一单两报”</li>
+<li>欧耶公司累计发运4700辆，计划2027年在哈建仓</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">口岸效率提升强化哈作为中欧运输枢纽地位，利好哈过境经济与物流业；系统对接推动数字通关合作，深化哈中经贸互信；哈企建仓将增强转关清关能力，扩大经哈输往第三国货流，提升哈在区域矿产与商品运输格局中的通道价值。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue23ri-herenminqing-ef9d516a/" target="_blank">12月23日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 22:23<span class="source-link"><a href="https://cn.inform.kz/news/12yue23ri-herenminqing-ef9d516a/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月23日哈萨克斯坦KASE现货市场交易中，35个成员参与。美元兑坚戈平均报461.54，跌2.45坚戈，交易额383,295.45千美元（减少205,251.46千美元）；欧元兑坚戈报492.41，跌3.53坚戈，交易额1,606.42千欧元（减少4,074.29千欧元）；卢布兑坚戈报5.6074，跌0.0135坚戈，交易额3,158,100.60千卢布（减少1,399,278.23千卢布）；人民币兑坚戈报68.7438，跌0.3605坚戈，交易额127,020.00千人民币（增加64,689.00千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月23日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有35个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 461.54 坚戈（较前一交易日下跌 2.45 坚戈）。外汇交易总额为 383,295.45 千美元（减少 205,251.46 千美元）。交易过程中，最高报价为 1 : 463.00 坚戈，最低报价为 1 : 460.62 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 492.41 坚戈（较前一交易日下跌 3.53 坚戈）。外汇交易总额为 1,606.42 千欧元（减少 4,074.29 千欧元）。交易过程中，最高报价为 1 : 493.72 坚戈，最低报价为 1 : 491.90 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.6074 坚戈（较前一交易日下跌 0.0135 坚戈）。外汇交易总额为 3,158,100.60 千卢布（减少 1,399,278.23 千卢布）。交易过程中，最高报价为 1 : 5.6423 坚戈，最低报价为 1 : 5.4500 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 68.7438 坚戈（较前一交易日下跌 0.3605 坚戈）。外汇交易总额为 127,020.00 千人民币（增加 64,689.00 千人民币）。交易过程中，最高报价为 1 : 68.9300 坚戈，最低报价为 1 : 68.6500 坚戈。</div>
+<ul>
+<li>美元兑坚戈平均461.54，跌2.45坚戈，交易额减少205,251.46千美元</li>
+<li>欧元兑坚戈平均492.41，跌3.53坚戈，交易额减少4,074.29千欧元</li>
+<li>卢布兑坚戈平均5.6074，跌0.0135坚戈，交易额减少1,399,278.23千卢布</li>
+<li>人民币兑坚戈平均68.7438，跌0.3605坚戈，交易额增加64,689.00千人民币</li>
+<li>35个KASE成员参与现货交易，四种货币兑坚戈均下跌</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对美元、欧元、卢布、人民币全线升值，减轻输入性通胀压力，利好哈国货币政策稳定；但外汇交易额普遍萎缩（人民币除外），反映市场交投趋淡，或影响外汇储备积累与外贸结算节奏。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/hewaigong-922263be/" target="_blank">阿斯塔纳和阿拉木图最新外币汇率公布</a></h3>
+<div class="item-meta">哈通社中文版 · 12/23 13:35<span class="source-link"><a href="https://cn.inform.kz/news/hewaigong-922263be/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>据Kurs.kz网站数据，哈萨克斯坦首都阿斯塔纳和最大城市阿拉木图的外汇兑换点公布了最新汇率。阿斯塔纳美元买入价461.00坚戈、卖出价468.00坚戈，欧元买入价491.00坚戈、卖出价501.00坚戈，卢布买入价5.30坚戈、卖出价5.50坚戈，人民币买入价68.22坚戈、卖出价72.14坚戈。阿拉木图美元买入价462.49坚戈、卖出价464.60坚戈，欧元买入价493.25坚戈、卖出价497.56坚戈，卢布交易区间5.35—5.47坚戈，人民币交易区间68.86—71.31坚戈。12月22日日间交易美元加权平均汇率上涨0.23坚戈，报464.08坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳和阿拉木图最新外币汇率公布
+正文:
+据Kurs.kz网站数据显示，目前首都阿斯塔纳外汇兑换点的汇率如下：
+美元：买入价 461.00 坚戈，卖出价 468.00 坚戈；
+欧元：买入价 491.00 坚戈，卖出价 501.00 坚戈；
+卢布：买入价 5.30 坚戈，卖出价 5.50 坚戈；
+人民币：买入价 68.22 坚戈，卖出价 72.14 坚戈。
+阿拉木图外汇兑换点的汇率如下：
+美元：买入价 462.49 坚戈，卖出价 464.60 坚戈；
+欧元：买入价 493.25 坚戈，卖出价 497.56 坚戈；
+卢布：交易区间为 5.35—5.47 坚戈；
+人民币：交易区间为 68.86—71.31 坚戈。
+值得一提的是，根据12月22日日间交易结果，美元加权平均汇率小幅上涨0.23坚戈，报1美元兑464.08坚戈。</div>
+<ul>
+<li>阿斯塔纳美元买入461.00坚戈，卖出468.00坚戈</li>
+<li>阿拉木图美元买入462.49坚戈，卖出464.60坚戈</li>
+<li>阿斯塔纳人民币买入68.22坚戈，卖出72.14坚戈</li>
+<li>阿拉木图人民币交易区间68.86—71.31坚戈</li>
+<li>12月22日美元加权平均汇率涨0.23坚戈至464.08坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对美元、欧元、人民币的兑换水平，美元加权平均汇率微涨显示坚戈小幅承压。对哈国经济而言，汇率波动影响进口成本和通胀预期；对中哈贸易与人民币结算而言，人民币汇率区间稳定，有利于双边经贸往来。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-24 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
