@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月26日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月26日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月25日早9:00至2026年12月26日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 16 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">10</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(10 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/vlasti-akmolinskoy-oblasti-otvetili-nazhalobi-pedagogov-oviplatah-kompensatsiy-z-af5b111e" target="_blank">阿克莫拉州政府回应教师关于公用事业补偿款的投诉</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 04:55<span class="source-link"><a href="https://www.inform.kz/ru/vlasti-akmolinskoy-oblasti-otvetili-nazhalobi-pedagogov-oviplatah-kompensatsiy-z-af5b111e" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿克莫拉州就业协调和社会规划局回应教师投诉，承诺全额发放公用事业补偿金。今年该州超过1.8万名教育、卫生、文化等领域专家将获得15个月计算指标（64,875坚戈）的一次性补贴，总需求约11.7亿坚戈。泽连达区有2,168名领取者，补贴总额1.406亿坚戈，已拨付5547万坚戈。法律未规定具体发放月份，补贴在2026年10月至2027年4月供暖期内发放。桑德克套区教师最先反映延迟问题。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">阿克莫拉州当局回应教师关于公用事业补偿金支付的投诉
+
+针对哈通社（Kazinform）的询问，州就业协调和社会规划局表示，所有规定的款项都将全额发放。
+
+今年，阿克莫拉州将有超过1.8万名教育、卫生、社会保障、文化、体育、兽医、数字化和档案领域的专家获得15个月计算指标（МРП）（64,875坚戈）的一次性补贴。总需求约为11.7亿坚戈。
+
+泽连达区共有2,168名补偿金领取者，其中包括1,579名教师和76名非教学人员中的教育领域工作人员。该区补贴总额为1.406亿坚戈。
+
+截至目前，州预算已向泽连达区拨付5547万坚戈。剩余资金的拨付正在随着预算和国库程序的推进而继续进行。资金到账后，将分阶段转入工作人员账户。
+
+官方答复还解释称，法律并未规定补偿金的具体发放月份。补贴在供暖期内一次性发放——从2026年10月至2027年4月。同时保证，所有有权享受该社会支持措施的工作人员都将获得应有的补偿。
+
+此前报道，编辑部曾于前一天报道了该州部分地区补贴发放的情况。当时，桑德克套区的教师最先提出了补贴延迟发放的问题。</div>
+<ul>
+<li>阿克莫拉州承诺全额发放公用事业补偿金</li>
+<li>超1.8万名专家将获15个月计算指标补贴，总额11.7亿坚戈</li>
+<li>泽连达区2,168人领取，已拨付5547万坚戈</li>
+<li>法律未规定具体发放月份，供暖期内一次性发放</li>
+<li>桑德克套区教师最先反映补贴延迟问题</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此事反映哈国地方财政拨付效率问题，可能影响教师等群体对政府信任；若补偿金延迟持续，或引发更多地区类似投诉，对地方治理和社会稳定构成压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/novoe-soglashenie-osotsialnih-garantiyah-rabotnikov-vuzov-inauki-utverdili-vkaza-088a8342" target="_blank">哈萨克斯坦批准高校及科研人员社会保障新协议</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 02:58<span class="source-link"><a href="https://www.inform.kz/ru/novoe-soglashenie-osotsialnih-garantiyah-rabotnikov-vuzov-inauki-utverdili-vkaza-088a8342" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦科学和高等教育部、人力资本教育科学发展组织协会及教育科学高等教育工作者行业工会签署三方行业协议，旨在保护高校与科研人员劳动权益和社会经济利益，改善劳动条件，加强社会伙伴关系。协议规定劳动条件和社会保障不得低于行业协议标准，对所有各方具有强制执行力。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦批准高校与科研工作者社会保障新协议
+
+正文：
+哈萨克斯坦共和国科学和高等教育部、法人协会“人力资本、教育和科学发展组织协会”以及社会团体“哈萨克斯坦教育、科学和高等教育工作者行业工会”之间签订了三方协议。
+
+该文件旨在保护行业工作者的劳动权利和社会经济利益，改善劳动条件，加强社会伙伴关系。
+
+协议的优先方向包括：完善劳动权利保护机制，加强社会保障，发展雇主与劳动集体之间的建设性对话，以及实施提高科学和高等教育领域专家职业地位的措施。
+
+——行业协议的规定对所有各方具有强制执行效力。集体合同或雇主文件规定的劳动条件和社会保障不得低于行业协议规定的水平，——该部消息称。
+
+该部指出，协议为进一步改善劳动条件和保护科学与高等教育工作者的社会经济利益奠定了基础。
+
+此前曾报道哈萨克斯坦如何发展科学和支持年轻科学家。</div>
+<ul>
+<li>哈三方签署高校与科研工作者社会保障协议</li>
+<li>协议规定劳动条件和社会保障不得低于行业标准</li>
+<li>优先方向包括完善劳动权利保护和社会保障机制</li>
+<li>协议对所有签署方具有强制执行效力</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该协议强化高校与科研人员社会保障，有助于稳定人才队伍、提升科研教育吸引力，对哈国人力资本积累和创新发展具有积极意义，同时体现社会伙伴关系治理模式的深化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/naznachen-akim-sirdarinskogo-rayona-kizilordinskoy-oblasti-07f74369" target="_blank">克孜勒奥尔达州锡尔河区任命区长</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 02:18<span class="source-link"><a href="https://www.inform.kz/ru/naznachen-akim-sirdarinskogo-rayona-kizilordinskoy-oblasti-07f74369" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>穆赫塔尔·奥拉兹巴耶夫被任命为克孜勒奥尔达州锡尔河区区长。他1971年生于咸海区，毕业于西哈萨克斯坦农业学院农业机械化专业。1997年起在“咸海渔业生产”汽车车队任机械师，后长期在区政府机关工作，2006-2016年任咸海区政府机关负责人及副区长，2016-2024年任咸海区和卡扎林斯克区区长，2024年2月起任农业部国家农业综合体检查委员会地区检查局局长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：被任命为克孜勒奥尔达州锡尔河区区长
+
+穆赫塔尔·奥拉兹巴耶夫于1971年出生在咸海区。
+毕业于西哈萨克斯坦农业学院，专业为“农业机械化”。
+1997年以“咸海渔业生产”汽车车队机械师的身份开始职业生涯。多年来在区政府机关工作。2006-2016年担任咸海区政府机关负责人和副区长。2016-2024年担任咸海区和卡扎林斯克区区长。
+自2024年2月至今担任哈萨克斯坦共和国农业部国家农业综合体检查委员会地区检查局局长。</div>
+<ul>
+<li>奥拉兹巴耶夫1971年生于咸海区，农业机械化专业毕业</li>
+<li>1997年起步于渔业汽车车队，后长期在区政府机关任职</li>
+<li>2006-2016年任咸海区政府机关负责人及副区长</li>
+<li>2016-2024年任咸海区和卡扎林斯克区区长</li>
+<li>2024年2月起任农业部地区检查局局长，现调任锡尔河区区长</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次任命属地方人事调整，奥拉兹巴耶夫兼具基层与农业监管经验，有望强化锡尔河区农业管理，对哈国政治稳定、区域经济及农业政策执行有积极影响，外交与矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/abat-zhangaliev-vozglavil-upravlenie-selskogo-hozyaystva-atirauskoy-oblasti-ffe4347f" target="_blank">阿巴特·然加利耶夫出任阿特劳州农业局局长</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 00:45<span class="source-link"><a href="https://www.inform.kz/ru/abat-zhangaliev-vozglavil-upravlenie-selskogo-hozyaystva-atirauskoy-oblasti-ffe4347f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿巴特·让加利耶夫被任命为阿特劳州农业局局长。他1998年毕业于西哈萨克斯坦国立农业大学农业化学与土壤学专业，2022年获法学学位，2026年获经济学学位。1999年参加工作，2001年起在政府机关任职，2014—2021年领导农业部农工综合体国家监察委员会阿特劳州地区监察局，2021—2023年任该委员会阿斯塔纳市地区监察局负责人，2023年7月至2026年10月任阿特劳州库尔曼加济区区长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：阿巴特·让加利耶夫出任阿特劳州农业局局长
+
+正文：
+阿巴特·让加利耶夫拥有高等教育背景。1998年毕业于西哈萨克斯坦国立农业大学，专业为“农业化学与土壤学”；2022年毕业于哈萨克斯坦创新与电信系统大学，专业为“法学”；2026年毕业于以让吉尔汗命名的西哈萨克斯坦农业技术大学，专业为“经济学”。
+他于1999年开始工作。自2001年起在政府机关任职，曾在兽医植物卫生监督和农工综合体系统担任多个职务。
+2014—2021年，他领导哈萨克斯坦共和国农业部农工综合体国家监察委员会阿特劳州地区监察局。2021—2023年，担任该委员会阿斯塔纳市地区监察局负责人。自2023年7月至2026年10月，担任阿特劳州库尔曼加济区区长。</div>
+<ul>
+<li>让加利耶夫出任阿特劳州农业局局长</li>
+<li>拥有农业化学、法学、经济学三重教育背景</li>
+<li>2014—2021年领导阿特劳州农工综合体监察局</li>
+<li>2023—2026年任库尔曼加济区区长</li>
+<li>长期在兽医植物卫生和农工综合体系统任职</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次任命体现哈国农业系统干部专业化导向，让加利耶夫兼具农业、法律与经济背景及地方主政经验，有利于阿特劳州农业监管与农工综合体发展，但对其政治经济格局影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/guojiaquanguochang28-4571dae5/" target="_blank">国家统计局：全国新增住房数量增长2.8%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 23:17<span class="source-link"><a href="https://cn.inform.kz/news/guojiaquanguochang28-4571dae5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家统计局数据显示，全国新增住房数量增长2.8%。总建筑面积中，楼房占1130.95万平方米，住宅占603.95万平方米。已投入使用住房大部分由私营开发商交付，其份额达1652.18万平方米，占总面积的94.8%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家统计局：全国新增住房数量增长2.8%
+正文：根据国家统计局的数据，总建筑面积中，楼房占1130.95万平方米，住宅占603.95万平方米。
+大部分已投入使用的住房由私营开发商交付。他们的份额达到1652.18万平方米，占总面积的94.8%。</div>
+<ul>
+<li>全国新增住房数量同比增长2.8%</li>
+<li>楼房面积1130.95万平方米，住宅603.95万平方米</li>
+<li>私营开发商交付住房1652.18万平方米，占比94.8%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">住房增长2.8%反映建筑业温和扩张，私营开发商占94.8%显示市场化程度高，有助于稳定民生和拉动内需，但增速偏低可能制约经济贡献。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/zhukaiquanhuigongzuohui-e86fb2bf/" target="_blank">托卡耶夫总统主持召开安全会议工作会议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 22:11<span class="source-link"><a href="https://cn.inform.kz/news/zhukaiquanhuigongzuohui-e86fb2bf/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫主持召开安全会议工作会议，听取政府关于无人机行业现状、在建项目及发展前景的汇报。总统指出无人机技术正成为现代经济不可或缺的一部分，人工智能加速向完全自主生产转变。会议认为哈国无人机系统市场发展迅速，需确立统一技术标准、制定国家监管系统性方案并创造竞争条件。政府收到具体指示，包括起草“无人机系统”法律草案，明确国家机关职权与责任，简化许可程序，促进本土技术开发，完善制造商支持机制，利用高校科研潜力推动研发商业化，引导年轻人投身该领域。任务执行监测由安全会议办公室负责。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统主持召开安全会议工作会议
+
+正文：
+会上，政府成员汇报了该行业当前状况、在建项目以及发展前景。
+总统指出，无人机技术正日益成为现代经济不可或缺的一部分，并强调必须充分考量这些变革的规模。
+托卡耶夫表示，这些技术的广泛使用正在改变整个经济部门。而人工智能的快速发展加速了向完全自主生产的转变。
+会议指出，我国无人机系统市场发展迅速。
+此外，在市场形成阶段，有必要确立统一的技术标准，制定对该行业进行国家监管的系统性方案，并为竞争的发展创造有利条件。
+图片：Akorda 为此，政府收到了一系列具体指示。其中一项重要任务是起草一部关于“无人机系统”的法律草案，旨在明确各国家机关的职权范围与责任，简化许可程序，促进本土技术解决方案的开发，并完善针对制造商的支持机制。
+此外，还强调了以下必要性：有效利用本国高等教育机构和研究组织的科学技术潜力，推动具有前景的研发成果实现商业化，并引导年轻人投身于无人机技术的发展事业。
+任务执行情况的监测工作已交由安全会议办公室负责。</div>
+<ul>
+<li>托卡耶夫主持安全会议，聚焦无人机行业发展</li>
+<li>无人机技术被视为现代经济不可或缺的组成部分</li>
+<li>哈国无人机市场发展迅速，需统一技术标准和国家监管</li>
+<li>政府将起草“无人机系统”法律草案，简化许可程序</li>
+<li>利用高校科研潜力，推动研发商业化并引导青年参与</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举将推动哈国无人机产业规范化发展，完善法律与监管框架，促进本土技术研发和商业化，增强经济自主性；同时通过安全会议统筹监测，强化国家对新兴战略技术的管控，并可能影响中亚地区无人机技术竞争格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/jing-84a28042/" target="_blank">阿拜州设立&quot;塞梅&quot;经济特区</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 20:45<span class="source-link"><a href="https://cn.inform.kz/news/jing-84a28042/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿拜州设立“塞梅”经济特区，重点发展农工综合体、交通物流和制造业，入驻企业享税收优惠和海关便利。州长别热克·瓦里表示，到2027年将推进基础设施建设、吸引投资并建立新生产设施。塞梅“生产”工业区已有三个投资项目，占地面积从96公顷扩大至190公顷。此外，阿亚戈兹和马坎什地区正推进建设区域性工业园，每个占地100公顷，以支持中小企业发展。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">阿拜州设立“塞梅”经济特区
+
+阿拜州州长别热克·瓦里表示，该经济特区的主要发展重点领域包括农工综合体、交通物流业以及制造业。入驻该区的企业可享受税收优惠和海关便利政策。
+
+- 到2027年，我们将重点推进该地区的工程基础设施建设，积极吸引投资者，并建立新的生产设施。此外，在塞梅的“生产”工业区内，目前已有三个投资项目正在实施中。鉴于投资者的需求日益增长，该工业区的占地面积已从96公顷扩大至190公顷。-他说。
+
+此外，有关部门正在考虑建立小型工业园区，以支持中小企业发展。目前，在阿亚戈兹（Ayagoz）和马坎什（Makanshy）地区，建设区域性工业园的工作正在推进中，每个园区的占地面积均为100公顷。</div>
+<ul>
+<li>阿拜州设立“塞梅”经济特区，聚焦农工、物流和制造业</li>
+<li>入驻企业可享受税收优惠和海关便利政策</li>
+<li>到2027年重点推进基建、吸引投资和建立新生产设施</li>
+<li>塞梅“生产”工业区已有三个项目，面积扩至190公顷</li>
+<li>阿亚戈兹和马坎什推进建设区域性工业园，各占地100公顷</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济特区将促进阿拜州农工、物流和制造业发展，吸引投资并创造就业，扩大工业用地和中小企业支持，增强区域经济活力，优化投资环境，对哈国东部经济布局和产业多元化产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/niandongdeshida-c2abee32/" target="_blank">哈萨克斯坦今年启动的十大投资项目</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 19:53<span class="source-link"><a href="https://cn.inform.kz/news/niandongdeshida-c2abee32/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦今年启动十大投资项目，涵盖人工智能、可再生能源、冶金和航空等领域。美国Firebird与哈电信合作建设50亿美元AI数据中心，获4.5万块英伟达GPU；道达尔能源在江布尔州建设11亿美元1吉瓦风电厂；欧亚资源集团投资10亿美元建铝冶炼厂；伦敦沃森与NAIKAN合建8.1亿美元金属箔厂；紫金矿业投资6亿美元建黄金加工厂；哈计划建航空枢纽；阳光电源投资5亿美元建太阳能电厂；QazaqSoda工厂在建。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦今年启动的十大投资项目
+正文:
+埃基巴斯图兹人工智能数据中心
+美国公司Firebird与哈萨克斯坦电信合作，已在“数据中心谷”区域启动一项价值50亿美元的项目。美方已同意为该项目提供45,000个英伟达Grace Blackwell图形处理器（GPU）。该数据中心计划于2027年第三季度投入运营，初始容量为109兆瓦，后续将扩容至500兆瓦。
+“米尔内”（Mirny）风力发电厂正在江布尔州建设中
+将在莫因库姆（Moyynkum）地区竖立的巨型白色风力发电机叶片，将由法国道达尔能源公司（TotalEnergies）负责安装。该设施的发电装机容量为1吉瓦（GW），总投资额达11亿美元。这座风力发电厂将配备150台风电机组，并配套一套600兆瓦时（MWh）的储能系统。根据计划，该项目定于2028年第四季度投入运营。项目年发电量最高可达40亿千瓦时（kWh），每年可至少减少320万吨二氧化碳排放。
+ERG将在巴甫洛达尔州建设一座全产业链铝冶炼厂
+欧亚资源集团（Eurasian Resources Group）计划在现有哈萨克斯坦电解铝厂（Kazakhstan Electrolysis Plant）厂区内建设二期工程。该项目投资额约为10亿美元，建成后高品质铝的年产量将达到40万吨。工程计划于2027年动工，并于2028年至2029年间完工。
+伦敦沃森旧NAIKAN箔工厂
+伦敦沃森公司 (London Wason) 和奈康公司 (NAIKAN) 已签署协议，将在哈萨克斯坦建设一座生产用于印刷电路板和电池的金属箔的工厂。该项目投资额达 8.1 亿美元，预计初期产能将于 2029 年第二季度投产。到 2031 年，该工厂的年产量将达到 5 万吨。
+紫金矿业在阿克莫拉州启动黄金生产项目
+紫金RG黄金公司已投资6亿美元兴建一座黄金加工厂。该项目旨在发展当地采矿业，提高该地区的黄金产量。据阿克莫拉州政府称，新厂预计将于2028年第三季度投入运营。
+哈萨克斯坦的航空枢纽
+作为其至2050年民用航空发展战略的一部分，哈萨克斯坦计划在阿斯塔纳、卡拉干达、阿克套和奇姆肯特等城市建立航空枢纽。具体而言，拟在阿克套建设的航空物流枢纽预计投资额为4亿至5亿美元。与此同时，阿斯塔纳也计划修建第二条跑道。
+阳光电源（SUNGROW）将在阿克莫拉州建设风力发电厂
+中国阳光生长新能源发展有限公司将投资高达5亿美元，在耶希尔区和泽伦迪区建设三座太阳能发电厂，装机容量分别为300兆瓦、100兆瓦和50兆瓦。该项目于2026年10月开工建设，预计将于2028年竣工。
+QazaqSoda工厂正在江布尔州建设中</div>
+<ul>
+<li>美国Firebird与哈电信合作建50亿美元AI数据中心，2027年投运</li>
+<li>道达尔能源在江布尔州建11亿美元1吉瓦风电厂，2028年投运</li>
+<li>欧亚资源集团投资10亿美元建铝冶炼厂，年产40万吨</li>
+<li>伦敦沃森与NAIKAN合建8.1亿美元金属箔厂，2031年产5万吨</li>
+<li>紫金矿业投资6亿美元建黄金加工厂，2028年投运</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">这些项目将推动哈国经济多元化，强化其作为中亚能源与物流枢纽的地位。AI数据中心和航空枢纽提升数字与交通基础设施，可再生能源项目助力绿色转型，矿产加工项目增强资源附加值，吸引外资并深化与美、法、中、英等国的经济合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/shengguojia-836c92eb/" target="_blank">总统向优秀医务人员授予国家奖章</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 19:12<span class="source-link"><a href="https://cn.inform.kz/news/shengguojia-836c92eb/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统向优秀医务人员授予国家奖章。阿拉木图州塔勒哈尔县中心医院医生波拉特·通勒巴耶夫获“荣誉”勋章，曼格斯套市综合医院部门主任叶尔波勒·库达巴耶夫获“杰出贡献”奖章。此前12月22日清晨6时许，东哈萨克斯坦州塔尔巴哈台区医院重症监护室一名危重患者心脏骤停，值班医生杜曼·扎伊劳汗吾勒立即实施心肺复苏，因高强度施救晕倒，恢复意识后首先询问患者情况并重新投入抢救。监控视频在社交媒体广泛传播，引发民众对医务工作者职业精神的赞许和敬意。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：总统向优秀医务人员授予国家奖章
+
+此外，阿拉木图州塔勒哈尔县中心医院医生波拉特·通勒巴耶夫（Болат Түңлікбаев）被授予“荣誉”（Құрмет）勋章，曼格斯套市综合医院部门主任叶尔波勒·库达巴耶夫（Ербол Құдабаев）被授予“杰出贡献（Ерен еңбегі үшін）”奖章。
+
+Фото: yelzhas_bolatovich /threads/ dr.kudabayev / instagram
+
+据此前报道，12月22日清晨6时许，东哈萨克斯坦州塔尔巴哈台区医院重症监护室内，一名病情危重的患者突然出现心脏骤停。正在值班的重症医学科医生杜曼·扎伊劳汗吾勒（Думан Жайлауханұлы）立即对患者实施心肺复苏。
+
+抢救过程中，杜曼·扎伊劳汗吾勒因长时间高强度施救而晕倒。然而，恢复意识后，他第一时间询问的却是患者的情况，并不顾身体疲惫，重新投入抢救工作。
+
+这一幕被医院监控摄像头记录下来，在社交媒体上广泛传播，引发民众对医务工作者职业精神的赞许和敬意。</div>
+<ul>
+<li>总统授予两名医务人员国家奖章，表彰其贡献。</li>
+<li>12月22日清晨6时许，东哈州医院患者心脏骤停。</li>
+<li>医生杜曼·扎伊劳汗吾勒施救晕倒，醒后先问患者再返岗。</li>
+<li>监控视频社交媒体传播，引发民众对医者精神赞许。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此事件强化哈国对医务工作者的社会尊崇，有助于提升政府民生形象与社会凝聚力；总统授奖体现国家对公共卫生领域的重视，可能推动医疗系统士气与政策支持，对政治稳定有正面作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/shimianhebubuchangzuochuying-0d681744/" target="_blank">哈萨克斯坦是否面临缺水风险？水资源和灌溉部部长作出回应</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 18:48<span class="source-link"><a href="https://cn.inform.kz/news/shimianhebubuchangzuochuying-0d681744/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦水资源和灌溉部部长努尔吉格托夫在简报会上表示，哈萨克斯坦并非处于水危机最尖锐区域，但各地区情况不同，锡尔河90%水量来自邻国，按双边和多边协议获取规定份额水量至关重要。该部正持续开展工作预防缺水风险，并专门设立水外交司，强调“水外交”意义重大。目前国内任何地区均未出现缺水风险，形势不算严峻。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦是否面临缺水风险？水资源和灌溉部部长作出回应
+正文:
+“我们并非处于水危机最为尖锐的区域。由于哈萨克斯坦地域辽阔，各地区的情况不尽相同。例如，锡尔河90%的水量来自邻国，因此，每年按照双边和多边协议获取规定份额的水量对我们来说至关重要。”努尔吉格托夫在中央通讯服务管理局举行的简报会上表示。
+据部长介绍，水资源与灌溉部正在持续开展相关工作，以预防或最大限度降低潜在的缺水风险。
+“在这一问题上，‘水外交’具有举足轻重的意义。为此，我们专门设立了水外交司。目前的形势不能算作严峻，得益于我们此前开展的工作，国内任何地区目前均未出现缺水风险。”努尔吉格托夫强调。</div>
+<ul>
+<li>哈国并非水危机最尖锐区域，但各地区情况不同</li>
+<li>锡尔河90%水量来自邻国，按协议获取份额水量至关重要</li>
+<li>水资源与灌溉部持续开展预防缺水风险工作</li>
+<li>专门设立水外交司，强调“水外交”举足轻重</li>
+<li>目前国内任何地区均未出现缺水风险</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国政治经济外交矿产格局影响有限但具战略意义：强化水外交机制有助于稳定与邻国关系，保障农业和工业用水安全，降低潜在缺水风险对经济活动的冲击；设立水外交司体现水资源管理在外交议程中地位上升，但当前无缺水风险，短期影响可控。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/sozdanie-mezhdunarodnogo-agentstva-pobiologicheskoy-bezopasnosti-obsudili-vastan-998495e0" target="_blank">阿斯塔纳讨论建立国际生物安全机构</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 01:24<span class="source-link"><a href="https://www.inform.kz/ru/sozdanie-mezhdunarodnogo-agentstva-pobiologicheskoy-bezopasnosti-obsudili-vastan-998495e0" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外交部第一副部长叶尔詹·阿希克巴耶夫主持委员会会议，审议加强生物和核安全、扩大条约法律基础及合作，并落实托卡耶夫总统关于建立国际生物安全机构的倡议。委员会主要目标是协调国家机构履行核、化学和生物武器不扩散国际义务。哈卫生流行病学鉴定中心的研究结果在126个国家获得承认。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：阿斯塔纳讨论建立国际生物安全机构
+
+正文：
+会议在哈萨克斯坦外交部第一副部长叶尔詹·阿希克巴耶夫的主持下举行。
+
+——委员会审议了加强国家生物和核安全、扩大条约法律基础及该领域合作的问题，以及落实哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫关于建立国际生物安全机构的倡议，——哈萨克斯坦外交部消息称。
+
+参加会议的部委和机构负责人汇报了上次会议所给指示的执行进展，并确定了下一阶段的任务。
+
+委员会活动的主要目标是协调国家机构的工作，以履行哈萨克斯坦在核、化学和生物武器不扩散领域的国际义务，并落实国家领导人在该领域的全球倡议。
+
+此前，Kazinform曾报道哈萨克斯坦独立以来的关键国际倡议，包括建立国际生物安全机构以及该国在核裁军领域的努力。
+
+另据报道，哈萨克斯坦卫生流行病学鉴定中心（包括在生物安全领域开展工作）的研究结果在世界上126个国家得到承认。</div>
+<ul>
+<li>阿斯塔纳举行委员会会议，讨论建立国际生物安全机构</li>
+<li>外交部第一副部长阿希克巴耶夫主持会议</li>
+<li>审议加强生物和核安全及扩大条约法律基础</li>
+<li>落实托卡耶夫总统建立国际生物安全机构倡议</li>
+<li>哈卫生流行病学鉴定中心研究结果获126国承认</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举强化哈萨克斯坦在生物安全领域的国际话语权，推动核不扩散外交议程，提升其作为全球安全倡议提出者的政治地位，并可能带动相关科研与矿产监管合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kazahstan-zavershil-predsedatelstvo-vaziatsko-tihookeanskoy-gruppe-yunesko-cc67eedd" target="_blank">哈萨克斯坦结束联合国教科文组织亚太组主席国任期</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 00:57<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-zavershil-predsedatelstvo-vaziatsko-tihookeanskoy-gruppe-yunesko-cc67eedd" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年1月，哈萨克斯坦被一致推选为联合国教科文组织亚太组主席，该组涵盖亚太44国。任期内哈方组织六次全体会议，推动地区协作与教科文组织秘书处对话，并举办ASPAC Evening文化晚会收官。哈常驻代表阿卜德拉赫马诺夫、教科文组织副总干事雷格纳及大会第43届会议主席洪德克尔均肯定哈方贡献，强调文化多样性促进对话与和平。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦完成联合国教科文组织亚太组主席国任期
+
+正文：
+2026年1月，哈萨克斯坦被一致推选为联合国教科文组织亚太组主席——该组是联合国教科文组织六个区域选举组之一，汇集了亚洲和太平洋地区的44个国家。
+
+图片：哈萨克斯坦外交部
+
+一年来，哈萨克斯坦致力于加强地区国家间的协作，发展与联合国教科文组织秘书处的建设性对话，并推动亚太地区国家的共同利益。
+
+担任主席国期间，哈方组织了六次该组全体会议，联合国教科文组织领导层参与其中。会议审议了该组织活动的现实问题，批准了优先合作方向，并讨论了落实方案倡议的途径。
+
+图片：哈萨克斯坦外交部
+
+哈萨克斯坦主席国任期的收官活动是“ASPAC Evening”文化晚会，汇聚了联合国教科文组织成员国及该组织秘书处的代表。
+
+图片：哈萨克斯坦外交部
+
+“我们很高兴今天有机会在联合国教科文组织展示亚太地区44个国家独特的文化多样性，并展示我们各国，包括哈萨克斯坦，为世界人类遗产宝库以及通过教育、科学、文化、传播和信息推动其进步所作出的真正独特规模的贡献，”哈萨克斯坦常驻联合国教科文组织代表阿斯卡尔·阿卜德拉赫马诺夫强调。
+
+图片：哈萨克斯坦外交部
+
+联合国教科文组织副总干事奥萨·雷格纳祝贺哈萨克斯坦成功担任亚太组主席。
+
+图片：哈萨克斯坦外交部
+
+“音乐、民族美食和各种形式的文化自我表达提醒我们，我们的多样性是力量、友谊和相互理解的源泉，”她指出。
+
+图片：哈萨克斯坦外交部
+
+联合国教科文组织大会第43届会议主席塔尔哈·穆罕默德·洪德克尔感谢哈方恢复了该组举办文化晚会的传统。
+
+“文化多样性为对话开辟了独特机遇，而正是在这种基于相互理解的对话中，通往和平的道路由此开始，”他强调。
+
+图片：哈萨克斯坦外交部
+
+活动期间，地区各国常驻代表团向宾客介绍了</div>
+<ul>
+<li>2026年1月哈被一致推选为教科文组织亚太组主席，代表44国</li>
+<li>任期内组织六次全体会议，推动地区协作与秘书处对话</li>
+<li>收官活动ASPAC Evening展示44国文化多样性</li>
+<li>教科文组织高层肯定哈方贡献，感谢恢复文化晚会传统</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此任期提升哈萨克斯坦在教科文组织及亚太地区的多边外交影响力，强化其作为地区协调者角色，有助于拓展文化、教育、科学领域合作，并为哈国参与全球治理和遗产保护议题增加话语权。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/renminlishihuizhuhuizhongguodashi-d42026ef/" target="_blank">人民理事会主席会见中国驻哈大使</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 21:52<span class="source-link"><a href="https://cn.inform.kz/news/renminlishihuizhuhuizhongguodashi-d42026ef/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦人民理事会主席霍沙诺夫会见中国驻哈大使韩春霖，会晤正值两国建交35周年前夕。双方高度评价托卡耶夫总统与习近平主席的密切关系，强调今年7月上海会晤的重要意义。霍沙诺夫介绍了哈国大规模政治社会经济改革及人民理事会工作，建议与中国人民政治协商会议建立系统化对话机制，在社会发展、科学、教育、文化等领域交流经验，并加强青年、学术界等民间外交联系。韩春霖祝贺哈国人民理事会成立及独立日，强调宪法改革作用，双方愿继续深化合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：人民理事会主席会见中国驻哈大使
+正文：
+霍沙诺夫指出，中国是哈萨克斯坦的好邻居，也是永久的全面战略伙伴。双方强调，此次会晤具有特殊的象征意义，正值两国建交35周年纪念日前夕。
+人民理事会主席指出，两国所实现的高水平政治对话与互信，得益于哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫与中华人民共和国主席习近平之间密切而友好的关系。在当前全球挑战频现、地缘政治不稳定的背景下，这种稳固的双边关系显得尤为重要。他特别强调了今年7月两国领导人在上海举行富有成效的会晤所具有的重要意义。
+Фото: Қазақстан Халық Кеңесі 会谈中，双方就哈中合作的相关现实问题以及进一步加强双边伙伴关系的前景交换了意见。
+此外，霍沙诺夫向中国大使介绍了在总统倡议下，哈萨克斯坦正在实施的大规模政治和社会经济改革。他详细阐述了新机构——哈萨克斯坦人民理事会的主要工作领域，包括其运作细节、巩固社会的目标以及执行国家元首指示的机制。
+Фото: Қазақстан Халық Кеңесі 会晤期间，双方重点讨论了建立哈萨克斯坦人民理事会与中国人民政治协商会议之间伙伴关系的问题。鉴于这两个机构在结构和使命上的相似性，霍沙诺夫建议建立系统化的社会政治对话机制，并在社会发展、科学、教育及文化领域开展经常性的经验交流。
+双方还探讨了在民间外交框架下加强两国青年、学术界、创意界和专家界之间的联系，以及在国际和区域平台上举办联合活动。为进一步推进这些倡议，双方重申愿继续开展实质性对话，并促进哈萨克斯坦人民理事会与中国人民政治协商会议之间的合作。
+Фото: Қазақстан Халық Кеңесі 韩春霖对霍沙诺夫的热情接待表示感谢，并对哈萨克斯坦“人民理事会”的成立以及哈萨克斯坦共和国独立日表示祝贺。他指出，即将到来的一年对于双边合作的发展具有特殊意义。
+中国驻哈萨克斯坦大使指出，哈萨克斯坦自独立以来的35年间，在各领域均取得了显著进步和丰硕成果。大使特别强调了宪法改革在哈萨克斯坦未来发展中的作用，并表示坚信在托卡耶夫总统的领导下，哈萨克斯坦定能顺利实现既定的各项发展目标。
+根据会谈结果，双方表示愿继续开展建设性对话，旨在进一步巩固两国人民之间的传统友谊与睦邻友好关系。</div>
+<ul>
+<li>会晤正值哈中建交35周年前夕，具有特殊象征意义</li>
+<li>双方强调托卡耶夫与习近平密切关系及7月上海会晤重要性</li>
+<li>霍沙诺夫介绍哈国政治社会经济改革及人民理事会职能</li>
+<li>建议人民理事会与中国人民政治协商会议建立系统化对话机制</li>
+<li>双方愿在民间外交、青年、学术、文化等领域加强交流合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此会晤强化哈中全面战略伙伴关系，推动人民理事会与政协机制化对话，拓展民间外交渠道。在哈国改革背景下，有助于借鉴中国社会治理经验，促进社会巩固；同时深化双边政治互信，为经济合作与区域稳定提供制度性支撑。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue25ri-herenminqing-924e109e/" target="_blank">12月25日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 22:43<span class="source-link"><a href="https://cn.inform.kz/news/12yue25ri-herenminqing-924e109e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月25日KASE现货市场32个成员参与交易，美元、欧元、卢布和人民币兑坚戈汇率均较前一交易日下跌。美元平均报456.50坚戈（跌2.57），交易额311,042.59千美元（减231,282.93千美元）；欧元报488.78坚戈（跌0.80），交易额1,202.88千欧元（减817.12千欧元）；卢布报5.5689坚戈（跌0.0221），交易额1,891,986.89千卢布（减2,193,439.13千卢布）；人民币报68.4440坚戈（跌0.1920），交易额20,600.00千人民币（减165,444.38千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月25日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有32个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 456.50 坚戈（较前一交易日下跌 2.57 坚戈）。外汇交易总额为 311,042.59 千美元（减少 231,282.93 千美元）。交易过程中，最高报价为 1 : 458.95 坚戈，最低报价为 1 : 454.30 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 488.78 坚戈（较前一交易日下跌 0.80 坚戈）。外汇交易总额为 1,202.88 千欧元（减少 817.12 千欧元）。交易过程中，最高报价为 1 : 491.22 坚戈，最低报价为 1 : 488.00 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5689 坚戈（较前一交易日下跌 0.0221 坚戈）。外汇交易总额为 1,891,986.89 千卢布（减少 2,193,439.13 千卢布）。交易过程中，最高报价为 1 : 5.5935 坚戈，最低报价为 1 : 5.5500 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 68.4440 坚戈（较前一交易日下跌 0.1920 坚戈）。外汇交易总额为 20,600.00 千人民币（减少 165,444.38 千人民币）。交易过程中，最高报价为 1 : 68.6800 坚戈，最低报价为 1 : 68.1500 坚戈。</div>
+<ul>
+<li>美元兑坚戈平均456.50，跌2.57坚戈，交易额311,042.59千美元</li>
+<li>欧元兑坚戈平均488.78，跌0.80坚戈，交易额1,202.88千欧元</li>
+<li>卢布兑坚戈平均5.5689，跌0.0221坚戈，交易额1,891,986.89千卢布</li>
+<li>人民币兑坚戈平均68.4440，跌0.1920坚戈，交易额20,600.00千人民币</li>
+<li>32个KASE成员参与，四种货币交易额均较前日减少</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对四种主要货币全线小幅升值，显示外汇市场坚戈需求相对稳定；但交易额普遍大幅萎缩，反映市场活跃度下降，或影响哈国出口结汇与外汇储备管理，对依赖进口的行业成本略有缓解。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/min2935-d8710890/" target="_blank">哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 16:12<span class="source-link"><a href="https://cn.inform.kz/news/min2935-d8710890/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈，其中强制性养老保险缴款26.99万亿坚戈，同比增长10.6%。雇主强制性养老保险缴款增长最快，一年增长2.32倍至1.6万亿坚戈。2026年前11个月各类养老金账户入账3.37万亿坚戈，同比增长16%，净投资收益1.52万亿坚戈。同期发放及转入保险公司资金1.83万亿坚戈，法定退休年龄养老金2751.6亿坚戈，月均39,054坚戈，住房和医疗支出划拨5570.9亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦居民养老金储蓄总额达29.35万亿坚戈
+正文:
+养老金储蓄的主要组成部分为强制性养老保险缴款，其规模已达26.99万亿坚戈，同比增长10.6%。
+此外，强制性职业养老保险缴款为7422亿坚戈，自愿性养老保险缴款为107.8亿坚戈。
+增长最快的是自2024年1月1日起实施的雇主强制性养老保险缴款。一年来，该项缴款规模增长了2.32倍，达到1.6万亿坚戈。
+养老金缴款与投资收益
+2026年前11个月，各类养老金账户累计入账3.37万亿坚戈，较去年同期增长16%。具体包括：
+强制性养老保险缴款：2.57万亿坚戈；
+强制性职业养老保险缴款：1393.8亿坚戈；
+自愿性养老保险缴款：20.6亿坚戈；
+雇主强制性养老保险缴款：6606亿坚戈。
+年初以来，划入储户账户的净投资收益达到1.52万亿坚戈。
+养老金发放情况
+2026年1月至11月，统一养老储蓄基金向储户发放以及转入保险公司的资金总额达到1.83万亿坚戈。
+其中，按法定退休年龄发放的养老金总额为2751.6亿坚戈，退休人员每月从该基金领取的平均金额为39,054坚戈。
+年初以来，基金还向以下用途划拨了资金：
+用于改善住房条件和医疗支出：5570.9亿坚戈；</div>
+<ul>
+<li>养老金储蓄总额29.35万亿坚戈，强制缴款占主体</li>
+<li>雇主强制养老保险缴款一年增长2.32倍至1.6万亿坚戈</li>
+<li>前11个月入账3.37万亿坚戈，同比增长16%</li>
+<li>净投资收益1.52万亿坚戈，发放总额1.83万亿坚戈</li>
+<li>月均退休金39,054坚戈，住房医疗划拨5570.9亿坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">养老金储蓄稳步增长反映社保体系改革见效，雇主强制缴款激增增强基金可持续性，有利于社会稳定；巨额资金积累将提升国内资本市场流动性，但月均退休金水平仍偏低，需关注长期支付压力与投资效率。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/hewaigong-3d78b204/" target="_blank">阿斯塔纳和阿拉木图最新外币汇率公布</a></h3>
+<div class="item-meta">哈通社中文版 · 12/25 13:36<span class="source-link"><a href="https://cn.inform.kz/news/hewaigong-3d78b204/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>据Kurs.kz网站数据，哈萨克斯坦首都阿斯塔纳和最大城市阿拉木图的外汇兑换点公布了最新汇率。阿斯塔纳美元买入价456.00坚戈、卖出价463.00坚戈；欧元买入价488.00坚戈、卖出价498.00坚戈；卢布买入价5.30坚戈、卖出价5.50坚戈；人民币买入价68.21坚戈、卖出价72.15坚戈。阿拉木图美元买入价458.08坚戈、卖出价460.22坚戈；欧元买入价489.27坚戈、卖出价493.89坚戈；卢布交易区间5.30—5.41坚戈；人民币交易区间68.80—71.24坚戈。12月24日日间交易结果显示，美元加权平均汇率下跌2.31坚戈，报1美元兑459.23坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳和阿拉木图最新外币汇率公布
+正文:
+据Kurs.kz网站数据显示，目前首都阿斯塔纳外汇兑换点的汇率如下：
+美元：买入价 456.00 坚戈，卖出价 463.00 坚戈；
+欧元：买入价 488.00 坚戈，卖出价 498.00 坚戈；
+卢布：买入价 5.30 坚戈，卖出价 5.50 坚戈；
+人民币：买入价 68.21 坚戈，卖出价 72.15 坚戈。
+阿拉木图外汇兑换点的汇率如下：
+美元：买入价 458.08 坚戈，卖出价 460.22 坚戈；
+欧元：买入价 489.27 坚戈，卖出价 493.89 坚戈；
+卢布：交易区间为 5.30—5.41 坚戈；
+人民币：交易区间为 68.80—71.24 坚戈。
+值得一提的是，根据12月24日日间交易结果，美元加权平均汇率下跌2.31坚戈，报1美元兑459.23坚戈。</div>
+<ul>
+<li>阿斯塔纳美元买入价456.00坚戈，卖出价463.00坚戈</li>
+<li>阿拉木图美元买入价458.08坚戈，卖出价460.22坚戈</li>
+<li>阿斯塔纳人民币买入价68.21坚戈，卖出价72.15坚戈</li>
+<li>阿拉木图人民币交易区间68.80—71.24坚戈</li>
+<li>12月24日美元加权平均汇率下跌2.31坚戈至459.23坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对美元小幅走强，有利于抑制进口通胀，但可能削弱出口竞争力。阿斯塔纳与阿拉木图价差显示区域外汇市场流动性差异，对哈国货币政策调控和跨境贸易结算构成微调压力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-26 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
