@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月27日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月27日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月26日早9:00至2026年12月27日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 7 条</span><span class="stat-chip">2 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">3</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">0</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/primenenie-pestitsidov-shlorpirifosom-ogranichili-vkazahstane-6fd4d84d" target="_blank">哈萨克斯坦限制使用含毒死蜱的农药</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/27 01:55<span class="source-link"><a href="https://www.inform.kz/ru/primenenie-pestitsidov-shlorpirifosom-ogranichili-vkazahstane-6fd4d84d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦为履行《斯德哥尔摩公约》义务，限制含毒死蜱农药的使用。2025年公约第十二次缔约方大会决定将毒死蜱列入附件A，要求停止生产和使用，该决定于2026年12月16日生效。哈国采取暂停国家注册、停止出具毒理学评估结论、撤销已发文件等措施。卫生部提醒生产商、进口商等遵守限制，旨在降低健康风险、保护环境、保障化学安全。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦限制使用含毒死蜱的农药
+
+这些措施是为了履行哈萨克斯坦在《关于持久性有机污染物的斯德哥尔摩公约》框架下的国际义务。2025年，公约第十二次缔约方大会决定将毒死蜱列入附件A，该附件规定停止其生产和使用。该决定于2026年12月16日生效。
+
+哈萨克斯坦采取以下限制措施：
+暂停含毒死蜱农药和杀虫剂的国家注册；
+停止对这类农药的活性物质和制剂形式出具毒理学-卫生学评估的同意和结论；
+撤销此前对上述产品已发放的同意、结论和注册文件。
+哈萨克斯坦共和国卫生部卫生流行病学控制委员会提醒生产商、进口商、供应商及其他市场参与者必须遵守已实施的限制。
+市场参与者需采取措施使其活动符合哈萨克斯坦共和国法律要求和既定国际义务。
+——所采取的措施旨在降低危险化学物质对居民健康潜在负面影响的风险，保护环境并保障国家化学安全，——委员会表示。
+哈萨克斯坦共和国国家总卫生医师的相关决议可通过链接查阅。
+此前有报道称，哈萨克斯坦提议修改农药测试和国家注册规则。</div>
+<ul>
+<li>哈国限制含毒死蜱农药，履行斯德哥尔摩公约义务</li>
+<li>2025年公约决定将毒死蜱列入附件A，2026年12月16日生效</li>
+<li>措施包括暂停注册、停止评估结论、撤销已发文件</li>
+<li>卫生部提醒生产商、进口商等市场参与者遵守限制</li>
+<li>措施旨在降低健康风险、保护环境、保障化学安全</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举强化哈国化学品监管与生态安全，推动农业投入品绿色转型，短期或增加部分农药进口与替代成本；对外彰显履行国际环境公约承诺，提升环保外交形象，对矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kazahstantsi-smogut-predlagat-idei-porazvitiyu-strani-nanovoy-tsifrovoy-platform-1b80899b" target="_blank">哈萨克斯坦人可在新数字平台上提出国家发展建议</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/26 22:36<span class="source-link"><a href="https://www.inform.kz/ru/kazahstantsi-smogut-predlagat-idei-porazvitiyu-strani-nanovoy-tsifrovoy-platform-1b80899b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月26日，哈萨克斯坦总统直属战略发展问题专家组第二次会议展示了国家数字平台“未来的哈萨克斯坦”。该平台由总统直属哈萨克斯坦战略研究所（КИСИ）开发，旨在联合公民与专家共同制定国家长期发展愿景，并邀请全体公民参与。会议由副总统叶尔兰·卡林主持。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦人将能在新的数字平台上提出国家发展构想
+
+正文：
+今天，12月26日，在哈萨克斯坦共和国总统直属战略发展问题专家组第二次会议上，展示了国家数字平台“未来的哈萨克斯坦”。该平台由哈萨克斯坦总统直属哈萨克斯坦战略研究所（КИСИ）开发，该研究所是专家组的工作机构。
+该项目旨在联合公民和专家界，共同形成国家发展的长期愿景。
+在该平台上可以：
+我们邀请所有哈萨克斯坦人参与塑造我们国家的未来！
+平台可在此处访问。
+此前有报道称，在副总统叶尔兰·卡林的主持下，举行了哈萨克斯坦共和国总统直属战略发展问题专家组第二次会议。</div>
+<ul>
+<li>12月26日展示国家数字平台“未来的哈萨克斯坦”</li>
+<li>平台由总统直属战略研究所（КИСИ）开发</li>
+<li>旨在联合公民与专家共同制定国家长期发展愿景</li>
+<li>邀请全体哈萨克斯坦人参与塑造国家未来</li>
+<li>会议由副总统叶尔兰·卡林主持</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该平台强化总统直属智库与公民参与机制，有助于提升政策合法性与社会共识；经济上推动数字化治理和长期规划；外交上展示开放治理形象；矿产等战略领域决策或更注重公众咨询。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/zairengongnengderenzhong-c86a794e/" target="_blank">托卡耶夫在人工智能编制的世界领导人排名中位居榜首</a></h3>
+<div class="item-meta">哈通社中文版 · 12/26 20:07<span class="source-link"><a href="https://cn.inform.kz/news/zairengongnengderenzhong-c86a794e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>雅库宁利用神经网络分析2026年12月初在位的14位国家领导人（包括哈萨克斯坦、美国、中国、俄罗斯等）的传记、公开演讲和政治决策，对其智力能力进行条件性评估。结果显示，哈萨克斯坦总统托卡耶夫获得最高分128分。人工智能还构建了每项政策的图像特征。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫在人工智能编制的世界领导人排名中位居榜首
+正文:
+雅库宁提出利用神经网络分析2026年12月初在位的14位国家领导人的传记、公开演讲和政治决策，并基于这些数据对其智力能力进行条件性评估。
+名单包括哈萨克斯坦、美国、中国、俄罗斯、法国、德国、意大利、土耳其、以色列、乌克兰、白俄罗斯、阿塞拜疆、亚美尼亚和朝鲜的领导人。
+根据实验结果，哈斯穆-卓玛尔特·托卡耶夫获得最高分——128分。
+前五名得分如下：
+除了数值评估之外，人工智能还构建了每项政策的图像特征。</div>
+<ul>
+<li>神经网络分析14位国家领导人智力能力</li>
+<li>托卡耶夫以128分位居榜首</li>
+<li>评估基于传记、演讲和政治决策</li>
+<li>AI还构建每项政策的图像特征</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该排名提升哈萨克斯坦国际形象，有利于托卡耶夫国内政治威望；可能引发外交关注，但非官方评估影响有限；对矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/jiangguoshengwuquanji-3ee7c621/" target="_blank">哈萨克斯坦或将设立国际生物安全机构</a></h3>
+<div class="item-meta">哈通社中文版 · 12/26 11:21<span class="source-link"><a href="https://cn.inform.kz/news/jiangguoshengwuquanji-3ee7c621/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦召开委员会会议，旨在协调各国家机关履行核武器、化学武器和生物武器不扩散领域的国际义务，并落实国家领导层的全球倡议。会议审议了加强国家生物和核安全、扩大法律框架与合作，以及落实总统托卡耶夫关于建立国际生物安全机构的倡议等问题。各部委负责人汇报了上次会议任务的进展，并确定了下一阶段任务。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦或将设立国际生物安全机构
+正文:
+消息称，委员会的宗旨是协调哈萨克斯坦各国家机关的工作，以履行我国在核武器、化学武器和生物武器不扩散领域的国际义务，并落实国家领导层的全球倡议。
+委员会审议了加强国家生物和核安全、扩大该领域的法律框架和合作，以及落实哈萨克斯坦总统托卡耶夫关于建立国际生物安全机构的倡议等问题。
+参加委员会会议的各部委负责人汇报了上次会议分配任务的进展情况，并确定了下一阶段的任务。</div>
+<ul>
+<li>委员会协调国家机关履行核化生武器不扩散国际义务</li>
+<li>审议加强生物和核安全、扩大法律框架与合作</li>
+<li>落实托卡耶夫关于建立国际生物安全机构的倡议</li>
+<li>各部委汇报进展并确定下一阶段任务</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举将提升哈萨克斯坦在生物安全领域的国际话语权，强化核化生不扩散义务履行，推动国内法律框架完善，并可能吸引国际合作与投资，增强地区安全治理影响力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(3 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/guojiawen-bfba9c83/" target="_blank">国家元首向刚果（金）总统致慰问电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/26 23:46<span class="source-link"><a href="https://cn.inform.kz/news/guojiawen-bfba9c83/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫向刚果（金）总统费利克斯·齐塞克迪致慰问电，就刚果（金）首都金沙萨发生的洪涝灾害造成重大人员伤亡表示慰问。托卡耶夫向遇难者亲属表示诚挚慰问，并祝愿伤者早日康复。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家元首向刚果（金）总统致慰问电
+
+慰问电中，托卡耶夫总统就刚果（金）首都金沙萨（Kinshasa）发生的洪涝灾害造成重大人员伤亡，向该国总统费利克斯·齐塞克迪表示慰问。
+
+此外，哈萨克斯坦总统向遇难者亲属表示诚挚的慰问，并祝愿伤者早日康复。</div>
+<ul>
+<li>托卡耶夫就金沙萨洪涝灾害向刚果（金）总统致慰问电</li>
+<li>灾害造成重大人员伤亡，哈总统向遇难者亲属表示慰问</li>
+<li>哈总统祝愿伤者早日康复，体现人道主义关怀</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此慰问电属例行外交礼仪，有助于巩固哈萨克斯坦与刚果（金）的双边友好关系，提升哈在非洲的外交形象，但对哈国内政治、经济及矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/guoliangguo35nian-4d10d7b4/" target="_blank">托卡耶夫向美国总统致电祝贺两国建交35周年</a></h3>
+<div class="item-meta">哈通社中文版 · 12/26 13:45<span class="source-link"><a href="https://cn.inform.kz/news/guoliangguo35nian-4d10d7b4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫致电美国总统，祝贺两国建交35周年。托卡耶夫强调美国是最早承认哈主权的国家之一，在哈独立史上具有特殊地位。他指出过去35年两国在政治对话、经贸投资和人文交流方面成就显著，双边合作已拓展至新兴领域。托卡耶夫祝愿特朗普总统工作顺利、家人健康，并祝愿美国人民繁荣昌盛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 托卡耶夫向美国总统致电祝贺两国建交35周年
+正文:
+贺电中，国家元首向美国总统祝贺哈萨克斯坦与美国建交35周年。
+总统指出，美国作为最早承认哈萨克斯坦主权的国家之一，在哈萨克斯坦独立史上占有特殊地位。
+托卡耶夫表示，这一展现友谊与支持的重要时刻，将为两国长期伙伴关系奠定坚实基础。
+国家元首指出，过去35年来，两国在促进政治对话、扩大经贸投资合作以及加强人文交流方面取得了巨大成就。
+他表示，如今双边合作不仅在传统领域，而且在新兴领域也取得了成功。这表明哈萨克斯坦与美国多方面关系得到了全面加强和改善。
+最后，托卡耶夫祝愿唐纳德·特朗普总统工作顺利，祝愿他本人及其家人身体健康、幸福安康，并祝愿美国人民繁荣昌盛。</div>
+<ul>
+<li>托卡耶夫致电美国总统祝贺建交35周年</li>
+<li>美国是最早承认哈主权的国家之一</li>
+<li>35年来政治、经贸、人文合作成就显著</li>
+<li>双边合作已从传统领域拓展至新兴领域</li>
+<li>托卡耶夫祝愿特朗普工作顺利、美国繁荣</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此贺电巩固哈美长期伙伴关系，有利于哈平衡外交、吸引美资并拓展新兴领域合作；对矿产格局而言，或促进美对哈关键矿产投资，增强哈议价能力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/hezhongguobuchanggongfa-058af2c0/" target="_blank">哈萨克斯坦和中国交通运输部长签署公路运输发展协议</a></h3>
+<div class="item-meta">哈通社中文版 · 12/26 12:50<span class="source-link"><a href="https://cn.inform.kz/news/hezhongguobuchanggongfa-058af2c0/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与中国交通运输部长签署公路运输发展协议，并成立公路技术创新联合体。双方确定2027年优先合作领域，重点发展跨里海国际运输路线。今年前11个月，中哈铁路货运量增长8%至3520万吨，公路货运量增长16%至730万吨；跨里海路线集装箱列车增长74.5%至567列，计划2027年增至800列。哈方提议制定五年边境交通物流基础设施联合总体规划，目标2035年集装箱过境量达300万标准箱。双方还讨论第三条铁路口岸建设、跨境运输数字化及扩大航空交通（每周约118个航班、21条航线）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦和中国交通运输部长签署公路运输发展协议
+正文:
+双方讨论了在铁路、公路、海运和空运领域发展合作，进一步提高货物运输量，并实施联合基础设施项目。双方还确定了2027年的优先合作领域。
+2025年6月16日，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫在阿斯塔纳与中国国家主席习近平会谈时，确定了进一步发展双边合作的优先事项。其中一项是到2030年将双边贸易额提高到1000亿美元。扎纳索娃指出，在交通和物流领域开展合作对于实现这一目标至关重要。为此，协调发展交通基础设施、提升国际走廊的通行能力以及便利跨境运输尤为重要。
+Photo credit: gov.kz 今年前11个月，哈萨克斯坦与中国之间的铁路货运量增长了8%，达到3520万吨。前10个月，公路货运量增长了16%，达到730万吨。
+会议重点关注了跨里海国际运输路线的发展。今年前11个月，该路线共运送了567列集装箱列车，比去年同期增长74.5%。计划到2027年将集装箱列车数量增加到800列。
+Photo credit: gov.kz 哈萨克斯坦交通部长表示，希望吸引更多货物通过陆路运输，使中国能够进入欧洲、土耳其和波斯湾市场。哈萨克斯坦计划到2035年将集装箱过境量提高一倍以上，达到每年300万标准箱。
+为此，哈萨克斯坦方面提议制定一项为期五年的边境地区交通物流基础设施发展联合总体规划。这将有助于协调两国的基础设施发展计划，提前构建必要的能力，并确保日益增长的货物运输畅通无阻。
+双方还讨论了第三条铁路边境口岸的建设、汽车检查站的现代化改造、跨境运输的数字化以及里海集装箱船队的扩建等问题。
+Photo credit: gov.kz 会后，两国部长签署了一项旨在进一步发展哈萨克斯坦与中国之间国际汽车运输的协议。
+此外，哈萨克斯坦国家公路公司（KazzholRZI JSC）与中华人民共和国交通运输部公路科学研究院（RIOH）签署协议，成立哈萨克斯坦-中国公路技术创新联合体。
+该联合体将促进双方开展联合研究和创新项目，引进先进公路建设技术，并借鉴中国经验，提升哈萨克斯坦公路领域的监管和技术基础。
+双方还关注了扩大航空交通的问题。目前，两国之间每周有约118个定期航班，航线共21条。此外，双方还探讨了开通哈萨克斯坦与中国之间定期旅游铁路的可能性。
+最后，双方确认愿进一步深化在交通运输和物流领域的合作，实施联合项目，并提升国际运输走廊的竞争力。</div>
+<ul>
+<li>中哈签署公路运输发展协议，成立公路技术创新联合体</li>
+<li>前11个月铁路货运量增8%至3520万吨，公路增16%至730万吨</li>
+<li>跨里海路线集装箱列车增74.5%至567列，2027年目标800列</li>
+<li>哈方提议五年边境交通物流基础设施联合总体规划</li>
+<li>双方讨论第三条铁路口岸、数字化及扩大航空交通</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">协议强化中哈交通物流合作，助推2030年贸易额1000亿美元目标。跨里海路线扩容提升哈国过境枢纽地位，利好经济与外交；公路技术联合体引入中国经验，促进基础设施现代化，增强区域互联互通竞争力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-27 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
