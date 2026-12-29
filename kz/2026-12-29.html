@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月29日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月29日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月28日早9:00至2026年12月29日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 20 条</span><span class="stat-chip">4 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">7</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">7</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">2</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(7 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/dvori-detskie-isportivnie-ploshadki-kakastanchanam-podat-zayavku-nablagoustroyst-35831a17" target="_blank">庭院、儿童和运动场地：阿斯塔纳市民如何申请环境整治</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 04:13<span class="source-link"><a href="https://www.inform.kz/ru/dvori-detskie-isportivnie-ploshadki-kakastanchanam-podat-zayavku-nablagoustroyst-35831a17" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿斯塔纳启动“人民参与预算”项目，居民可申请改善庭院、儿童游乐场、运动场等公共空间。各区申请接收时间不同，主要阶段为1月20日至3月1日，4月5日前专家审议，4月24日前电子投票，4月30日前作出最终决定。投票需通过eGov.kz授权，每人限投一票且不可撤回。此前阿斯塔纳已开放30多个新庭院和运动场地。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">庭院、儿童和运动场地：阿斯塔纳市民如何申请改善
+
+“人民参与预算”项目让居民有机会参与地方预算资金的分配。目标是支持公民的倡议，并为他们直接参与改善自己的庭院和公共空间创造条件。
+
+阿斯塔纳市民可以提议维修和安装儿童游乐场、铺设人行道、建设运动场、足球场、篮球场和排球场、放置长椅和垃圾桶、安装围栏、照明和庭院绿化等项目。
+
+首都各区 akimat（区政府）确定了项目提案的接收期限：
+— 阿拉木图区 — 截至1月5日；— 萨雷阿尔卡区 — 从1月20日起；— 萨莱希克区 — 从1月20日起；— 拜科努尔区 — 从1月20日起；— 叶西尔区 — 从1月25日至3月1日；— 努拉区 — 申请接收将于1月开始。
+
+图片：阿斯塔纳 akimat 如何提交申请 要参与该计划，需要准备项目名称和描述，附上草图、大致费用预算以及反映该区域现状的照片。如有意愿，还可以补充演示文稿。
+
+拟议对象必须是公共可用的，位于相应区域境内，属于 akimat 的职权范围，并符合市民的需求。
+
+项目提案接收的主要阶段将在1月20日至3月1日进行。专家委员会将在4月5日前审议收到的申请，电子投票将持续至4月24日。最终决定将不迟于4月30日作出。
+
+参与投票需要通过 eGov.kz 门户进行授权，使用电子数字签名、密码和短信确认或二维码。
+
+每个用户只能为一个项目投票。投票后无法撤回。
+
+根据投票结果，将为获胜项目形成预算申请，并开展必要的实施工作。
+
+此前，阿斯塔纳在首都日之际开放了30多个新庭院、街心花园和运动场地。</div>
+<ul>
+<li>阿斯塔纳“人民参与预算”项目开放申请，居民可提议改善庭院和公共空间</li>
+<li>各区申请接收时间不同，主要阶段为1月20日至3月1日</li>
+<li>专家审议至4月5日，电子投票至4月24日，最终决定不迟于4月30日</li>
+<li>投票需eGov.kz授权，每人限投一票且不可撤回</li>
+<li>此前阿斯塔纳已开放30多个新庭院、街心花园和运动场地</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该项目强化地方参与式预算机制，提升市民对城市治理的参与度，有助于改善阿斯塔纳公共空间和基础设施，增强社会凝聚力，对政治稳定和民生改善有积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/politsiya-i-natsgvardiya-pereydut-na-usilenniy-rezhim-raboti-v-aktyubinskoy-obla-3125bcfe" target="_blank">阿克托别州警察和国民警卫队将转入加强执勤模式</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 01:13<span class="source-link"><a href="https://www.inform.kz/ru/politsiya-i-natsgvardiya-pereydut-na-usilenniy-rezhim-raboti-v-aktyubinskoy-obla-3125bcfe" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>阿克托别州执法和紧急情况部门自周三起转入加强工作模式，以确保新年假期安全。将保障21个人群聚集场所（含阿克托别市9个区域）的安全，全天候监控150多家娱乐场所。共投入1514人（825名警察、551名国民警卫队军人、138名警察预备队）和100辆公务车。重点保障烟花燃放、儿童活动安全，紧急情况部门375人及66台设备全天候值班。此前已发布寒冷和结冰预警。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：阿克托别州警察和国民警卫队将转入加强工作模式
+正文：
+从周三开始，阿克托别州的执法机关和紧急情况部门将转入加强工作模式。在新年假期期间，需要确保21个人群聚集场所的安全，其中包括阿克托别市的9个区域。超过150家娱乐场所的工作将处于全天候监控之下。
+为维护公共秩序，将动用825名警察、551名国民警卫队军人以及138名警察组成的预备队。总共将投入1514人和100辆公务车辆来保障安全。
+将特别关注节日烟花燃放期间的安全：执法人员将封锁烟火制品的发射地点。儿童新年活动的安全以及防止使用烟火制品时可能发生的事故也是优先事项。
+阿克托别州州长新闻处消息，节日期间，州紧急情况部门将全天候值班，共有375名工作人员和66台设备待命。
+此前，哈萨克斯坦人已收到关于新年前寒冷和道路结冰的警告。</div>
+<ul>
+<li>阿克托别州执法部门自周三起转入加强工作模式</li>
+<li>保障21个人群聚集场所安全，监控150多家娱乐场所</li>
+<li>投入1514人和100辆车，含警察、国民警卫队和预备队</li>
+<li>重点保障烟花燃放和儿童新年活动安全</li>
+<li>紧急情况部门375人及66台设备全天候值班</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举强化哈国地方治安管控，体现节日期间维稳优先，对政治稳定有积极作用；经济上保障商业娱乐场所运营，外交和矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/2040nianfazhanti-552bf320/" target="_blank">哈萨克斯坦批准阿拉套市2040年发展战略及总体规划</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 21:13<span class="source-link"><a href="https://cn.inform.kz/news/2040nianfazhanti-552bf320/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦市议会批准阿拉套市至2040年发展战略和总体规划，以及九项特殊法律制度规章，履行国家元首年底前批准相关文件的指示，为2027年大规模建设奠基。战略定位阿拉套市为中亚新商业中心，以创新和先进技术为基础。总体规划由奥雅纳编制，涵盖功能分区、交通和公用基础设施，遵循紧凑开发、蓝绿生态等原则。2027-2029年预算获批，重点投向公用事业和交通，预算内投资不足25%，将积极吸引私人资本。总理别克帖诺夫强调落实关键绩效指标，立即从规划转向建设。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦批准阿拉套市2040年发展战略及总体规划
+正文:
+市议会已批准阿拉套市至2040年的发展战略和总体规划，以及旨在实施该市特殊法律制度的九项规章制度。这些文件的通过履行了国家元首关于在今年年底前批准阿拉套市相关战略文件的指示，并为2027年的大规模建设奠定了基础。
+根据发展战略，阿拉套市将成为中亚新的商业中心，其经济以创新、先进技术和面向未来的产业为基础。该战略概述了优先发展的经济部门、吸引国际资本的机制、人力资源开发以及打造具有竞争力的营商环境。
+图片：哈萨克斯坦共和国政府 由国际专业机构奥雅纳（Arup）编制的阿拉套市总体规划，勾勒了该市至2040年的空间发展蓝图。规划内容涵盖了区域功能分区、居住区、商业区及工业区的布局、建设参数，以及交通和公用基础设施的开发。该规划遵循多项核心原则，包括：紧凑型与分阶段开发；确保行人及各类交通方式的高可达性；打造多功能设施；构建“蓝绿”（水体与植被）生态框架；以及营造舒适宜人的城市环境。
+该总体规划概述了灵活的发展方案，允许根据实际人口增长和投资活动调整建设和基础设施建设的速度。该文件的关键组成部分是一项为期15年的基础设施规划，该规划优先发展工程和交通网络，以确保投资项目按时实施。
+在落实《阿拉套市特殊法律制度宪法》的框架下，市议会批准了九项监管条款，涵盖创业活动、营业执照、土地关系、税收和海关制度、公私合作、采购、货币监管和数字资产等领域。这些通过的文件建立了一个符合国际商业标准的全面法律环境，重点在于保护投资者权益，并确保监管的透明度和可预测性。
+图片：哈萨克斯坦共和国政府 在制定相关监管规则时，已充分考量了国际经验、国家利益以及哈萨克斯坦共和国所承担的义务。具体而言，该特殊法律制度涵盖了以下内容：
+图片：政府 会议期间，阿拉套市2027年至2029年期间的预算也获得了批准。其中，很大一部分资金将用于电力、天然气、供暖及供水系统的建设，约三分之一的资金则分配给交通基础设施。值得注意的是，在此期间，预算内投资仅占基础设施项目所需总资金的不到25%。该计划旨在积极吸引私人资本，并将通过政府与社会资本合作模式以及由国家担保的融资机制来实现这一目标。委员会所作出的这些决定，为阿拉套市的快速发展奠定了必要基础，并确保了其战略重点能够得到系统性的落实。
+根据会议结果，政府总理沃勒扎斯·别克帖诺夫强调了实现既定关键绩效指标的重要性。他着重指出，必须立即落实已批准的文件，确保从规划阶段过渡到设施的实际建设阶段，并创造新的经济机遇。
+图片：政府</div>
+<ul>
+<li>批准阿拉套市2040年发展战略和总体规划，为2027年建设奠基</li>
+<li>定位中亚新商业中心，经济以创新和先进技术为基础</li>
+<li>奥雅纳编制总体规划，涵盖功能分区、交通和公用基础设施</li>
+<li>批准九项特殊法律制度规章，涵盖税收、土地、数字资产等</li>
+<li>2027-2029年预算获批，预算内投资不足25%，将吸引私人资本</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治：落实国家元首指示，展示改革执行力。经济：打造中亚新商业中心，吸引国际资本，推动创新产业。外交：提升哈国区域经济地位，增强对外资吸引力。矿产格局：规划工业区布局，可能影响资源开发与加工产业分布。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zhengli-cc680f87/" target="_blank">托卡耶夫总统接见政府总理别克帖诺夫</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 18:52<span class="source-link"><a href="https://cn.inform.kz/news/zhengli-cc680f87/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统接见总理别克帖诺夫，听取2026年前11个月社会经济发展报告及“全民建设”规划实施方案。实际GDP增长4.7%，建筑业（14%）、制造业（9.9%）等增长显著，机械制造业增长21.2%。1-10月外贸总额增长11.3%至1308亿美元，出口增长17.6%至765亿美元，贸易顺差超222亿美元。总统指示确保“全民建设”项目高质量按时完成，吸引私人投资制造业，推动数字化转型。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统接见政府总理别克帖诺夫
+
+会谈中，托卡耶夫听取了关于2026年前11个月全国社会经济发展成果的报告，以及“全民建设”规划的实施方案。
+
+报告期内，实际GDP增长率为4.7%。
+
+总统听取了关于实现国民经济多元化所采取各项措施的成效汇报。其中，建筑业（14%）、制造业（9.9%）、运输服务业（7.1%）、贸易业（6.3%）、通信业（5.3%）以及农业（1.1%）的增长率最高。制造业的增长得益于机械制造业（21.2%）的稳步发展，具体表现为汽车（27.5%）和电气设备（15.5%）产量的增长。
+
+今年1月至10月，哈萨克斯坦对外贸易总额增长11.3%，达到1308亿美元。作为旨在融入全球产业链的持续政策举措之一，哈萨克斯坦出口额增长17.6%，达到765亿美元；其中，加工产品出口额增长17.2%，达274亿美元。贸易顺差超过222亿美元。
+
+国家元首听取了关于“全民建设”规划实施进展的汇报。具有社会意义的基础设施项目将于明年启动建设。全国各地将优先发展医疗、教育、体育、文化、交通及公用事业等领域的设施——这些领域对于改善民众生活质量具有战略意义。该规划所需资金的很大一部分将通过预算外渠道筹集，具体包括金融机构资金、准公共部门资金以及私人投资。此外，计划还考虑动用国家基金以及国家和地方财政预算中的资源。
+
+最后，托卡耶夫总统指示总理：确保“全民建设”规划框架下的各项工程高质量、按时完成、保持经济持续增长、吸引私人投资进入制造业，并继续推动经济各领域的数字化转型。</div>
+<ul>
+<li>2026年前11个月实际GDP增长4.7%，建筑业增长14%领跑</li>
+<li>制造业增长9.9%，机械制造业增长21.2%，汽车产量增27.5%</li>
+<li>1-10月外贸总额1308亿美元增11.3%，出口765亿美元增17.6%</li>
+<li>贸易顺差超222亿美元，加工产品出口274亿美元增17.2%</li>
+<li>“全民建设”规划明年启动，优先医疗教育交通等领域，资金以预算外为主</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济多元化成效显现，制造业与出口结构优化增强经济韧性；外贸顺差扩大提升财政与外汇储备空间；“全民建设”以预算外融资为主，减轻财政压力并引导私人投资，有助于改善民生与区域均衡发展，同时推动数字化转型和融入全球产业链。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/zhongxiaoyejing40-e1d3ded1/" target="_blank">哈萨克斯坦中小企业经济占比突破40%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 18:15<span class="source-link"><a href="https://cn.inform.kz/news/zhongxiaoyejing40-e1d3ded1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦中小企业经济占比突破40%，产值增长6.3%至45.4万亿坚戈，全国近200万家中小企业吸纳就业近400万人。通过“创业区域”计划支持1112个项目（729亿坚戈），“达穆”基金支持近4500个项目（贷款1.9万亿坚戈），“腾飞”计划支持523个项目。设立流动服务办公室提供8028次咨询，并引入新监管体系、AI分析及“商业数字地图”平台减轻企业负担。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦中小企业经济占比突破40%
+正文:
+同期，中小企业产值增长6.3%，达到45.4万亿坚戈。目前，全国共有近200万家中小企业开展经营活动，吸纳就业人口近400万人。
+“创业区域”（Іскер аймақ）计划是哈萨克斯坦为企业提供国家支持的重要举措之一。该计划充分考虑各地区的产业特点和经济发展需求，为当地创业项目提供针对性支持。截至目前，已有1112个项目通过该计划获得支持，涉及资金总额达729亿坚戈。
+“国家经济部通过‘达穆’（Даму）创业发展基金，为近4500个项目提供了支持，涉及贷款总额达1.9万亿坚戈。其中，贷款担保是主要支持方式，旨在帮助缺乏足够抵押物的企业经营者获得融资。”国家经济部表示。
+此外，已有523个项目通过“腾飞”（Өрлеу）优惠贷款计划获得融资支持。
+为提高偏远地区企业经营者获取国家扶持措施的便利性，哈萨克斯坦还设立了流动服务办公室。目前，全国17个地区的流动服务办公室已累计提供8028次咨询服务，惠及7236名企业经营者。
+与此同时，哈萨克斯坦持续推进减轻企业行政负担的相关工作，已引入新的国家监管体系，并建立企业经营活动强制性要求登记制度。
+有关部门还利用人工智能技术，对企业经营活动涉及的各项监管要求进行分析，并就取消不必要的监管规定提出建议。
+此外，哈萨克斯坦已开发“商业数字地图”平台，按照“一站式”服务原则，整合面向企业的各类公共服务及国家扶持措施，进一步提高企业获取相关服务的便利性。</div>
+<ul>
+<li>中小企业经济占比突破40%，产值45.4万亿坚戈</li>
+<li>近200万家中小企业吸纳就业近400万人</li>
+<li>“创业区域”计划支持1112个项目，资金729亿坚戈</li>
+<li>“达穆”基金支持近4500个项目，贷款1.9万亿坚戈</li>
+<li>流动服务办公室提供8028次咨询，惠及7236人</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，中小企业占比突破40%有助于增强经济韧性和就业稳定；政治上，减负和数字化监管提升营商环境；外交上，展示国家支持创业形象；矿产格局影响有限，但中小企业发展可能间接促进矿产加工等配套产业。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/cong5rendao50rendianzhedeshidang-58307361/" target="_blank">从5万人到50万人：托卡耶夫点赞哈萨克斯坦志愿者的时代担当</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 17:10<span class="source-link"><a href="https://cn.inform.kz/news/cong5rendao50rendianzhedeshidang-58307361/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统在志愿者活动上高度评价哈萨克斯坦志愿服务发展，指出志愿者人数从2020年的5万增至如今的50万，全国有900个志愿者组织和5000多个倡议小组。今年开展约5.7万场志愿活动。哈国倡议设立的国际志愿者年获联合国大会通过，2026年成为促进可持续发展的国际志愿者年，获60多国支持。新宪法首次纳入支持志愿服务条款，明年起志愿者将拥有数字身份档案，并制定2030年前国家构想。总统呼吁志愿者参与“全民建设”项目。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">国家元首指出，出席此次活动的志愿者始终关爱社会、保护自然环境，以实际行动展现了新时代志愿者应有的精神风貌，为广大民众树立了榜样。
+“伟大思想家阿拜曾说：‘仁慈与善良，皆源于内心。’事实上，志愿服务正是发自内心的善举。并非每个人都具备这样的品质。品德高尚、心怀善意的人，会选择忠诚服务社会的道路。因此，今天，我向这些富有爱心、坚强而勇敢的公民表示由衷感谢。志愿者是文明社会的使者。全国人民都见证了你们为弘扬善良与美德所付出的努力。我们始终对世界各地的志愿者怀有崇高敬意。”托卡耶夫说。
+总统回顾说，2020年，他在联合国大会第75届会议上提出设立国际志愿者动员年的倡议，哈萨克斯坦的这一倡议获得了60多个国家的支持。
+“世界各地的志愿者以不懈努力为全球发展作出了巨大贡献。这是世界各国共同承担的一项重要事业。为此，联合国大会将2026年宣布为促进可持续发展的国际志愿者年。我们完全有理由将其视为国家的一项重大成就，是哈萨克斯坦为全球发展作出的特殊贡献。”总统说。
+托卡耶夫指出，在国际志愿者年框架下，志愿者的社会地位和作用得到显著提升，各国对志愿服务事业的支持机制进一步完善。
+目前，全球已有64个国家确定了负责在国家层面协调志愿者运动的人员，14个国家修订了志愿服务领域的相关法律法规，同时还制定了用于评估志愿者社会贡献的全新全球指数。
+总统表示，志愿者通过善行给人们带来信心与希望，这种具有重要社会意义的劳动不应被忽视。这也是设立国际志愿者年的重要意义所在。
+今年，哈萨克斯坦共开展约5.7万场有志愿者参与的活动，吸引超过50万名公民参与。
+国家元首指出，2026年是哈萨克斯坦具有历史意义的一年，全国人民以丰硕成果迎来了国家独立35周年。
+“通过全民公投，我们通过了新宪法。宪法将培育高度的生态文化、保护历史文化遗产确立为国家坚定不移的基本原则，并将发展人力资本、教育、科学和创新确定为国家工作的战略方向。国家根本大法首次纳入有关支持志愿服务和慈善事业的条款。哈萨克斯坦是世界上少数在宪法层面重视志愿者运动的国家之一。这首先是为了让志愿者的劳动在全社会得到广泛认可而作出的一项重要决定。”托卡耶夫说。
+总统还就此前在国情咨文中提出的“全民建设”项目作出说明，并呼吁志愿者积极参与这一具有全国性意义的建设事业。
+“不久之后，我国各地区将启动前所未有的大规模建设工作。具体而言，城乡各地将建设大量学校、幼儿园、诊所、康复中心、体育综合设施、文化场馆及其他重要社会基础设施。‘建设、建设、再建设’将成为我们的全民口号。我相信，志愿者也将积极投身这一具有国家意义的事业，为‘全民建设’项目作出贡献。”国家元首表示。
+托卡耶夫指出，今年年初举行的志愿者论坛明确了进一步发展志愿者运动的重要任务，并在过去一年中推动相关工作取得显著进展。
+“2020年，哈萨克斯坦约有5万名志愿者，如今这一数字已超过50万。目前，全国共有900个志愿者组织，以及5000多个志愿者倡议小组和志愿者运动组织。自明年起，哈萨克斯坦每一名志愿者都将拥有数字身份档案。与此同时，我国正在制定《2030年前志愿服务发展国家构想》。”总统说。
+他表示，目前哈萨克斯坦志愿服务事业已实现广泛发展，医生、教师、法律工作者及信息技术领域专业人才积极参与其中。与此同时，大型企业和各类工作集体中的企业志愿服务活动也在蓬勃发展。</div>
+<ul>
+<li>志愿者人数从2020年5万增至50万，今年开展5.7万场活动</li>
+<li>哈国倡议的国际志愿者年获联合国大会通过，2026年设立</li>
+<li>新宪法首次纳入支持志愿服务和慈善事业条款</li>
+<li>明年起每名志愿者将拥有数字身份档案，制定2030年前国家构想</li>
+<li>总统呼吁志愿者参与“全民建设”大规模基础设施项目</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上，宪法纳入志愿条款强化社会动员与政权合法性；经济上，志愿服务助力人力资本与“全民建设”基础设施；外交上，哈国主导国际志愿者年提升全球治理话语权；矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/35nianlaigongyefashenglexie-57da0beb/" target="_blank">“哈萨克斯坦制造”：独立35年来工业版图发生了哪些变化？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 10:29<span class="source-link"><a href="https://cn.inform.kz/news/35nianlaigongyefashenglexie-57da0beb/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>独立35年来，哈萨克斯坦工业版图从油气、冶金等传统产业向机械制造、油气化工、汽车制造等新兴领域扩展。油气化工方面，2022年阿特劳州KPI天然气化工综合体投产，聚丙烯年产能50万吨；2025年阿拉木图州Hong Shun水玻璃厂（年产能20万吨）、西哈州甲醇厂（年产能1万吨，投资60亿坚戈）、突厥斯坦州QazEcoPack工厂相继投运。汽车制造形成阿拉木图市和库斯塔奈州两大核心，Allur公司、现代汽车工厂及2025年投产的Astana Motors多品牌工厂（年产能12万辆）推动产业升级。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：“哈萨克斯坦制造”：独立35年来工业版图发生了哪些变化？
+
+正文：
+在石油天然气和冶金等传统优势产业之外，机械制造、铁路装备制造、油气化工及建筑材料生产等新的工业领域逐步形成。
+油气化工是哈萨克斯坦工业发展的新兴方向之一。依托丰富的油气资源储备，哈萨克斯坦不断扩大原材料加工规模，生产广泛应用于建筑、包装、汽车制造、化工等行业的产品。
+位于阿特劳州的Kazakhstan Petrochemical Industries Inc.（KPI）天然气化工综合体，是这一领域具有代表性的大型项目之一。该项目于2022年正式投产，是哈萨克斯坦首个大型一体化天然气化工综合体，聚丙烯设计年产能达50万吨。
+图片：KPI 聚丙烯广泛应用于包装材料、塑料制品、管材、汽车零部件及日用消费品生产。KPI工厂的投产是哈萨克斯坦高分子材料产业发展进程中的重要里程碑，标志着国内拥有了能够为本土市场供应原材料、支持下游深加工的大型生产企业。
+与此同时，其他地区的化学工业也在不断发展。
+2025年，位于阿拉木图州的Hong Shun水玻璃生产厂正式投产。该企业主要生产广泛应用于建筑、化工等领域的硅酸钠，设计年产能为20万吨，创造了90个就业岗位。
+同年，西哈萨克斯坦州“辛捷兹乌拉尔”（Синтез Урал）甲醇生产厂投入运营。甲醇作为重要化工原料，广泛应用于各类工业生产过程，也是制造其他化工产品的基础原料。该企业年产能为1万吨，投资总额达60亿坚戈，创造了35个就业岗位。
+矿物肥料生产在化学工业中同样占据重要地位。独立后成立于曼格斯套州的KazAzot公司，主要生产氨、硝酸铵及其他化工产品，为农业等行业提供原材料。
+2025年，突厥斯坦州QazEcoPack工厂正式投入运营，主要从事高分子材料加工及包装制品生产。
+由此可见，哈萨克斯坦油气化工产业的发展不仅体现在油气资源加工规模的扩大，也体现在面向其他产业提供原材料和制成品的生产企业不断涌现。
+独立以来，汽车制造逐渐成为哈萨克斯坦工业发展的新兴领域。国内陆续建成多个国际汽车品牌生产基地，目前已形成以阿拉木图市和库斯塔奈州为核心的汽车制造产业布局。
+2003年成立于库斯塔奈州的Allur公司，是奠定哈萨克斯坦汽车工业发展基础的企业之一。其生产体系依托萨雷阿尔卡汽车工业公司（СарыарқаАвтоПром）建立，目前生产多个品牌的汽车。
+2020年，现代汽车哈萨克斯坦工厂（Hyundai Trans Kazakhstan）在阿拉木图市正式投产。这家全工艺生产企业主要生产现代品牌乘用车，包括途胜（Tucson）、伊兰特（Elantra）、胜达（Santa Fe）等车型。生产规模的扩大，使企业得以丰富产品种类，并逐步掌握新的生产工艺。
+图片：allur.kz 2025年，哈萨克斯坦汽车制造业迎来两大生产基地投产。
+其中，位于阿拉木图市的Astana Motors Manufacturing Kazakhstan多品牌汽车制造厂正式投入运营，主要生产奇瑞、长安和长城汽车旗下车型，设计年产能为12万辆。</div>
+<ul>
+<li>KPI天然气化工综合体2022年投产，聚丙烯年产能50万吨</li>
+<li>2025年多个化工项目投产：水玻璃20万吨、甲醇1万吨、包装制品</li>
+<li>汽车制造形成阿拉木图市和库斯塔奈州两大产业核心</li>
+<li>Astana Motors多品牌工厂2025年投产，设计年产能12万辆</li>
+<li>工业多元化从油气冶金扩展至机械制造、化工、汽车等领域</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">工业多元化降低对油气依赖，增强经济韧性；化工和汽车制造创造就业并带动下游产业，改善产业结构；吸引外资和技术合作，提升外交经济纽带；矿产加工向高附加值延伸，优化资源利用格局。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(7 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/sovbez-oon-provedet-29-dekabrya-ekstrennoe-zasedanie-iz-za-udarov-po-kube-a8dd1503" target="_blank">联合国安理会因古巴遭袭将于12月29日召开紧急会议</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 08:22<span class="source-link"><a href="https://www.inform.kz/ru/sovbez-oon-provedet-29-dekabrya-ekstrennoe-zasedanie-iz-za-udarov-po-kube-a8dd1503" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>联合国安理会应俄罗斯和中国要求，将于12月29日纽约时间10:00（阿斯塔纳时间20:00）召开紧急会议，讨论美国对古巴非法使用武力问题。此前特朗普宣布美军对古巴实施高精度打击，摧毁哈瓦那港军事设施和海军造船厂。欧盟委员会主席冯德莱恩呼吁克制与缓和，德国政府称缺乏足够证据证明打击符合国际法。古巴随后宣布与美国断交。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：联合国安理会因古巴遭袭将于12月29日召开紧急会议
+
+正文：
+会议将于纽约时间10:00（阿斯塔纳时间20:00）开始，俄罗斯常驻联合国代表团通报称。
+——12月29日纽约时间10:00，应俄罗斯和中国要求，联合国安理会将就美国对古巴非法使用武力一事召开紧急会议，俄罗斯常驻代表团消息中写道。
+回顾，唐纳德·特朗普宣布美国军方对古巴实施了高精度打击，据他称，结果摧毁了哈瓦那港的一个军事设施和海军造船厂。
+欧盟委员会主席乌尔苏拉·冯德莱恩呼吁各方保持克制并尽快缓和局势。德国政府则表示，目前没有足够证据认为美国的打击从国际法角度看是正当的。后来获悉，古巴与美国断绝了外交关系。
+关于局势发展和华盛顿与哈瓦那关系恶化的更多详情——请阅读此处。</div>
+<ul>
+<li>联合国安理会12月29日召开紧急会议讨论美国对古巴动武</li>
+<li>会议应俄罗斯和中国要求举行，纽约时间10:00开始</li>
+<li>特朗普称美军高精度打击摧毁哈瓦那港军事设施和造船厂</li>
+<li>欧盟呼吁克制，德国质疑打击国际法依据</li>
+<li>古巴宣布与美国断绝外交关系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈萨克斯坦而言，此事加剧大国博弈，哈方需在俄中与西方间保持平衡；古巴断交或推高能源与航运风险，影响哈国出口通道；哈方可能重申尊重国际法与联合国中心作用，避免选边站队。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/glava-evrokomissii-prizvala-k-sderzhannosti-posle-udarov-ssha-po-kube-ea183d7a" target="_blank">欧盟委员会主席在美国打击古巴后呼吁保持克制</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 03:12<span class="source-link"><a href="https://www.inform.kz/ru/glava-evrokomissii-prizvala-k-sderzhannosti-posle-udarov-ssha-po-kube-ea183d7a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧盟委员会主席冯德莱恩就美国对古巴军事打击发表声明，呼吁最大限度克制、尽快缓和局势并尊重国际法，敦促各方避免军事升级、利用外交渠道。她同时指出古巴政府数十年来存在镇压和严重侵犯人权行为，并强调欧盟通过成员国与在古巴的欧洲公民保持联系，将公民安全和平民保护作为优先事项。此前美国总统特朗普宣布美军对古巴实施打击。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">欧盟委员会主席呼吁在美国打击古巴后保持克制
+
+——我们正积极关注美国对古巴军事打击后的局势。我们呼吁最大限度的克制、尽快缓和局势，并尊重包括《联合国宪章》在内的国际法。我们强烈敦促所有各方避免进一步的军事升级，并利用外交渠道，——冯德莱恩的声明中写道。
+欧盟委员会主席还提到了该岛的内部局势：“我们也注意到古巴政府数十年的镇压和严重侵犯人权行为”。
+声明特别关注了欧盟公民的安全。
+——我们通过成员国与在古巴的欧洲公民保持联系。他们的安全以及所有平民的保护仍然是我们的优先事项，——冯德莱恩强调。
+此前，美国总统唐纳德·特朗普宣布美国军方对古巴实施了打击。</div>
+<ul>
+<li>冯德莱恩呼吁美国打击古巴后各方保持克制、缓和局势</li>
+<li>声明敦促尊重国际法包括《联合国宪章》，避免军事升级</li>
+<li>冯德莱恩提及古巴政府数十年镇压和侵犯人权行为</li>
+<li>欧盟优先保护在古巴的欧洲公民及所有平民安全</li>
+<li>特朗普此前宣布美军对古巴实施打击</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国影响有限但具警示意义：美古冲突升级可能加剧全球地缘紧张，影响能源与大宗商品市场波动；哈国作为多边外交倡导者，或需在联合国框架下表态，平衡与美欧及传统伙伴关系，并关注对矿产供应链的间接冲击。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/germaniya-neuvidela-dostatochnih-osnovaniy-dlyaudara-ssha-pokube-91e9a7d8" target="_blank">德国认为美国打击古巴缺乏充分依据</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 01:45<span class="source-link"><a href="https://www.inform.kz/ru/germaniya-neuvidela-dostatochnih-osnovaniy-dlyaudara-ssha-pokube-91e9a7d8" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>德国联邦政府注意到特朗普总统关于美国对古巴军事打击的声明，认为美国将向伙伴解释原因。柏林以《联合国宪章》禁止使用武力及尊重主权为评估标准，表示目前没有足够信息认为军事干预在国际法上合理。德国呼吁避免军事升级，通过外交途径解决问题，并确认驻哈瓦那使馆与德国公民保持联系。同时，德国再次将古巴多年镇压、限制政治自由和侵犯人权的责任归咎于古巴当局。此前特朗普宣布美军对古巴实施打击。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">——德国联邦政府已注意到特朗普总统关于美国对古巴进行军事打击的公开声明。德方认为，美国将向其伙伴解释事件的原因和情况，——科尔内利乌斯指出。
+据他称，对柏林而言，评估标准仍然是《联合国宪章》，该宪章禁止使用武力，以及尊重国家主权和领土完整。
+——德国联邦政府目前没有足够的信息，可以认为在此情况下军事干预从国际法角度看是合理的，——德国代表强调。
+同时，柏林呼吁避免进一步的军事升级，并通过外交途径解决问题。德国还确认，驻哈瓦那大使馆与在该国的德国公民保持联系。
+与此同时，德国联邦政府再次将多年镇压、系统性限制政治自由和严重侵犯人权的责任归咎于古巴当局。
+此前，美国总统唐纳德·特朗普宣布美国军方对古巴实施了打击。</div>
+<ul>
+<li>德国注意到特朗普关于美国打击古巴的声明</li>
+<li>德国以联合国宪章为标准，称无足够信息证明干预合理</li>
+<li>德国呼吁避免军事升级，通过外交途径解决问题</li>
+<li>德国确认驻哈瓦那使馆与在古德国公民保持联系</li>
+<li>德国再次将古巴人权问题责任归咎于古巴当局</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">德国表态谨慎，强调国际法与外交解决，避免直接支持美国军事行动，有助于维护与古巴及拉美关系，但重申对古巴人权批评，可能影响哈国与德在矿产合作中的政治互信，哈国需平衡与西方及古巴传统关系。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/vistavku-kazahstanskogo-iskusstva-v-turtsii-posvyatili-35-letiyu-nezavisimosti-r-ba7fdb95" target="_blank">土耳其举办哈萨克斯坦艺术展 纪念哈独立35周年</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 01:24<span class="source-link"><a href="https://www.inform.kz/ru/vistavku-kazahstanskogo-iskusstva-v-turtsii-posvyatili-35-letiyu-nezavisimosti-r-ba7fdb95" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦艺术展在土耳其布尔萨举办，献礼哈国独立35周年。展览展出阿贝尔汗·卡斯捷耶夫国家艺术博物馆馆藏的哈国艺术家作品，以数字动画、灯光和音乐等多媒体形式呈现。开幕式期间举办国际学术会议，布尔萨市政府、TÜRKSOY及哈土博物馆和学术界代表参加，讨论保护突厥民族共同艺术遗产和博物馆合作。项目由哈国家艺术博物馆和TÜRKSOY倡议，布尔萨市政府支持，展期至2027年1月25日。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦艺术展在土耳其举办，献礼哈国独立35周年
+
+该项目是此前在伊斯坦布尔加拉塔塔展出的同名展览的延续。
+
+展览展出了来自阿贝尔汗·卡斯捷耶夫哈萨克斯坦国家艺术博物馆馆藏的哈萨克斯坦艺术家的作品。借助数字动画、灯光效果和音乐伴奏，大师们的作品以现代多媒体形式呈现。
+
+展览开幕式期间还举办了国际学术会议，布尔萨市政府、国际突厥文化组织TÜRKSOY、哈萨克斯坦和土耳其的博物馆及学术界代表参加。
+
+与会者讨论了保护突厥民族共同艺术遗产、民族认同以及发展国际博物馆合作等问题。
+
+该项目由阿贝尔汗·卡斯捷耶夫哈萨克斯坦国家艺术博物馆和TÜRKSOY倡议，布尔萨市政府支持实施。创意合作伙伴为TOR Studio by Onergy Creative Hub。数字动画作者为安瓦尔·穆斯列波夫和阿尔达克·穆卡诺娃。
+
+展览旨在海外推广哈萨克斯坦造型艺术，加强哈萨克斯坦与土耳其之间的文化联系。
+
+展览将向公众开放至2027年1月25日。
+
+此前有报道称，哈萨克斯坦和土耳其可能联合拍摄关于共同突厥历史的电影。</div>
+<ul>
+<li>哈国艺术展在土耳其布尔萨举办，献礼独立35周年</li>
+<li>展出卡斯捷耶夫国家艺术博物馆馆藏，采用多媒体形式</li>
+<li>开幕式举办国际学术会议，讨论突厥共同艺术遗产</li>
+<li>项目由哈国家艺术博物馆和TÜRKSOY倡议，布尔萨市政府支持</li>
+<li>展期至2027年1月25日，旨在推广哈国艺术和加强哈土文化联系</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此展强化哈土文化外交，借助TÜRKSOY平台提升哈国在突厥世界的文化影响力，促进博物馆合作与共同遗产保护，为哈国软实力建设和双边关系深化提供助力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/dejiangkai-f4cefeb7/" target="_blank">阿拉木图至香港的直飞航线即将开通</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 23:14<span class="source-link"><a href="https://cn.inform.kz/news/dejiangkai-f4cefeb7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>国泰航空将于阿拉木图至香港开通直飞航线，每周三班，使用空客A330-300执飞。哈萨克斯坦国家石油天然气公司旗下KazMunayGas-Aero与国泰航空达成协议，为其在阿拉木图国际机场提供加油服务。阿拉木图机场负责地面服务，KMG-Aero确保航空燃油供应。该航线旨在拓展阿拉木图国际航线网络，巩固其航空枢纽地位，促进哈萨克斯坦与亚太地区商业和旅游联系。国泰航空成立于1946年，截至2025年底拥有179架飞机，2026年Skytrax排名全球前三。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿拉木图至香港的直飞航线即将开通
+正文:
+消息称，香港的国际航空公司每周运营三个航班，采用空客 A330-300 机型执飞。
+哈萨克斯坦国家石油天然气公司（KazMunayGas）旗下的子公司“KazMunayGas-Aero”已与国泰航空（Cathay Pacific）达成协议，将为后者在阿拉木图国际机场的客机提供飞机加油服务。
+- 该航线的开通是 KMG-Aero 与阿拉木图国际机场共同努力的成果。作为中亚地区最大的机场，阿拉木图国际机场正致力于拓展其国际航线网络，并进一步巩固阿拉木图作为该地区重要航空枢纽的地位。-公司说。
+阿拉木图机场负责为航班提供地面服务，而 KMG-Aero 则确保为航空器持续供应航空燃油。
+这条新航线有望促进哈萨克斯坦与亚太地区之间在商业和旅游领域的联系与发展。
+据悉，国泰航空成立于1946年，是国际航空联盟寰宇一家（oneworld）的创始成员之一。截至2025年底，该公司拥有179架客货两用飞机。
+根据2026年Skytrax世界航空奖（Skytrax World Airline Awards）的评选结果，国泰航空跻身全球三大航空公司之列。</div>
+<ul>
+<li>国泰航空开通阿拉木图至香港直飞航线，每周三班，空客A330-300执飞</li>
+<li>KazMunayGas-Aero与国泰航空达成加油服务协议</li>
+<li>阿拉木图机场负责地面服务，KMG-Aero供应航空燃油</li>
+<li>新航线促进哈萨克斯坦与亚太地区商业和旅游联系</li>
+<li>国泰航空2026年Skytrax排名全球前三，拥有179架飞机</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该航线强化阿拉木图作为中亚航空枢纽的地位，促进哈国与亚太地区经贸旅游往来；KMG-Aero获得国泰航空加油合同，拓展航空燃油服务业务，有利于哈国石油公司下游业务多元化，并提升哈国在区域航空物流中的战略价值。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/waibufachuxing-c1fa79be/" target="_blank">美古紧张局势：哈萨克斯坦外交部发出旅行警告</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 20:49<span class="source-link"><a href="https://cn.inform.kz/news/waibufachuxing-c1fa79be/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外交部就美古紧张局势发布旅行警告。截至2026年12月28日，哈方未收到本国公民受古巴局势影响的信息。哈驻哈瓦那大使馆正与在古公民及古巴当局保持联系并密切关注事态。外交部公布领事服务紧急联系电话+7 (7172) 720-500，并建议计划赴古公民推迟行程。此前美国总统特朗普称已下令美军对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：美古紧张局势：哈萨克斯坦外交部发出旅行警告
+正文：
+哈萨克斯坦外交部称，截至2026年12月28日，尚未收到任何有关哈萨克斯坦公民受古巴局势影响的信息。
+- 哈萨克斯坦共和国驻哈瓦那大使馆正与在古巴的哈萨克斯坦公民及古巴当局保持联系，并密切关注事态发展。-外交部说。
+此外，针对目前身处古巴的哈萨克斯坦公民，相关联系电话也已公布：
+哈萨克斯坦共和国外交部领事服务司的紧急联系电话为：+7 (7172) 720-500。
+此外，哈萨克斯坦外交部建议计划前往古巴的哈萨克斯坦公民推迟行程。
+据悉，美国总统特朗普28日在社交媒体上说，在他的命令下，美国军方已对古巴发动精确打击，摧毁其进攻性无人机和导弹项目。</div>
+<ul>
+<li>哈外交部称截至2026年12月28日无哈公民受古巴局势影响信息</li>
+<li>哈驻哈瓦那使馆与在古公民及古巴当局保持联系并关注事态</li>
+<li>外交部公布紧急联系电话+7 (7172) 720-500</li>
+<li>外交部建议计划赴古巴的哈公民推迟行程</li>
+<li>特朗普称已下令美军对古巴发动精确打击</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国政治影响有限，主要体现领事保护与公民安全预警；经济上或影响哈古间人员往来与潜在合作；外交上哈方保持中立谨慎，避免卷入美古对抗；矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/guozhengkai-2c9e25d5/" target="_blank">阿斯塔纳至越南富国岛新直飞航线正式开通</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 14:50<span class="source-link"><a href="https://cn.inform.kz/news/guozhengkai-2c9e25d5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月27日，阿斯塔纳至越南富国岛新直飞航线正式开通，首架航班搭载约250名旅客。该航线由太阳富国航空采用空客A330-200执飞，每周运营三个往返航班：阿斯塔纳至富国岛每周三、五、日执飞，富国岛至阿斯塔纳每周二、四、六执飞。航班起降均为当地时间，票价随出行日期临近而上涨。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 阿斯塔纳至越南富国岛新直飞航线正式开通
+正文:
+据阿斯塔纳国际机场新闻处消息，12月27日，该航空公司执飞阿斯塔纳至富国岛航线的首架航班，搭载约250名旅客前往越南富国岛。
+新航线采用空客A330-200型客机执飞，每周运营三个往返航班。
+具体航班时刻安排如下：
+阿斯塔纳—富国岛：01时05分起飞，10时45分抵达，每周三、周五和周日执飞；
+富国岛—阿斯塔纳：16时40分起飞，23时10分抵达，每周二、周四和周六执飞。
+上述航班起降时间均为当地时间。
+太阳富国航空的航班票价将根据具体出行日期有所不同，通常随着出发日期临近，机票价格也将相应上涨。</div>
+<ul>
+<li>12月27日开通阿斯塔纳至富国岛直飞航线，首航载约250人</li>
+<li>采用空客A330-200执飞，每周三个往返航班</li>
+<li>阿斯塔纳出发每周三、五、日，富国岛返回每周二、四、六</li>
+<li>航班起降均为当地时间，票价随日期临近上涨</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新航线拓展哈萨克斯坦与东南亚航空连通性，促进双边旅游与经贸往来，利好哈国旅游业及航空市场多元化，增强阿斯塔纳国际枢纽地位，对矿产格局无直接影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/guojiaxingjiangfaxingyiweizhude-0ab8ac22/" target="_blank">国家银行将发行以郁金香为主题的银币</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 00:25<span class="source-link"><a href="https://cn.inform.kz/news/guojiaxingjiangfaxingyiweizhude-0ab8ac22/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行将发行5种郁金香主题纪念银币，属于动植物纪念银币系列。硬币采用925纯银铸造，重31.1克，直径38.61毫米，面值1000坚戈，精制质量，每种发行量1000枚。哈萨克斯坦是中亚郁金香最早传播地区之一，生长近40种郁金香，包括红皮书珍稀品种。纪念币附哈、俄、英三语证书，可在央行分部和官网购买。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 国家银行将发行以郁金香为主题的银币
+正文:
+据了解，“GREIG QYZǴALDAǴY（格雷格郁金香）”、“ALBERT QYZǴALDAǴY（舟瓣郁金香）”、“KAÝFMAN QYZǴALDAǴY（考夫曼郁金香）”、“REGEL QYZǴALDAǴY（格里郁金香）”和“SHRENK QYZǴALDAǴY（准噶尔郁金香）”等5种纪念币属于动植物纪念银币系列。
+这些硬币采用925纯银铸造，并运用了彩色印刷技术。每枚硬币重31.1克，直径38.61毫米，面值1000坚戈。铸造质量为“精制”。每种版别的发行量均为1000枚。
+Фото: Нацбанк Казахстана 哈萨克斯坦是世界上最重要的野生郁金香品种中心之一，包括哈萨克斯坦在内的中亚地区被认为是郁金香最早传播的地区之一。
+哈萨克斯坦生长着近40种郁金香，其中包括被列入《哈萨克斯坦共和国红皮书》的珍稀特有品种。哈萨克斯坦的野生郁金香在现代栽培品种的培育中发挥着至关重要的作用。
+Фото: Нацбанк Казахстана  
+据悉，银质纪念币以纪念品包装形式发行，并附由央行颁发的哈萨克语、俄语和英语质量编号证书。
+另外，纪念币可在所有央行分部和央行官方网站（nationalbank.kz）购买。</div>
+<ul>
+<li>国家银行发行5种郁金香主题纪念银币</li>
+<li>925纯银，重31.1克，面值1000坚戈，各发行1000枚</li>
+<li>哈萨克斯坦有近40种郁金香，含红皮书珍稀品种</li>
+<li>纪念币附哈俄英三语证书，央行分部和官网可购</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举提升哈国生物多样性文化传播力，强化国家形象与软实力；纪念币销售增加央行收入，带动收藏市场；突出中亚郁金香起源地位，利于生态外交与旅游推广。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/12yue28ri-herenminqing-a405ccd7/" target="_blank">12月28日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 22:22<span class="source-link"><a href="https://cn.inform.kz/news/12yue28ri-herenminqing-a405ccd7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月28日KASE现货市场有36个成员参与，美元、欧元、卢布和人民币兑坚戈汇率均较前一交易日下跌。美元平均报455.92坚戈（跌0.58），交易额345,674.30千美元（增34,631.71千美元）；欧元报487.29坚戈（跌1.49），交易额2,882.00千欧元（增1,679.12千欧元）；卢布报5.5554坚戈（跌0.0135），交易额1,711,114.76千卢布（减180,872.14千卢布）；人民币报68.1189坚戈（跌0.3251），交易额183,420.00千人民币（增162,820.00千人民币）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月28日终盘 美元、欧元、卢布和人民币兑坚戈汇率情况
+正文:
+在本次现货市场交易中，共有36个KASE成员参与。
+根据现货市场交易结果：
+美元兑坚戈（USDKZT_TOM）： 汇率平均报价为 1 : 455.92 坚戈（较前一交易日下跌 0.58 坚戈）。外汇交易总额为 345,674.30 千美元（增加 34,631.71 千美元）。交易过程中，最高报价为 1 : 457.50 坚戈，最低报价为 1 : 454.01 坚戈。
+欧元兑坚戈（EURKZT_TOM）： 汇率平均报价为 1 : 487.29 坚戈（较前一交易日下跌 1.49 坚戈）。外汇交易总额为 2,882.00 千欧元（增加 1,679.12 千欧元）。交易过程中，最高报价为 1 : 488.45 坚戈，最低报价为 1 : 485.27 坚戈。
+卢布兑坚戈（RUBKZT_TOM）： 汇率平均报价为 1 : 5.5554 坚戈（较前一交易日下跌 0.0135 坚戈）。外汇交易总额为 1,711,114.76 千卢布（减少 180,872.14 千卢布）。交易过程中，最高报价为 1 : 5.5713 坚戈，最低报价为 1 : 5.5442 坚戈。
+人民币兑坚戈（CNYKZT_TOM）： 汇率平均报价为 1 : 68.1189 坚戈（较前一交易日下跌 0.3251 坚戈）。外汇交易总额为 183,420.00 千人民币（增加 162,820.00 千人民币）。交易过程中，最高报价为 1 : 68.3300 坚戈，最低报价为 1 : 68.0345 坚戈。</div>
+<ul>
+<li>美元兑坚戈平均455.92，跌0.58，交易额增34,631.71千美元</li>
+<li>欧元兑坚戈平均487.29，跌1.49，交易额增1,679.12千欧元</li>
+<li>卢布兑坚戈平均5.5554，跌0.0135，交易额减180,872.14千卢布</li>
+<li>人民币兑坚戈平均68.1189，跌0.3251，交易额增162,820.00千人民币</li>
+<li>36个KASE成员参与现货交易，四种货币汇率均下跌</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">坚戈对四种主要货币小幅升值，反映外汇市场供求改善。人民币交易额激增，显示中哈贸易结算活跃，利于双边经贸与去美元化；卢布交易额下降，或影响哈俄贸易结算结构。整体汇率稳定，对哈国金融与外交平衡有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/12yue28rirenminyi-0c355df3/" target="_blank">12月28日汇率：美元、欧元、人民币兑坚戈价格一览</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 14:11<span class="source-link"><a href="https://cn.inform.kz/news/12yue28rirenminyi-0c355df3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈通社12月28日发布汇率信息，援引Kurs.kz数据，列出阿斯塔纳和阿拉木图两城货币兑换点的美元、欧元兑坚戈买入价和卖出价。阿斯塔纳美元买入价453.00坚戈、卖出价460.00坚戈；阿拉木图美元买入价456.69坚戈、卖出价459.50坚戈。阿斯塔纳欧元买入价485.00坚戈、卖出价495.00坚戈；阿拉木图欧元买入价486.44坚戈。人民币汇率未在正文中列出。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 12月28日汇率：美元、欧元、人民币兑坚戈价格一览
+正文:
+根据Kurs.kz网站公布的数据，两座城市货币兑换点的外币买入价和卖出价如下：
+货币
+阿斯塔纳买入价
+阿斯塔纳卖出价
+阿拉木图买入价
+阿拉木图卖出价
+美元（USD）
+453.00
+460.00
+456.69
+459.50
+欧元（EUR）
+485.00
+495.00
+486.44</div>
+<ul>
+<li>阿斯塔纳美元买入453.00坚戈，卖出460.00坚戈</li>
+<li>阿拉木图美元买入456.69坚戈，卖出459.50坚戈</li>
+<li>阿斯塔纳欧元买入485.00坚戈，卖出495.00坚戈</li>
+<li>阿拉木图欧元买入486.44坚戈</li>
+<li>人民币汇率未在正文中列出</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对美元、欧元比价，影响哈国进出口成本与通胀预期，对货币政策有参考意义；两城价差显示兑换市场区域差异，对金融监管和外汇市场稳定有提示作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/zhuyongshinianlaigao-dbced6ce/" target="_blank">哈萨克斯坦主权信用评级升至近十年来最高水平</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 12:32<span class="source-link"><a href="https://cn.inform.kz/news/zhuyongshinianlaigao-dbced6ce/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦主权信用评级升至2016年以来最高水平，标普全球评级上调评级，惠誉确认“BBB”、穆迪维持“Baa1”，中国联合资信给予“AAA”最高评级，展望均为稳定。2026年1-11月GDP增长4.7%，非原材料部门增长5.7%，制造业产值增长9.9%创2010年以来新高，制造业占GDP比重连续三年超采矿业。全年实施200个工业项目，总投资1.7万亿坚戈。制造业出口前10个月达274亿美元，增长17.2%。年通胀率降至9.2%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦主权信用评级升至近十年来最高水平
+正文:
+这是自2016年以来，哈萨克斯坦在该机构评级体系中首次达到这一水平。
+国民经济部指出，主权信用评级的上调反映出哈萨克斯坦经济具备稳健的发展前景，经济多元化进程持续推进，金融储备不断积累。
+标普全球评级特别强调了哈萨克斯坦旨在推动经济多元化的大规模投资计划的重要性。通过为原材料深加工及基础设施建设项目提供资金支持，未来投资规模占国内生产总值（GDP）的比重有望提高至30%。
+其他国际信用评级机构也对哈萨克斯坦经济发展给予积极评价。其中，惠誉评级（Fitch Ratings）确认哈萨克斯坦主权信用评级为“BBB”级，穆迪（Moody’s）则维持其“Baa1”级评级。三大国际信用评级机构均将哈萨克斯坦的评级展望维持在“稳定”。
+此外，中国联合资信评估股份有限公司（China Lianhe Credit Rating）给予哈萨克斯坦主权及其政府债券“AAA”级最高信用评级，评级展望为“稳定”。
+联合资信对哈萨克斯坦旨在保障经济增长、降低通胀水平及推动经济多元化的宏观经济政策给予肯定，并将相对较低的政府债务水平及良好的外债偿付能力列为哈萨克斯坦的主要优势。
+根据哈萨克斯坦国家统计局公布的数据，2026年1月至11月，哈萨克斯坦国内生产总值增长4.7%，非原材料部门增长5.7%。
+制造业、建筑业、贸易及交通运输业成为推动经济增长的主要动力。其中，建筑工程量增长14%，交通运输及仓储服务增长7.1%，贸易增长6.3%，通信服务增长5.3%。
+今年前11个月，制造业产值增长9.9%，创下2010年以来最高增幅。其中，机械制造、制药、化学工业、食品生产及金属制成品制造等行业发展尤为迅速。
+今年以来，哈萨克斯坦已实施160个工业项目，总投资额达1万亿坚戈。预计年底前还将有40个工业项目投入运营，全年实施的工业项目总数将达到200个，总投资额预计达1.7万亿坚戈。
+今年前三季度，制造业增加值占国内生产总值的比重为12.9%，采矿业占比为11.4%。至此，哈萨克斯坦制造业占国内生产总值的比重已连续三年超过采矿业。
+过去十年间，哈萨克斯坦制造业产品出口额增长一倍以上，由2016年的126亿美元增至2025年的288亿美元。今年前10个月，制造业产品出口额达到274亿美元，同比增长17.2%。
+与此同时，哈萨克斯坦通胀水平持续回落。截至今年11月，年通胀率为9.2%，较去年同期下降3.2个百分点。</div>
+<ul>
+<li>标普上调哈国主权信用评级至2016年以来最高，三大机构展望稳定</li>
+<li>中国联合资信给予哈国主权及政府债券“AAA”最高评级</li>
+<li>2026年1-11月GDP增长4.7%，非原材料部门增长5.7%</li>
+<li>制造业产值增长9.9%创2010年以来新高，占GDP比重连续三年超采矿业</li>
+<li>全年实施200个工业项目总投资1.7万亿坚戈，通胀率降至9.2%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">评级上调增强哈国融资能力与投资者信心，利好经济多元化与基建投资；制造业占比连续超采矿业，推动矿产格局从原料出口向深加工转型；中国机构给予最高评级，深化中哈金融合作，提升哈国区域经济与外交影响力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kitay-ispital-novuyu-tehnologiyu-bureniya-neftyanih-skvazhin-420d4524" target="_blank">中国测试新的石油钻井技术</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/29 05:57<span class="source-link"><a href="https://www.inform.kz/ru/kitay-ispital-novuyu-tehnologiyu-bureniya-neftyanih-skvazhin-420d4524" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>中国在东部胜利基地测试了首套自主研发的旋转导向钻井系统。该系统通过钻头附近的传感器实时识别油气层并调整井眼轨迹，反应时间从数秒缩短至毫秒级，测量精度提高一倍。设备采用模块化设计，适用于深水井、非常规油气藏及现有油田开发。首台样机研制耗时两年，目前正研制工业样机，预计将提高采收率。此前中国在新疆完成8345米超深井钻探。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">中国测试新型石油钻井技术
+
+中国首套自主研发的旋转导向钻井系统在位于该国东部的胜利基地进行了测试。
+
+该设备能够在钻井过程中直接识别油气层，并根据自然资源埋藏特征调整井眼轨迹。
+
+安装在钻头附近的专用传感器可确定周围岩石的成分。系统根据获取的数据改变钻井方向，从而更精确地沿油气层轮廓钻进。
+
+首台设备样机的研制耗时两年。据研发人员称，该系统在全球首次采用了集稳定技术和惯性导航于一体的组合式测量与控制平台。
+
+得益于此，系统的反应时间从数秒缩短至毫秒级，测量精度提高了一倍。
+
+设备的模块化设计使其能够适应不同的作业条件。该技术计划应用于深水井钻探、非常规油气藏开发以及现有油田的开发。
+
+目前，专家们正在研制该设备的工业样机。预计该技术的推广应用将提高油田开发效率，增加石油和天然气产量。
+
+此前有报道称，中国在新疆维吾尔自治区完成了深度为8345米的超深井钻探。</div>
+<ul>
+<li>中国首套旋转导向钻井系统在胜利基地测试成功</li>
+<li>传感器实时识别油气层，反应时间缩至毫秒级</li>
+<li>测量精度提高一倍，模块化设计适应多种条件</li>
+<li>首台样机研制耗时两年，正研制工业样机</li>
+<li>此前中国在新疆完成8345米超深井钻探</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该技术提升中国油气开采效率，增强能源自给能力，可能影响全球油气市场格局。对哈萨克斯坦而言，中国技术输出或带来合作机遇，但也可能加剧中亚能源竞争，哈方需关注技术引进与矿产开发合作。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/guoxiaoxia-sandayi-188d0bc8/" target="_blank">国际油价小幅下跌 哈萨克斯坦三大城市最新燃油价格一览</a></h3>
+<div class="item-meta">哈通社中文版 · 12/28 13:34<span class="source-link"><a href="https://cn.inform.kz/news/guoxiaoxia-sandayi-188d0bc8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>国际油价小幅下跌，WTI跌0.01%至80.92美元/桶，布伦特跌0.04%至90.76美元/桶，乌拉尔跌0.22%至66.58美元/桶。市场预期美伊可能恢复直接谈判，特朗普称无具体军事行动计划。哈萨克斯坦截至12月28日，阿斯塔纳、阿拉木图和奇姆肯特三大城市公布燃油零售价：92号汽油分别为258-265、253-267、237-253坚戈/升；95号汽油阿斯塔纳316-321、阿拉木图322-332坚戈/升。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 国际油价小幅下跌 哈萨克斯坦三大城市最新燃油价格一览
+正文:
+据Oilprice.com网站公布的数据，西得克萨斯中质原油（WTI）期货价格下跌0.01%，至每桶80.92美元；布伦特原油（Brent）价格下跌0.04%，至每桶90.76美元；俄罗斯乌拉尔原油（Urals）价格下跌0.22%，至每桶66.58美元。
+市场对美国与伊朗可能恢复直接谈判的预期，成为影响国际油价走势的因素之一。有关谈判若得以重启，有望缓解中东地区紧张局势。
+此前，美国总统唐纳德·特朗普表示，美方目前没有针对伊朗的具体军事行动计划，华盛顿正密切关注局势发展。
+哈萨克斯坦国内市场方面，截至12月28日，阿斯塔纳、阿拉木图和奇姆肯特三大城市各类燃油零售价格如下：
+燃油种类
+阿斯塔纳
+阿拉木图
+奇姆肯特
+92号汽油
+258–265
+253–267
+237–253
+95号汽油
+316–321
+322–332</div>
+<ul>
+<li>国际油价微跌：WTI 80.92美元/桶，布伦特90.76美元/桶，乌拉尔66.58美元/桶</li>
+<li>美伊可能恢复直接谈判，特朗普称无具体军事行动计划</li>
+<li>哈国三大城市92号汽油价格：阿斯塔纳258-265、阿拉木图253-267、奇姆肯特237-253坚戈/升</li>
+<li>95号汽油价格：阿斯塔纳316-321、阿拉木图322-332坚戈/升</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">油价微跌对哈国石油出口收入影响有限，但美伊谈判预期若成真可能缓解地缘风险，稳定油价。国内燃油价格区域差异明显，奇姆肯特价格最低，反映物流与炼厂布局影响，对通胀和民生有直接作用。</span></div>
+</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-29 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
