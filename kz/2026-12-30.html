@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月30日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月30日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月29日早9:00至2026年12月30日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 10 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">4</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/erlan-karin-oboznachil-prioriteti-raboti-pozashite-prav-detey-vkazahstane-21463c73" target="_blank">叶尔兰·卡林明确哈萨克斯坦儿童权利保护工作优先方向</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/30 02:55<span class="source-link"><a href="https://www.inform.kz/ru/erlan-karin-oboznachil-prioriteti-raboti-pozashite-prav-detey-vkazahstane-21463c73" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总统叶尔兰·卡林表示，保护儿童权利与安全是国家优先事项，总统对此特别关注。过去三年已有11部相关法律生效，库鲁尔泰议员正制定更多法案。今年根据总统指示通过了《哈萨克斯坦儿童》计划。卡林与库鲁尔泰副主席、儿童权利专员迪娜拉·扎基耶娃讨论了总统指示执行进展及明年工作计划。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">叶尔兰·卡林指出哈萨克斯坦儿童权利保护工作的优先方向
+
+——保护儿童权利、保障安全是国家议程中的优先方向之一。总统对此问题给予特别关注。在立法和制度层面已采取所有必要措施。过去三年内，已有11部旨在保护儿童权利的法律生效。库鲁尔泰议员正在制定另外几项法律草案。根据总统指示，今年通过了《哈萨克斯坦儿童》计划。我们与库鲁尔泰副主席、儿童权利专员迪娜拉·扎基耶娃讨论了总统指示和倡议的执行进展，以及明年的工作计划，——副总统写道。</div>
+<ul>
+<li>儿童权利保护是哈国国家议程优先方向</li>
+<li>过去三年11部儿童保护法律生效</li>
+<li>库鲁尔泰议员正制定多项新法律草案</li>
+<li>今年通过《哈萨克斯坦儿童》计划</li>
+<li>副总统与儿童权利专员讨论执行进展</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举强化哈国儿童权益法律与制度保障，体现总统对社会政策的重视，有助于提升社会稳定与民生形象，对政治议程具有积极意义，但未直接涉及经济、外交或矿产格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/gongsuoxia20-1414c399/" target="_blank">哈萨克斯坦公共场所犯罪案件数量下降20%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 01:14<span class="source-link"><a href="https://cn.inform.kz/news/gongsuoxia20-1414c399/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦内务部行政警察委员会代理主席艾特帕耶夫29日宣布，在落实“法律与秩序”原则框架下，全国公共场所犯罪案件数量下降20%。同时，道路交通安全领域成效显著：今年道路交通事故数量下降6%，死亡人数下降19%，受伤人数下降8%。随着新年假期临近，警方已将全国3000余处设置新年装饰树的节庆活动区域纳入全天候巡查监管，以预防违法犯罪、维护公共秩序。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦公共场所犯罪案件数量下降20%
+
+正文：哈萨克斯坦内务部行政警察委员会代理主席巴格兰别克·艾特帕耶夫（Бағланбек Айтпаев）29日在中央通讯服务中心举行的新闻发布会上公布了上述数据。
+
+据他介绍，在落实“法律与秩序”原则框架下，内务部开展了一系列旨在保障公民安全、维护社会公共秩序的综合性工作，推动全国各类违法犯罪案件数量呈下降趋势。
+
+“我们的首要任务是保障每一位公民的安全，在全社会树立法治意识，并确保任何违法行为都将受到相应的法律惩处。”艾特帕耶夫说。
+
+与此同时，道路交通安全领域也取得了积极成效。数据显示，今年全国道路交通事故数量下降6%，事故死亡人数下降19%，受伤人数下降8%。
+
+随着新年假期临近，哈萨克斯坦警方进一步加强了公共场所的安全保障措施。
+
+为预防违法犯罪行为，维护节日期间的社会公共秩序，目前，全国3000余处设置新年装饰树的节庆活动区域已纳入警方全天候巡查监管范围。</div>
+<ul>
+<li>公共场所犯罪案件数量下降20%，内务部“法律与秩序”工作见效。</li>
+<li>道路交通事故数量下降6%，死亡人数下降19%，受伤人数下降8%。</li>
+<li>新年假期临近，警方加强公共场所安全保障措施。</li>
+<li>全国3000余处节庆活动区域纳入全天候巡查监管。</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">犯罪率下降有助于提升公众安全感和社会稳定，增强政府治理合法性；交通事故减少反映执法效能提升，降低社会成本；节庆安保措施体现预防性治理思路，对维护社会秩序具有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/gdp4000-quan50dajingti-e53102f3/" target="_blank">GDP接近4000亿美元 哈萨克斯坦跻身全球50大经济体</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 21:14<span class="source-link"><a href="https://cn.inform.kz/news/gdp4000-quan50dajingti-e53102f3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统顾问斯玛迪亚尔沃夫公布，2026年哈GDP接近4000亿美元，七年来翻番，跻身全球50大经济体。标普将哈主权信用评级从BBB-上调至BBB。前11个月工业增长9.9%，机械制造业增21.2%，汽车产量近20.6万辆。200个投资项目投运，投资1.7万亿坚戈，创1.7万岗位。前10个月工业品出口增17.2%至275亿美元。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: GDP接近4000亿美元 哈萨克斯坦跻身全球50大经济体
+正文:
+哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫（Айбек Смадияров）29日在回顾国家元首2026年度工作成果时公布了上述数据。
+“增强国民经济实力、提升经济竞争力，是国家元首高度关注的重要任务。我国经济规模已接近历史性关口。2026年，国内生产总值接近4000亿美元，按美元计算，过去七年来至少翻了一番。目前，哈萨克斯坦已跻身全球50大经济体之列。”斯玛迪亚尔沃夫写道。
+2026年，国际信用评级机构标准普尔（S&amp;P）将哈萨克斯坦主权信用评级由“BBB-”上调至“BBB”，并肯定了哈萨克斯坦经济的稳定性。
+斯玛迪亚尔沃夫指出，这体现了当前经济政策的有效性，也将有助于国家及企业以更低的成本获取外部融资。
+他还介绍了今年工业领域取得的发展成果。
+“今年，国内工业领域取得了良好成绩。前11个月，生产规模增长9.9%，各主要行业均呈现积极增长态势。其中，化学工业增长27%，金属制成品生产增长35.2%，橡胶和塑料制品生产增长18.6%，食品生产增长12.5%，建筑材料生产增长6.4%，药品生产增长21%。”他说。
+其中，机械制造业发展尤为迅速，增幅超过21.2%。独立以来，哈萨克斯坦逐步建立起一个全新的产业体系。目前，机械制造业在制造业中的占比已接近18%。
+预计到今年年底，全国汽车产量将接近20.6万辆，其中包括19.43万辆乘用车、2600辆客车和9000辆特种车辆。
+“我国工业基础正经历大规模现代化改造。按照计划，今年将有200个投资项目投入运营，投资总额达1.7万亿坚戈，并创造1.7万个新的就业岗位。最重要的是，哈萨克斯坦不再局限于产品组装和加工，而是开始掌握新型工业产品的生产技术。2026年，国内企业已开始生产此前从未在我国生产过的产品。”斯玛迪亚尔沃夫说。
+具体而言，巴甫洛达尔州建成投产了一座锻造及轮箍产品综合生产基地，投资总额达1070亿坚戈，主要生产国内机械制造业所需的铁路零部件及其他配套产品。
+江布尔州启动了硫酸生产项目，玉米深加工项目一期工程已投入运营，过氧化氢生产工厂建设也已接近尾声。
+彼得罗巴甫尔市实现了道路施工机械的本地化生产。
+卡拉干达州一座卡车制造厂正式投入运营，卡尔梅特公司（Qarmet）生产钢筋、角钢和槽钢等产品的型钢轧制综合体也已建成投产。
+随着符合国内经济发展需求的工业产品和机械设备生产规模不断扩大，各地区经济活力进一步增强，新的就业岗位不断增加，为地方经济发展注入动力，同时降低了对进口产品的依赖程度。
+2026年前10个月，哈萨克斯坦工业产品出口额增长17.2%，达到275亿美元。</div>
+<ul>
+<li>2026年GDP近4000亿美元，七年翻番，跻身全球50大经济体</li>
+<li>标普上调哈主权信用评级至BBB，融资成本有望降低</li>
+<li>前11个月工业增长9.9%，机械制造业增21.2%</li>
+<li>200个投资项目投运，投资1.7万亿坚戈，创1.7万岗位</li>
+<li>前10个月工业品出口增17.2%至275亿美元</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，评级上调与工业多元化降低进口依赖，增强韧性；政治上，成果巩固政府执政合法性；外交上，提升中亚经济地位与投资吸引力；矿产格局上，机械制造与深加工发展推动产业链延伸，减少对原材料出口的依赖。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/2026nian125fa-ee74bde1/" target="_blank">托卡耶夫总统2026年履职回顾：哈萨克斯坦迈入新的历史阶段</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 19:07<span class="source-link"><a href="https://cn.inform.kz/news/2026nian125fa-ee74bde1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统顾问兼新闻秘书斯玛迪亚尔沃夫29日发布2026年总统履职回顾。2026年哈国经历重大政治社会经济变革，3月15日全民公投通过新宪法，设立副总统职位、单院制议会库鲁尔泰和人民理事会。托卡耶夫全年签署125项法律、467项总统令和108项指令，通过六部宪法性法律及《建设法典》《数字法典》等。总统全年进行27次对外访问，包括对巴基斯坦和韩国的国事访问。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫总统2026年履职回顾：哈萨克斯坦迈入新的历史阶段
+
+正文：
+哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫（Айбек Смадияров）29日发布年度工作回顾，介绍了国家元首2026年的主要工作成果。
+
+“值此新年即将到来之际，我认为有必要对国家元首过去一年的工作成果进行简要回顾。2026年是我国经历重大政治和社会经济变革的一年。最重要的是，我国民众不仅见证了这些深刻变化，也开始在日常生活中切实感受到改革带来的成效。”斯玛迪亚尔沃夫写道。
+
+2026年，哈萨克斯坦政治体制改革取得重大成果。
+
+3月15日，哈萨克斯坦通过全民公投通过新宪法。此次宪法改革推动了国家治理体系现代化，强化了代议机构的作用，进一步加强了公民权利和法治保障。
+
+在宪法改革框架下，哈萨克斯坦设立了副总统职位，成立了单院制议会——库鲁尔泰，以及最高咨询机构——哈萨克斯坦人民理事会。
+
+截至2026年12月25日，托卡耶夫总统全年共签署125项法律、467项总统令和108项指令。
+
+Фото: Акорда 今年，哈萨克斯坦共通过六部宪法性法律，分别为：
+《哈萨克斯坦共和国总统法》
+《哈萨克斯坦共和国库鲁尔泰及其议员地位法》
+《哈萨克斯坦人民理事会法》
+《哈萨克斯坦共和国首都地位法》
+《哈萨克斯坦共和国行政区划法》
+《阿拉套市特殊法律制度法》
+
+此外，国家元首今年签署的重要法律文件还包括《建设法典》《数字法典》及其他一系列规范性法律文件，为国家政治、经济和社会领域的进一步改革奠定了法律基础。
+
+2026年，托卡耶夫总统共进行27次对外访问，其中包括对巴基斯坦和韩国的两次国事访问、对比利时、德国和土耳其的三次正式访问，以及22次对外工作访问。</div>
+<ul>
+<li>3月15日全民公投通过新宪法，推动治理体系现代化</li>
+<li>设立副总统、单院制议会库鲁尔泰和人民理事会</li>
+<li>全年签署125项法律、467项总统令和108项指令</li>
+<li>通过六部宪法性法律及《建设法典》《数字法典》</li>
+<li>总统全年进行27次对外访问，含2次国事访问</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新宪法和议会改革重塑哈国政治架构，强化总统主导下的制度现代化；法典建设为经济数字化和基建投资提供法律保障；密集外交巩固多向平衡，拓展与韩巴及欧洲合作，利于矿产能源出口多元化。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(4 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-i-saudovskaya-araviya-namereni-rasshirit-sotrudnichestvo-v-zdravoohran-6c74081d" target="_blank">哈萨克斯坦与沙特阿拉伯拟扩大医疗卫生合作</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/30 02:26<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-i-saudovskaya-araviya-namereni-rasshirit-sotrudnichestvo-v-zdravoohran-6c74081d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦与沙特阿拉伯在会谈中讨论了医疗卫生合作现状与前景，沙方向哈大使介绍了2022年启动的全球最大数字医疗平台Seha虚拟医院。该平台整合沙特240多家医院，覆盖48个主要专科和68个细分专科，年服务超59.7万名患者，被载入吉尼斯世界纪录。双方商定加强互动，考虑签署部门间合作文件。此前双方还表示拟加强矿产资源合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦与沙特阿拉伯拟扩大医疗卫生合作
+
+正文：
+在会谈中，双方讨论了双边和多边医疗卫生领域合作的现状问题及进一步发展前景。
+此外，会谈期间向哈萨克斯坦大使介绍了Seha虚拟医院的工作——这是全球最大的数字医疗平台，于2022年在沙特阿拉伯“2030愿景”计划框架下启动，并被载入吉尼斯世界纪录。
+会谈结束后，双方商定加强进一步互动，特别是考虑两国主管部门之间签署相应文件的可能性，旨在进一步加强合作。
+Seha虚拟医院统一数字中心整合了沙特王国各地区240多家医院，提供48个主要专科和68个细分专科的医疗服务。该平台的能力使其每年可覆盖超过59.7万名患者，确保有效应用现代远程医疗和人工智能技术。
+此前有报道称，哈萨克斯坦和沙特阿拉伯拟加强矿产资源领域合作。</div>
+<ul>
+<li>哈沙讨论医疗卫生合作现状与前景</li>
+<li>沙方推介Seha虚拟医院数字医疗平台</li>
+<li>平台整合240多家医院，年服务超59.7万患者</li>
+<li>双方拟签署部门间合作文件加强合作</li>
+<li>此前双方表示拟加强矿产资源合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此访推动哈沙医疗数字化合作，有助于哈借鉴沙特“2030愿景”经验提升医疗效率；同时延续矿产合作势头，强化哈与海湾国家经济外交联系，拓展多元外交空间。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/zhongzuodeguoyitizheng-afd942e4/" target="_blank">哈中合作建设的哈国首座光储一体化电站正式投运</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 20:48<span class="source-link"><a href="https://cn.inform.kz/news/zhongzuodeguoyitizheng-afd942e4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦首座光储一体化电站在突厥斯坦州萨乌兰县正式投运，由萨姆鲁克-能源与中国中能建海外投资公司合作建设。电站装机300兆瓦，配90兆瓦/360兆瓦时储能系统，占地800公顷，年发电约6.7亿千瓦时，总投资2.917亿美元（1600亿坚戈），建设期提供约1000个岗位，投运后创造近50个长期岗位。该项目是哈中可再生能源政府间合作协议框架下首个落地项目，将缓解哈南部电力短缺。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈中合作建设的哈国首座光储一体化电站正式投运
+正文：
+在“萨姆鲁克-能源”股份公司组织的媒体参访活动中，记者实地了解了位于萨乌兰县奥兰盖乡的光伏电站运行情况，包括电站的技术特点、储能系统运行机制及相关生产基础设施。
+该项目由哈萨克斯坦“萨姆鲁克-能源”股份公司与中国中能建海外投资有限公司共同实施。
+图片：Сәбит Тастанбек/Kazinform 哈萨克斯坦能源部长叶尔兰·阿克肯杰诺夫、中国驻哈萨克斯坦特命全权大使韩春霖及中能建海外投资有限公司董事长林晓丹通过视频连线出席投运仪式并致辞。
+图片：Сәбит Тастанбек/Kazinform 突厥斯坦州州长努尔阿勒汗·阔谢若夫、“萨姆鲁克-能源”股份公司管理委员会主席安萨尔·艾达罗夫及项目相关企业代表也出席了活动。
+“萨乌兰”光伏电站装机容量为300兆瓦，其主要技术特点是配备了功率为90兆瓦、储能容量为360兆瓦时的储能系统。该系统能够储存白天产生的电能，并在用电需求增加时，特别是晚间用电高峰期间向电网输送电力。
+“这是哈萨克斯坦首次实现工业规模的太阳能发电与储能系统相结合。该系统能够将白天产生的部分电能储存起来，并在日落后、晚间用电需求达到峰值时向电网供电。随着可再生能源在我国能源结构中的占比不断提高，此类技术解决方案对于保障国家电力系统稳定可靠运行具有重要意义。”能源部长叶尔兰·阿克肯杰诺夫说。
+图片：Сәбит Тастанбек/Kazinform 该电站总占地面积约800公顷。为保障所发电力顺利接入电网，项目配套建设了输电线路，并对220千伏“肯套”变电站进行了现代化改造。电站配备了先进的光伏组件、逆变器及储能设备。
+此外，电站还配备了1500台用于自动清洁太阳能光伏板的机器人设备。这一技术不仅能够提高光伏组件的运行维护效率，减少人工劳动，还可有效节约水资源。
+图片：Сәбит Тастанбек/Kazinform 电站达到设计产能后，预计每年可生产约6.7亿千瓦时的电力。新增发电能力将有助于提高哈萨克斯坦南部地区的电力供应水平，降低对跨区域电力调配的依赖，并提升居民、工业企业及社会基础设施的供电可靠性。
+据突厥斯坦州州长努尔阿勒汗·阔谢若夫介绍，该项目共吸引投资1600亿坚戈，建设期间为约1000人提供了就业机会，电站投入运行后将创造近50个长期就业岗位。
+“国家元首在国情咨文中提出，到2029年实现全国电力供应持续盈余的目标。去年12月，我们为该项目奠基，仅用一年时间便建成了这一现代化能源设施。该项目的特殊意义在于，它是我国首座配备储能系统的光伏电站。新电站将进一步提升地区能源发展潜力，并有助于缓解我国南部地区的电力短缺问题。”州长说。
+图片：Сәбит Тастанбек/Kazinform 投运仪式上，“萨姆鲁克-能源”股份公司管理委员会主席安萨尔·艾达罗夫表示，项目建设安装工程及设备测试工作均已完成，电站已具备投入运行的条件。
+“今天，我们在突厥斯坦州将国家元首关于加强哈萨克斯坦能源自主性的战略部署付诸实践。‘萨乌兰’光伏电站的投运，充分体现了国家、国内企业与国际合作伙伴之间建设性合作的成效。”艾达罗夫说。
+图片：Сәбит Тастанбек/Kazinform 据悉，该项目总投资额为2.917亿美元，由萨乌兰光伏发电有限公司（Sauran Solar Power）负责实施。“萨姆鲁克-能源”股份公司通过旗下子公司Qazaq Green Power PLC参与项目建设。
+“萨乌兰”光伏电站是哈萨克斯坦与中国在可再生能源领域政府间合作协议框架下实施的首个项目。</div>
+<ul>
+<li>哈国首座工业规模光储一体化电站投运，装机300兆瓦，储能360兆瓦时</li>
+<li>项目由萨姆鲁克-能源与中能建海外投资公司合作实施，总投资2.917亿美元</li>
+<li>电站年发电约6.7亿千瓦时，配套1500台自动清洁机器人，占地800公顷</li>
+<li>建设期提供约1000个就业岗位，投运后创造近50个长期岗位</li>
+<li>系哈中可再生能源政府间合作协议框架下首个项目，助力2029年电力盈余目标</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该项目增强哈国南部电力自主性，减少跨区调配依赖，推动可再生能源占比提升；深化哈中能源合作，为后续项目提供示范；带动地方就业与投资，助力2029年电力盈余目标。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/zhongjiangjinyizuo-b20350d6/" target="_blank">哈中将进一步深化跨界河流水资源合作</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 19:44<span class="source-link"><a href="https://cn.inform.kz/news/zhongjiangjinyizuo-b20350d6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦水资源和灌溉部副部长扎坎巴耶夫与中国水利部副部长刘冬顺率团举行会议，总结2026年合作成果，讨论水文信息交换、跨界河流水资源联合评估与分配、共同实施水利基础设施项目等下一阶段工作。双方重点推进跨界河流水资源分配协议草案谈判，审议联合监测及技术研究成果，并商定2027年合作重点方向。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈中将进一步深化跨界河流水资源合作
+正文：哈萨克斯坦水资源和灌溉部副部长阿尔森·扎坎巴耶夫（Арсен Жақанбаев）和中国水利部副部长刘冬顺分别率两国代表团出席会议。
+会议期间，双方总结了2026年合作成果，并就水文信息交换、跨界河流流域水资源联合评估、跨界河流水资源分配以及共同实施水利基础设施项目等领域的下一阶段工作进行了讨论。
+双方特别关注进一步推进跨界河流水资源分配协议草案的谈判进程，并审议了在相关河段开展的联合监测及技术研究成果。
+“跨界河流的利用和保护需要系统、持续地开展各项工作，也需要两国保持稳定且富有建设性的互动。我相信，联合委员会今后的工作将有助于制定双方均可接受的解决方案，进一步巩固双边合作，深化两国在水资源领域的联系。”扎坎巴耶夫说。
+会议结束后，双方重申愿继续在跨界水资源利用与保护领域开展建设性合作，并就2027年双方合作的重点方向达成共识。</div>
+<ul>
+<li>哈中副部长级会议总结2026年跨界河流合作成果</li>
+<li>讨论水文信息交换、联合评估、水资源分配及水利项目</li>
+<li>重点推进跨界河流水资源分配协议草案谈判</li>
+<li>审议相关河段联合监测及技术研究成果</li>
+<li>双方就2027年合作重点方向达成共识</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次会议推动哈中跨界河流水资源分配协议谈判，有助于保障哈国水资源安全，促进水利基础设施合作，深化对华外交互信，并可能影响区域水资源与矿产开发格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/waichangzhengrichengweideguan-d3132065/" target="_blank">外长：哈萨克斯坦正日益成为连接亚欧美市场的关键纽带</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 14:57<span class="source-link"><a href="https://cn.inform.kz/news/waichangzhengrichengweideguan-d3132065/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦外长特列吾别尔德表示，在全球经济碎片化背景下，经济安全成为外交政策关键议题。哈国铀产量占全球约40%，并拥有丰富的铜、钨、钛和稀土储量，经济战略重点为产业多元化、技术发展及提高出口附加值。2025年11月托卡耶夫总统访美期间，双方签署近170亿美元商业协议，迈阿密会谈后宣布的协议和投资计划总价值约428亿美元。合作前景涵盖天然气化工、医疗设备本土化、农业机械制造，并共同开发“中间走廊”及支持TRIPP倡议。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：外长：哈萨克斯坦正日益成为连接亚欧美市场的关键纽带
+
+正文：
+外交部长表示，在全球经济碎片化的背景下，经济安全正日益成为外交政策中的关键议题之一。与此同时，外交在建立长期产业伙伴关系方面发挥着至关重要的作用。
+
+穆合塔尔·特列吾别尔德指出，哈萨克斯坦的铀产量约占全球总产量的40%。此外，哈国还拥有丰富的铜、钨、钛和稀土元素储量。在此背景下，哈萨克斯坦的经济战略重点在于产业多元化、技术发展以及提高出口资源的附加值。
+
+外长以“乌斯卡曼钛镁联合企业”（Ust-Kamenogorsk Titanium-Magnesium Combine）为例，指出该企业是包括波音（Boeing）和空客（Airbus）在内的多家国际制造商所认可的供应商。
+
+文章重点介绍了哈萨克斯坦与美国经济伙伴关系的发展。2025年11月，哈斯穆-卓玛尔特·托卡耶夫总统访问华盛顿期间，双方签署了价值近170亿美元的商业协议。此外，在迈阿密会谈后宣布的各项协议和投资计划总价值约为428亿美元。
+
+具有合作前景的领域包括：由空气产品公司（Air Products）参与在阿特劳（Atyrau）建设天然气化工综合体；由通用电气医疗（GE HealthCare）实现医疗设备生产的本土化；以及由约翰迪尔（John Deere）开展农业机械制造项目。
+
+哈萨克斯坦外长指出了进一步发展工业合作的三个重点领域：
+
+文章还谈到了哈萨克斯坦交通与物流潜力的开发。哈萨克斯坦正与国际伙伴合作，共同开发“中间走廊”（Middle Corridor）——这是一条经由里海连接亚洲与欧洲的通道。
+
+此外，在迈阿密峰会上，哈萨克斯坦总统表示愿意支持“特朗普国际和平与繁荣之路”（TRIPP）倡议的开发与利用。
+
+据他介绍，这些相辅相成的举措能够提升该地区工业领域的投资吸引力，并为企业提供更多的产品交付渠道。
+
+- 全球供应链的未来，不仅取决于自然资源的分布，还取决于增值环节的所在位置。-穆合塔尔·特列吾别尔德说。
+
+外交部长表示，深化产业伙伴关系将使美国企业能够进入新市场，同时助力哈萨克斯坦加速实现经济多元化及技术发展。</div>
+<ul>
+<li>哈国铀产量占全球约40%，铜钨钛稀土储量丰富</li>
+<li>2025年11月托卡耶夫访美签署近170亿美元商业协议</li>
+<li>迈阿密会谈后协议和投资计划总价值约428亿美元</li>
+<li>合作领域包括天然气化工、医疗设备、农业机械制造</li>
+<li>共同开发“中间走廊”并支持TRIPP倡议</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上加速哈国产业多元化与技术升级，吸引美资进入新市场；外交上深化哈美战略伙伴关系，提升哈国在亚欧美互联中的枢纽地位；矿产格局上强化铀及关键矿产供应链话语权，推动资源附加值提升。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/12yue29rirenminyi-4e2996aa/" target="_blank">12月29日汇率：美元、欧元、人民币兑坚戈价格一览</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 14:30<span class="source-link"><a href="https://cn.inform.kz/news/12yue29rirenminyi-4e2996aa/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>12月29日，Kurs.kz网站公布了阿斯塔纳和阿拉木图两座城市货币兑换点的外币买入价和卖出价。数据显示，美元在阿斯塔纳的买入价为453.02坚戈，卖出价为460.02坚戈；在阿拉木图的买入价为454.84坚戈，卖出价为457.09坚戈。欧元在阿斯塔纳的买入价为483.05坚戈，卖出价为493.05坚戈；在阿拉木图的买入价为484.98坚戈（卖出价未显示）。新闻标题提及人民币，但正文未提供人民币汇率数据。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：12月29日汇率：美元、欧元、人民币兑坚戈价格一览
+
+正文：根据Kurs.kz网站公布的数据，两座城市货币兑换点的外币买入价和卖出价如下：
+
+货币 | 阿斯塔纳买入价 | 阿斯塔纳卖出价 | 阿拉木图买入价 | 阿拉木图卖出价
+美元（USD） | 453.02 | 460.02 | 454.84 | 457.09
+欧元（EUR） | 483.05 | 493.05 | 484.98</div>
+<ul>
+<li>阿斯塔纳美元买入价453.02坚戈，卖出价460.02坚戈</li>
+<li>阿拉木图美元买入价454.84坚戈，卖出价457.09坚戈</li>
+<li>阿斯塔纳欧元买入价483.05坚戈，卖出价493.05坚戈</li>
+<li>阿拉木图欧元买入价484.98坚戈，卖出价未显示</li>
+<li>标题提及人民币，但正文无人民币汇率数据</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">汇率数据反映坚戈对美元、欧元比价，影响哈国进出口成本与通胀预期；两城价差显示市场分割，或促使央行关注汇率稳定与外汇市场效率。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/jiangfaxingmian2de-47ce5823/" target="_blank">哈萨克斯坦将发行面值2万坚戈的新钞</a></h3>
+<div class="item-meta">哈通社中文版 · 12/29 12:56<span class="source-link"><a href="https://cn.inform.kz/news/jiangfaxingmian2de-47ce5823/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦将发行面值2万坚戈的新钞，这是“萨克风格”系列纸币的第六张也是最后一张。新钞主色调为灰蓝色，设计融合伊塞克古冢“黄金人”头饰等传统元素，体现游牧文化与现代传承。因需改造银行和现金处理设备，纸币将于2027年第二季度开始流通。新版纸币自2026年12月28日起发行，在60个月内逐步取代2022年版，新旧版并行流通至2031年12月27日。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦将发行面值2万坚戈的新钞
+正文:
+这是“萨克风格”系列纸币的第六张，也是最后一张。它融合了“萨克风格”的元素——这种风格被认为是哈萨克传统装饰图案的起源。纸币的设计体现了游牧民族独特文化与现代哈萨克斯坦之间的历史传承。
+由于需要对银行和现金处理设备（例如自动取款机、终端机和其他现金设备）进行改造，这些纸币将于2027年第二季度开始流通。
+该纸币的主色调为灰蓝色。
+正面图案包括：
+一只在天空中翱翔的鸟和“生命之树”的枝条（源自公元前5至4世纪的伊塞克古冢，取自“黄金人”头饰上的细节，象征着自然与信仰之间的神圣联系）；
+DNA双螺旋结构和装饰有传统纹样的无限符号（寓意人类与自然之间的纽带超越了时间的界限）；
+描绘带翼马的器物（源自公元前5至4世纪的伊塞克古冢，“黄金人”头饰上的细节）；
+嵌入防伪元件（贴片）中的图案——马形装饰（源自公元前5至4世纪的伊塞克古冢，见于一把阿基纳凯斯短剑的剑鞘上）。
+背面图案包括：
+一匹奔腾的骏马图案，背景为盾牌，周围环绕着装饰图案；
+主图案后方是一个圆形哈萨克族纹饰，其中包含三个不同的符号：
+一匹奔腾骏马的程式化图案；
+钞票中央，由哈萨克族装饰图案构成的“无穷”符号环绕着哈萨克斯坦广袤草原的风景。
+关于纸币兑换程序及新旧纸币并行流通期限
+新版20,000坚戈纸币将于2026年12月28日起开始发行。在60个月的时间里，新版纸币将逐步取代2022年发行的20,000坚戈纸币（以下简称“旧版纸币”）。新旧版纸币将从2026年12月28日至2031年12月27日期间同时流通。</div>
+<ul>
+<li>新钞为“萨克风格”系列第六张也是最后一张，面值2万坚戈</li>
+<li>设计融合伊塞克古冢“黄金人”元素，体现游牧文化传承</li>
+<li>因需改造现金设备，2027年第二季度开始流通</li>
+<li>2026年12月28日起发行，60个月内逐步取代旧版</li>
+<li>新旧版纸币并行流通至2031年12月27日</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新钞发行将提升哈国货币防伪与文化认同，强化“萨克风格”国家叙事；设备改造与并行流通期长，对银行现金处理体系构成阶段性成本，但总体有利于货币现代化与金融稳定。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-30 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
