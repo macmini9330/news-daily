@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026年12月31日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2026年12月31日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月30日早9:00至2026年12月31日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 18 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">10</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">7</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">1</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(10 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/20-quanminjiangrushi-f9f62cbc/" target="_blank">总投资规模约20万亿坚戈 哈萨克斯坦“全民建设”计划将如何实施？</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 01:19<span class="source-link"><a href="https://cn.inform.kz/news/20-quanminjiangrushi-f9f62cbc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统顾问斯玛迪亚尔沃夫公布“全民建设”计划，到2029年底拟实施总价值约20万亿坚戈的建设项目，资金来自预算外资源、国家基金及各级预算。托卡耶夫总统国情咨文提出的6.5万亿坚戈为国家基金划拨部分。首批项目聚焦社会基础设施，将建设约70处医疗卫生设施和约50处教育、体育、文化设施，并涵盖供水、排水、污水处理、供热、供气及电力等住房和公共事业项目，以及能源基础设施。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈通社对这一大型建设计划的资金来源、重点建设领域、首批项目及资金监管机制进行了全面梳理。
+
+哈萨克斯坦总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫（Айбек Смадияров）日前公布了“全民建设”计划的总体资金规模。据其介绍，到2029年底，计划框架下拟实施总价值约20万亿坚戈的建设项目。
+
+根据总统府12月28日公布的消息，该计划将通过多种渠道筹集建设资金。其中，相当一部分资金将来自预算外资源，包括金融机构、准国有部门资金及私人投资。此外，国家基金、国家财政预算和地方财政预算也将为项目实施提供资金支持。
+
+值得注意的是，斯玛迪亚尔沃夫公布的20万亿坚戈为整个计划的总体资金规模，而托卡耶夫总统此前在国情咨文中提出的6.5万亿坚戈，则是截至2029年底计划从国家基金划拨的资金规模。
+
+首批建设项目将优先聚焦社会基础设施建设。
+
+根据国家元首在国情咨文中提出的任务，全国各地区将建设约70处医疗卫生设施，以及约50处教育、体育和文化设施。
+
+其中，医疗卫生设施包括妇产医院、综合医院、急救医疗站和儿童康复中心等。此外，还将建设能够满足有特殊需求儿童使用的体育场馆。
+
+在住房和公共事业领域，首批建设项目涵盖供水、排水、污水处理、供热、供气和电力供应等多个方面。
+
+重点项目包括：
+阿拉木图山地旅游集群核心区域供排水系统建设；
+阿克托别市莫伊谢耶夫取水设施及泵站建设；
+克孜勒奥尔达州咸海区和卡扎雷区供水主管道第二条线路建设；
+阿克套市引水渠道建设；
+阿斯塔纳、阿克套、杰兹卡兹甘和萨特巴耶夫等城市污水处理设施建设及投运。
+
+在能源基础设施方面，计划建设供气主管道、居民点内部天然气管网、供热锅炉房及变电站，进一步完善各地区能源供应体系。</div>
+<ul>
+<li>全民建设计划总投资约20万亿坚戈，至2029年底实施</li>
+<li>资金多元：预算外资源、国家基金、国家及地方预算</li>
+<li>国家基金划拨6.5万亿坚戈，与总投资规模区分</li>
+<li>首批优先社会基础设施：约70处医疗、50处文教体设施</li>
+<li>重点项目涵盖供排水、污水处理、供气供热及电网</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将改善哈国社会基础设施和民生，拉动投资与就业，促进区域均衡发展；但大规模支出可能加大财政压力，需关注资金监管与债务风险。能源和供水项目有助于巩固经济基础，对外资参与和矿产相关基础设施配套形成利好。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/adresa-dezhurnih-tsonov-i-spetstsonov-izmenyatsya-v-regionah-kazahstana-s-yanvar-862c3c77" target="_blank">哈萨克斯坦各地区值班公民服务中心和专项公民服务中心地址自1月起变更</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/31 00:36<span class="source-link"><a href="https://www.inform.kz/ru/adresa-dezhurnih-tsonov-i-spetstsonov-izmenyatsya-v-regionah-kazahstana-s-yanvar-862c3c77" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦各地区值班ЦОН和专门ЦОН的地址将从1月起变更。值班ЦОН工作日09:00-20:00、周六09:00-13:00开放。新闻列出了阿斯塔纳、阿拉木图、奇姆肯特、阿拜州、阿克莫拉州（科克舍套第1分局和专门ЦОН，阿乌埃佐夫街189A）、阿克托别州、阿拉木图州（科纳耶夫分局和专门部门，科纳耶夫街41）、阿特劳州、东哈萨克斯坦州、江布尔州、杰特苏州等地的当前地址列表，但部分城市和州的具体地址未在文中显示。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦各地区值班ЦОН和专门ЦОН地址自1月起变更
+正文：
+值班ЦОН在工作日09:00至20:00工作，周六为09:00至13:00。
+值班ЦОН和专门ЦОН的当前地址列表：
+阿斯塔纳：
+阿拉木图：
+奇姆肯特：
+阿拜州：
+阿克莫拉州：
+科克舍套第1分局和专门ЦОН——阿乌埃佐夫街189A。
+阿克托别州：
+阿拉木图州：
+科纳耶夫分局和专门部门——科纳耶夫街41。
+阿特劳州：
+东哈萨克斯坦州：
+江布尔州：
+杰特苏州：</div>
+<ul>
+<li>值班ЦОН和专门ЦОН地址自1月起在哈各地区变更</li>
+<li>值班ЦОН工作日09:00-20:00，周六09:00-13:00开放</li>
+<li>科克舍套第1分局和专门ЦОН位于阿乌埃佐夫街189A</li>
+<li>科纳耶夫分局和专门部门位于科纳耶夫街41</li>
+<li>新闻列出多地地址列表，但部分城市和州地址未显示</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次地址变更涉及哈国多地公共服务网点，可能影响居民办事便利性和行政效率。调整或反映政府优化服务布局、提升数字化治理的意图，对地方政治稳定和民生满意度有潜在影响，但经济与外交层面影响有限。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/novie-pravila-s2027-goda-chto-izmenitsya-dlyamaterey-vdekrete-ibezrabotnih-5fa82fe0" target="_blank">2027年新规：产假母亲和失业者将有哪些变化</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/31 00:18<span class="source-link"><a href="https://www.inform.kz/ru/novie-pravila-s2027-goda-chto-izmenitsya-dlyamaterey-vdekrete-ibezrabotnih-5fa82fe0" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦自2027年1月1日起调整育儿社会补贴规则：母亲在孩子满6个月后重返工作岗位，仍可同时领取工资和社会补贴；补贴按最近2年平均收入的40%计算，其中10%转入养老金账户；补贴更名为“母亲和儿童支持”，领取者限定为母亲，父亲可休育儿假但不能直接领取；不工作母亲的国家津贴仍从共和国预算支付，适用单独程序。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：2027年起新规：休产假母亲和失业者将面临哪些变化
+
+正文：
+新规将涉及哪些人，已经领取失业金的公民将面临什么，如果母亲在孩子满一岁半之前重返工作岗位，社会补贴是否保留？
+
+从新年起，本国改变育儿社会补贴的领取程序。根据现行要求，在职母亲在孩子满1.5岁前处于育儿假中。
+
+然而，自2027年1月1日起，即使她在孩子满6个月后重返工作岗位，先前确定的社会补贴也将保留。在这种情况下，女性可以同时领取工资和社会补贴。
+
+——如果孩子满6个月后，母亲与家人商量后决定重返工作岗位，已分配给她的社会补贴不会终止。相反，她将同时领取工资和社会补贴。这将有助于扩大不仅是女性本人、也是整个家庭的社会机会，——叶尔兰·穆坎指出。
+
+视频截图 同时，社会补贴分配给参加强制性社会保险体系的公民——即那些正式工作且为其缴纳相应社会扣款的人。而对于不工作的母亲，国家津贴从共和国预算中支付，并适用单独的程序。
+
+——育儿社会补贴根据最近2年的平均收入计算。补贴金额确定为该金额的40%。同时，所分配补贴的10%作为强制性养老金缴费转出。因此，即使母亲重返工作岗位后，养老金缴费仍将继续，——发言人解释道。
+
+自2027年起，育儿社会补贴的名称也将改变——现在将称为“母亲和儿童支持”。相应地，其领取者将是孩子的母亲。父亲仍可以办理育儿假，但不能直接领取社会补贴。
+
+——社会补贴分配给孩子的母亲。如果母亲去世或残疾，补贴提供给法定代表</div>
+<ul>
+<li>2027年起母亲孩子满6个月返岗仍可同时领工资和补贴</li>
+<li>育儿补贴按近2年平均收入40%计算，10%转养老金</li>
+<li>补贴更名为“母亲和儿童支持”，领取者限定为母亲</li>
+<li>父亲可休育儿假但不能直接领取社会补贴</li>
+<li>不工作母亲的国家津贴从共和国预算支付，程序单独</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策有助于提高女性劳动参与率和家庭收入，缓解劳动力短缺，同时强化母亲作为补贴主体的地位，体现家庭政策向鼓励生育与就业并重调整，对社保基金支出形成一定压力。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/faxing-zuochuying-7cd1b0d6/" target="_blank">库鲁尔泰议员提议依据新宪法举行总统选举 总统府作出回应</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 23:31<span class="source-link"><a href="https://cn.inform.kz/news/faxing-zuochuying-7cd1b0d6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦库鲁尔泰议员艾马甘别托夫提议，应在依据新宪法完成政治体制更新后举行总统选举，认为这是宪法改革的逻辑性收官环节。总统顾问兼新闻秘书斯玛迪亚尔沃夫回应称，该议题未列入库鲁尔泰近期议程，总统视其为个别议员倡议而非全体共识，并强调只有库鲁尔泰有权宣布总统选举，且需征询宪法法院意见。新宪法于今年3月15日公投通过、7月1日生效；5月议会一读通过《哈萨克斯坦共和国总统》宪法性法律草案，共8章43条。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 库鲁尔泰议员提议依据新宪法举行总统选举 总统府作出回应
+正文:
+艾马甘别托夫指出，明年，根据总统哈斯穆-卓玛尔特·托卡耶夫提出的“全民建设”倡议，哈萨克斯坦计划实施一系列大型基础设施项目，明确国家发展战略方向，并启动国家治理体系改革。这标志着哈萨克斯坦稳步发展进程进入一个新的阶段。
+他认为，只有在依据新宪法举行总统选举之后，哈萨克斯坦国家和政治体制的更新才能真正全面完成。
+艾马甘别托夫表示，新宪法所规定的其他政治机构几乎均已分阶段完成重组，举行总统选举将成为宪法改革的逻辑性收官环节。
+“事实上，摆在我们面前的是一项规模前所未有的工作，显然，这些工作并非一年之内就能完成。这一切都是哈萨克斯坦稳步发展新阶段的开端。为确保涉及社会经济各领域、惠及整个国家的各项任务得到高质量、及时落实，有必要全面完成国家权力机构的更新和政治转型进程。换言之，这就涉及依据新宪法举行首次总统选举的问题。”艾马甘别托夫说。
+此外，他还呼吁哈萨克斯坦民众团结在总统改革方针周围，为国家发展和子孙后代的未来凝聚各方力量。
+针对上述提议，总统顾问兼新闻秘书阿依别克·斯玛迪亚尔沃夫表示，总统府已关注到艾马甘别托夫议员的相关发言，但据目前掌握的情况，这一议题此前并未列入库鲁尔泰近期议程。
+“总统目前正专注于落实国家全面现代化发展战略。与此同时，国家元首对此次发言表示理解，并将其视为个别议员提出的倡议，而非全体议员的共同立场。”斯玛迪亚尔沃夫说。
+他指出，根据新宪法，只有库鲁尔泰有权宣布举行总统选举。
+“因此，如果库鲁尔泰最终支持艾马甘别托夫议员的观点，并赞成举行总统选举，那么国家元首认为，还有必要就这一极为重要的问题征询宪法法院的意见。只有在所有法律程序完成之后，总统才有可能亲自公开阐明自己的立场。”斯玛迪亚尔沃夫表示。
+据了解，哈萨克斯坦新宪法于今年3月15日举行的全国公投中获得民众支持，并于7月1日正式生效。
+今年5月，哈萨克斯坦议会议员一读审议通过了《哈萨克斯坦共和国总统》宪法性法律草案。该草案共8章43条，对总统制度相关法律规范进行了系统梳理，涵盖总统法律地位、就职程序、任期以及任职期间的相关限制等内容。</div>
+<ul>
+<li>议员提议依据新宪法举行总统选举，称其为宪法改革收官环节</li>
+<li>总统府回应：该议题未列入库鲁尔泰近期议程，属个别议员倡议</li>
+<li>新宪法规定只有库鲁尔泰有权宣布总统选举，且需征询宪法法院意见</li>
+<li>新宪法3月15日公投通过、7月1日生效；总统法草案5月一读通过</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该提议若推进，将启动新宪法下首次总统选举，影响哈国政治权力交接节奏与制度定型；总统府谨慎回应显示权力核心保持主导，短期内政策连续性较强，外交与矿产格局预计维持稳定。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/nianqian11geyue700renyinzhongguowenxingzheng-4c1e9449/" target="_blank">今年前11个月哈萨克斯坦超700人因双重国籍问题被追究行政责任</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 21:16<span class="source-link"><a href="https://cn.inform.kz/news/nianqian11geyue700renyinzhongguowenxingzheng-4c1e9449/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦内务部就双重国籍问题作出说明：根据《国籍法》第21条，取得外国国籍者须在30日内报告并交回哈国护照和身份证。违反者依《行政违法法典》第496条，继续使用哈国证件者罚款200个月度计算指标，未按期报告者罚款100个月度计算指标或驱逐出境。主动报告者免于追责。2026年前11个月，哈国共700余人因双重国籍问题被追究行政责任，去年同期为600余人。东哈州此前有63人因此被追责。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">针对已取得外国国籍但仍继续使用哈萨克斯坦身份证件的人员将面临何种处罚的问题，哈萨克斯坦内务部在答复哈通社有关问询时作出了说明。
+
+根据哈萨克斯坦现行法律，即《哈萨克斯坦共和国国籍法》第21条规定，取得外国国籍的哈萨克斯坦公民，必须自取得外国国籍之日起30个自然日内，向哈萨克斯坦内务机关或驻外机构报告有关情况，并交回哈萨克斯坦护照和身份证。
+
+“根据《哈萨克斯坦共和国行政违法法典》第496条第1款规定，已丧失哈萨克斯坦国籍的人员继续使用哈萨克斯坦公民护照和身份证的，将被处以200个月度计算指标的罚款。”内务部在答复中指出。
+
+此外，未在规定期限内报告取得外国国籍情况的人员，将被处以100个月度计算指标的罚款，或被依法行政驱逐出境。
+
+内务部强调，在规定期限内主动报告取得外国国籍情况的人员，不会因取得外国国籍一事被追究行政责任。
+
+据内务部统计，2026年前11个月，哈萨克斯坦共有700余人因涉及双重国籍问题被追究行政责任，去年同期为600余人。
+
+此前，哈通社曾报道，东哈萨克斯坦州有63人因未按规定报告取得外国护照的情况或继续使用哈萨克斯坦身份证件，被追究行政责任。</div>
+<ul>
+<li>取得外国国籍须30日内报告并交回哈国证件</li>
+<li>继续使用哈国证件罚款200个月度计算指标</li>
+<li>未按期报告罚款100个月度计算指标或驱逐出境</li>
+<li>主动报告者免于行政责任</li>
+<li>2026年前11个月700余人被追责，同比增加</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">强化国籍管理，维护法律严肃性；增加行政罚款收入；对外籍公民管理趋严，可能影响与相关国家人员往来；对矿产领域外籍投资人员合规提出更高要求。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/fajiangdonghuiwen-5c2a5956/" target="_blank">副总统卡林：新法将推动哈萨克斯坦社会包容文化建设</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 20:17<span class="source-link"><a href="https://cn.inform.kz/news/fajiangdonghuiwen-5c2a5956/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫签署《关于为有特殊发展需求的儿童提供综合支持的法律》，副总统卡林表示该法将推动社会包容文化建设。法律建立覆盖风险识别、早期干预、康复、教育及职业指导的统一支持体系，包括设立协调员、督导员、行为分析岗位，按每5万儿童设一个咨询机构（2028年起每4万），向农村特教教师发放补助，发展适应性体育。2026年哈国还通过“哈萨克斯坦儿童”发展构想，完成儿童权利保护制度化建设，设立160家家庭支持中心。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">副总统卡林：新法将推动哈萨克斯坦社会包容文化建设
+
+“国家元首哈斯穆-卓玛尔特·托卡耶夫签署了《关于为有特殊发展需求的儿童提供综合支持的法律》。总统始终高度重视包容性发展，将其视为社会政策的优先方向之一。国家元首在库鲁尔泰首次会议开幕式上曾作出指示，要求通过有关支持有特殊需求儿童的法律。”卡林写道。
+
+卡林指出，该法律将建立覆盖有特殊发展需求儿童各个成长阶段的统一支持体系，涵盖潜在风险识别、早期干预、康复服务、幼儿园和学校教育支持，以及未来职业选择指导等环节。
+
+具体而言，该法律主要包括以下措施：
+推动包容性环境建设，拓展相关服务覆盖范围，完善必要的基础设施，加强专业人才配备及对相关从业人员的支持；
+建立儿童综合支持协调员制度，通过一体化数字模块监督个性化支持方案的落实情况，并与儿童家庭保持常态化联系；
+在各教育管理部门增设专业督导员岗位，在面向有特殊发展需求儿童的学校增设行为分析专业人员岗位；
+根据儿童的个体发展特点和实际需求，为其未来职业选择提供指导和准备；
+加强早期筛查和早期干预，开展儿童个体需求评估，确保各阶段康复措施的连续性；
+按照每5万名儿童设立一个心理、医学和教育咨询机构的标准完善服务网络。自2028年1月1日起，首都、各州及共和国直辖市将执行每4万名儿童设立一个相关咨询机构的标准，儿童人数不足4万的区级行政中心也将设立相关机构；
+为吸引专业人才赴农村地区工作，向特殊教育教师发放一次性安置补助，并提供每月工资津贴；
+为适应性体育教育和体育运动的发展创造必要条件。
+
+卡林认为，上述法律条款的实施，将有助于哈萨克斯坦建立有利于有特殊发展需求儿童获得综合支持的社会环境，并进一步推动全社会包容文化的形成。
+
+副总统指出，2026年是哈萨克斯坦在保护儿童权利和利益领域实施一系列新的系统性举措的一年。
+
+“除《关于为有特殊发展需求的儿童提供综合支持的法律》外，今年年初，根据国家元首指示，哈萨克斯坦还通过了‘哈萨克斯坦儿童’发展构想。这份综合性文件对保障和保护儿童权利各主要领域的现行机制进行了系统整合与协调。”卡林写道。
+
+他还指出，2026年，哈萨克斯坦完成了儿童权利保护体系的制度化建设。目前，全国各地区均已设立儿童权利专员代表机构，并成立儿童权利事务管理部门，扩大监护机构人员编制，同时在各城市和县区设立了160家家庭支持中心。</div>
+<ul>
+<li>托卡耶夫签署特殊需求儿童综合支持法，卡林称将推动包容文化</li>
+<li>法律建立全成长阶段统一支持体系，涵盖早期干预至职业指导</li>
+<li>按每5万儿童设咨询机构，2028年起首都及州级标准提至每4万</li>
+<li>向农村特教教师发放一次性安置补助和每月工资津贴</li>
+<li>2026年通过“哈萨克斯坦儿童”构想，设160家家庭支持中心</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该法强化社会政策包容性，有助于托卡耶夫政府提升民生形象、巩固政治稳定；通过早期干预和职业指导增加未来劳动力供给，减轻长期社会保障负担；制度化儿童权利保护体系体现治理现代化，对矿产等经济领域无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/guojiafa-weiyoufadequanti-0e999d9b/" target="_blank">国家元首签署法律 为有特殊发展需求的儿童建立全周期综合支持体系</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 18:10<span class="source-link"><a href="https://cn.inform.kz/news/guojiafa-weiyoufadequanti-0e999d9b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家元首签署法律，为有特殊发展需求的儿童建立全周期综合支持体系，覆盖出生、教育、职业培训至就业各阶段。法律要求整合医疗、教育、社保信息系统，建立早期筛查和干预中心网络，并规定每5万名儿童设一个心理、医学和教育咨询机构，2028年起按每4万名儿童标准执行。法律将于2027年9月1日生效，协调员条款2029年施行。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 国家元首签署法律 为有特殊发展需求的儿童建立全周期综合支持体系
+正文:
+根据该法律，哈萨克斯坦将建立统一的国家支持体系，为有特殊发展需求的儿童提供贯穿出生、接受教育、掌握职业技能直至就业等各个成长阶段的持续性支持。
+相关综合援助将通过统一的服务流程提供，涵盖医疗卫生、教育和社会保障等领域的各项支持措施。
+在家长参与下，有关机构将根据儿童的实际需求制定个性化支持方案。同时，教育、医疗卫生和社会保障领域的信息系统将整合至统一的数字化模块，以加强跨部门协作，并方便家长实时了解和跟踪儿童所需援助的落实情况。
+法律特别重视早期筛查和早期干预支持中心网络建设，以便及时识别儿童的特殊发展需求，并提供相应援助。
+此外，法律还明确了教育机构内融合教育支持室的运行机制。
+根据法律规定，原则上每5万名儿童应设立一个心理、医学和教育咨询机构。自2028年1月1日起，首都、各州及共和国直辖市将按照每4万名儿童设立一个相关咨询机构的标准执行，儿童人数不足4万的区级行政中心也将设立相关咨询机构。
+在学生完成中等教育前一年，教育机构将对其个体需求进行评估，以明确其在医疗卫生、教育、社会保障和就业等方面所需的支持措施。
+有特殊发展需求的儿童还将根据自身能力和实际需求，接受社会适应及职业指导，并在职业技能培训和就业过程中获得积极援助。
+该法律将于2027年9月1日起正式生效，其中涉及协调员的相关条款将于2029年1月1日起施行。
+法律全文将在新闻媒体上公布。</div>
+<ul>
+<li>建立全周期支持体系，覆盖出生至就业各阶段</li>
+<li>整合医疗、教育、社保信息系统，实现跨部门协作</li>
+<li>每5万名儿童设一个咨询机构，2028年起按每4万名执行</li>
+<li>重视早期筛查和干预，明确融合教育支持室机制</li>
+<li>法律2027年9月1日生效，协调员条款2029年施行</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该法律强化哈国社会保障体系，提升特殊儿童福祉，促进社会公平；推动跨部门数字化治理，提高行政效率；体现国家对弱势群体的责任，有助于社会稳定和人力资本积累。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/yingshixianjingchang-491bffb8/" target="_blank">别克帖诺夫：应依靠非原材料领域实现经济持续增长</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 17:45<span class="source-link"><a href="https://cn.inform.kz/news/yingshixianjingchang-491bffb8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总理别克帖诺夫主持召开会议，审议2026年经济发展初步成果及2027年目标指标。2026年经济增长主要依靠非原材料领域，增幅达5.7%，不计采矿业预计经济增幅达6%。2027年GDP增长基准预测为5.3%，建筑业、制造业、农业、贸易和交通运输业为主要动力。今年200个工业项目全部投产，总投资1.7万亿坚戈，创造约1.7万个就业岗位。会议强调减少中间流通环节，拓展国产商品销售市场，确保国民经济稳定增长。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 别克帖诺夫：应依靠非原材料领域实现经济持续增长
+正文:
+会议审议了2026年经济发展初步成果，以及2027年各行业和各地区的经济发展目标指标。
+据国家经济部数据，2026年，哈萨克斯坦经济增长主要得益于非原材料领域的发展，该领域增幅达5.7%。若不计采矿业实际产量指数，预计经济增幅将达到6%。
+根据已获批准的《2027—2029年社会经济发展纲要》，2027年哈萨克斯坦国内生产总值（GDP）增长率的基准预测为5.3%。建筑业、制造业、农业、贸易和交通运输业将成为推动经济增长的主要动力。
+据工业和建设部消息，今年计划实施的200个工业项目已全部建成投产，总投资额达1.7万亿坚戈，创造约1.7万个长期就业岗位，并实现了部分此前国内尚未生产的产品的本土化生产。
+与此同时，国家元首倡议实施的“全民建设”计划将为建筑业进一步发展注入重要动力。
+交通运输和物流领域方面，会议明确了扩大公路和铁路货运规模、完善仓储基础设施的发展方向。
+农业产业综合体方面，食品生产保持良好增长势头，农业生产规模扩大和农产品精深加工领域仍具有进一步发展潜力。
+会议还重点关注了当前油气市场形势及行业发展预期指标，并研究了保障相关企业稳定运营的措施。
+国内贸易方面，商品流通结构正在发生积极变化，制造业产品占比不断提高，商品种类日益丰富。
+会议强调，各地方政府应积极拓展国产商品销售市场，推动农产品生产商与销售终端建立直接供应渠道，减少中间流通环节。
+别克帖诺夫强调，无论国际石油市场形势如何变化，都必须确保国民经济实现稳定增长。
+“经济增长应依靠非原材料领域的发展来实现。各部长和地方行政长官必须从新年伊始就积极开展工作，确保各项计划指标顺利完成。扎实、有序地推进各项工作，将使我们实现既定的社会经济发展目标。”别克帖诺夫说。</div>
+<ul>
+<li>2026年非原材料领域增幅5.7%，不计采矿业经济增幅预计达6%</li>
+<li>2027年GDP增长基准预测为5.3%，五大行业为主要动力</li>
+<li>200个工业项目全部投产，总投资1.7万亿坚戈，创造1.7万就业岗位</li>
+<li>强调减少中间流通环节，推动农产品直供销售终端</li>
+<li>无论国际石油市场如何变化，必须确保国民经济稳定增长</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上强化非原材料驱动，降低对油气依赖，增强抗风险能力；政治上体现政府执行力与“全民建设”倡议落地；外交上减少对国际油价波动敏感度，提升经济自主性；矿产格局上采矿业权重相对下降，制造业与建筑业地位上升。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://cn.inform.kz/news/yechang99-15nianlaigao-5f201e4c/" target="_blank">制造业增长9.9% 哈萨克斯坦创近15年来最高增幅</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 12:50<span class="source-link"><a href="https://cn.inform.kz/news/yechang99-15nianlaigao-5f201e4c/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年哈萨克斯坦制造业增长9.9%，创近15年最高增幅。全年实施200个工业项目，总投资1.7万亿坚戈，预计创造1.73万个长期就业岗位。机械制造业增长21.2%，汽车产量预计超20.4万辆；铁路装备增长19.9%；化学工业增长27%，硫酸产量首破300万吨；轻工业增长59.3%，纺织业产值增长85%。多个汽车、冶金、化工项目投产，涉及OMODA、JAECOO、BAIC、HOWO、柳工等品牌。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 制造业增长9.9% 哈萨克斯坦创近15年来最高增幅
+正文:
+据哈萨克斯坦工业和建设部消息，新建工厂陆续投产，以及现有企业生产能力的有效利用，推动了国内工业产量进一步提升。
+“2026年全年共实施200个工业项目，总投资额达1.7万亿坚戈。预计相关企业达到设计产能后，将创造1.73万个长期就业岗位。”工业和建设部在通报中指出。
+机械制造业产量增长21.2%。今年前11个月，哈萨克斯坦共生产汽车18.66万辆，同比增长26.5%，预计全年汽车产量将超过20.4万辆。
+位于阿拉木图的Astana Motors Manufacturing Kazakhstan汽车制造厂已启动OMODA（欧萌达）和JAECOO（捷途旗下海外品牌杰酷）品牌汽车的批量生产，库斯塔奈Allur汽车制造厂也已启动BAIC（北京汽车）品牌汽车的组装生产。
+萨兰市建成投产一家生产HOWO（豪沃）和SITRAK（汕德卡）品牌商用车及特种车辆的工厂，设计年产能达1万辆。彼得罗巴甫尔市“KAZTECHMASH”工厂也已实现中国柳工（LiuGong）品牌道路施工机械的生产。
+铁路装备制造业产量增长19.9%，其中铁路客车产量增长54%，铁路平板车产量增长63%。巴甫洛达尔州建成投产Railcast Systems机车车轮轮箍生产综合体，项目投资额达1070亿坚戈。
+黑色冶金行业产量增长1.9%。其中，生铁产量增长3.8%，超过330万吨；钢产量增长2.7%，超过390万吨。今年12月，设计年产能约30万吨的TEMPO Kazakhstan钢管制造厂正式投产。
+有色金属矿产开采及加工领域共实施5个项目，总投资额达318亿坚戈。阿拜州分别建成投产一座铜矿选矿厂和一座黄金提取加工厂。
+卡拉干达州和巴甫洛达尔州分别建成投产年产能为2500吨和5000吨的阴极铜生产企业。阿拉木图州Aluminium of Kazakhstan企业则将铝型材年产能由7000吨提升至1.2万吨。
+化学工业产量增长27%。哈萨克斯坦硫酸年产量首次突破300万吨，由去年的278万吨增至今年的316.8万吨。
+江布尔州EuroChem-Karatau企业硫酸生产二期项目正式投产，年产能达80万吨。此外，国内硝酸铵产量增长4.8%，磷酸铵肥料产量增长5%。
+建筑材料产量增长6.4%。其中，预制混凝土构件产量增长11.9%，波特兰水泥产量增长6.2%，陶瓷砖产量增长5.3%。
+卡拉干达州实施了总投资额达670亿坚戈的Karaganda Insulation项目，该企业具备年产130万平方米保温材料的生产能力。
+橡胶及塑料制品产量增长18.6%。阿特劳州启动包装薄膜生产，阿拉木图州启动聚氯乙烯（PVC）型材生产，阿斯塔纳启动土工合成膜生产，库斯塔奈州则建成投产一家再生聚合物原料加工厂。
+轻工业产量增长59.3%，产值达2532亿坚戈。其中，纺织业增幅最为显著，纺织企业全年实现产值1562亿坚戈，同比增长85%。</div>
+<ul>
+<li>制造业增长9.9%，创近15年最高增幅</li>
+<li>实施200个工业项目，投资1.7万亿坚戈，创1.73万岗位</li>
+<li>机械制造业增长21.2%，汽车产量预计超20.4万辆</li>
+<li>化学工业增长27%，硫酸产量首破300万吨</li>
+<li>轻工业增长59.3%，纺织业产值增长85%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">制造业高速增长强化哈国工业多元化战略，创造就业并提升自给能力；汽车、铁路装备、化工项目深化与中企合作，拓展外交经济纽带；铜、铝、黄金加工扩能增强矿产附加值，优化资源出口结构。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://cn.inform.kz/news/laijiang31gongzhong-gerenwuzixing-9098359e/" target="_blank">跨境网购迎来新规：哈萨克斯坦将取消31公斤限重 个人无需自行申报</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 10:48<span class="source-link"><a href="https://cn.inform.kz/news/laijiang31gongzhong-gerenwuzixing-9098359e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦财政部国家收入委员会宣布，自2027年1月1日起，个人跨境网购将启用新海关申报机制，由电子商务运营商统一提交申报单，个人无需自行申报。新规取消31公斤重量限制，保留200欧元免税上限；超限商品按全额价值5%征关税（每公斤不低于1欧元），并征16%增值税。免税限额按单个包裹计算，不限制网购次数和频率。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 跨境网购迎来新规：哈萨克斯坦将取消31公斤限重 个人无需自行申报
+正文:
+哈萨克斯坦财政部国家收入委员会首席专家玛尔哈巴特·奥马罗娃（Мархабат Омарова）日前在Jibek Joly电视台《Бүгін.Live》节目中对上述新规作出解读。
+据其介绍，自2027年1月1日起，针对个人通过境外电商平台购买的商品，将启用专门的电子商务商品海关申报机制，相关申报工作将由从事国际物流配送业务的电子商务运营商负责。
+“我们开展网络购物已有相当长的时间，市场上也有一批长期从事相关业务的企业，例如哈萨克斯坦邮政、DHL等国际快递运输企业以及其他公司。这些企业将率先成为电子商务运营商，并负责提交海关申报单。”奥马罗娃说。
+她指出，新规实施后，无需针对每一名消费者或每一个包裹单独填写申报单，一份申报单可包含多名消费者所购商品的信息。这将有助于规范跨境网购商品的统计管理，加强对进口商品的监管。
+在免税标准方面，目前，通过国际邮政或物流企业寄送的境外商品，单个包裹总价值不超过200欧元、重量不超过31公斤的，可免缴关税。超出规定限额的，按照商品价值超出限额部分的15%征收关税，且每超出1公斤征收的关税不得低于2欧元。
+新规实施后，31公斤的重量限制将被取消，200欧元的免税金额上限则继续保留。
+“如果您购买的商品价值不超过200欧元，即使重量达到10公斤、20公斤、30公斤，甚至40公斤，也无需缴纳相关税费。”奥马罗娃表示。
+与此同时，包裹的体积不会影响海关税费的计算。
+此前，阿斯塔纳市国家收入局“阿斯塔纳机场”海关关卡副负责人阿尔达克·努尔塞伊托夫（Ардақ Нұрсейітов）在新闻发布会上介绍了新规下海关税费的具体计算方式。
+根据新规，商品价值超过200欧元的，将按照商品全额价值的5%征收关税，且每公斤关税不得低于1欧元。此外，还将征收税率为16%的增值税。
+这意味着，与现行规定仅对商品价值超出免税限额的部分征收关税不同，新规将以商品的全部价值作为关税计算依据。
+例如，价值150欧元的商品无需缴纳关税和增值税；价值250欧元和500欧元的商品，按5%的税率计算，关税分别为12.5欧元和25欧元。但实际征收的关税不得低于按每公斤1欧元计算的金额，同时还需缴纳增值税。
+国家收入委员会特别强调，200欧元的免税限额适用于每一个独立包裹，而非消费者一个月内所有订单的累计金额。同时，哈萨克斯坦目前没有计划对个人跨境网购的次数和频率设置限制。
+“消费者可以每天在境外电商平台下单，无论是订单数量，还是一定时期内的购物频率，均不受限制。”奥马罗娃说。
+对于新旧规定的适用时间，奥马罗娃提醒，海关申报单的登记日期是确定适用何种规定的关键依据，而非消费者的实际下单日期。</div>
+<ul>
+<li>2027年起个人跨境网购由电商运营商统一申报，无需自行申报</li>
+<li>取消31公斤重量限制，保留200欧元免税上限</li>
+<li>超200欧元按全额5%征关税，每公斤不低于1欧元，另征16%增值税</li>
+<li>免税限额按单个包裹计算，不限制网购次数和频率</li>
+<li>海关申报单登记日期决定适用新旧规定</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新规简化个人申报流程，提升通关效率，利好跨境电商与物流业；关税计税基础扩大至全额并加征增值税，将增加超限商品税负，强化进口监管与税收征管，对哈国财政和贸易格局产生积极影响。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(7 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstan-i-kitay-obsudili-primenenie-ii-dlya-izucheniya-istoricheskih-rukopisey-01cf8d0f" target="_blank">哈萨克斯坦与中国讨论应用人工智能研究历史手稿</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/31 02:55<span class="source-link"><a href="https://www.inform.kz/ru/kazahstan-i-kitay-obsudili-primenenie-ii-dlya-izucheniya-istoricheskih-rukopisey-01cf8d0f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦文化信息部部长克雷克巴耶夫与中国驻哈大使韩春霖会晤，讨论编制哈中关系历史档案汇编、互译出版文学作品、应用人工智能研究历史手稿，并关注博物馆合作与文化遗产保护。双方总结哈中文化互年成果（约40场活动），中方计划2027年哈中建交35周年时在哈举办中国电影周。哈方12月11日批准中国倡议的国际调解组织公约，双方还探讨调解专家培训合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦文化信息部部长阿尔曼·克雷克巴耶夫与中国驻哈萨克斯坦大使韩春霖讨论了合作前景。
+双方审议了编制哈中关系历史档案文件联合汇编、相互翻译和出版文学作品，以及应用人工智能研究历史文件和手稿的可能性。
+图片：哈萨克斯坦共和国文化信息部民族关系发展委员会
+双方特别关注了博物馆之间的合作、历史文化遗产的保护以及扩大巡演交流。
+阿尔曼·克雷克巴耶夫强调，哈萨克斯坦和中国在落实总统卡西姆-若马尔特·托卡耶夫和中国国家主席习近平达成的协议框架内，持续扩大文化人文合作。
+图片：哈萨克斯坦共和国文化信息部民族关系发展委员会
+部长祝贺大使阿斯塔纳中国文化中心开幕。与会者还总结了哈中文化互年成果，期间举办了约40场联合活动。
+韩春霖则通报了计划于2027年在哈萨克斯坦举办中国电影周，届时两国将庆祝建交35周年。
+图片：哈萨克斯坦共和国文化信息部民族关系发展委员会
+大使还表示有兴趣实施联合电影项目、发展图书出版以及加强两国媒体之间的直接联系。
+此外，双方讨论了联合培养和提高哈萨克斯坦调解领域专家技能的前景。
+回顾，12月11日，国家元首签署了关于批准《建立国际调解组织公约》的法律，该组织由中国倡议成立。
+此前，哈萨克斯坦总统卡西姆-若马尔特·托卡耶夫在建交35周年前夕介绍了哈萨克斯坦与中国在政治、教育和旅游联系方面的发展。
+Kazinform通讯社还报道了哈萨克斯坦如何引入人工智能技术来识别手写文本。</div>
+<ul>
+<li>哈中探讨用AI研究历史手稿与档案</li>
+<li>计划合编哈中关系历史档案文献集</li>
+<li>哈中文化互年举办约40场联合活动</li>
+<li>2027年建交35周年拟在哈办中国电影周</li>
+<li>哈批准中国倡议的国际调解组织公约</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此会晤深化哈中文化人文合作，以AI赋能历史档案研究，拓展数字文化新领域；借建交35周年节点强化民间纽带，并配合国际调解组织公约落地，提升哈在多边调解中的角色，巩固对华外交与经济互信。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/kakie-strani-prezident-kazahstana-chashe-vsego-poseshal-v-2026-godu-41fc53b9" target="_blank">哈萨克斯坦总统2026年最常访问哪些国家</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/31 01:56<span class="source-link"><a href="https://www.inform.kz/ru/kakie-strani-prezident-kazahstana-chashe-vsego-poseshal-v-2026-godu-41fc53b9" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年哈萨克斯坦总统托卡耶夫出国27次，在外42天，包括2次国事访问、3次正式访问和22次工作访问。他参加33个国际论坛和峰会，举行183次会议、27次元首会晤和41次电话交谈，接受33国大使国书。首次出访为1月22日达沃斯世界经济论坛，签署和平理事会章程；2月访华盛顿参加和平理事会首次会议，讨论加沙恢复；2月3-4日访巴基斯坦，签署战略伙伴关系宣言及70多份文件；4月11日访乌兹别克斯坦布哈拉；4月17日参加安塔利亚外交论坛。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦总统2026年最常访问哪些国家
+
+正文：
+据阿科尔达数据，今年国家元首卡瑟姆-若马尔特·托卡耶夫27次出国，在国外总共度过42天。访问包括两次国事访问、三次正式访问和22次工作访问。年内，总统参加了33个国际论坛和峰会，与外国国家元首和政府首脑、国际组织负责人及商界代表举行了183次会议。在国际活动框架内，与其他国家元首举行了27次会议和41次电话交谈。在六次隆重仪式上，总统接受了33个国家大使递交的国书。国家元首今年首次出访是1月22日在达沃斯（瑞士）。
+
+图片：阿科尔达 应美国总统唐纳德·特朗普邀请，卡瑟姆-若马尔特·托卡耶夫参加了世界经济论坛并签署了和平理事会章程。在达沃斯，他还与亚美尼亚和印度尼西亚领导人、美国贸易部长及其他代表举行了简短会晤。
+
+2月，总统访问了华盛顿，参加了和平理事会第一次会议。在2月20日举行的会议上，卡瑟姆-若马尔特·托卡耶夫提出了加沙地带恢复、安全保障和国际融资等问题。
+
+2月3-4日，国家元首在伊斯兰堡与巴基斯坦总统阿西夫·阿里·扎尔达里和总理夏巴兹·谢里夫举行了会谈。访问结束后，签署了关于建立哈萨克斯坦与巴基斯坦战略伙伴关系的联合宣言。还签署了70多份双边和商业文件。会谈中特别关注发展交通物流联系，扩大经贸和人文合作。
+
+图片：阿科尔达 4月11日，总统对乌兹别克斯坦布哈拉市进行了工作访问。在那里他与沙夫卡特·米尔济约耶夫举行了非正式会晤，双方讨论了双边关系热点问题和地区议程。两国元首还参观了历史和生产设施。
+
+4月17日，卡瑟姆-若马尔特·托卡耶夫参加了安塔利亚外交论坛开幕式。该活动有……（原文截断）</div>
+<ul>
+<li>托卡耶夫2026年出访27次，在外42天，含2次国事访问</li>
+<li>参加33个国际论坛峰会，举行183次会议和41次通话</li>
+<li>1月达沃斯签署和平理事会章程，2月华盛顿参会讨论加沙</li>
+<li>2月访巴基斯坦签署战略伙伴宣言及70多份文件</li>
+<li>4月访乌兹别克斯坦布哈拉，参加安塔利亚外交论坛</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">高频外交凸显哈国多元平衡战略，深化与美巴乌合作，提升国际调解角色，利于吸引投资、拓展交通物流通道，但需平衡俄中关系，矿产合作或随经贸协议扩大。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://www.inform.kz/ru/tamozhennie-protseduri-uprostyat-vstranah-eaes-bb1efab1" target="_blank">欧亚经济联盟国家将简化海关程序</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/30 23:50<span class="source-link"><a href="https://www.inform.kz/ru/tamozhennie-protseduri-uprostyat-vstranah-eaes-bb1efab1" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>欧亚经济联盟成员国于2026年12月22日签署海关手续简化文件，修订《欧亚经济联盟海关法典》。修正案涉及179条条款并新增18条，重点包括海关过境规则、取消集装箱作为运输工具的海关申报、明确自由关税区等程序，并新增集装箱和鱼产品管理章节。哈萨克斯坦提出约40项建议。预计将降低行政负担，加快通关，促进国际运输和贸易。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：欧亚经济联盟国家将简化海关手续
+
+文件于2026年12月22日签署。修正案考虑了自2018年以来《海关法典》的适用实践、电子商务、物流和数字技术的发展。
+
+修订工作由欧亚经济委员会与欧亚经济联盟成员国的国家机关和商界共同进行。最初，各国提出了600多项修正案。哈萨克斯坦在与商界和国家机关参与下准备了约40项建议。
+
+第一份综合性议定书涉及《欧亚经济联盟海关法典》的179条和附件第2号。此外，还引入了18条新条款。
+
+主要变化将涉及以下方向：
+
+海关过境。过境规则将在《欧亚经济联盟海关法典》和欧亚经济委员会决定的层面上予以固定。还将解决货物未送达问题，包括所谓的“虚假过境”。
+
+集装箱移动。取消将集装箱作为国际运输工具进行海关申报的必要性。企业将不再需要为运输工具单独办理申报单，也不再需要设定集装箱在欧亚经济联盟关税领土上的停留期限。
+
+海关程序。明确自由关税区、自由仓库、临时进口、免税贸易、海关仓库和关境外货物加工等规则的适用。
+
+此外，《海关法典》将纳入两个新章节，规范集装箱以及由欧亚经济联盟成员国和第三国船只捕捞的鱼产品的管理。
+
+——消息称，这些变化将简化货物和运输工具的手续办理，减少所需的海关手续数量，并加快海关程序的通过。
+
+对于承运人和对外经济活动参与者，修正案规定降低行政负担，并为国际运输和贸易创造更便利的条件。
+
+总体而言，这些变化旨在进一步发展欧亚经济联盟内的统一海关监管，兼顾商界、国际贸易和海关管理数字化的现代要求。
+
+回顾一下，在哈萨克斯坦，作为海关程序数字化的一部分，货物过境手续已实现自动化，</div>
+<ul>
+<li>2026年12月22日签署欧亚经济联盟海关手续简化文件</li>
+<li>修正案涉及海关法典179条，新增18条</li>
+<li>取消集装箱作为国际运输工具的海关申报要求</li>
+<li>哈萨克斯坦提出约40项建议，参与修订工作</li>
+<li>新增集装箱和鱼产品管理章节，规范过境</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">对哈国经济：降低企业行政负担，促进贸易和物流效率；外交：深化欧亚经济联盟一体化合作；政治：展示哈方参与规则制定的积极性；矿产格局：间接利好资源出口通关便利。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/guoziyouwudui-9d575c29/" target="_blank">哈国铁路首次依托自有物流资源组织农产品对华运输</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 23:19<span class="source-link"><a href="https://cn.inform.kz/news/guoziyouwudui-9d575c29/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家铁路公司首次依托自有物流资源组织农产品对华集装箱班列运输，整合旗下Kedentransservice公司的物流场站设施和KTZ Express公司的集装箱及专用平车资源，实现国际集装箱运输全流程协同。Kedentransservice在中哈主要交通枢纽拥有自有场站，提供“最初一公里”和“最后一公里”服务。该项目旨在提升运输管控和资源利用效率，助力落实《2030年前交通物流潜力发展构想》，增强过境运输和出口潜力，深化中哈经贸合作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈国铁路首次依托自有物流资源组织农产品对华运输
+正文:
+据哈萨克斯坦国家铁路公司消息，此次集装箱班列运输充分利用了旗下Kedentransservice公司的物流基础设施，以及KTZ Express公司的集装箱和集装箱专用平车资源。
+通过整合两家企业的物流资源，哈萨克斯坦国家铁路公司实现了国际集装箱运输的全流程协同。
+其中，Kedentransservice公司在哈萨克斯坦和中国主要交通枢纽拥有自有物流场站设施，可按照“最初一公里”和“最后一公里”服务模式组织运输。KTZ Express公司的集装箱及专用平车资源则有助于提高运营效率，增强运输过程的稳定性。
+哈萨克斯坦国家铁路公司指出，该项目的实施体现了集团旗下企业之间的协同合作成效。通过整合物流资产，公司能够加强对运输关键环节的管控，提高现有运输资源的利用效率，并为货主提供一体化物流服务。
+此类物流运输模式的发展，也将助力落实《哈萨克斯坦共和国2030年前交通物流潜力发展构想》，进一步提升国家过境运输能力和出口潜力。
+该项目将为哈萨克斯坦国产农产品运输及拓展国际销售市场创造更多机会，同时有助于进一步深化哈萨克斯坦与中国之间的经贸合作。</div>
+<ul>
+<li>哈国铁首次依托自有物流资源组织农产品对华集装箱班列运输</li>
+<li>整合Kedentransservice物流场站与KTZ Express集装箱及平车资源</li>
+<li>实现国际集装箱运输全流程协同，提供一体化物流服务</li>
+<li>助力落实《2030年前交通物流潜力发展构想》，提升过境运输能力</li>
+<li>为哈国产农产品拓展国际市场，深化中哈经贸合作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上提升哈农产品出口能力与物流效率；外交上深化中哈经贸合作；过境运输能力增强有助于巩固哈作为欧亚物流枢纽地位，推动交通物流潜力发展构想落实。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/nianqian9geyuewaiguogongmin1173ren-zhongguodi-1732c329/" target="_blank">今年前9个月外国公民入境哈萨克斯坦超1173万人次 中国位居第四</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 17:10<span class="source-link"><a href="https://cn.inform.kz/news/nianqian9geyuewaiguogongmin1173ren-zhongguodi-1732c329/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦旅游和体育部公布，今年1-9月外国公民入境哈萨克斯坦累计超1173.5万人次，数据来自国家安全委员会边防局，为入境次数而非实际游客数。入境人次前五为乌兹别克斯坦（397万2346）、俄罗斯（277万722）、吉尔吉斯斯坦（244万1285）、中国（93万7635）、塔吉克斯坦（57万984）。白俄罗斯、土耳其、印度、德国和阿塞拜疆也进入前十。上半年住宿设施接待外国访客64万2753人次，同比增长3.2%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 今年前9个月外国公民入境哈萨克斯坦超1173万人次 中国位居第四
+正文:
+哈萨克斯坦旅游和体育部在回复哈通社相关问询时，公布了外国公民入境哈萨克斯坦的统计数据。
+根据国家统计局公布的国家安全委员会边防局数据，今年1月至9月，外国公民入境哈萨克斯坦累计超过1173.5万人次。
+“上述数据反映的是外国公民跨越国境入境的累计次数，并不代表实际入境的外国游客人数。”旅游和体育部特别指出。
+按入境人次统计，排名前五的国家分别为：
+乌兹别克斯坦：397万2346人次；
+俄罗斯：277万722人次；
+吉尔吉斯斯坦：244万1285人次；
+中国：93万7635人次；
+塔吉克斯坦：57万984人次。
+此外，白俄罗斯、土耳其、印度、德国和阿塞拜疆也跻身外国公民入境哈萨克斯坦人次最多的十个国家之列。
+据旅游和体育部统计，今年上半年，哈萨克斯坦各类住宿接待设施共接待外国访客64万2753人次，而去年同期为62万2920人次，同比增长3.2%。</div>
+<ul>
+<li>前9月外国公民入境哈萨克斯坦超1173.5万人次</li>
+<li>入境人次前五：乌兹别克斯坦、俄罗斯、吉尔吉斯斯坦、中国、塔吉克斯坦</li>
+<li>中国以93万7635人次位居第四</li>
+<li>数据为入境次数，非实际游客人数</li>
+<li>上半年住宿设施接待外国访客64万2753人次，同比增3.2%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">大量中亚邻国入境人次凸显区域人员流动活跃，有利于哈国旅游与边贸经济；中国位居第四，反映中哈往来密切，或促进双边经贸与旅游合作；但入境次数不等于游客数，实际旅游收入贡献需谨慎评估。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/guojiayusuo-liguowai-d9c5bef4/" target="_blank">库鲁尔泰批准伊斯兰国家标准化与计量研究所章程 助力哈国产品拓展海外市场</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 14:16<span class="source-link"><a href="https://cn.inform.kz/news/guojiayusuo-liguowai-d9c5bef4/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦库鲁尔泰批准伊斯兰国家标准化与计量研究所章程。副总理沙卡利耶夫表示，该研究所拥有46个成员国、总人口近20亿，今年前10个月哈与该研究所成员国贸易额同比增长38.9%至192亿美元，出口增长54.1%至154.4亿美元。批准章程将从减少贸易技术壁垒、参与国际标准制定、提高计量水平、推动认证认可、提升国际影响力五方面带来积极影响，年费约2.7万美元，清真认证不强制，欧亚经济联盟要求不变。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦副总理兼贸易和一体化部部长阿尔曼·沙卡利耶夫（Арман Шаққалиев）在会议上介绍了该法律草案。
+
+他表示，批准该章程将使哈萨克斯坦能够全面参与国际标准化体系建设，为提高国产商品质量和安全水平、开拓新的出口市场创造有利条件。
+
+“目前，该研究所共有46个成员国，总人口近20亿。今年前10个月，哈萨克斯坦与该研究所成员国的贸易额同比增长38.9%，达到192亿美元。其中，出口额增长54.1%，达到154.4亿美元。”沙卡利耶夫说。
+
+他指出，批准该章程将为哈萨克斯坦系统性推进相关领域合作奠定基础，并从以下五个方面带来积极影响。
+
+首先，减少贸易技术壁垒。国内生产企业在产品研发阶段即可提前了解并考虑相关成员国的技术要求，这对食品工业、加工业、化妆品及化学工业尤为重要。未来，部分行业有望减少产品重复检测和认证的需求，从而帮助出口企业节省时间和资金成本。
+
+其次，扩大参与国际标准制定的机会。目前，哈萨克斯坦已参与该研究所7个专业机构的工作。批准章程后，哈萨克斯坦专家将能够在国际标准制定过程中更充分地体现国家利益。
+
+目前，哈萨克斯坦已采用与该研究所相关文件相协调的国家标准。沙卡利耶夫特别强调，相关标准仍将遵循自愿采用原则，清真（Halal）认证不会成为强制性要求，欧亚经济联盟现行要求也不会发生变化，企业无需承担额外义务。
+
+第三，提高计量水平。为确保出口产品质量得到有效验证，实验室检测和计量结果必须具备可靠性。在该研究所框架下，各国实验室可就质量、温度和压力等计量结果开展比对。这将有助于依据国际标准评估哈萨克斯坦实验室的技术能力，提高其检测结果的公信力。
+
+第四，为哈萨克斯坦认证证书获得海外认可创造条件。通过该研究所框架下的合作，国内实验室和认证机构的工作将进一步与国际要求接轨。
+
+不过，沙卡利耶夫指出，批准该章程并不意味着哈萨克斯坦颁发的认证证书将自动获得其他成员国认可。实现相关证书互认，仍需履行相应程序并签署专门协议。
+
+第五，提升哈萨克斯坦的国际影响力和专业人才的业务水平。国内专业人员将有更多机会与外国同行交流经验、参与国际标准文件制定，并提出自身倡议。未来，哈萨克斯坦还将研究提名代表进入该研究所董事会的可能性。
+
+此外，沙卡利耶夫透露，哈萨克斯坦每年向该研究所缴纳的会费约为2.7万美元。
+
+据介绍，该法律草案已通过法律和语言审查，并征求有关国家机关及“阿塔梅肯”国家企业家商会的意见，完成公开讨论程序，同时已提交国家预算委员会审议。
+
+“对于国家而言，批准该章程意味着能够参与国际标准制定；对于企业而言，意味着能够降低成本、开拓新市场；对于国内实验室和专业人员而言，则意味着获得更多交流经验和提升专业能力的机会。”沙卡利耶夫表示。</div>
+<ul>
+<li>库鲁尔泰批准伊斯兰国家标准化与计量研究所章程</li>
+<li>前10个月与成员国贸易额192亿美元，增38.9%</li>
+<li>出口154.4亿美元，增长54.1%</li>
+<li>五方面积极影响：减壁垒、参标准、提计量、促认可、增影响</li>
+<li>年费约2.7万美元，清真认证不强制，欧亚经济联盟要求不变</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上降低出口技术壁垒与认证成本，拓展伊斯兰市场；外交上深化与46国标准化合作，提升国际话语权；政治上强化贸易一体化政策成效；矿产领域可借标准互认促进矿产品出口，但证书互认仍需专门协议。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/chuchang179-chuda139geguojia-79707d5f/" target="_blank">出口额增长17.9% 哈萨克斯坦出口市场扩大至139个国家</a></h3>
+<div class="item-meta">哈通社中文版 · 12/30 13:52<span class="source-link"><a href="https://cn.inform.kz/news/chuchang179-chuda139geguojia-79707d5f/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>今年前10个月，哈萨克斯坦出口增速达进口增速5倍，外贸顺差从126亿美元扩大至224亿美元，增幅约78%，外贸总额达1310亿美元。出口市场扩大至139个国家。对土耳其出口增长88.3%，对法国和中国分别增长59.2%和16.2%。加工产品出口额增加逾40亿美元至275亿美元，已出口至137个国家。苯乙烯聚合物、钢铁半成品、铁路机车和白银出口额分别增长至12.8倍、5.8倍、5.7倍和两倍以上。QazTrade总经理库尔巴特罗夫强调推动出口多元化和高附加值产品出口。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 出口额增长17.9% 哈萨克斯坦出口市场扩大至139个国家
+正文:
+据哈萨克斯坦QazTrade贸易政策发展中心消息，今年前10个月，哈萨克斯坦出口增速达到进口增速的5倍，推动外贸顺差由126亿美元扩大至224亿美元，增幅约为78%。同期，对外贸易总额达到1310亿美元。
+土耳其成为哈萨克斯坦国产商品出口增长最快的市场之一，对土耳其出口额增长88.3%。与此同时，对法国和中国的出口额分别增长59.2%和16.2%。
+加工产品出口同样保持良好增长势头。今年前10个月，哈萨克斯坦加工产品出口额增加逾40亿美元，达到275亿美元。目前，哈萨克斯坦加工产品已出口至全球137个国家。
+部分工业产品出口额实现数倍增长。其中，苯乙烯聚合物出口额增至上年同期的12.8倍，钢铁半成品出口额增至5.8倍，铁路机车出口额增至5.7倍，白银出口额则增至两倍以上。
+“出口指标的增长不仅得益于商品出口规模的扩大，也与哈萨克斯坦企业在全球市场发展机遇的增加密切相关。我们的首要任务是通过推动出口多元化、扩大高附加值产品出口，进一步巩固这一积极增长态势。”QazTrade贸易政策发展中心总经理努尔兰·库尔巴特罗夫（Нұрлан Құлбатыров）表示。</div>
+<ul>
+<li>前10个月出口增速为进口5倍，顺差扩大至224亿美元</li>
+<li>出口市场扩至139国，对土耳其出口增长88.3%</li>
+<li>加工产品出口增逾40亿美元达275亿美元，覆盖137国</li>
+<li>苯乙烯聚合物等工业品出口额实现数倍增长</li>
+<li>QazTrade强调推动出口多元化和高附加值产品出口</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">出口市场扩大和加工产品增长将增强哈国经济韧性，优化外贸结构，减少对原材料出口依赖；深化与土耳其、法国、中国等市场合作，提升外交经济筹码；工业品出口数倍增长有助于矿产加工升级，但需关注对单一市场依赖风险。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/delovaya-aktivnost-v-kazahstane-sohranilas-v-zone-rosta-a6465b27" target="_blank">哈萨克斯坦商业活动保持在增长区间</a></h3>
+<div class="item-meta">哈通社俄语版 · 12/30 23:36<span class="source-link"><a href="https://www.inform.kz/ru/delovaya-aktivnost-v-kazahstane-sohranilas-v-zone-rosta-a6465b27" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行货币政策司司长奥拉扎林表示，12月商业活动指数仍处增长区间，贸易指标从11月的50.1点升至51.1点。采矿业是唯一低于50点中性水平的部门，从49.4点降至48.9点。全国11个地区商业活动改善，东哈萨克斯坦州最高（57.8点），阿克莫拉州最低（44.1点）。商业景气指数升至13.5点，当前条件评估4.9点，未来六个月预期22.7点。企业产品需求增速放缓，除服务业外所有部门需求增长。企业家对税收负担和商业保护仍有负面评价。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦商业活动仍处于增长区间
+
+正文：
+哈萨克斯坦国家银行货币政策司司长鲁斯捷姆·奥拉扎林表示，贸易领域的积极态势为总体指数提供了支撑，该指标从11月的50.1点升至12月的51.1点。
+尽管商业活动有所放缓，以下行业的指标仍保持在增长区间：
+采矿业仍是唯一一个指数低于50点中性水平的经济部门。该指标环比从49.4点降至48.9点。
+从地区来看，全国11个地区的商业活动有所改善。指数最高值出现在东哈萨克斯坦州——57.8点，最低值出现在阿克莫拉州（44.1点）。
+与此同时，由于企业家对未来经营条件的预期改善，12月商业景气指数升至13.5点。
+当前商业条件评估为4.9点，未来六个月的预期改善至22.7点。
+据国家银行数据，对企业产品的需求增速放缓。同时，除服务业外，所有经济部门的需求均有所增长。
+企业家对需求动态、通信和金融资源的获取给予了积极评价。对税收负担和商业保护问题的负面评价依然存在。
+此前有报道称，11月工业和服务业在哈萨克斯坦商业活动指数中领先。</div>
+<ul>
+<li>12月商业活动指数仍处增长区间，贸易指标升至51.1点</li>
+<li>采矿业是唯一低于50点中性水平的部门，降至48.9点</li>
+<li>11个地区商业活动改善，东哈州最高57.8点，阿克莫拉州最低44.1点</li>
+<li>商业景气指数升至13.5点，未来六个月预期改善至22.7点</li>
+<li>企业需求增速放缓，税收负担和商业保护仍获负面评价</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">商业活动保持增长区间，有利于哈国经济稳定和就业。采矿业持续收缩可能影响矿产产出和财政收入。地区分化明显，东哈州领先而阿克莫拉州滞后，或加剧区域不平衡。商业景气改善有助于吸引投资，但税收和商业保护问题仍是制约因素。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2026-12-31 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
