@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027年1月1日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2027年1月1日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2026年12月31日早9:00至2027年01月01日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 26 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">19</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">6</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">1</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(19 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/prezident-pozdravil-shkolnitsu-iz-sko-viuchivshuyu-100-stihotvoreniy-magzhana-zh-c0767dac" target="_blank">总统向一名背诵了100首马格詹·朱马巴耶夫诗歌的北哈州女学生致意</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 06:20<span class="source-link"><a href="https://www.inform.kz/ru/prezident-pozdravil-shkolnitsu-iz-sko-viuchivshuyu-100-stihotvoreniy-magzhana-zh-c0767dac" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>北哈萨克斯坦州州长受总统委托，向六年级女学生多米妮卡颁发荣誉证书和贺卡，并给她家送新年礼物。多米妮卡能背诵100首马格詹·茹马巴耶夫诗歌，其家庭养育17个孩子，父母均为教师。州长感谢家长支持孩子爱好，祝愿女孩学业进步。此前Kazinform曾报道她对哈萨克诗歌的热爱，她梦想成为教师。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：总统祝贺北哈萨克斯坦州一名学会100首马格詹·茹马巴耶夫诗歌的女学生
+
+正文：
+受哈萨克斯坦总统委托，北哈萨克斯坦州州长加乌耶兹·努尔穆哈姆别托夫向一名女学生颁发了荣誉证书和贺卡，并向她的家庭赠送了新年礼物。
+图片：北哈萨克斯坦州政府
+多米妮卡就读六年级，从二年级起就热爱诗歌。目前她的创作积累中已有100首马格詹·茹马巴耶夫的诗歌，她都能背诵。
+图片：北哈萨克斯坦州政府
+努苏波夫一家养育了17个孩子。多米妮卡的父母阿斯哈特·克年巴耶维奇和古丽努尔·科济巴耶夫娜都是教师。
+州长感谢他们关心孩子并支持他们的爱好。他祝愿多米妮卡在学习和创作中取得成功，并祝全家在新的一年里健康幸福。
+图片：北哈萨克斯坦州政府
+此前，Kazinform通讯社曾报道过多米妮卡对哈萨克诗歌的热爱。据这名女学生说，要记住两到三节四行诗，她只需读三四遍即可。
+“马格詹·茹马巴耶夫的诗歌温暖着我的心灵。当我背诵它们时，会感受到特别的情感。我也非常喜欢阿拜·库南巴耶夫的作品，”多米妮卡当时分享道。
+图片：北哈萨克斯坦州政府
+女孩用哈萨克语学习，喜欢手工和绘画，未来梦想像妈妈一样成为一名教师。</div>
+<ul>
+<li>总统委托州长表彰背诵100首诗歌的女学生</li>
+<li>多米妮卡六年级，从二年级起热爱诗歌</li>
+<li>努苏波夫家庭养育17个孩子，父母均为教师</li>
+<li>女孩用哈萨克语学习，梦想成为教师</li>
+<li>州长感谢家长并赠送新年礼物</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此事件体现哈国对青少年文化教育的重视，强化哈萨克语诗歌传承，有助于提升民族认同；同时展示多子女家庭支持政策，对地方教育和社会风气有积极示范效应。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/novogodnie-prazdniki-proydut-s-usilennimi-merami-bezopasnosti-na-transporte-v-rk-42698575" target="_blank">警方将在新年假期加强火车站、机场和轻轨的巡逻</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 04:15<span class="source-link"><a href="https://www.inform.kz/ru/novogodnie-prazdniki-proydut-s-usilennimi-merami-bezopasnosti-na-transporte-v-rk-42698575" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦交通警察局在节日期间加强火车站、机场和Tarlan Astana设施的巡逻，局长阿布扎尔·茹马塔耶夫检阅警员并强调保障乘客安全。自12月30日起，哈国警察已转入加强执勤模式。此前报道显示，机场已为新年客流量增加做好准备，Tarlan Astana列车将在跨年夜延长运营。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：警方将在新年假期加强火车站、机场和LRT的巡逻
+
+正文：
+节日期间将特别关注火车站、机场和Tarlan Astana设施的乘客安全。
+交通警察局举行了驻军点名，期间检查了警员执行任务的准备情况。警察局局长阿布扎尔·茹马塔耶夫检阅了人员。
+“保障公民安全和公共秩序是我们的首要任务。节日期间客流量传统上会增加，因此每位警员都需要高度的责任感、纪律性和专业性。我们的共同目标是让每位乘客感到安全，”阿布扎尔·茹马塔耶夫强调。
+回顾，自12月30日起，哈萨克斯坦警察在新年前夕转入加强执勤模式。
+此前，Kazinform通讯社报道了哈萨克斯坦机场如何为新年假期客流量增加做好准备。
+另有报道称，Tarlan Astana列车将在跨年夜延长运营时间。</div>
+<ul>
+<li>交通警察局加强火车站、机场和LRT巡逻</li>
+<li>局长茹马塔耶夫检阅警员，强调责任与纪律</li>
+<li>12月30日起哈国警察转入加强执勤模式</li>
+<li>机场已为新年客流量增加做好准备</li>
+<li>Tarlan Astana列车跨年夜延长运营</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举提升节日公共安全与乘客信心，保障交通枢纽秩序，对哈国政治稳定和社会治安有积极作用，经济上支持节日出行与旅游消费，外交上无直接影响，矿产格局无变化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/gdp4000kaiquanminnianxiezhongyao-43fe36fd/" target="_blank">GDP接近4000亿美元、开启全民建设：托卡耶夫新年贺词释放哪些重要信号？</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 03:45<span class="source-link"><a href="https://cn.inform.kz/news/gdp4000kaiquanminnianxiezhongyao-43fe36fd/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫新年贺词总结2026年哈萨克斯坦政治改革基本完成，新宪法通过、议会改革、库鲁尔泰履职、副总统设立等。经济规模跻身全球第47位，竞争力第38位居独联体首位。GDP近4000亿美元，人均超1.93万美元，外贸近1500亿美元，过境货运增23%至4800万吨，石油产量近9500万吨，粮食2470万吨，200个项目投资1.7万亿坚戈，新建公路4000公里、铁路2000公里，游客超1500万。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: GDP接近4000亿美元、开启全民建设：托卡耶夫新年贺词释放哪些重要信号？
+正文:
+托卡耶夫指出，2026年是哈萨克斯坦具有特殊历史意义的一年。新宪法获得通过，议会制度完成改革，库鲁尔泰正式履职，副总统职位设立，人民理事会投入运行，安全委员会职权得到加强，各级地方议会议员选举顺利举行。
+“总体而言，可以说政治改革已基本完成。然而，摆在我们面前的任务依然艰巨，国家建设仍在继续。”
+总统强调，捍卫和巩固国家主权与独立仍是哈萨克斯坦面临的重要任务。
+2026年，哈萨克斯坦经济规模跻身全球50大经济体之列，排名升至第47位，经济竞争力位居全球第38位，居独联体国家首位。
+Phоtо credit: Kazinform 国家元首在贺词中公布了多项重要发展数据：
+GDP接近4000亿美元，人均GDP超过1.93万美元；
+对外贸易总额接近1500亿美元；
+全国货物运输量超过9.7亿吨，过境货运量增长23%，达到4800万吨；
+发电量达1270亿千瓦时，石油产量接近9500万吨，煤炭产量超过1.1亿吨；
+粮食收获量达2470万吨；
+总投资额达1.7万亿坚戈的200个生产项目投入运行；
+新建公路超过4000公里、铁路近2000公里，全面改造118座火车站；
+新建住房2000万平方米、学校71所、医疗卫生设施52处、体育设施121处；
+居民平均预期寿命接近76岁，创历史最高水平。
+此外，2026年，超过1500万名游客到访哈萨克斯坦，全国新开通34条国际航空航线。</div>
+<ul>
+<li>政治改革基本完成，新宪法通过，副总统职位设立</li>
+<li>GDP近4000亿美元，经济排名全球第47位</li>
+<li>过境货运量增长23%至4800万吨，外贸近1500亿美元</li>
+<li>200个生产项目投资1.7万亿坚戈，基建大幅推进</li>
+<li>游客超1500万，新开34条国际航线，预期寿命近76岁</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革收官巩固托卡耶夫执政基础，经济排名提升增强中亚影响力；过境运输与能源增产强化枢纽地位，矿产与基建投资利好资源开发，但需关注对油气依赖及外部平衡。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://www.inform.kz/ru/miobyazani-kultivirovat-tsennosti-znaniy-itruda-printsipi-zakona-iporyadka-prezi-3416b90a" target="_blank">我们必须培育知识与劳动的价值以及法律与秩序原则——托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:31<span class="source-link"><a href="https://www.inform.kz/ru/miobyazani-kultivirovat-tsennosti-znaniy-itruda-printsipi-zakona-iporyadka-prezi-3416b90a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发表新年贺词，强调必须培养知识和劳动的价值观，坚持法律与秩序、纯洁与热爱自然、公民责任的原则，以将哈萨克斯坦建设成先进的文明国家。他呼吁保护人民团结、民族和宗教间的和谐与宽容。托卡耶夫感谢新年期间坚守岗位的军人、医生、执法人员、救援人员等，称他们为真正的爱国者。他宣布政治改革已完成，并祝愿2027年带来新机遇。贺词通过Jibek Joly和Silk Way电视台及广播直播，全国公共空间LED屏幕同步播放。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：我们必须培养知识和劳动的价值观，以及法律与秩序的原则——托卡耶夫
+
+正文：
+——因此，我们必须培养知识和劳动的价值观，法律与秩序、纯洁与热爱自然、公民责任的原则。只有这样，哈萨克斯坦才能成为真正先进的文明国家。我们的公民义务是保护和加强人民团结、和谐、宽容以及所有民族和宗教之间的相互理解。我再说一遍：前方有大量、具有命运意义的工作。我相信，我们的同胞能够胜任这项工作，我们一定会实现所有既定目标，——哈萨克斯坦总统指出。
+
+卡瑟姆-若马尔特·托卡耶夫强调，在新年到来之际，我们的许多同胞继续为国家服务和劳动。其中包括守卫国家边界的军人、为生命而战的医生、维护法律与秩序的执法人员、救援人员、公用事业工作人员以及其他职业的代表。他们都是真正的爱国者和负责任的公民。
+
+——我祝贺并向我所有人表示诚挚的感谢！愿新年给每个家庭带来幸福和安康！愿每个家庭的富足倍增！愿孩子们的梦想成真！愿我们的青年面前道路畅通！愿我们国家的团结加强，公民的福祉增长。愿新年对我们的人民吉祥如意！愿新的2027年为我们开辟新的机遇，带来幸福、好运和欢乐！祝所有同胞身体健康、和平与安康！愿我们神圣的祖国——哈萨克斯坦繁荣昌盛！新年快乐！——哈萨克斯坦总统总结道。
+
+提醒一下，国家元首的贺词在Jibek Joly和Silk Way电视频道进行了直播。总统的贺词也可以在Jibek Joly广播电台的直播中收听。
+
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律与秩序的原则。
+
+全国各地的公共空间安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以通过……看到和听到贺词。</div>
+<ul>
+<li>托卡耶夫强调培养知识、劳动价值观及法律与秩序原则</li>
+<li>呼吁维护民族团结、民族宗教和谐与宽容</li>
+<li>感谢新年坚守岗位的军人、医生、执法人员等</li>
+<li>宣布哈萨克斯坦政治改革已完成</li>
+<li>贺词通过电视、广播及全国LED屏幕直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此次贺词强化了托卡耶夫以法治和公民责任为核心的治理导向，政治改革完成的宣示有助于稳定国内政治预期；对团结与和谐的强调有利于多民族社会凝聚，对矿产等经济格局无直接涉及，但稳定环境利于投资。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://www.inform.kz/ru/aktivnoe-ienergichnoe-molodoe-pokolenie-nashe-podlinnoe-bogatstvo-tokaev-bc02135a" target="_blank">积极而充满活力的年轻一代是我们真正的财富——托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:30<span class="source-link"><a href="https://www.inform.kz/ru/aktivnoe-ienergichnoe-molodoe-pokolenie-nashe-podlinnoe-bogatstvo-tokaev-bc02135a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发表贺词，称勤劳人民尤其是年轻一代是国家真正的财富和进步动力，承诺支持科学家、创新者、创意产业代表、教师、医生、劳动者、艺术工作者和运动员等爱国者。贺词通过Jibek Joly和Silk Way电视台及电台直播，全国公共场所安装LED屏幕播放。托卡耶夫宣布哈萨克斯坦政治改革已完成，强调培养知识、劳动价值观及法律和秩序原则。阿斯塔纳居民表达了对2027年的梦想和希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">——“勤劳的人民，特别是积极而充满活力的年轻一代，是我们真正的财富，是国家进步的主要动力。我们将支持有才华的科学家和创新者、创意产业的代表、忠于职守的教师、医生、劳动者，以及艺术工作者和运动员，所有真正的爱国者，”哈萨克斯坦总统指出。
+
+回顾一下，国家元首的贺词在Jibek Joly和Silk Way电视频道进行了直播。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共场所都安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以在人员密集的地方看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>托卡耶夫称年轻一代是国家真正财富和进步动力</li>
+<li>承诺支持科学家、教师、医生、劳动者等群体</li>
+<li>宣布哈萨克斯坦政治改革已经完成</li>
+<li>强调培养知识、劳动价值观及法律秩序原则</li>
+<li>贺词通过电视、电台和公共场所LED屏直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革宣告完成有助于稳定国内政治预期，强化总统权威；对人才和劳动者的支持表态利于凝聚社会共识，为经济转型储备人力资本；通过多平台直播贺词，增强政策传播力，巩固社会团结。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://www.inform.kz/ru/naperviy-plan-vihodit-mentalniy-potentsial-gosudarstva-glava-gosudarstva-0e8b53fc" target="_blank">国家的精神潜力正被置于首位——哈萨克斯坦总统</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:29<span class="source-link"><a href="https://www.inform.kz/ru/naperviy-plan-vihodit-mentalniy-potentsial-gosudarstva-glava-gosudarstva-0e8b53fc" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统在贺词中表示，在武装冲突常态化、和平谈判罕见的时代，国家精神潜力成为巩固独立的首要因素，强调只有智慧、创造力和充满活力的民族才能在未来世界占据应有位置，人的智慧与机器智慧结合将决定地球未来。他提出继续聚焦人力资本发展，广泛阐释“纯洁哈萨克斯坦”国家意识形态，涵盖道德纯洁、热爱自然、勤劳、守法和创造等价值，并宣布哈萨克斯坦政治改革已完成，需培育知识与劳动价值及法律与秩序原则。贺词通过Jibek Joly、Silk Way电视台及电台直播，全国公共空间LED屏幕同步播放，阿斯塔纳市民表达了对2027年的期待。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：国家精神潜力被提上首要位置——哈萨克斯坦总统
+
+正文：
+总统在讲话中指出，在武装冲突已成常态、和平谈判却属罕见的时代，各国的精神潜力正被提上首要位置。如今，这是巩固哈萨克斯坦独立的最重要因素。
+
+——只有智慧、富有创造力和充满活力的民族，才能在未来世界中占据应有位置；在那里，人的智慧与机器的智慧相结合将决定地球的未来。因此，发展人力资本仍将是我们密切关注的核心。我们需要特别重视在全国范围内阐释“纯洁哈萨克斯坦”国家意识形态，它体现了道德纯洁、热爱自然、勤劳、守法与创造的价值，——哈萨克斯坦总统表示。
+
+需要提醒的是，国家元首的贺词由Jibek Joly和Silk Way电视台进行了直播。总统的贺词也可在Jibek Joly电台的直播中收听。
+
+国家元首在致辞中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培育知识与劳动的价值，以及法律与秩序的原则。
+
+全国各地的公共空间都安装了LED屏幕，使人们不仅能在电视屏幕和收音机前，还能在人员密集场所看到和听到贺词。阿斯塔纳市民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>总统称精神潜力是巩固哈国独立的首要因素</li>
+<li>强调人力资本发展，阐释“纯洁哈萨克斯坦”意识形态</li>
+<li>宣布哈萨克斯坦政治改革已经完成</li>
+<li>贺词通过电视台、电台及全国LED屏幕直播</li>
+<li>阿斯塔纳市民表达对2027年的梦想与希望</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上，总统宣布政治改革完成，转向精神与人力资本建设，强化国家意识形态；经济上，聚焦人力资本与知识劳动价值，利于长期发展；外交上，以精神潜力应对冲突常态化的世界，凸显和平立场；矿产格局无直接关联。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://www.inform.kz/ru/bolshoy-obem-byudzhetnih-sredstv-budet-napravlen-vsotsialnuyu-sferu-tokaev-11dc420a" target="_blank">大量预算资金将投向社会保障领域——托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:27<span class="source-link"><a href="https://www.inform.kz/ru/bolshoy-obem-byudzhetnih-sredstv-budet-napravlen-vsotsialnuyu-sferu-tokaev-11dc420a" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在贺词中表示，国家将完全依照新宪法履行所有社会义务，大量预算资金将投向社会保障领域。他宣布哈萨克斯坦政治改革已经完成，并强调需培养知识和劳动的价值观以及法律与秩序原则。贺词通过Jibek Joly和Silk Way电视台及电台直播，全国公共场所安装LED屏幕供民众观看。阿斯塔纳居民表达了迎接2027年的梦想与希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：大量预算资金将投向社会保障领域——托卡耶夫
+
+正文：
+总统在讲话中指出，国家将完全依照近期通过的宪法履行所有社会义务。
+——大量预算资金将专门投向社会保障领域，——哈萨克斯坦总统指出。
+
+回顾一下，国家元首的贺词由Jibek Joly和Silk Way电视台进行了直播。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在致辞中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共场所都安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>托卡耶夫承诺完全依照新宪法履行所有社会义务</li>
+<li>大量预算资金将专门投向社会保障领域</li>
+<li>总统宣布哈萨克斯坦政治改革已经完成</li>
+<li>强调培养知识和劳动价值观及法律秩序原则</li>
+<li>贺词通过电视、电台和公共场所LED屏幕直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举强化社会契约，巩固政治改革成果，有助于稳定国内政治；预算向社保倾斜将影响经济支出结构；对外展示改革完成形象，提升国际信誉；矿产格局暂无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://www.inform.kz/ru/s1yanvarya-virastet-minimalnaya-zarabotnaya-plata-glava-gosudarstva-10b9c4ec" target="_blank">自1月1日起最低工资将上调——卡西姆-若马尔特·托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:26<span class="source-link"><a href="https://www.inform.kz/ru/s1yanvarya-virastet-minimalnaya-zarabotnaya-plata-glava-gosudarstva-10b9c4ec" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫在新年致辞中宣布，自1月1日起上调最低工资，将惠及180万公民。他强调提高人民福祉和保护权利是改革的主要目标，反腐败和打击侵犯法治行为将在国家政策中占据重要位置。托卡耶夫还表示，哈萨克斯坦的政治改革已经完成，并呼吁培养知识和劳动的价值观以及法律和秩序原则。贺词通过Jibek Joly和Silk Way电视台及电台直播，并在全国公共场所的LED屏幕上播放。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：自1月1日起最低工资将上调——卡瑟姆-若马尔特·托卡耶夫
+
+正文：
+总统在讲话中指出，自1月1日起最低工资将上调，这将积极影响180万公民的收入。
+
+——提高人民福祉、保护人民权利过去是、将来也仍是我们改革的主要目标。因此，反腐败和打击其他侵犯法治的行为将在国家政策中占据应有位置，——哈萨克斯坦总统指出。
+
+需要提醒的是，国家元首的新年贺词在Jibek Joly和Silk Way电视台进行了直播。总统的贺词也可在Jibek Joly电台的直播中收听。
+
+国家元首在致辞中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共场所安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以在人员密集场所看到和听到贺词。阿斯塔纳市民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>自1月1日起最低工资上调，惠及180万公民</li>
+<li>总统强调反腐败和法治是国家政策重点</li>
+<li>托卡耶夫宣布哈萨克斯坦政治改革已完成</li>
+<li>呼吁培养知识、劳动价值观及法律秩序原则</li>
+<li>贺词通过电视、电台和公共场所LED屏直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">最低工资上调将直接增加180万公民收入，有助于社会稳定和消费增长；政治改革完成的表态可能影响国内政治议程；反腐败和法治强调将塑造治理方向；对矿产格局无直接影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">9</span> <a href="https://www.inform.kz/ru/otvetom-nabespretsedentnie-vizovi-stala-fraza-stroit-eshe-raz-stroit-fda2ed14" target="_blank">对前所未有的挑战的回应是“建设，再建设！”</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:25<span class="source-link"><a href="https://www.inform.kz/ru/otvetom-nabespretsedentnie-vizovi-stala-fraza-stroit-eshe-raz-stroit-fda2ed14" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统发表贺词，称应对前所未有的挑战的全国性回应是“建设，再建设！”，并表示将继续在各领域引入创新和人工智能，建设真正属于人民的数字经济，让互联网成为创造、劳动和创意的空间。总统宣布哈萨克斯坦政治改革已完成，强调培养知识和劳动价值观以及法律和秩序原则。贺词通过Jibek Joly和Silk Way电视频道及电台直播，并在全国公共空间LED屏幕上播放。阿斯塔纳居民表达了对2027年的梦想和希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">——“我们对新时代前所未有的挑战的全国性回应，是一句简单明了的话：‘建设，再建设！’我们将继续把创新和人工智能引入生活的各个领域。我们将开始建设真正属于人民的数字经济，让互联网成为创造、劳动和创意的空间，”哈萨克斯坦总统说。
+
+回顾一下，国家元首的贺词直播在Jibek Joly和Silk Way电视频道播出。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共空间都安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>总统提出“建设，再建设！”作为应对挑战的全国性回应</li>
+<li>将继续在各领域引入创新和人工智能</li>
+<li>建设真正属于人民的数字经济，让互联网成为创造空间</li>
+<li>宣布哈萨克斯坦政治改革已完成</li>
+<li>强调培养知识和劳动价值观及法律和秩序原则</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革完成将巩固哈国政治稳定；数字经济与人工智能布局推动经济转型；通过公共屏幕和媒体直播强化社会动员，有助于凝聚民心、提升国家治理效能。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">10</span> <a href="https://www.inform.kz/ru/mi-nachinaem-velikiy-pohod-vo-imya-protsvetaniya-kazahstana-prezident-a9646d5c" target="_blank">我们正开启为哈萨克斯坦繁荣而奋斗的“伟大征程”——总统</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:24<span class="source-link"><a href="https://www.inform.kz/ru/mi-nachinaem-velikiy-pohod-vo-imya-protsvetaniya-kazahstana-prezident-a9646d5c" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统发表贺词，宣布启动“全民建设”和“伟大远征”，旨在为了子孙后代福祉和国家繁荣。总统表示政治改革已经完成，强调需培养知识和劳动价值观，以及法律和秩序原则。贺词通过Jibek Joly和Silk Way电视频道及Jibek Joly电台直播，全国公共空间安装LED屏幕供民众观看。阿斯塔纳居民表达了对2027年的梦想和希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">——我们正在启动“全民建设”，形象地说，是一场为了子孙后代的福祉、为了哈萨克斯坦繁荣的“伟大远征”，哈萨克斯坦总统说。
+
+回顾一下，国家元首的贺词在Jibek Joly和Silk Way电视频道进行了直播。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共空间都安装了LED屏幕，这使得人们不仅可以在电视屏幕和收音机前，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>总统宣布启动“全民建设”和“伟大远征”</li>
+<li>政治改革已完成，强调法律与秩序原则</li>
+<li>贺词通过电视、电台及LED屏幕全国直播</li>
+<li>阿斯塔纳居民表达对2027年的梦想和希望</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革完成标志哈国进入新阶段，强调法律秩序与劳动价值观有助于社会稳定；全民建设动员可能推动经济发展和民生改善；通过多渠道直播强化总统与民众沟通，巩固政治合法性。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">11</span> <a href="https://www.inform.kz/ru/nas-ozhidayut-bolshie-ispitaniya-svyazannie-szashitoy-iukrepleniem-suvereniteta--54eb0a76" target="_blank">我们将面临与捍卫主权和独立相关的重大考验——托卡耶夫</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:23<span class="source-link"><a href="https://www.inform.kz/ru/nas-ozhidayut-bolshie-ispitaniya-svyazannie-szashitoy-iukrepleniem-suvereniteta--54eb0a76" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发表贺词，指出即将到来的2027年标志新历史周期开始，国家面临捍卫主权和独立的重大考验。他强调政治改革已完成，需培养知识、劳动价值观及法律秩序原则。贺词通过Jibek Joly和Silk Way电视频道及电台直播，全国公共空间LED屏幕同步播放。阿斯塔纳居民表达了对新年的梦想与希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫：我们面临与捍卫主权和独立相关的重大考验
+正文：
+——尊敬的同胞们！即将到来的2027年标志着哈萨克斯坦编年史中新历史周期的开始。我刚才详细列举了我国显而易见且得到国际社会承认的成就。但这并不意味着我们可以固步自封、满足于成功。在即将到来的时代，我们将面临重大考验，首先是捍卫和巩固哈萨克斯坦主权与独立的考验。然而，我们清楚地看到近期的目标和远期的地平线，自信地展望未来，并准备好完成命运攸关的事业，——哈萨克斯坦总统说。
+需要提醒的是，国家元首的贺词直播在Jibek Joly和Silk Way电视频道播出。总统的贺词也可以在Jibek Joly电台的直播中收听。
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+全国各地的公共空间都安装了LED屏幕，这使得人们不仅可以在电视屏幕和收音机前，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>托卡耶夫称2027年开启哈国新历史周期</li>
+<li>面临捍卫主权与独立的重大考验</li>
+<li>宣布哈萨克斯坦政治改革已完成</li>
+<li>倡导知识、劳动价值观及法律秩序原则</li>
+<li>贺词通过电视、电台及公共LED屏广泛传播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革收官将巩固托卡耶夫执政合法性，主权考验预警或强化安全与外交自主；经济上强调劳动与知识价值，利于人力资本积累；矿产格局短期无直接影响，但稳定预期有助于吸引投资。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">12</span> <a href="https://www.inform.kz/ru/vse-postroennoe-miostavim-vnasledie-nashim-potomkam-prezident-6da6e47f" target="_blank">我们所建设的一切将作为遗产留给子孙后代——哈萨克斯坦总统</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:22<span class="source-link"><a href="https://www.inform.kz/ru/vse-postroennoe-miostavim-vnasledie-nashim-potomkam-prezident-6da6e47f" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统发表贺词，强调遵循“建设，再建设！”口号，共同巩固公正哈萨克斯坦根基。他指出所有设施旨在服务人民并作为遗产留给后代，比海外贬值证券更有价值。“清洁哈萨克斯坦”是国家意识形态，将成为全民建设支柱。总统宣布政治改革已完成，需培养知识劳动价值观及法律秩序原则。贺词通过Jibek Joly和Silk Way电视台及电台直播，全国公共空间设LED屏幕播放，阿斯塔纳居民表达对2027年的期待。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：我们建造的一切都将作为遗产留给后代——哈萨克斯坦总统
+
+正文：
+哈萨克斯坦总统指出，遵循“建设，再建设！”的全民族口号，我们将共同巩固公正哈萨克斯坦的根基。
+
+——所有设施都旨在服务全体人民，并将作为遗产留给子孙后代。与存放在国外且随时间贬值的证券相比，这些设施将长期服务人民。我们的祖先历来认为，善行须以纯洁的意念和敞开的心扉开始。我们全社会共同启动的这一全民项目，其基础是纯洁的理念。“清洁哈萨克斯坦”不是一次性行动，而是国家意识形态，将成为全民建设的支柱。因为我们正在改变我们神圣的祖国，并形成具有高度法律文化的公正、进步、勤劳的社会。留给后代一个发达、文明的国家，是我们共同的神圣职责，哈萨克斯坦总统指出。
+
+回顾，国家元首的贺词直播在Jibek Joly和Silk Way电视频道播出。总统贺词也可在Jibek Joly电台直播中收听。
+
+国家元首在讲话中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共空间安装了LED屏幕，使人们不仅能在电视屏幕和收音机前，还能在人群聚集的地方看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>总统强调“建设，再建设！”口号，巩固公正哈萨克斯坦根基</li>
+<li>所有设施服务人民并作为遗产留给后代，优于海外贬值证券</li>
+<li>“清洁哈萨克斯坦”是国家意识形态，非一次性行动</li>
+<li>总统宣布哈萨克斯坦政治改革已完成</li>
+<li>贺词通过电视、电台及公共LED屏幕多渠道直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革完成宣示政局稳定，强化总统权威；“清洁哈萨克斯坦”意识形态凝聚社会共识，推动全民建设；设施遗产化利于长期民生经济，但需关注财政可持续性；外交上突出自主发展道路。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">13</span> <a href="https://www.inform.kz/ru/vsya-strana-prevratitsya-vbolshuyu-stroyku-glava-gosudarstva-c4cb1b94" target="_blank">全国将变成一个大工地——国家元首</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:21<span class="source-link"><a href="https://www.inform.kz/ru/vsya-strana-prevratitsya-vbolshuyu-stroyku-glava-gosudarstva-c4cb1b94" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家元首发表新年贺词，宣布大规模建设将在全国城乡展开，预计为经济注入强劲动力并创造数千个就业岗位。总统表示哈政治改革已经完成，强调需培养知识、劳动价值观及法律与秩序原则。贺词通过Jibek Joly和Silk Way电视频道及电台直播，并在全国公共场所LED屏幕播放，阿斯塔纳居民表达了对2027年的期待。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：全国将变成一个大工地——国家元首
+
+国家元首在讲话中指出，大规模建设将在哈萨克斯坦全境展开——在城市和乡村。
+——我们的经济将获得强大的发展动力，将创造数千个工作岗位。
+
+回顾一下，国家元首的新年贺词在Jibek Joly和Silk Way电视频道进行了直播。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在致辞中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共场所都安装了LED屏幕，这使得人们不仅可以在电视屏幕和收音机前，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>全国城乡将展开大规模建设，创造数千就业岗位</li>
+<li>总统宣布哈萨克斯坦政治改革已经完成</li>
+<li>强调培养知识劳动价值观及法律秩序原则</li>
+<li>贺词通过电视、电台及公共场所LED屏直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">大规模建设计划将拉动哈国经济增长与就业，巩固政治改革成果；强调法律秩序有助于社会稳定；通过多渠道传播强化国家动员，对矿产等基础设施投资格局产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">14</span> <a href="https://cn.inform.kz/news/nian-4102eedc/" target="_blank">哈萨克斯坦总统托卡耶夫致新年贺词</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 03:00<span class="source-link"><a href="https://cn.inform.kz/news/nian-4102eedc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫发表新年贺词，回顾过去一年成就。哈国通过新宪法，完成议会改革、设立副总统职位、人民理事会运作等政治改革。经济方面，GDP接近4000亿美元，人均GDP超1.93万美元创历史新高，对外贸易总额近1500亿美元。哈国跻身全球50大经济体第47位，经济竞争力全球第38位、独联体首位。总统强调国家建设仍在继续，对未来充满信心。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦总统托卡耶夫致新年贺词
+正文:
+贺词中，总统回顾过去一年国家政治、经济和社会发展取得的成就，并阐述新一年的发展目标和重点任务。
+以下为国家元首新年贺词全文：
+亲爱的同胞们！
+即将过去的一年，对哈萨克斯坦而言具有非凡意义。
+首先，我们通过全民意志表达，共同通过了新宪法，开启了国家发展的历史性阶段。宪法是指引我国人民不断进步、继续前行的根本法律文件。我坚信，新宪法将展现出强大的生命力。
+在大规模政治改革框架下，我国对议会制度进行了改革，库鲁尔泰正式开始履职，设立了副总统职位，具有宪法地位的人民理事会也已开始运作。安全委员会的职权得到加强，各级地方议会议员选举顺利举行。总体而言，可以说政治改革已基本完成。
+然而，摆在我们面前的任务依然艰巨，国家建设仍在继续。现在就断言捍卫和巩固国家主权与独立的各项任务已经全面完成，还为时尚早。
+尽管如此，我们对未来充满信心。得益于全国人民的辛勤劳动，我国在诸多领域，特别是在经济领域取得了显著成就。
+哈萨克斯坦作为一个先进、快速发展的中等强国，得到了国际社会的广泛认可。
+总体而言，即将过去的马年，是我国硕果累累、富有成效的一年。
+今年，我们迎来了神圣的国家独立周年纪念日，以卓越的成就和崇高的声望迈过了国家主权发展历程中的重要历史节点。
+按经济规模计算，哈萨克斯坦已跻身全球50大经济体之列，具体排名升至第47位。
+我国经济竞争力位居全球第38位，在独联体国家中排名首位。
+哈萨克斯坦国内生产总值（GDP）接近4000亿美元，人均GDP超过1.93万美元，创下历史最高纪录。
+对外贸易总额接近1500亿美元。</div>
+<ul>
+<li>新宪法通过，政治改革基本完成，库鲁尔泰履职、设副总统</li>
+<li>GDP近4000亿美元，人均超1.93万美元创历史新高</li>
+<li>跻身全球50大经济体第47位，竞争力全球第38位</li>
+<li>对外贸易总额接近1500亿美元</li>
+<li>强调国家建设仍在继续，主权巩固任务尚未全面完成</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革收官巩固托卡耶夫执政合法性；经济数据亮眼提升中亚中等强国地位，增强对外资吸引力；外交上强化独联体领先形象；矿产与能源领域话语权随经济实力上升而增强。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">15</span> <a href="https://cn.inform.kz/news/congchushengdaojiuye-jiangquanti-a0851604/" target="_blank">从出生到就业 哈萨克斯坦将建立特殊需求儿童全周期支持体系</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 00:46<span class="source-link"><a href="https://cn.inform.kz/news/congchushengdaojiuye-jiangquanti-a0851604/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦教育部宣布，全国有超过23.7万名特殊教育需求儿童，已设543家特殊教育机构和近1200个融合教育支持室，服务覆盖率90%。新法律将建立从出生到就业的全周期支持体系，包括“一站式”个性化支持、协调员监督、数字化管理、早期筛查干预、新建20所特殊教育学校、调整咨询机构设置标准至每4万名儿童一家，并实行许可管理。主要条款2027年9月1日生效，新标准2028年实施，协调员制度2029年引入。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 从出生到就业 哈萨克斯坦将建立特殊需求儿童全周期支持体系
+正文:
+据哈萨克斯坦教育部消息，目前，全国有超过23.7万名具有特殊教育需求的儿童，共设有543家特殊教育机构和近1200个融合教育支持室。全国共有1.19万名特殊教育教师和8800名助教为相关儿童提供专业服务，特殊心理及教育支持服务覆盖率已达90%。
+根据新法律，每名儿童将按照“一站式服务”原则获得个性化支持。有关部门将在家长参与下制定个性化支持方案，并由专门的协调员监督方案落实情况。同时，通过建立统一的数字化管理模块，加强教育、医疗卫生和社会保障部门之间的协作，使家长能够实时了解孩子获得各项支持服务的情况。
+哈萨克斯坦还将进一步完善早期筛查和早期干预中心网络，以便在儿童成长初期及时发现其特殊需求，并提供相应的专业帮助。新法律同时明确了教育机构内融合教育支持室的运行机制。
+为确保不同地区的儿童均能获得专业服务，心理、医学和教育综合咨询机构的设置标准将由每5万名儿童设立一家调整为每4万名儿童设立一家。必要时，儿童人数低于这一标准的地区也可设立相关机构，从而缩短服务等待时间，提高专业支持服务的可及性。
+在教育基础设施建设方面，哈萨克斯坦计划通过“全民建设”计划新建20所新型特殊教育学校，并进一步扩大心理与教育矫正服务室、康复中心及融合教育支持室网络。
+新法律还规定，应为特殊需求儿童创造适宜的学习条件，根据其实际需求调整教育课程，并采用特殊教学方法。接受居家个别教育的儿童，可根据医学及心理教育评估结论，参加部分学校课程，并逐步过渡至在教育机构内学习。
+为加强对特殊教育专业人员的业务指导，哈萨克斯坦计划引入专业督导机制，并吸纳行为分析师参与相关工作，为教师提供教学方法指导，协助评估儿童的个体需求，以及选择适宜的教育、发展和行为干预方法。
+与此同时，国家正持续完善特殊教育课程内容，并提高教师专业水平。目前，哈萨克斯坦已开发360套特殊教育课程方案，以及300余种教材和教学配套资料。2026年，全国超过5.5万名教师参加了融合教育领域的专业培训课程。
+为提高服务质量和安全性，新法律还规定，将对提供特殊心理及教育支持服务的教育机构实行许可管理，并建立有效支持实践和干预方法名录。
+国家支持也将延续至儿童完成学校教育之后。职业院校将根据学生的个体能力制定专门的教育课程，并建立就业阶段的跟踪支持机制，帮助其掌握职业技能、顺利融入社会。
+教育部表示，上述措施旨在进一步保障儿童权益，确保每名儿童都能平等获得优质教育和及时、专业的支持服务。国家的目标是不让任何一名儿童缺少必要的支持，让每个家庭都能对未来充满信心。
+根据相关安排，新法律的主要条款将于2027年9月1日起生效；心理、医学和教育综合咨询机构的新设置标准将于2028年1月1日起实施；个性化支持协调员制度则将于2029年1月1日起正式引入。</div>
+<ul>
+<li>全国23.7万特殊需求儿童，服务覆盖率已达90%</li>
+<li>新法律建立“一站式”个性化支持与协调员监督机制</li>
+<li>咨询机构标准由每5万儿童一家调整为每4万儿童一家</li>
+<li>计划新建20所特殊教育学校，扩大融合教育网络</li>
+<li>主要条款2027年9月生效，协调员制度2029年引入</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该体系强化哈国社会福利与教育公平，提升政府民生治理形象；带动特殊教育基础设施与数字化投入，促进相关产业发展；体现包容性社会政策导向，有助于稳定家庭预期与社会和谐。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">16</span> <a href="https://cn.inform.kz/news/quanminjiangweibenyedefaji-c5a7382b/" target="_blank">“全民建设”项目将为哈萨克斯坦本土企业创造新的发展机遇</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 23:49<span class="source-link"><a href="https://cn.inform.kz/news/quanminjiangweibenyedefaji-c5a7382b/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总理兼工业和建设部部长布列克帕耶夫31日主持会议，研究“全民建设”项目中国产建材供应保障问题。会议决定在设计阶段优先选用国产建材设备，各地区成立专项委员会监督落实。目前国产建材市场占比约74%，全国约1800家企业从事建材生产，混凝土完全自给，建筑混合料、水泥、聚合物管材自给率分别为98%、92%、86%，泵类设备、阀门、瓷砖等仍有发展潜力。布列克帕耶夫要求地方政府梳理项目需求数据，企业提前规划生产，确保“全民建设”成为本土企业长期订单渠道。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦副总理兼工业和建设部部长叶尔马甘别特·布列克帕耶夫31日主持召开会议，就“全民建设”项目实施过程中保障国产建筑材料供应等问题进行了研究。
+会议重点讨论了扩大哈萨克斯坦本土企业产品使用规模的相关措施。今后，在工程项目设计阶段，将优先选用国产建筑材料和设备。为监督相关措施的落实情况，全国各地区将成立由地方政府副行政长官牵头、相关各方共同参与的专项委员会。
+目前，国产产品在哈萨克斯坦建筑材料市场中的占比约为74%，全国共有约1800家企业从事建筑材料生产。
+其中，国产混凝土已能够完全满足国内市场需求，建筑混合料、水泥和聚合物管材的国内需求自给率分别达到98%、92%和86%。与此同时，泵类设备、管道阀门、陶瓷瓷砖及计量仪表等产品仍具有较大的生产发展潜力。
+布列克帕耶夫责成各地方政府全面梳理正在实施的建设项目，并提供建筑材料及设备需求的准确数据。
+他指出，生产企业应提前掌握各类产品的需求种类、数量及供应时间，以便合理规划生产规模，同时确保施工企业能够及时获得工程建设所需的材料和设备。
+会议强调，“全民建设”项目的实施应成为哈萨克斯坦本土企业获取长期订单的重要渠道，为扩大国内生产规模、创造新的就业岗位以及推动建筑材料产业发展注入新动力。</div>
+<ul>
+<li>会议研究“全民建设”项目国产建材供应保障问题</li>
+<li>设计阶段优先选用国产建材设备，各地区设专项委员会监督</li>
+<li>国产建材市场占比约74%，约1800家企业从事生产</li>
+<li>混凝土完全自给，混合料、水泥、管材自给率98%、92%、86%</li>
+<li>要求地方政府梳理项目需求，企业提前规划生产规模</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上利好本土建材企业获取长期订单、扩大生产与就业；政治上强化国产化政策执行与地方监督；外交上减少建材进口依赖；矿产格局上推动水泥、混合料等非金属矿及建材产业链本地化发展。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">17</span> <a href="https://cn.inform.kz/news/dazimin-gao700-bc9510bb/" target="_blank">哈萨克斯坦扩大自愿移民计划覆盖范围 住房补助最高超700万坚戈</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 22:45<span class="source-link"><a href="https://cn.inform.kz/news/dazimin-gao700-bc9510bb/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦劳动和社会保障部公布2026年自愿移民计划接收移民最多的五个地区：北哈萨克斯坦州3149人、巴甫洛达尔州2539人、东哈萨克斯坦州800人、科斯塔奈州701人、阿拜州528人。自2023年以来约3.35万人通过该计划迁居。2026年经济流动性证书金额从1160个月度计算指数提高至1625个，增幅约40%，折合7028125坚戈，可用于购房或支付房贷首付。移民家庭还可享受搬迁补贴、住房租赁及公用事业费用补贴、就业援助和适应融入服务。北哈萨克斯坦州2026年纳入来自6个国家的48户血亲同胞家庭。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据哈萨克斯坦劳动和社会保障部消息，2026年接收移民人数最多的五个地区分别为：
+北哈萨克斯坦州——3149人；
+巴甫洛达尔州——2539人；
+东哈萨克斯坦州——800人；
+科斯塔奈州——701人；
+阿拜州——528人。
+自2023年以来，已有约3.35万人通过该计划实现迁居。
+根据现行政策，移民家庭可享受搬迁补贴、住房租赁及公用事业费用补贴、经济流动性证书、就业援助以及适应与融入服务等多项国家支持措施。
+2023年推出的经济流动性证书，可用于购买住房或支付住房抵押贷款首付款。
+“考虑到住房价格上涨，2026年经济流动性证书的金额由1160个月度计算指数（АЕК）提高至1625个月度计算指数，增幅约为40%。按照2026年月度计算指数标准计算，相当于7028125坚戈。”劳动和社会保障部表示。
+移民家庭抵达新居住地后，有关部门将协助其办理居住登记、获取电子数字签名、办理医疗机构登记、安排子女入读学校和幼儿园，以及寻找就业岗位。
+各地就业服务中心通过FSM Social移动应用程序，对25项适应与融入服务的落实情况进行跟踪，及时了解移民家庭的适应情况，并协助解决相关问题。
+同时，就业服务中心还将根据移民的专业技能、工作经验及当地劳动力市场需求，为其推荐合适的就业岗位。
+2026年，北哈萨克斯坦州共有来自6个国家的48户血亲同胞家庭被纳入地区接收配额。
+为帮助回归历史祖国的血亲同胞适应新环境、改善生活条件，国家提供了一系列扶持措施。</div>
+<ul>
+<li>2026年移民接收前五地区：北哈州3149人、巴甫洛达尔州2539人等</li>
+<li>自2023年以来约3.35万人通过自愿移民计划迁居</li>
+<li>经济流动性证书金额提高至1625个月度计算指数，约702.8万坚戈</li>
+<li>移民家庭可享搬迁补贴、住房租赁补贴、就业援助等多项支持</li>
+<li>北哈州2026年纳入来自6个国家的48户血亲同胞家庭</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划有助于缓解北部和东部地区劳动力短缺，促进人口均衡分布；提高住房补助可增强移民吸引力，推动血亲同胞回归，巩固人口基础，对区域经济与社会稳定具有积极作用。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">18</span> <a href="https://cn.inform.kz/news/538-jiyeye-64a32dc6/" target="_blank">产值达5.38万亿坚戈 哈萨克斯坦机械制造业加速迈向产业升级</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 19:53<span class="source-link"><a href="https://cn.inform.kz/news/538-jiyeye-64a32dc6/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦机械制造业产值2026年达5.38万亿坚戈，前10个月固定资产投资同比增长54.6%至3273亿坚戈，18个新项目投运创造1800多个岗位。制造业产值连续三年超采矿业，2025年领先约3万亿坚戈。但2025年机械产品进口291亿美元，占进口总额44.4%，进口替代潜力大。已签147份长期采购协议约1029亿坚戈。铁路装备、汽车等产业集群加速形成，Wabtec、Stadler、起亚等外资项目落地。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 产值达5.38万亿坚戈 哈萨克斯坦机械制造业加速迈向产业升级
+正文:
+哈萨克斯坦推动机械制造业发展的相关工作，始于2019年国家元首国情咨文提出的经济多元化发展任务。2020年，工业发展基金成立，为支持国内制造业发展创造了更多条件。
+目前，哈萨克斯坦制造业产值已连续三年超过采矿业。2025年，两大行业产值相差约3万亿坚戈，其中机械制造业为制造业增长作出了重要贡献。
+据哈萨克斯坦机械制造商联盟数据，2026年机械制造业产值达到5.38万亿坚戈。今年前10个月，行业固定资产投资同比增长54.6%，达到3273亿坚戈。哈萨克斯坦工业与出口中心（QazIndustry）数据显示，截至10月中旬，全国已有18个机械制造业新生产项目投入运营，创造1800多个长期就业岗位。
+Фото: ЖИ/Kazinform 不过，国内市场需求仍有较大缺口。2025年，哈萨克斯坦机械制造产品进口额达291亿美元，占全国进口总额的44.4%，表明国内企业在扩大生产和推进进口替代方面仍具有较大潜力。
+长期稳定的订单是企业扩大生产的重要条件。长期采购协议（Offtake合同）和保障性采购机制，有助于企业制定生产计划、更新设备及拓展产品种类。今年通过的涉及机械制造业和交通运输业发展相关问题的法律，也是推进这项工作的重要举措。
+&amp;ldquo;联盟认为，确保相关法律规定得到切实落实是一项重要任务。其中包括每年对本地价值创造发展计划的实施情况进行评估，并公布大型采购方的相关排名。目前，机械制造企业已与&amp;lsquo;萨姆鲁克-卡泽纳&amp;rsquo;国家福利基金旗下企业签署147份长期采购协议，总金额约为1029亿坚戈。&amp;rdquo;哈萨克斯坦机械制造商联盟在回复哈通社记者询问时表示。
+目前，哈萨克斯坦多个地区正在形成以铁路装备、汽车、农业机械及工业设备制造为主的产业集群，通过加强企业间协作，推动零部件本土化生产，提高国产产品本地化率。
+位于埃基巴斯图兹市的Railways Systems KZ旗下企业主要生产铁路整体轧制车轮、道岔、钢轨扣件及钢筋混凝土轨枕，同时拓展铁路车辆制造业务。德国铁路公司（Deutsche Bahn）已对哈萨克斯坦生产的铁路车轮表现出兴趣，相关产品正在按照该公司的技术要求进行认证。
+阿斯塔纳是哈萨克斯坦另一重要铁路装备制造中心。法国阿尔斯通（Alstom）公司在当地生产货运和客运电力机车，美国西屋制动公司（Wabtec）生产干线内燃机车，瑞士施泰德铁路公司（Stadler）则生产铁路客车。
+Фото: Қостанай облысы әкімдігі 自2009年以来，Wabtec在阿斯塔纳的工厂已累计组装700台机车，其中42台出口海外市场，内燃机车生产本地化率超过40%。
+2027年，Wabtec计划依托Astana Diesel Service企业，在美国境外首次开展新型柴油发动机生产业务。与Stadler公司签署的合作协议则涵盖557辆铁路客车的生产及后续维护服务。
+卡拉干达州萨兰市正在形成新的工业制造集群。QazTehna、Silk Road Electronics和Tengri Tyres等企业分别在当地生产客车、家用电器及轮胎。
+2026年12月，生产载重汽车及道路施工机械的Saran Machinery工厂，以及生产钢管的TEMPO Kazakhstan工厂相继在当地投产。
+2025年，位于科斯塔奈市的起亚汽车制造工厂（KIA Qazaqstan）和位于阿拉木图市的Astana Motors Manufacturing Kazakhstan汽车制造工厂相继投入运营，两大项目投资总额超过3140亿坚戈。
+两座工厂均采用涵盖车身焊接、涂装等环节的CKD全散件组装工艺，为国内汽车零部件生产创造了新的市场需求。</div>
+<ul>
+<li>2026年机械制造业产值5.38万亿坚戈，前10月投资增54.6%</li>
+<li>制造业产值连续三年超采矿业，2025年领先约3万亿坚戈</li>
+<li>2025年机械产品进口291亿美元，占进口总额44.4%</li>
+<li>已签147份长期采购协议，总金额约1029亿坚戈</li>
+<li>铁路装备、汽车产业集群形成，外资项目加速落地</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上推动制造业升级与进口替代，降低对资源出口依赖；政治上落实经济多元化战略，创造就业；外交上深化与德法美瑞等国产业合作；矿产格局上减少对采矿业单一依赖，促进产业结构多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">19</span> <a href="https://cn.inform.kz/news/niandongtong755-78e5f19e/" target="_blank">今年哈萨克斯坦登记劳动合同数量增加逾75.5万份</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 14:51<span class="source-link"><a href="https://cn.inform.kz/news/niandongtong755-78e5f19e/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>截至2023年12月1日，哈萨克斯坦劳动合同统一登记系统已收录近700万名劳动者的有效合同信息，今年登记劳动合同数量增加逾75.5万份。劳动和社会保障部指出，合同数量增加不代表新增就业岗位增加，因一人可签多份合同。前11个月，涉及5.9万家企业的信息不一致问题已整改。自3月12日起，违规用人单位将被追究行政责任。劳动者可通过eGov.kz或eGov Mobile查询合同登记信息。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：今年哈萨克斯坦登记劳动合同数量增加逾75.5万份
+正文：
+截至今年12月1日，该系统已收录近700万名劳动者的有效劳动合同信息。
+“需要指出的是，劳动合同数量的增加并不意味着新增就业岗位数量的增加，因为一名劳动者可能同时签订多份劳动合同。”劳动和社会保障部在发布的消息中指出。
+国家劳动监察员通过将劳动合同统一登记系统中的信息与其他信息系统的数据进行比对，排查信息不一致的情况，并采取相应整改措施。今年前11个月，涉及5.9万家企业的信息不一致问题已得到整改。
+在统一登记系统中登记劳动合同，有助于确认劳动关系和工龄，减少非正规就业，切实保障劳动者的劳动权益和社会保障权益。
+根据相关规定，用人单位须在规定期限内向劳动合同统一登记系统录入以下信息：
+劳动合同签订信息：自合同签署之日起5个工作日内；
+劳动合同变更及补充信息：自相关文件签署之日起15个自然日内；
+劳动合同终止信息：自合同终止之日起3个工作日内。
+自今年3月12日起，未按规定录入劳动合同信息、未在规定期限内完成信息录入，以及提供不完整或不准确信息的用人单位，将被依法追究行政责任。
+“相关罚款并非由系统自动开出，而是根据检查结果采取相应的行政处罚措施。”劳动和社会保障部强调。
+目前，每名劳动者均可通过电子政务门户网站eGov.kz的个人账户或eGov Mobile移动应用程序，查询本人的劳动合同登记信息。
+如发现劳动合同信息尚未录入系统，或已登记的信息存在错误，劳动者应首先联系用人单位。若用人单位未采取相应措施，劳动者可向国家劳动监察委员会所属地方部门反映情况。
+劳动和社会保障部表示，今后将继续推进减少非正规就业和保障公民劳动权益的相关工作。</div>
+<ul>
+<li>劳动合同登记系统收录近700万劳动者信息，今年增加逾75.5万份合同</li>
+<li>合同数量增加不等于新增就业岗位，一人可签多份合同</li>
+<li>前11个月整改5.9万家企业信息不一致问题</li>
+<li>3月12日起违规用人单位将被追究行政责任</li>
+<li>劳动者可通过eGov.kz或eGov Mobile查询合同登记信息</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策强化劳动权益保障，减少非正规就业，有助于规范劳动力市场，增加社保覆盖，对哈国经济和社会稳定产生积极影响，同时提升政府数字化治理能力。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(6 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/miuprochim-pozitsii-vkachestve-sredney-derzhavi-prezident-5a424cd1" target="_blank">我们将巩固作为中等强国的地位——哈萨克斯坦总统</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/01 03:28<span class="source-link"><a href="https://www.inform.kz/ru/miuprochim-pozitsii-vkachestve-sredney-derzhavi-prezident-5a424cd1" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统发表贺词，宣布政治改革已完成，强调将继续迈向世界文明成就，巩固中等强国地位，并呼吁培养知识、劳动价值观及法律与秩序原则。贺词通过Jibek Joly和Silk Way电视频道及Jibek Joly电台直播，全国公共场所LED屏幕同步播放。阿斯塔纳居民表达了对2027年的梦想与希望。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：我们将巩固作为中等强国的地位——哈萨克斯坦总统
+
+正文：
+——我们将继续坚定地迈向世界文明的成就，巩固作为中等强国的地位，——总统在讲话中指出。
+
+回顾一下，国家元首的贺词在Jibek Joly和Silk Way电视频道进行了直播。总统的贺词也可以在Jibek Joly电台的直播中收听。
+
+国家元首在致辞中表示，哈萨克斯坦的政治改革已经完成。总统还指出，必须培养知识和劳动的价值观，以及法律和秩序的原则。
+
+全国各地的公共场所安装了LED屏幕，这使得人们不仅可以通过电视屏幕和收音机，还可以在人员密集场所看到和听到贺词。阿斯塔纳居民讲述了他们怀着怎样的梦想和希望迎接2027年。</div>
+<ul>
+<li>总统宣布哈政治改革已完成</li>
+<li>强调巩固中等强国地位</li>
+<li>呼吁培养知识劳动价值观与法治秩序</li>
+<li>贺词通过电视、电台及公共场所LED屏直播</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革收官有助于稳定国内政局，提升治理效能；中等强国定位将增强哈国在地区外交中的话语权，并为其矿产与能源合作拓展空间。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/daoduoguorennian-dc3bc149/" target="_blank">托卡耶夫总统收到多国领导人新年贺电</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 22:05<span class="source-link"><a href="https://cn.inform.kz/news/daoduoguorennian-dc3bc149/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统府新闻局称，托卡耶夫总统收到多国领导人新年贺电，包括俄罗斯总统普京、中国国家主席习近平、美国总统特朗普，以及中亚、高加索、中东、欧洲、亚洲和非洲多国元首与政府首脑。阿联酋多位领导人、埃及、伊朗、科威特等也发来贺电。此外，国际组织负责人、外国前政要、企业及金融机构负责人和外交使团代表也致以祝贺。贺电仍在陆续发来，托卡耶夫总统亦向外国领导人致以新年祝福。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">据总统府新闻局消息，向国家元首致以新年祝贺的外国领导人包括俄罗斯总统弗拉基米尔·普京、中国国家主席习近平、美国总统唐纳德·特朗普、塔吉克斯坦总统埃莫马利·拉赫蒙、乌兹别克斯坦总统沙夫卡特·米尔济约耶夫、吉尔吉斯斯坦总统萨德尔·扎帕罗夫、土库曼斯坦总统谢尔达尔·别尔德穆哈梅多夫、土库曼斯坦人民委员会主席库尔班古力·别尔德穆哈梅多夫、阿塞拜疆总统伊利哈姆·阿利耶夫、白俄罗斯总统亚历山大·卢卡申科、亚美尼亚总统瓦哈根·哈恰图良和亚美尼亚总理尼科尔·帕什尼扬。
+
+阿联酋总统穆罕默德·本·扎耶德·阿勒纳哈扬、阿联酋副总统兼总理、迪拜酋长穆罕默德·本·拉希德·阿勒马克图姆、阿联酋副总统兼副总理曼苏尔·本·扎耶德·阿勒纳哈扬、埃及总统阿卜杜勒·法塔赫·塞西、伊朗总统马苏德·佩泽希齐扬和科威特埃米尔米沙勒·艾哈迈德·贾比尔·萨巴赫也向托卡耶夫总统发来了新年贺电。
+
+此外，西班牙国王费利佩六世、挪威国王哈康八世、意大利总统塞尔焦·马塔雷拉、斯洛文尼亚总统娜塔莎·皮尔茨·穆萨尔、克罗地亚总统佐兰·米拉诺维奇、波兰总统卡罗尔·纳夫罗茨基、拉脱维亚总统埃德加斯·林克维奇斯、欧洲理事会主席安东尼奥·科斯塔、日本首相高市早苗、韩国总统李在明、摩尔多瓦总统玛雅·桑杜、塞浦路斯总统尼科斯·赫里斯托祖利季斯和卢旺达总统保罗·卡加梅也向国家元首致以新年祝福。
+
+与此同时，国际和地区组织负责人、外国前国家元首和政府首脑、外国知名政治家、外国大型企业和金融机构负责人、外交使团代表及其他官方人士也纷纷向托卡耶夫总统致以新年祝贺。
+
+目前，各方新年贺电仍在陆续发来。
+
+新年前夕，托卡耶夫总统也向外国国家领导人致以节日问候和新年祝福。</div>
+<ul>
+<li>托卡耶夫总统收到俄、中、美等大国领导人新年贺电</li>
+<li>中亚五国及高加索国家领导人纷纷致贺</li>
+<li>中东多国（阿联酋、埃及、伊朗、科威特）发来贺电</li>
+<li>欧洲、亚洲、非洲多国元首及欧洲理事会主席致贺</li>
+<li>国际组织、前政要、企业及外交使团也致以祝贺</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">多国领导人密集致贺凸显哈萨克斯坦多元平衡外交地位，有助于巩固与俄中美的等距关系，拓展中东与欧洲合作空间，为能源、矿产及过境运输合作营造良好政治氛围。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/yu14-tongchang319-0ec98392/" target="_blank">哈萨克斯坦与塔吉克斯坦双边贸易额突破14亿美元 同比增长31.9%</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 18:45<span class="source-link"><a href="https://cn.inform.kz/news/yu14-tongchang319-0ec98392/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>塔吉克斯坦国家统计局数据显示，今年前11个月哈塔双边贸易额突破14亿美元，同比增长31.9%。其中哈萨克斯坦对塔出口13.2亿美元，自塔进口9300万美元，哈为塔第三大进口来源国，占塔进口总额12.6%。哈主要出口小麦、液化气、钢筋和氧化铝，塔主要出口锌矿石及精矿、未锻轧铅。哈驻塔大使表示下一阶段目标是将双边贸易额提升至20亿美元，两国已签署2030年前扩大贸易规模路线图。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 哈萨克斯坦与塔吉克斯坦双边贸易额突破14亿美元 同比增长31.9%
+正文:
+据哈通社驻杜尚别记者报道，塔吉克斯坦国家统计局数据显示，在两国双边贸易中，哈萨克斯坦对塔吉克斯坦出口占据主导地位。今年前11个月，塔吉克斯坦自哈萨克斯坦进口商品总额达13.2亿美元，对哈萨克斯坦出口额则为9300万美元。
+目前，哈萨克斯坦是塔吉克斯坦第三大进口来源国，仅次于中国和俄罗斯，占塔吉克斯坦进口总额的12.6%。
+在两国双边贸易中，哈萨克斯坦小麦在塔吉克斯坦市场需求旺盛。此外，哈萨克斯坦还向塔吉克斯坦出口液化气及其他气态碳氢化合物、钢筋和氧化铝等产品。
+塔吉克斯坦对哈萨克斯坦出口的商品则主要包括锌矿石及其精矿，以及未锻轧铅。
+此前，哈萨克斯坦驻塔吉克斯坦大使瓦利汗·托列哈诺夫表示，将双边贸易额提升至20亿美元是两国下一阶段的合作目标。
+今年11月，塔吉克斯坦总统埃莫马利·拉赫蒙访问哈萨克斯坦期间，双方签署了旨在扩大2030年前双边贸易规模的路线图。</div>
+<ul>
+<li>前11个月哈塔贸易额超14亿美元，同比增长31.9%</li>
+<li>哈对塔出口13.2亿美元，自塔进口9300万美元</li>
+<li>哈为塔第三大进口来源国，占其进口12.6%</li>
+<li>哈出口小麦、液化气、钢筋、氧化铝，进口锌矿和铅</li>
+<li>两国目标将双边贸易额提升至20亿美元</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，哈对塔出口主导地位巩固其区域供应国角色，小麦与能源产品出口扩大；外交上，拉赫蒙访哈及路线图签署深化双边关系；矿产上，塔向哈出口锌矿和铅，促进哈冶金原料供应多元化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/nianhui11jiaguoyegao-yuzuo-35e42af2/" target="_blank">托卡耶夫年内会见11家美国企业高管 哈美投资与科技合作持续深化</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 16:42<span class="source-link"><a href="https://cn.inform.kz/news/nianhui11jiaguoyegao-yuzuo-35e42af2/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫总统年内会见11家美国企业高管，哈美投资与科技合作持续深化。目前约600家美国企业在哈开展业务，美对哈累计投资超1000亿美元。合作涵盖航空（波音787预计2026年下半年交付）、农业（玛氏1.8亿美元宠物食品厂）、能源（空气产品公司60亿美元天然气化工项目，年处理能力100亿立方米）及人工智能（英伟达等）。部分协议已转化为实际项目，另有一些仍处于谈判或筹备阶段。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">根据哈萨克斯坦总统府公布的信息，部分合作协议已转化为实际生产项目和技术基础设施建设成果，另有一系列投资项目仍处于谈判或前期筹备阶段。
+12月15日，托卡耶夫总统在美国迈阿密举行的二十国集团（G20）峰会上表示，目前约有600家美国企业在哈萨克斯坦开展业务，美国对哈萨克斯坦经济的累计投资已超过1000亿美元。
+2026年，托卡耶夫总统与美国企业高管的首批会晤于2月20日在华盛顿举行。当天，国家元首分别会见了波音公司执行副总裁杰夫·肖基和玛氏公司首席执行官保罗·魏劳赫。
+在与波音公司高管举行的会谈中，双方讨论了阿斯塔纳航空（Air Astana）、SCAT航空和越捷哈萨克斯坦航空（Vietjet Qazaqstan）与波音公司开展合作的相关项目。
+托卡耶夫对阿斯塔纳航空与波音公司达成飞机交付协议表示欢迎。根据总统府当时公布的信息，波音787“梦想客机”预计于2026年下半年交付，这将为哈萨克斯坦与美国之间开通直飞航线创造条件。
+此外，SCAT航空也计划采购波音飞机，并研究与波音公司合作在奇姆肯特机场建设飞机维修服务中心的可能性。目前，开通哈美直飞航线和建设飞机维修服务中心两项倡议仍处于规划阶段。
+与玛氏公司的谈判则取得了实质性投资合作成果。哈萨克斯坦农业部与玛氏公司签署了价值约1.8亿美元的投资协议，计划在阿拉套市建设一座宠物食品生产工厂，推动农工综合体原材料深加工。
+今年6月，总统府在介绍阿拉套市建设发展情况时表示，玛氏宠物护理（Mars Petcare）项目正在推进实施。
+6月18日，托卡耶夫总统在阿斯塔纳会见美国空气产品公司（Air Products）首席执行官爱德华多·梅内塞斯。
+双方围绕天然气加工、天然气化工及煤炭深加工等领域的合作项目进行了讨论。公司方面表示，正在研究扩大对哈萨克斯坦经济投资的可能性。
+Фото: Акорда 12月13日，托卡耶夫在迈阿密会见空气产品公司副总裁瓦茨拉夫·哈兰特，双方重点讨论了以卡沙甘油田原料为基础建设阿特劳天然气加工及石油化工产业集群的相关事宜。
+哈萨克斯坦能源部、哈萨克天然气公司（QazaqGaz）与空气产品公司已就上述领域的合作签署框架协议，计划为相关项目吸引60亿美元投资。
+据哈萨克斯坦能源部长叶尔兰·阿肯热诺夫介绍，新建天然气加工厂的年天然气处理能力有望达到100亿立方米。
+2026年，人工智能和数字基础设施建设成为哈萨克斯坦与美国企业开展合作的重要方向之一。
+4月29日，托卡耶夫总统接见英伟达（NVIDIA）和Firebird AI公司代表，双方围绕人工智能基础设施的设计、建设及运营等问题展开讨论。</div>
+<ul>
+<li>美对哈累计投资超1000亿美元，约600家美企在哈运营</li>
+<li>波音787“梦想客机”预计2026年下半年交付，为哈美直飞创造条件</li>
+<li>玛氏公司签署约1.8亿美元协议，在阿拉套市建宠物食品工厂</li>
+<li>空气产品公司框架协议计划吸引60亿美元投资天然气化工项目</li>
+<li>英伟达等美企参与哈人工智能基础设施设计、建设与运营</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">经济上，美资深化能源化工与农工深加工，助推产业升级；外交上，巩固哈美战略伙伴关系，平衡多边外交；矿产与能源格局上，卡沙甘原料加工集群提升哈天然气化工自主能力，但需警惕对美技术依赖。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/trippyuzhongjianyoushixian-laiyuji-e95bcba1/" target="_blank">TRIPP项目与中间走廊有望实现互联互通 哈萨克斯坦迎来过境运输与投资新机遇</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 16:10<span class="source-link"><a href="https://cn.inform.kz/news/trippyuzhongjianyoushixian-laiyuji-e95bcba1/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2025年8月8日美亚阿三国签署《华盛顿宣言》为TRIPP项目奠基。项目核心为亚美尼亚休尼克州约44公里路段，连接阿塞拜疆本土与纳希切万，有望成为中间走廊支线。配套包括阿塞拜疆110公里铁路（2027年延伸至亚美尼亚边境）、纳希切万194公里铁路改造（运力1500万吨）、土耳其224公里铁路（投资24亿欧元，2029年运营）。2026年美亚签署协议并成立TRIPP开发公司，美方持股74%，亚方26%，土地初始期限49年。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">2025年8月8日，美国总统唐纳德·特朗普、亚美尼亚总理尼科尔·帕希尼扬和阿塞拜疆总统伊利哈姆·阿利耶夫签署的《华盛顿宣言》，为TRIPP项目的实施奠定了基础。
+
+项目第一阶段的主要目标，是恢复经亚美尼亚境内连接阿塞拜疆本土与纳希切万自治共和国的交通联系。从更广泛的区域运输体系来看，TRIPP有望成为跨里海国际运输路线（中间走廊）的重要支线。
+
+项目位于亚美尼亚境内的核心路段全长约44公里，地处休尼克州，东接阿塞拜疆本土，西连纳希切万自治共和国。按照规划，该区域将建设铁路、公路及能源基础设施。项目框架文件还提出了建设管道和光纤通信线路的可能性，但相关设施的具体用地尚未确定。
+
+亚美尼亚境内路段东侧将与阿塞拜疆正在建设的霍拉迪兹—阿格班德铁路干线相连接。该线路全长110公里，途经菲祖利、杰布拉伊尔和赞格兰等地区。
+
+根据阿塞拜疆方面公布的官方信息，该铁路计划于2027年延伸至亚美尼亚边境。
+
+Фото: Акорда 与此同时，纳希切万境内连接奥尔杜巴德与萨达拉克方向、主线全长约194公里的铁路系统也正在进行现代化改造。据阿塞拜疆总统办公厅消息，相关铁路基础设施完成升级后，年货物运输能力将提升至1500万吨。
+
+土耳其方面于2025年启动了全长224公里的卡尔斯—厄德尔—阿拉勒克—迪卢朱铁路建设项目。该线路途经卡尔斯省和厄德尔省，将土耳其铁路网络延伸至纳希切万边境。
+
+该铁路设计年货运能力为1500万吨，年客运能力为550万人次，项目总投资预计为24亿欧元。项目承建方Kalyon İnşaat公司计划于2029年9月将铁路投入运营。
+
+由此可见，休尼克州境内这段仅44公里的交通线路一旦建成投运，将为货物自里海经阿塞拜疆、亚美尼亚、纳希切万和土耳其进入欧洲市场开辟新的陆路运输通道。
+
+未来，新路线还有望与巴库—第比利斯—卡尔斯铁路及黑海沿岸港口实现互联互通，为国际货运企业提供更多运输路线选择。
+
+2026年1月14日，亚美尼亚与美国就TRIPP项目实施框架达成一致。6月4日，双方签署政府间战略合作协议。该协议于10月28日获得亚美尼亚议会批准，并于11月11日正式生效。
+
+此外，亚美尼亚、美国和阿塞拜疆于11月7日成立技术规划工作组，负责协调多式联运相关工作。
+
+11月23日，亚美尼亚总理尼科尔·帕希尼扬与美国总统唐纳德·特朗普宣布，TRIPP项目正式进入实际实施阶段。休尼克州拟建交通线路沿线的前期准备工作随即启动。
+
+亚美尼亚政府还决定成立TRIPP开发公司（TRIPP Development Company）。根据相关安排，美国方面将持有该公司74%的股份，亚美尼亚方面持股26%。亚美尼亚政府已投入1000万德拉姆（约合2.8万美元）作为初始注册资本。
+
+Фото: Kazinform/ЖИ 根据项目框架协议，相关土地的开发和使用权初始期限为49年。经双方协商一致，可再延长50年，但届时亚美尼亚方面在项目公司的持股比例须提高至49%。</div>
+<ul>
+<li>美亚阿签署《华盛顿宣言》，TRIPP项目正式启动</li>
+<li>亚美尼亚44公里核心路段连接阿塞拜疆与纳希切万</li>
+<li>配套铁路总长超500公里，运力达1500万吨</li>
+<li>TRIPP开发公司美方持股74%，亚方26%</li>
+<li>项目有望接入中间走廊，开辟里海至欧洲新通道</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">TRIPP将强化哈萨克斯坦作为中间走廊关键过境国的地位，增加经里海—阿塞拜疆—亚美尼亚—土耳其至欧洲的货运量，为哈国出口和过境收入带来新机遇，同时推动区域互联互通格局重塑。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/yongguojinzuo-li-fcf3d0f3/" target="_blank">库雷克港启用国际先进码头操作系统 加速跨里海运输数字化转型</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 12:10<span class="source-link"><a href="https://cn.inform.kz/news/yongguojinzuo-li-fcf3d0f3/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>库雷克港完成码头操作系统（TOS）综合测试，预计未来数月正式投运，覆盖全部生产作业流程。该系统由哈萨克斯坦国家铁路公司数字化部门与新加坡Global DTC共同部署，是2026年7月托卡耶夫访华期间双方签署战略合作协议的首项实质成果。系统涵盖六项核心流程，包括滚装运输的货运汽车、铁路货车及普通货物进出口作业，将推动港口从人工管理转向统一数字化管理，缩短货物处理与车辆等待时间。库雷克港是哈国六大海港及陆路物流场站数字化计划中首个引入TOS的设施，下一阶段将推广至阿克套港及多斯特克、阿腾科里、阿斯塔纳、阿克托别物流场站。库雷克港出口货物占比达54%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 库雷克港启用国际先进码头操作系统 加速跨里海运输数字化转型
+正文:
+在完成系统综合测试后，预计未来数月内正式投入生产运营。根据项目规划，届时该系统将覆盖港口全部生产作业流程。
+2026年7月，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫访华期间，哈萨克斯坦国家铁路公司与Global DTC公司在上海签署了关于哈萨克斯坦交通运输场站及港口数字化建设的战略合作协议。库雷克港码头操作系统的启用，是落实该协议取得的首项实质性成果。
+目前，该系统的部署工作由哈萨克斯坦国家铁路公司数字化部门与新加坡科技企业Global DTC共同推进。
+TOS系统的引入，将推动港口由以人工操作为主的生产管理模式向统一数字化管理模式转变。此前，港口车辆登记、排队调度、单证办理及货物装载计划制定等工作主要依靠人工完成。
+新系统启用后，从车辆抵港登记、货物装载计划制定、作业调度、服务记录到车辆离港确认，各个环节均将在统一数字化平台上完成，并可对作业进度进行实时监控。
+该系统涵盖港口六项核心生产作业流程，具体包括采用滚装（Ro-Ro）运输方式开展的货运汽车、铁路货车及普通货物进出口作业。
+此举将有效缩短货物处理时间和运输车辆等待时间，减少人工操作，提高现有基础设施利用效率，为进一步提升港口吞吐能力创造条件。
+该项目对于发展连接亚洲与欧洲的跨里海国际运输路线（中间走廊）也具有重要意义。港口作业数字化将进一步提高运输流程的透明度，使货物交付时间更加精准、可控。
+根据哈萨克斯坦六大海港及陆路物流场站数字化建设计划，库雷克港是首个引入TOS系统的设施。下一阶段，该系统将陆续推广至阿克套港，以及多斯特克、阿腾科里、阿斯塔纳和阿克托别物流场站。
+该计划的实施将为哈萨克斯坦交通物流基础设施建立一体化数字管理体系奠定基础，进一步释放国家过境运输潜力，巩固哈萨克斯坦作为欧亚地区重要交通物流枢纽的地位。
+此前公布的数据显示，库雷克港货物吞吐量中，出口货物占比达54%。</div>
+<ul>
+<li>库雷克港TOS系统完成测试，未来数月投运，覆盖全部生产流程</li>
+<li>系统由哈国铁数字化部门与新加坡Global DTC共同部署</li>
+<li>系2026年7月托卡耶夫访华签署战略协议的首项实质成果</li>
+<li>涵盖六项核心流程，包括滚装运输的汽车、铁路货车及普通货物</li>
+<li>库雷克港为首个引入TOS设施，后续推广至阿克套港等五处场站</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治：落实托卡耶夫访华协议，彰显哈中合作与数字化治理决心。经济：提升港口效率与吞吐能力，释放过境运输潜力。外交：强化哈国欧亚交通枢纽地位，深化跨里海中间走廊合作。矿产：出口货物占比54%，数字化将增强矿产等大宗商品出口的时效与透明度。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(1 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://cn.inform.kz/news/xingjiangfaxingguozhu-febd9b75/" target="_blank">哈萨克斯坦央行将发行国际象棋主题收藏纪念币</a></h3>
+<div class="item-meta">哈通社中文版 · 12/31 20:47<span class="source-link"><a href="https://cn.inform.kz/news/xingjiangfaxingguozhu-febd9b75/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦国家银行将与德国巴伐利亚州造币厂合作发行国际象棋主题收藏纪念币，分阶段推出涵盖全部黑白棋子形象的纪念币。每枚面值200坚戈，重15.6克，直径36毫米，铜镍合金材质，嵌有白色或黑色聚合物环，发行量每款5000枚。纪念币设计融入金帐汗国历史文化遗产元素，并配有限量收藏册。纪念币为法定货币，可按面值用于支付。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">纪念币具体发售日期将在国家银行官方网站另行公布。
+该系列纪念币由哈萨克斯坦国家银行与德国巴伐利亚州造币厂（Bayerisches Hauptmünzamt）合作制作，采用该造币厂的专利技术，在纪念币坯体中嵌入白色或黑色聚合物环。
+根据项目规划，涵盖全部黑白国际象棋棋子形象的纪念币将分阶段发行，每枚纪念币均采用独立透明塑封包装。
+此外，国家银行还将限量推出专门设计的收藏册，采用可折叠国际象棋棋盘造型。收藏册内附一枚白色“王”主题纪念币，其余预留位置可由收藏者随着新款纪念币的陆续发行自行填充。
+值得一提的是，该系列纪念币的棋子艺术设计融入了金帐汗国时期的历史文化遗产元素。
+纪念币采用铜镍合金（МН 25）制成，每枚均嵌有白色或黑色聚合物环，具体规格如下：
+面值：200坚戈；
+重量：15.6克；
+直径：36毫米；
+铸造品质：光亮未流通级（Brilliant Uncirculated）；
+发行量：每款5000枚。
+国家银行指出，该系列纪念币为哈萨克斯坦法定货币，可在全国范围内按面值用于各类支付。境内所有银行均须按面值受理相关纪念币的账户存入、转账、兑零及兑换业务。</div>
+<ul>
+<li>哈央行与德国巴伐利亚州造币厂合作发行国际象棋主题纪念币</li>
+<li>纪念币分阶段发行，涵盖全部黑白棋子，每款发行量5000枚</li>
+<li>面值200坚戈，重15.6克，直径36毫米，铜镍合金嵌聚合物环</li>
+<li>设计融入金帐汗国历史文化遗产元素，配限量收藏册</li>
+<li>纪念币为法定货币，可在全国按面值支付和兑换</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">此举有助于提升哈萨克斯坦货币文化影响力，促进收藏市场发展，并加强哈德造币技术合作。纪念币融入金帐汗国元素，强化国家历史认同，对政治文化有积极意义，经济上可带动钱币收藏消费。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2027-01-01 09:03</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
