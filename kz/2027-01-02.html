@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027年1月2日 - 哈萨克斯坦每日要闻</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background: #0d1117; color: #c9d1d9; line-height: 1.75; min-height: 100vh;
+}
+.container { max-width: 880px; margin: 0 auto; padding: 24px 20px 60px; }
+
+/* ===== 页头 ===== */
+.header { text-align: center; padding: 30px 0 16px; border-bottom: 1px solid #21262d; margin-bottom: 16px; }
+.header h1 { font-size: 1.8em; font-weight: 800; color: #f0f6fc; margin-bottom: 8px; }
+.header .meta { font-size: .95em; color: #8b949e; }
+.header .meta .issue { color: #7ee7f5; font-weight: 700; }
+.header .nav-links { margin-top: 10px; font-size: .85rem; }
+.header .nav-links a { color: #58a6ff; text-decoration: none; }
+.header .nav-links a:hover { text-decoration: underline; }
+
+/* ===== 时间范围说明 ===== */
+.window-bar {
+  text-align: center; margin: 14px 0 16px;
+  background: #161b22; border: 1px solid #30363d; border-left: 4px solid #f0b90b;
+  border-radius: 8px; padding: 9px 16px;
+  font-size: .88rem; color: #e6edf3;
+}
+.window-bar b { color: #f0b90b; font-weight: 600; }
+
+/* ===== 统计条 ===== */
+.stats-bar { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin: 4px 0 18px; }
+.stat-chip { padding: 4px 14px; background: #161b22; border: 1px solid #21262d; border-radius: 20px; font-size: .82rem; color: #8b949e; }
+
+/* ===== 目录导航（紧凑 tab 条） ===== */
+.toc {
+  display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+  margin: 0 0 26px; padding: 10px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 10px;
+}
+.toc-label { font-size: .85rem; font-weight: 700; color: #8b949e; margin-right: 6px; white-space: nowrap; }
+.toc-item {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #0d1117; border: 1px solid #30363d;
+  border-radius: 8px; padding: 6px 12px;
+  font-size: .85rem; color: #e6edf3; text-decoration: none;
+  transition: all .18s; line-height: 1.3;
+}
+.toc-item:hover { border-color: #00AFCA; color: #f0f6fc; transform: translateY(-1px); }
+.toc-icon { font-size: .95em; }
+.toc-count {
+  background: #00AFCA22; color: #7ee7f5; border-radius: 6px;
+  padding: 0 6px; font-size: .78rem; font-weight: 700; min-width: 20px; text-align: center;
+}
+
+/* ===== 板块 ===== */
+.doc-section { margin-top: 34px; }
+.section-title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 1.12rem; font-weight: 700; color: #e6edf3;
+  padding: 10px 16px; margin-bottom: 12px;
+  background: #161b22; border: 1px solid #21262d; border-left: 4px solid #c0392b;
+  border-radius: 8px;
+}
+.sec-seq {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 26px; height: 26px; background: #c0392b; color: #fff;
+  border-radius: 6px; font-size: .85rem; font-weight: 700;
+}
+.section-title .count { font-size: .85rem; color: #8b949e; font-weight: 400; margin-left: auto; }
+
+/* ===== 单条 ===== */
+.item {
+  padding: 16px 6px 14px 16px; margin-bottom: 4px;
+  border-left: 3px solid transparent;
+  border-bottom: 1px solid #161b22;
+  transition: background .15s;
+}
+.item:hover { background: #131920; border-left-color: #00AFCA; }
+.item-title { display: flex; align-items: flex-start; gap: 10px; font-size: 1.02rem; font-weight: 650; color: #e6edf3; margin-bottom: 6px; }
+.item-title a { color: #e6edf3; text-decoration: none; }
+.item-title a:hover { color: #58a6ff; }
+.item-num {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  min-width: 30px; height: 26px; background: #c0392b40; color: #c0392b;
+  border-radius: 6px; font-size: .82rem; font-weight: 700; margin-top: 3px;
+}
+.item-meta { font-size: .78rem; color: #8b949e; margin: 0 0 8px 40px; }
+.item-meta .source-link { margin-left: 8px; }
+.item-meta .source-link a { color: #58a6ff; text-decoration: none; }
+.item-meta .source-link a:hover { text-decoration: underline; }
+
+/* 摘要 */
+.item-summary {
+  margin: 8px 0 8px 40px; padding: 9px 14px;
+  background: #161b22; border: 1px solid #21262d; border-radius: 0 8px 8px 0;
+  font-size: .9rem; color: #d4d9e0; line-height: 1.8;
+}
+.item-summary b { color: #58a6ff; font-weight: 600; }
+
+/* 展开全文 */
+.summary-toggle { margin: 6px 0 2px 40px; font-size: .8rem; color: #58a6ff; cursor: pointer; user-select: none; display: inline-block; padding: 3px 0; }
+.summary-toggle:hover { text-decoration: underline; }
+.summary-toggle .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; }
+.summary-toggle.open .arrow { transform: rotate(90deg); }
+.full-content {
+  display: none; margin: 8px 0 4px 40px;
+  font-size: .88rem; line-height: 1.85; color: #c9d1d9;
+  background: #0d1117; border: 1px dashed #30363d;
+  border-radius: 8px; padding: 12px 16px; white-space: pre-wrap;
+}
+.full-content.show { display: block; }
+
+/* 要点 */
+.item ul { margin: 6px 0 6px 40px; padding-left: 18px; }
+.item ul li { margin-bottom: 5px; font-size: .9rem; color: #c9d1d9; }
+
+/* 影响 */
+.item-impact {
+  margin: 10px 0 4px 40px; padding: 8px 14px;
+  background: #f0b90b10; border-left: 3px solid #f0b90b;
+  border-radius: 0 6px 6px 0; font-size: .9rem;
+}
+.impact-label { font-weight: 700; color: #f0b90b; margin-right: 8px; }
+.impact-text { color: #d4d9e0; }
+
+.empty { color: #8b949e; font-size: .9rem; padding: 14px 0 14px 40px; font-style: italic; }
+
+/* ===== 页脚 ===== */
+.footer { text-align: center; color: #8b949e; font-size: .8rem; padding: 40px 0 0; border-top: 1px solid #21262d; margin-top: 44px; }
+.footer a { color: #58a6ff; text-decoration: none; }
+
+/* ===== 响应式 ===== */
+@media (max-width: 600px) {
+  .header h1 { font-size: 1.5em; }
+  .toc { gap: 5px; padding: 8px 10px; }
+  .toc-item { font-size: .78rem; padding: 5px 9px; }
+  .item { padding-left: 10px; }
+  .item ul { margin-left: 8px; }
+  .item-impact { margin-left: 8px; }
+  .item-summary { margin-left: 8px; }
+  .summary-toggle { margin-left: 8px; }
+  .full-content { margin-left: 8px; }
+  .item-meta { margin-left: 8px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>🇰🇿 哈萨克斯坦每日要闻</h1>
+    <div class="meta">📅 2027年1月2日日报</div>
+    <div class="nav-links"><a href="../index.html">← 返回首页</a></div>
+  </div>
+
+  <div class="window-bar">📌 本日报抓取新闻时间范围：2027年01月01日早9:00至2027年01月02日早9:00（北京时间）</div>
+
+  <div class="stats-bar"><span class="stat-chip">共 12 条</span><span class="stat-chip">3 板块</span><span class="stat-chip">哈通社</span></div>
+
+  <div class="toc">
+    <span class="toc-label">📑 目录</span>
+    <a class="toc-item" href="#sec-politics_domestic"><span class="toc-icon">🏛️</span>内政<span class="toc-count">8</span></a>
+<a class="toc-item" href="#sec-politics_foreign"><span class="toc-icon">🌍</span>外交<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-finance"><span class="toc-icon">💰</span>金融<span class="toc-count">2</span></a>
+<a class="toc-item" href="#sec-mining"><span class="toc-icon">⛏️</span>矿产<span class="toc-count">0</span></a>
+
+  </div>
+
+<div class="doc-section" id="sec-politics_domestic">
+<h2 class="section-title"><span class="sec-seq">一</span> 政治新闻及分析（内政） <span class="count">(8 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/289-kolledzhey-kazahstana-podklyuchatsya-krealizatsii-programmi-narodnaya-stroyk-019f496b" target="_blank">哈萨克斯坦289所学院将参与“全民建设”计划</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/02 00:01<span class="source-link"><a href="https://www.inform.kz/ru/289-kolledzhey-kazahstana-podklyuchatsya-krealizatsii-programmi-narodnaya-stroyk-019f496b" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦“人民建设”计划将重点建设学校，解决三班制教学、危房和学生名额短缺问题，并关注包容性学校。全国289所学院将参与，为建筑业培养人才。自2019年以来，哈已建成1342所新学校，提供110万个名额；其中“Келешек мектептері”国家项目建成217所学校，提供46万个名额，40%位于农村。计划到2029年底拨款约20万亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦289所学院将参与实施“人民建设”计划
+正文：
+“人民建设”计划的优先方向之一将是建设学校，并综合解决三班制教学、危房和学生名额短缺问题。将特别关注为有特殊教育需求的儿童创建包容性学校。
+全国289所学院也将参与该计划的实施，为建筑行业培养合格的专业人才。
+据该部数据，自2019年以来，哈萨克斯坦已建成1342所新学校，提供110万个学生名额。在此期间：
+在国家项目“Келешек мектептері”框架下，根据国家元首的指示实施，已建成217所现代化学校，提供46万个学生名额。其中40%的项目位于农村地区。
+该部门指出，该计划的实施将有助于保障儿童平等获得优质教育的机会，促进地区发展，并加强国家的人力资本。
+回顾一下，计划到2029年底为实施“人民建设”计划拨款约20万亿坚戈。</div>
+<ul>
+<li>“人民建设”计划优先建设学校，解决三班制、危房和名额短缺</li>
+<li>289所学院参与，为建筑业培养合格专业人才</li>
+<li>2019年以来建成1342所学校，提供110万个学生名额</li>
+<li>国家项目“Келешек мектептері”建成217所学校，40%在农村</li>
+<li>到2029年底计划拨款约20万亿坚戈实施该计划</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将改善教育基础设施，促进地区发展和人力资本积累；289所学院参与将缓解建筑行业人才短缺，推动建筑业发展；大规模财政投入可能影响国家预算分配，并带动相关产业发展。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/nianguojiafa-5e4614d5/" target="_blank">“建设，再建设！”——托卡耶夫新年贺词勾勒国家发展新蓝图</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 18:05<span class="source-link"><a href="https://cn.inform.kz/news/nianguojiafa-5e4614d5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>托卡耶夫发表时长18分40秒的新年贺词，总结2026年通过新宪法、革新议会制度等政治改革成果，明确2027年发展重点。他强调政治改革基本完成后，国家重心转向“全民建设”，推进学校、医院、基础设施、数据中心及能源设施建设，创造就业。将“清洁哈萨克斯坦”提升为国家理念，重视人工智能与人力资本，自2027年1月1日起提高最低工资，持续推进反腐败，并表彰劳动者。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：“建设，再建设！”——托卡耶夫新年贺词勾勒国家发展新蓝图
+
+正文：
+在新年贺词中，托卡耶夫总结了过去一年政治改革和经济发展取得的成果，明确了2027年的发展重点，并特别关注以辛勤劳动推动国家发展的广大民众。
+总统将2026年称为具有标志性意义的一年。这一年，哈萨克斯坦通过了新宪法，完成了议会制度的革新。在这一过程中，维护国家主权始终是首要任务。
+随着政治改革基本完成，国家发展重心将进一步转向建设与发展。
+按照国家元首提出的发展方向，全国各地将推进学校、医院、基础设施、数据中心及能源设施建设，并创造新的就业岗位。总统指出，这些建设成果将成为留给子孙后代的宝贵财富，长期造福人民。
+然而，“全民建设”并不仅限于建筑和道路等基础设施建设。
+托卡耶夫将“清洁哈萨克斯坦”倡议提升至国家理念层面，其核心价值包括整洁、勤劳、守法和建设精神。这并非一项阶段性活动，而是贯穿“全民建设”的核心理念。
+人工智能发展和人力资本建设同样是国家未来发展的重要战略方向，关系到国家的未来与独立。
+在全球武装冲突频发的背景下，国家的智力潜能日益凸显其重要性。总统指出，只有智慧、富有创造力和充满活力的民族，才能在新的世界格局中占据应有的位置。
+为此，国家将更加重视青年、科研人员、教师、医生以及创意产业的发展。
+与此同时，国家将继续落实各项社会保障措施。自2027年1月1日起，最低工资标准将有所提高，反腐败工作也将持续推进。人民团结仍是国家发展的重要价值基石。
+“只要我们团结一心，就一定能够实现所有既定目标。”托卡耶夫强调。
+在新年贺词中，国家元首还点名表彰了为国争光的哈萨克斯坦公民，并向跨年之际仍坚守工作岗位的军人、医务人员、执法人员、救援人员和市政公共服务人员表示感谢。
+这一对劳动者的关注也体现在新年贺词的视频画面中。伴随总统讲话，来自全国各地的普通劳动者，以及文化、科学和体育领域的杰出代表相继出现在镜头中，展现了不同职业、不同领域民众参与国家建设的风貌。
+值得关注的是，此次新年贺词时长达18分40秒，是托卡耶夫担任总统以来时间最长的一次新年贺词。相比之下，上一年度的新年贺词时长仅为9分多钟。
+从总结政治改革和经济发展成果，到部署基础设施建设、科技创新和人力资本发展任务，此次新年贺词已超越传统节日祝福的范畴，具有鲜明的纲领性特征。</div>
+<ul>
+<li>2026年通过新宪法并革新议会制度，主权维护为首要任务</li>
+<li>政治改革基本完成，国家重心转向“全民建设”与基础设施</li>
+<li>“清洁哈萨克斯坦”提升为国家理念，强调整洁勤劳守法</li>
+<li>重视人工智能与人力资本，关注青年科研教育医疗</li>
+<li>2027年1月1日起提高最低工资，反腐败持续推进</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治改革收官后转向建设，有助于巩固政权合法性；大规模基建与提高最低工资将刺激经济与就业；强调人力资本和人工智能提升长期竞争力；外交上保持主权优先，矿产与能源设施建设或影响资源开发格局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">3</span> <a href="https://cn.inform.kz/news/zhongxiaoyechenggdp-ruyefada-148bb8e8/" target="_blank">中小企业贡献逾四成GDP 哈萨克斯坦如何破解企业发展壮大难题？</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 17:32<span class="source-link"><a href="https://cn.inform.kz/news/zhongxiaoyechenggdp-ruyefada-148bb8e8/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年上半年，哈萨克斯坦中小企业占GDP比重达40.4%，产值45.4万亿坚戈，同比增长6.3%，经营主体近200万个，提供近400万就业岗位。但实际运营主体数量从年初218万个降至7月1日的197万个，前9个月个体工商户注销35.62万个，同比增长59%。政府计划实施微型和小型企业三年暂停检查、中型企业五年发展计划，并通过“达穆”基金、“发展”优惠贷款和“创业地区”计划提供融资支持，同时扩大政府采购参与。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 中小企业贡献逾四成GDP 哈萨克斯坦如何破解企业发展壮大难题？
+
+正文:
+为破解制约企业发展的瓶颈，哈萨克斯坦政府计划实施针对微型和小型企业的三年暂停检查措施，启动中型企业发展五年综合计划，并进一步扩大中小企业参与政府采购的机会。这些举措能否推动中小企业实现由数量增长向质量提升的转变？
+
+哈萨克斯坦国家经济部数据显示，2026年上半年，中小企业在国民经济中的占比较上年同期提高0.6个百分点，达到40.4%。中小企业产值达45.4万亿坚戈，同比增长6.3%。
+
+目前，全国拥有近200万个中小企业经营主体，为近400万人提供就业岗位。
+
+值得关注的是，尽管中小企业对国民经济的贡献不断提升，但实际运营的经营主体数量在过去数月有所下降。
+
+2020年，哈萨克斯坦实际运营的中小企业经营主体数量为136万个，到2026年初增至218万个。然而，据国家统计局数据，截至2026年7月1日，这一数字已降至197万个。
+
+2026年前9个月，全国共有35.62万个个体工商户注销登记，较2025年同期增长59%。
+
+不过，“Qazaq Expert Club”专家、金融专家玛尔詹·巴克科扎（Маржан Баққожа）指出，个体工商户注销登记并不意味着实际经营活动已经终止。
+
+据其介绍，在上述注销登记的个体工商户中，有15.18万个在2025年没有取得经营收入，另有7.39万个以自雇人员身份继续开展经营活动，两者合计约占注销总数的63%。
+
+资金不足是创业者面临的首要难题之一。银行发放贷款通常要求提供抵押物，而初创企业往往缺乏可用于抵押的资产。在此情况下，哈萨克斯坦“达穆”（Даму）创业发展基金可为企业提供贷款担保。
+
+据国家经济部数据，2026年，通过该基金获得支持的项目近8400个，涉及贷款总额达3万亿坚戈，其中大部分支持措施为贷款担保。
+
+与此同时，优惠贷款项目“发展”（Өрлеу）已为682个项目提供融资支持。在该计划的新阶段，企业可获得最高70亿坚戈、期限最长10年、年利率不超过12.6%的贷款。
+
+针对地方企业发展，哈萨克斯坦还推出了“创业地区”（Іскер аймақ）计划，根据各地区产业特点和实际需求提供针对性支持。截至目前，该计划已支持约1300个项目，涉及资金超过830亿坚戈。
+
+此外，全国17个地区通过流动服务办公室为创业者提供咨询服务，使偏远农村地区居民无需前往城市即可获得相关帮助。
+
+除融资支持外，减轻行政监管负担也是改善营商环境的重要方向。
+
+2026年上半年，个体工商户违法行为数量下降34%，但罚款总额却增长近11%，计划外检查次数更是增加了数十倍。</div>
+<ul>
+<li>中小企业占GDP比重达40.4%，产值45.4万亿坚戈，同比增长6.3%</li>
+<li>实际运营主体数量从年初218万个降至7月1日的197万个</li>
+<li>前9个月个体工商户注销35.62万个，同比增长59%</li>
+<li>“达穆”基金支持近8400个项目，贷款总额达3万亿坚戈</li>
+<li>政府拟实施微型和小型企业三年暂停检查措施</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">中小企业占比提升有助于经济多元化和就业稳定，但主体数量下降反映经营压力。融资担保和优惠贷款将缓解资金瓶颈，暂停检查与扩大政府采购可改善营商环境，但罚款增长和计划外检查激增显示监管执行仍存矛盾，政策效果有待观察。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">4</span> <a href="https://cn.inform.kz/news/nianyougongfadadian-3de71536/" target="_blank">总统新年贺词有何变化？哈萨克斯坦公共发展研究院解析六大特点</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 14:35<span class="source-link"><a href="https://cn.inform.kz/news/nianyougongfadadian-3de71536/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦公共发展研究院分析总统新年贺词变化：文本篇幅增77%，量化指标使用频次增近4倍，47.4%篇幅总结成果；政治法律议题占比从7.2%升至11%，标志政治改革基本完成转向国家建设；国家建设、主权与团结主题占比最高约14%，国际地位与安全表述从8.8%升至12.1%，两次定位“中等强国”；提出2027年为“全民建设年”，建设表述从14次增至28次，科技议题从4.8%升至7%。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题: 总统新年贺词有何变化？哈萨克斯坦公共发展研究院解析六大特点
+正文:
+此次研究以两次新年贺词的哈萨克语和俄语官方文本为基础，采用定量与定性内容分析、词频分析以及文本情感倾向分析等方法开展。
+第一，更加突出国家发展实际成果与未来发展方向。
+与上一年度相比，今年新年贺词的文本总篇幅增加近77%，量化指标的使用频次增至近4倍。其中，47.4%的篇幅用于总结过去一年的发展成果。
+研究认为，今年新年贺词的重要特点，在于将国家发展的具体指标与下一阶段的战略发展方向相结合。
+第二，从政治改革迈向国家建设新阶段。
+涉及政治改革和法律议题的相关表述占比由7.2%升至11%。
+如果说上一年度的新年贺词主要着眼于即将实施的宪法改革，那么今年的贺词则更加关注改革取得的制度性成果。在此背景下，国家元首关于政治改革实际上已基本完成、国家建设仍将继续推进的表述具有重要意义。
+第三，突出国家建设、国家主权与社会团结。
+上述主题在各类议题中的占比最高，约为14%。“哈萨克斯坦”“国家”和“人民”位列使用频率最高的词汇和概念之中。
+与此同时，涉及哈萨克斯坦国际地位及安全问题的相关表述占比由8.8%升至12.1%。国家元首在贺词中两次将哈萨克斯坦定位为“中等强国”。
+研究指出，在全球局势不稳定的背景下，巩固国家主权、维护社会团结和保障国家可持续发展被置于相互关联的框架下加以阐述。
+第四，“全民建设”成为超越基础设施建设范畴的综合性发展议程。
+今年新年贺词提出的核心纲领性倡议，是将2027年确定为“全民建设年”。涉及建设和基础设施的相关表述次数由14次增至28次，增长一倍。
+国家元首将“清洁哈萨克斯坦”倡议确定为“全民建设”的核心，使基础设施建设与培育新的社会道德规范、劳动文化和公民责任意识紧密结合。
+与此同时，科技发展仍占据重要地位。涉及数字化、人工智能和科学发展的相关表述占比由4.8%升至7%，体现出国家战略优先方向的延续性。</div>
+<ul>
+<li>新年贺词篇幅增77%，量化指标频次增近4倍，47.4%总结成果</li>
+<li>政治法律议题占比从7.2%升至11%，政治改革基本完成转向国家建设</li>
+<li>国家建设、主权与团结主题占比最高约14%，两次定位“中等强国”</li>
+<li>国际地位与安全表述从8.8%升至12.1%，强调主权与可持续发展</li>
+<li>2027年定为“全民建设年”，建设表述翻倍，科技议题升至7%</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">贺词转向成果展示与国家建设，政治改革收尾利于政局稳定；量化指标与“全民建设年”强化经济动员，基建与科技优先延续；两次“中等强国”定位及安全议题上升，显示外交更重主权与多边平衡；矿产与基建联动或推动资源开发规范化。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">5</span> <a href="https://cn.inform.kz/news/jia2027nianjiangmianliangdaxing-0344d394/" target="_blank">专家：库鲁尔泰2027年将面临两大制度性考验</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 14:15<span class="source-link"><a href="https://cn.inform.kz/news/jia2027nianjiangmianliangdaxing-0344d394/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>2026年哈萨克斯坦完成向单院制议会过渡，3月15日新宪法公投通过，8月23日举行首次库鲁尔泰议员选举，投票率74.08%，超935万选民参与，选出145名议员。专家塔瑟姆指出，2027年库鲁尔泰面临两大考验：监督“全民建设”计划约6.5万亿坚戈基础设施资金的使用，以及提升立法议程自主性（目前36项法案中仅10项由议员提出）。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：专家：库鲁尔泰2027年将面临两大制度性考验
+
+正文：
+专家指出，哈萨克斯坦向单院制最高代议机构过渡，以及举行国家历史上首次库鲁尔泰议员选举，是2026年最重要的政治事件之一。
+
+据其介绍，实行单院制议会的问题在哈萨克斯坦政界和专家学界已讨论了20年。然而，直到2026年，社会各界才就哈萨克斯坦议会制度未来发展方向达成广泛的社会政治共识。
+
+此前，议会改革工作组对各政党、专家及公民提出的建议进行了汇总和研究。2026年3月15日，通过全民公投获得通过的新宪法，从法律层面确立了向单院制议会过渡的制度基础。
+
+专家援引相关数据指出，2026年8月23日，哈萨克斯坦举行首次库鲁尔泰议员选举，超过935万名选民参加投票，投票率达74.08%。8月28日，首届库鲁尔泰第一次会议正式开幕。
+
+塔瑟姆认为，2026年政治变革的历史意义主要体现在三个方面：一是延续了国家政治传统，二是推动了立法程序改革，三是进一步强化了政党在政治生活中的作用。
+
+“立法权集中于单一议院、法案实行三读审议制度，以及享有立法倡议权的主体范围扩大，将有助于更加高效、连贯地作出决策。与此同时，每名议员及整个议员群体对立法质量承担的责任也将进一步加重。”专家说。
+
+他认为，库鲁尔泰145名议员通过全国统一选区、按照比例代表制选举产生，标志着哈萨克斯坦政党建设迈入新的发展阶段。
+
+不过，专家指出，新成立的库鲁尔泰在2027年将面临至少两大制度性考验。
+
+第一项考验是对“全民建设”计划实施情况的监督。
+
+“到2029年底，哈萨克斯坦计划从国家基金拨出约6.5万亿坚戈，用于全国基础设施的大规模现代化改造。能否对如此庞大规模的资金实施有效的议会监督，确保资金得到高效使用并严格用于既定用途，将成为衡量新立法机构制度能力的重要标准之一。”塔瑟姆说。
+
+第二项考验则是库鲁尔泰在制定立法议程方面的自主性。
+
+据专家介绍，目前，库鲁尔泰正在审议的36项法案中，有10项由议员主动提出。
+
+“当然，仅凭四个月的运行情况作出最终判断还为时尚早。不过，本届库鲁尔泰有机会逐步改变多年来在行使立法倡议权方面形成的失衡局面。”
+
+他还指出，衡量议会各政党工作成效的重要标准之一，是能否将选举前作出的承诺转化为具体立法倡议，并推动相关倡议最终成为法律。
+
+塔瑟姆认为，2026年将作为国家代议权力新架构形成的一年载入哈萨克斯坦政治史册。在相对较短的时间内，哈萨克斯坦完成了从探讨单院制议会构想到新宪法机构全面投入运行的历史性转变。</div>
+<ul>
+<li>2026年哈国通过新宪法公投，确立单院制议会制度基础</li>
+<li>首次库鲁尔泰选举投票率74.08%，选出145名议员</li>
+<li>2027年考验一：监督6.5万亿坚戈基础设施资金使用</li>
+<li>2027年考验二：提升立法议程自主性，议员仅提10/36法案</li>
+<li>2026年成为哈国代议权力新架构形成的历史性年份</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治层面，单院制强化立法效率与政党责任，但议会监督能力待验证；经济上，6.5万亿坚戈基建资金监管成关键；外交上，制度转型或提升哈国治理形象；矿产格局短期无直接冲击，但基建现代化可能影响资源开发配套。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">6</span> <a href="https://cn.inform.kz/news/quanminzhedefa-338a4fc7/" target="_blank">副总统卡林：“全民建设”标志着哈萨克斯坦迈入新的历史发展阶段</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 13:32<span class="source-link"><a href="https://cn.inform.kz/news/quanminzhedefa-338a4fc7/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦副总统卡林表示，总统托卡耶夫1月1日签署第1627号总统令，宣布2027年为“全民建设年”，开启国家基础设施全面现代化计划。该计划覆盖所有地区和领域，将新建幼儿园、学校、医院、体育设施、文化设施及道路、电站等，旨在提高人民生活质量、增强商业活力，为长期可持续发展奠定基础，标志着哈国迈入新的历史发展阶段。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">副总统卡林：“全民建设”标志着哈萨克斯坦迈入新的历史发展阶段
+
+卡林表示，国家元首通过签署这一总统令，为实施具有特殊重要意义的国家基础设施全面现代化建设计划开启了道路。
+
+“总统今年签署的首份总统令是关于宣布‘全民建设年’的总统令。由此，国家元首开启了一项旨在推动我国基础设施全面现代化、具有特殊重要意义的倡议。在我国历史上，此前从未实施过如此大规模、覆盖所有地区和各个领域的建设计划。”卡林说。
+
+副总统指出，总统提出的“全民建设”计划将明确哈萨克斯坦未来多年的发展方向，其建设成果将惠及子孙后代。
+
+“我国每一位公民都将切实感受到这一计划带来的成果。未来几年，全国将新建幼儿园、学校、门诊医疗机构、医院、融合教育中心、体育中心、体育场、健身综合体、剧院、博物馆、图书馆及其他社会基础设施。同时，还将大规模推进新建道路、发电站、市政公用设施和工程基础设施等项目。”
+
+卡林强调，总统提出的“全民建设”计划标志着哈萨克斯坦国家发展迈入一个全新的历史阶段。
+
+据此前报道，哈萨克斯坦总统哈斯穆-卓玛尔特·托卡耶夫1月1日签署第1627号总统令，正式宣布2027年为“全民建设年”。
+
+此举旨在推动国家基础设施建设迈入新阶段，提高人民生活质量，增强商业活力，并为国家长期可持续发展奠定坚实基础。</div>
+<ul>
+<li>托卡耶夫1月1日签署第1627号总统令，宣布2027年为“全民建设年”</li>
+<li>计划覆盖所有地区和领域，系哈国历史上最大规模建设计划</li>
+<li>未来几年将新建教育、医疗、体育、文化等社会基础设施</li>
+<li>同步推进道路、发电站、市政公用设施等工程基础设施建设</li>
+<li>副总统卡林称该计划标志哈国迈入全新历史发展阶段</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将拉动基建投资与就业，提振商业活力，改善民生，巩固政权民意基础；同时强化国家主导的现代化叙事，提升区域互联互通与外交吸引力，并带动建材、能源等矿产需求。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">7</span> <a href="https://cn.inform.kz/news/zheng2027nianweiquanminnian-1888b970/" target="_blank">托卡耶夫签署总统令 正式宣布2027年为“全民建设年”</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 12:04<span class="source-link"><a href="https://cn.inform.kz/news/zheng2027nianweiquanminnian-1888b970/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦总统托卡耶夫签署第1627号总统令，正式宣布2027年为“全民建设年”，旨在推动基础设施建设、提高生活质量、增强经济活力。政府须确保各项工作开展，总统办公厅负责监督。托卡耶夫在新年贺词中表示，将启动国家历史上前所未有的大规模基建计划，在全国城乡新建学校、医院、图书馆、体育综合体等社会设施，并推进供水供热、数据中心、道路及能源、工业、农业设施建设，创造数千个就业岗位，以“建设，再建设！”为口号夯实“公正的哈萨克斯坦”基石。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：托卡耶夫签署总统令 正式宣布2027年为“全民建设年”
+正文：
+总统令指出，此举旨在推动哈萨克斯坦基础设施建设迈入新阶段，提高人民生活质量，增强经济活力，并为国家长期可持续发展奠定坚实基础。
+根据总统令，哈萨克斯坦共和国政府须采取必要措施，确保“全民建设年”各项工作顺利开展。
+总统令执行情况的监督工作由哈萨克斯坦共和国总统办公厅负责。
+该总统令编号为第1627号，自签署之日起生效。
+值得一提的是，托卡耶夫在2027年新年贺词中指出，哈萨克斯坦将在新的一年启动国家历史上前所未有的大规模基础设施建设项目——“全民建设”计划。
+根据国家元首提出的发展方向，全国各地区将新建学校、幼儿园、医院、康复中心、图书馆、剧院、博物馆、体育综合体等重要社会基础设施，同时推进供水供热设施、数据中心、道路以及能源、工业和农业设施建设。
+托卡耶夫强调，大规模建设将在全国城乡全面展开，为国民经济注入新的强劲动力，并创造数千个就业岗位。
+“我们将以‘建设，再建设！’这一富有创造精神的全民口号为指引，共同夯实‘公正的哈萨克斯坦’的基石。”托卡耶夫总统在新年贺词中说。
+总统新年贺词全文可点击这里阅读。</div>
+<ul>
+<li>托卡耶夫签署第1627号总统令，宣布2027年为“全民建设年”</li>
+<li>政府须采取措施确保工作顺利开展，总统办公厅负责监督执行</li>
+<li>全国城乡将新建学校、医院、图书馆、体育综合体等社会基础设施</li>
+<li>同步推进供水供热、数据中心、道路及能源、工业、农业设施建设</li>
+<li>大规模建设将注入经济动力并创造数千个就业岗位</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该计划将拉动哈国基建投资与就业，促进经济增长和民生改善；强化总统主导的发展议程，巩固“公正的哈萨克斯坦”叙事；大规模建设可能带动建材、能源等产业需求，并影响区域矿产与工业布局。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">8</span> <a href="https://cn.inform.kz/news/gongshang2027nianjianglaixie-21662aa5/" target="_blank">最低工资上调、养老金增加：2027年哈萨克斯坦将迎来哪些新变化？</a></h3>
+<div class="item-meta">哈通社中文版 · 01/01 11:00<span class="source-link"><a href="https://cn.inform.kz/news/gongshang2027nianjianglaixie-21662aa5/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦将于2027年实施系列民生举措：最低工资提高至11万坚戈，惠及近180万劳动者；养老金及社会保障金上调8.5%；为7.7万余名基层医务人员发放工龄津贴，扩大肝炎筛查和免费药品目录；启用统一金融申诉专员制度；农业用地租赁竞标电子化；划定洪涝风险区及水资源保护区边界，并实施节水新规。大型基础设施项目主要通过预算外资金筹集。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">为落实国家元首有关指示，哈萨克斯坦将陆续实施一系列旨在提高民众生活水平、完善社会基础设施及提升公共服务质量的举措。
+新的一年，哈萨克斯坦将陆续实施一批大型基础设施建设项目，涵盖医疗卫生、教育、体育、文化设施建设，以及交通和公用事业基础设施发展等领域。
+相关项目所需资金将主要通过预算外渠道筹集。
+自2027年1月1日起，哈萨克斯坦最低工资标准将提高至11万坚戈。这一调整将惠及近180万名劳动者，其中包括37万余名由财政预算保障的公共部门工作人员。
+此外，按年龄和工龄核定的养老金，以及因丧失劳动能力或失去家庭供养者而发放的社会保障金，均将上调8.5%。
+为加强对医务人员的支持，进一步提高医疗服务的可及性，哈萨克斯坦将在医疗卫生领域实施以下新举措：
+为从事基层片区医疗服务的7.7万余名医务人员发放连续工龄津贴；
+用人单位须为员工参加健康筛查创造条件，并保障员工为此享有带薪社会假期的权利；
+进一步扩大乙型和丙型病毒性肝炎筛查服务的覆盖范围；
+扩大心血管疾病患者可免费领取的药品目录。
+为加强对金融服务消费者权益的保护，哈萨克斯坦将正式启用统一金融申诉专员制度。
+届时，民众与银行及其他金融机构发生纠纷时，可通过该机制免费寻求解决方案，无需向法院提起诉讼。
+农业领域将采用电子化方式开展农业用地租赁竞标，以进一步提高土地租赁程序的透明度。
+与此同时，有关部门将划定存在洪涝风险的区域，以及水资源保护区和保护带的边界。
+有关水资源利用、减少水资源损耗及推广循环供水系统的新要求也将正式生效。</div>
+<ul>
+<li>最低工资提至11万坚戈，惠及近180万劳动者</li>
+<li>养老金及社保金上调8.5%</li>
+<li>为7.7万余名基层医务人员发放工龄津贴</li>
+<li>启用统一金融申诉专员制度，免费解决金融纠纷</li>
+<li>农业用地租赁竞标电子化，划定水资源保护区边界</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">政治上强化民生导向，巩固社会稳定；经济上提高居民收入与消费能力，预算外融资减轻财政压力；外交上无直接影响；矿产格局无直接关联，但基础设施与水资源管理新规或间接影响相关项目审批。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-politics_foreign">
+<h2 class="section-title"><span class="sec-seq">二</span> 政治新闻及分析（外交） <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/kazahstantsi-teper-mogut-proveryat-registratsiyu-tovarov-vnovom-reestre-eaes-a7c754d6" target="_blank">哈萨克斯坦公民现可在欧亚经济联盟新登记册中查询商品注册信息</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/02 05:16<span class="source-link"><a href="https://www.inform.kz/ru/kazahstantsi-teper-mogut-proveryat-registratsiyu-tovarov-vnovom-reestre-eaes-a7c754d6" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦卫生部宣布，自2027年1月1日起，欧亚经济联盟新的产品国家注册证书统一登记册正式启用，依据欧亚经济委员会理事会2026年12月1日第185号命令。用户可通过欧亚经济联盟官方门户网站查询商品注册信息。旧数据库转为档案，不再更新。卫生部建议公民、企业家和国家机关使用新登记册核查产品注册最新信息。此前Kazinform曾介绍在哈获取产品国家注册证书的流程及所需文件，卫生部还说明了如何用手机核查生物活性补充剂的合法性。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">哈萨克斯坦人现在可以在欧亚经济联盟新登记册中核查产品注册信息
+
+据哈萨克斯坦共和国卫生部卫生流行病学控制委员会消息，自2027年1月1日起，新的产品国家注册证书（СГР）统一登记册开始运行。
+
+欧亚经济委员会理事会于2026年12月1日通过了第185号相关命令。
+
+借助新服务，用户可以：
+用户可在欧亚经济联盟官方门户网站上查询感兴趣的商品。
+
+旧数据库将作为档案保留供查看。但自2027年1月1日起，其中的信息不再更新和补充。
+
+该部门建议公民、企业家和国家机关使用新登记册来搜索和核查产品注册的最新信息。
+
+此前，Kazinform通讯社曾报道过如何在哈萨克斯坦获得产品国家注册证书以及需要哪些文件。
+
+此外，卫生部还解释了哈萨克斯坦人如何用智能手机核查生物活性补充剂的合法性，以及购买前应注意什么。</div>
+<ul>
+<li>2027年1月1日启用欧亚经济联盟新产品国家注册证书统一登记册</li>
+<li>依据欧亚经济委员会理事会2026年12月1日第185号命令</li>
+<li>用户可在欧亚经济联盟官方门户网站查询商品注册信息</li>
+<li>旧数据库转为档案，自2027年起不再更新补充</li>
+<li>卫生部建议公民、企业家和国家机关使用新登记册核查信息</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新登记册提升欧亚经济联盟内产品注册透明度，便利哈国公民和企业家核查商品合法性，强化消费者保护；旧库停更促使各方转向新系统，推动区域监管数字化协同，对哈国经济治理和联盟一体化有积极意义。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://cn.inform.kz/news/jingzhuguo-dingdazhongdiangongzuofang-8c4e01cc/" target="_blank">吉尔吉斯斯坦接任欧亚经济联盟轮值主席国 确定七大重点工作方向</a></h3>
+<div class="item-meta">哈通社中文版 · 01/02 00:25<span class="source-link"><a href="https://cn.inform.kz/news/jingzhuguo-dingdazhongdiangongzuofang-8c4e01cc/" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>吉尔吉斯斯坦接任欧亚经济联盟轮值主席国，总统扎帕罗夫提出七大重点工作方向：推进货物单证全面数字化、取消纸质证书、建设交通物流基础设施、建立统一产业链、2027年推动全部五个成员国启动合作生产项目、将合作融资机制扩展至农工综合体、建立平台经济超国家监管框架，并降低外部风险依赖、保障能源稳定供应。联盟定位为多极世界中独立经济中心和欧亚核心贸易物流枢纽。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">吉尔吉斯斯坦接任欧亚经济联盟轮值主席国 确定七大重点工作方向
+
+扎帕罗夫指出，欧亚经济联盟成员国的共同任务不仅在于实现联盟成立之初确立的目标，并根据新的经济形势推进共同市场建设，还应在能够释放经济增长潜力、增强联盟竞争优势的新领域系统性深化一体化进程。
+
+“联盟应成为多极世界中独立的经济中心。为此，我们需要强大的内部市场、基础设施和技术。我们的目标是巩固联盟作为连接全球主要市场的欧亚核心贸易物流枢纽的地位。”扎帕罗夫说。
+
+他表示，吉尔吉斯斯坦担任轮值主席国期间的工作将以成员国之间长期形成的友好睦邻关系、联盟发展目标，以及关于欧亚经济联盟2030年前及展望2045年经济一体化发展的《欧亚经济之路》宣言为基础。
+
+扎帕罗夫提出，吉方将在担任轮值主席国期间重点推进以下七个领域的工作。
+
+扎帕罗夫指出，实现货物随附单证全面数字化，是进一步发展联盟内部贸易和对外贸易的重要途径之一。
+
+逐步取消纸质证书和许可证，依托联盟一体化信息平台建立具有法律效力的电子单证流转体系，将大幅缩短货物流通时间，并杜绝向承运商提出非正式要求的可能性。
+
+他同时强调，应推进交通物流基础设施现代化建设，加强运输走廊与海港、陆港之间的互联互通，充分考虑区域性交通运输倡议，并提高联盟经济空间内创造的附加值。
+
+扎帕罗夫表示，应充分发挥联盟成员国的科技潜力，建立统一的产业链，使各成员国能够根据自身资源禀赋和专业优势参与产业分工，并推动中小企业获得联盟范围内的订单和供应商资源。
+
+“现有产业合作项目融资机制已证明其市场需求。2027年，应将推动联盟全部五个成员国启动合作生产项目作为工作目标。”他说。
+
+与此同时，应充分考虑各成员国的发展潜力和实际条件，在共同利益与国家利益之间保持平衡。
+
+在将合作项目融资机制扩大至农工综合体领域的过程中，吉方建议重点支持农业技术现代化、育种和种业成果应用、创新技术本地化，以及物流和仓储基础设施建设等项目。
+
+扎帕罗夫指出，欧亚经济联盟平台经济正进入逐步成熟、深度融合和建立超国家监管框架的发展阶段。
+
+然而，部分大型信息技术企业占据市场主导地位的风险依然存在，可能导致经济发展失衡、跨境纠纷增多，以及政府、企业和公民之间的利益失衡。
+
+为此，吉方建议建立透明、公平的法律环境，对联盟平台经济发展进行全面分析，并明确数字平台发展及跨境商品和服务贸易的基本原则。
+
+降低联盟成员国对外部风险的依赖，保障能源和燃料稳定供应，将成为吉尔吉斯斯坦担任轮值主席国期间的另一项重点任务。</div>
+<ul>
+<li>吉尔吉斯斯坦接任欧亚经济联盟轮值主席国，确定七大重点方向</li>
+<li>推进货物单证全面数字化，逐步取消纸质证书和许可证</li>
+<li>2027年目标推动全部五个成员国启动合作生产项目</li>
+<li>合作项目融资机制扩展至农工综合体，支持农业现代化</li>
+<li>建立平台经济超国家监管框架，降低外部风险依赖</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">吉方主导议程将推动联盟数字化与产业链整合，利好哈国参与区域分工和物流枢纽建设；但平台经济监管和能源安全议题可能增加哈国政策协调压力，需平衡国家利益与联盟一体化。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-finance">
+<h2 class="section-title"><span class="sec-seq">三</span> 金融政策新闻及分析 <span class="count">(2 条)</span></h2>
+<div class="item">
+<h3 class="item-title"><span class="item-num">1</span> <a href="https://www.inform.kz/ru/noviy-mehanizm-nadzora-za-bankami-vnedryat-v-kazahstane-5a416b54" target="_blank">哈萨克斯坦将引入银行监管新机制</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/02 01:38<span class="source-link"><a href="https://www.inform.kz/ru/noviy-mehanizm-nadzora-za-bankami-vnedryat-v-kazahstane-5a416b54" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦金融市场监管和发展署于2026年12月25日通过第173号决议，落实新《银行和银行业务法》，引入银行监管新机制。监管机构将不再通过单独请求获取人工答复，而是从银行数字数据展示平台自动获取信息，经集中平台以只读模式访问。银行需自动更新数据并接受质量检查。该机制旨在早期识别风险、及时采取监管措施，并降低银行答复成本。此前报道称，2027年1月1日起单一金融监察员服务开始运作。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦将引入银行监管新机制
+
+正文：
+相关第173号决议于2026年12月25日通过，旨在落实新的《哈萨克斯坦共和国银行和银行业务法》。
+该文件规定监管机构与银行互动将转向新格式。监管机构不再发送单独请求并获取人工准备的答复，而是直接从数字数据展示平台获取必要信息。
+信息的组成和结构、更新频率、计算方法及质量控制程序将由监管机构批准的技术规范确定。
+银行将以自动模式更新信息，并必须进行数据质量检查。同时，监管机构将通过其集中平台，经安全通信渠道，仅以只读模式访问这些信息。
+据金融市场监管和发展署指出，引入新机制将能够快速获取最新信息，在早期阶段识别银行活动中的风险，并及时采取监管措施。对银行而言，这也将减少准备监管机构请求答复的成本。
+此前有报道称，自2027年1月1日起，哈萨克斯坦单一金融监察员服务开始运作。</div>
+<ul>
+<li>2026年12月25日通过第173号决议，落实新银行法</li>
+<li>监管机构改为从数字数据展示平台自动获取银行信息</li>
+<li>银行须自动更新数据并接受质量检查，监管方只读访问</li>
+<li>新机制旨在早期识别风险、及时监管并降低银行成本</li>
+<li>2027年1月1日起单一金融监察员服务开始运作</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">新机制强化监管机构对银行风险的早期识别能力，提升金融监管效率，降低银行合规成本，有助于维护金融稳定；同时配合单一金融监察员服务，完善金融消费者保护体系，对哈国金融治理和投资环境产生积极影响。</span></div>
+</div>
+<div class="item">
+<h3 class="item-title"><span class="item-num">2</span> <a href="https://www.inform.kz/ru/sredstva-na-subsidirovanie-agrostrahovaniya-polnostyu-raspredelili-v-kazahstane-e45e634d" target="_blank">哈萨克斯坦农业保险补贴资金已全部拨付</a></h3>
+<div class="item-meta">哈通社俄语版 · 01/02 00:43<span class="source-link"><a href="https://www.inform.kz/ru/sredstva-na-subsidirovanie-agrostrahovaniya-polnostyu-raspredelili-v-kazahstane-e45e634d" target="_blank">来源链接 ↗</a></span></div>
+<div class="item-summary"><b>摘要：</b>哈萨克斯坦农业保险补贴资金已全部分配。国家承担80%保费，农户支付20%，合同保费总额70.9亿坚戈。种植业获补贴51.3亿坚戈，投保面积超100万公顷；畜牧业覆盖超400万头（只）动物，补贴5.38亿坚戈。已受理2027年播种季147份申请，面积29.5万公顷。2026年干旱险投保51.74万公顷，赔付51亿坚戈。</div>
+<div class="summary-toggle" onclick="toggleContent(this)"><span class="arrow">▸</span>展开全文</div>
+<div class="full-content">标题：哈萨克斯坦农业保险补贴资金已全部分配完毕
+
+正文：
+在当前运行的农业保险体系框架内，国家承担保险费的80%，剩余20%由农业生产者支付。已签订合同的保险费总额为70.9亿坚戈。
+补贴的主要部分投向种植业——51.3亿坚戈。农户为农作物投保了土壤水分不足和过量风险，以及越冬作物和果园树木。投保的农业用地总面积超过100万公顷。
+在为2027年播种季做准备方面，已受理147份播种作物保险申请，总面积为29.5万公顷。
+在畜牧业方面，保险保障覆盖了超过400万头（只）农业动物和禽类。该方向的保险费补贴金额为5.38亿坚戈。
+正如农业部所指出的，国家对农业保险的支持能够减轻农户的财务负担，最大限度地降低不利自然气候及其他风险的影响。
+关于开始受理2027年预算资金保险费补贴申请的事宜将另行通知。
+回顾一下，2026年哈萨克斯坦为51.74万公顷播种作物投保了干旱险。对于已发生的保险事故，向农户支付了51亿坚戈。</div>
+<ul>
+<li>国家承担80%保费，农户支付20%，保费总额70.9亿坚戈</li>
+<li>种植业补贴51.3亿坚戈，投保面积超100万公顷</li>
+<li>畜牧业覆盖超400万头（只）动物，补贴5.38亿坚戈</li>
+<li>已受理2027年播种季147份申请，面积29.5万公顷</li>
+<li>2026年干旱险投保51.74万公顷，赔付51亿坚戈</li>
+</ul>
+<div class="item-impact"><span class="impact-label">影响</span><span class="impact-text">该政策通过高比例保费补贴降低农户风险敞口，稳定种植与畜牧生产预期，有助于保障粮食安全与农业投资信心；同时强化国家对农业风险的管理能力，对哈国农业经济韧性和农村社会稳定具有积极意义。</span></div>
+</div>
+</div>
+<div class="doc-section" id="sec-mining">
+<h2 class="section-title"><span class="sec-seq">四</span> 矿产资源进出口管制政策新闻及分析 <span class="count">(0 条)</span></h2>
+<div class="empty">今日暂无此类新闻</div>
+</div>
+
+  <div class="footer">
+    <p>哈萨克斯坦每日要闻 · 由 Hermes 自动生成 · 数据来源：哈通社（Kazinform）· 仅供研究参考</p>
+    <p>生成时间：2027-01-02 09:02</p>
+  </div>
+</div>
+<script>
+function toggleContent(el) {
+el.classList.toggle('open');
+var content = el.nextElementSibling;
+if (content && content.classList.contains('full-content')) {
+  content.classList.toggle('show');
+  var arrow = el.querySelector('.arrow');
+  el.innerHTML = content.classList.contains('show')
+    ? '<span class="arrow">▸</span>收起全文'
+    : '<span class="arrow">▸</span>展开全文';
+}
+}
+// 目录导航平滑滚动
+document.querySelectorAll('.toc-item').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    var target = document.querySelector(link.getAttribute('href'));
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
